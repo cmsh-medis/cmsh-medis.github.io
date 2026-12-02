@@ -1,0 +1,1437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h.common.terminology"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide cosmos-h.common.terminology</b></p><a name="cosmos-h.common.terminology"> </a><a name="hccosmos-h.common.terminology"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><h2>CosmosHCommonTerminologyDraftSample</h2><p>The official URL for this implementation guide is: </p><pre>https://example.org/fhir/cosmos-h/common-terminology/ImplementationGuide/cosmos-h.common.terminology</pre><div><p>COSMOS-H Common Terminology Draft Sample</p>
+</div></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/ImplementationGuide/cosmos-h.common.terminology"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHCommonTerminologyDraftSample"/>
+  <title value="COSMOS-H 共通領域 Terminology Draft Sample"/>
+  <status value="draft"/>
+  <date value="2026-12-02"/>
+  <publisher value="COSMOS-H (Draft Sample)"/>
+  <description value="COSMOS-H Common Terminology Draft Sample"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <packageId value="cosmos-h.common.terminology"/>
+  <license value="CC0-1.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
+      <valueReference>
+        <reference value="Parameters/expansion-parameters"/>
+      </valueReference>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.0"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2026+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Draft"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="ja"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-expansion-params"/>
+      </extension>
+      <extension url="value">
+        <valueString value="../../input/_resources/exp-params.json"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="show-inherited-invariants"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="usage-stats-opt-out"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludexml"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludejson"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludettl"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludemap"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="*/hl7.fhir.jp.core"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://example.org/fhir/cosmos-h/common-terminology/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-abo-loinc"/>
+      </reference>
+      <name value="ABO血液型：ABO血液型（LOINC LL2419-1）"/>
+      <description value="説明自由文：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。&#xA;&#xA;コード体系URI：http://loinc.org&#xA;&#xA;出典の版・時点：LOINC 2.81&#xA;&#xA;収載範囲：回答リストLL2419-1全4値&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL2419-1/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-4"/>
+      </reference>
+      <name value="Body Length Units"/>
+      <description value="https://hl7.org/fhir/R4/valueset-ucum-bodylength.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-3"/>
+      </reference>
+      <name value="Body Temperature Units"/>
+      <description value="https://hl7.org/fhir/R4/valueset-ucum-bodytemp.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-7"/>
+      </reference>
+      <name value="Body Weight Units"/>
+      <description value="https://hl7.org/fhir/R4/valueset-ucum-bodyweight.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-6"/>
+      </reference>
+      <name value="Common UCUM Codes for Age"/>
+      <description value="https://hl7.org/fhir/R4/valueset-age-units.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-2"/>
+      </reference>
+      <name value="Common UCUM Codes for Distance"/>
+      <description value="https://hl7.org/fhir/R4/valueset-distance-units.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-5"/>
+      </reference>
+      <name value="Common UCUM Codes for Duration"/>
+      <description value="https://hl7.org/fhir/R4/valueset-duration-units.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-gender-hl7v2-1"/>
+      </reference>
+      <name value="J-MIX性別区分表のM/F"/>
+      <description value="https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;J-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-rhd-loinc"/>
+      </reference>
+      <name value="RhD血液型：LOINC LL360-9 陽性／陰性"/>
+      <description value="説明自由文：RhD判定の陽性・陰性。検査項目は別に指定。 LOINC利用条件: https://loinc.org/license&#xA;&#xA;コード体系URI：http://loinc.org&#xA;&#xA;出典の版・時点：LOINC公開回答リスト&#xA;&#xA;収載範囲：LL360-9全2値&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL360-9/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：RhD判定の陽性・陰性。検査項目は別に指定。 LOINC利用条件: https://loinc.org/license"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-1"/>
+      </reference>
+      <name value="UnitsOfTime"/>
+      <description value="https://hl7.org/fhir/R4/valueset-units-of-time.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-lab-units-ucum-8"/>
+      </reference>
+      <name value="Vital Signs Units"/>
+      <description value="https://hl7.org/fhir/R4/valueset-ucum-vitals-common.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-implant-site-snomed"/>
+      </reference>
+      <name value="インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）"/>
+      <description value="説明自由文：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。&#xA;&#xA;コード体系URI：http://snomed.info/sct&#xA;&#xA;出典の版・時点：DICOM 2025e&#xA;&#xA;収載範囲：CID4および参照CIDの明示コードを再帰展開し、同一体系・コードで重複排除。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4.html&#xA;https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4030.html&#xA;https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4031.html&#xA;https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4040.html&#xA;https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4042.html&#xA;https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_3010.html&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-implant-type-jmdn-1"/>
+      </reference>
+      <name value="インプラント関連名称（抽出案）"/>
+      <description value="https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi&#xA;https://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip&#xA;本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-implant-type-jmdn"/>
+      </reference>
+      <name value="インプラント：医療機器一般的名称（JMDN）"/>
+      <description value="説明自由文：医療機器一般的名称の分類マスターをベースに選定。製品・ロット・UDIの一覧ではない。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：令和8年9月末確認（令和8年7月28日更新）&#xA;&#xA;収載範囲：2026年9月末確認版の一般的名称全件。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi&#xA;https://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：医療機器一般的名称の分類マスターをベースに選定。製品・ロット・UDIの一覧ではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-status-fhir"/>
+      </reference>
+      <name value="オーダステータス：RequestStatus"/>
+      <description value="説明自由文：RequestStatus&#xA;&#xA;コード体系URI：http://hl7.org/fhir/request-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Codes identifying the lifecycle stage of a request.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-request-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-status-hl7v2"/>
+      </reference>
+      <name value="オーダステータス：v2 ORDER STATUS"/>
+      <description value="説明自由文：v2 ORDER STATUS&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0038&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0038 ( ORDER STATUS)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0038/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-priority-fhir"/>
+      </reference>
+      <name value="オーダ優先度：RequestPriority"/>
+      <description value="説明自由文：RequestPriority&#xA;&#xA;コード体系URI：http://hl7.org/fhir/request-priority&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Identifies the level of importance to be assigned to actioning the request.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-request-priority.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-priority-hl7v2"/>
+      </reference>
+      <name value="オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])"/>
+      <description value="説明自由文：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0027&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0027 ( PRIORITY (COMPONENT 6 QTY/TIMING[735]))&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0027/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-input-authorization-hl7v2"/>
+      </reference>
+      <name value="オーダ入力形態区分：v2 Authorization Mode"/>
+      <description value="説明自由文：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0483&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0483 ( Authorization Mode)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0483/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-order-control-hl7v2"/>
+      </reference>
+      <name value="オーダ処理区分：v2 ORDER CONTROL"/>
+      <description value="説明自由文：v2 ORDER CONTROL&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0119&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0119 ( ORDER CONTROL)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0119/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-scheduling-filler-status-hl7v2"/>
+      </reference>
+      <name value="スケジューリング・事前準備状態：v2 Filler Status Codes"/>
+      <description value="説明自由文：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0278&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0278 ( Filler Status Codes)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0278/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-modality-dicom-jpcore"/>
+      </reference>
+      <name value="モダリティ区分：JP Core Radiology Modality（DICOM）"/>
+      <description value="説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。&#xA;&#xA;コード体系URI：http://dicom.nema.org/resources/ontology/DCM&#xA;&#xA;出典の版・時点：1.0.0&#xA;&#xA;収載範囲：JP Core Radiology Modality ValueSetの全明示コード&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-modality-hl7v2"/>
+      </reference>
+      <name value="モダリティ区分：v2 Modality"/>
+      <description value="説明自由文：v2 Modality&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0259&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0259 ( Modality)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0259/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-irregular-antibody-screen-loinc"/>
+      </reference>
+      <name value="不規則抗体：LOINC LL360-9 陽性／陰性"/>
+      <description value="説明自由文：不規則抗体スクリーニングの判定値として選定。抗体同定名の一覧ではない。 LOINC利用条件: https://loinc.org/license&#xA;&#xA;コード体系URI：http://loinc.org&#xA;&#xA;出典の版・時点：LOINC公開回答リスト&#xA;&#xA;収載範囲：LL360-9全2値&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL360-9/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：不規則抗体スクリーニングの判定値として選定。抗体同定名の一覧ではない。 LOINC利用条件: https://loinc.org/license"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-appointment-status"/>
+      </reference>
+      <name value="予約ステータス：AppointmentStatus"/>
+      <description value="説明自由文：AppointmentStatus&#xA;&#xA;コード体系URI：http://hl7.org/fhir/appointmentstatus&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The free/busy status of an appointment.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-appointmentstatus.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-appointment-priority-hl7v2"/>
+      </reference>
+      <name value="予約優先度：v2 Visit priority code"/>
+      <description value="説明自由文：来院予約の優先区分にHL7 Visit Priorityを選定。FHIR Appointment.priorityの数値と自動同一視しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0217&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0217 ( Visit priority code)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0217/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：来院予約の優先区分にHL7 Visit Priorityを選定。FHIR Appointment.priorityの数値と自動同一視しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-language-bcp47"/>
+      </reference>
+      <name value="使用言語：urn:ietf:bcp:47 Lanuage CodeSystem"/>
+      <description value="説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。&#xA;&#xA;コード体系URI：urn:ietf:bcp:47&#xA;&#xA;出典の版・時点：2.0.1&#xA;&#xA;収載範囲：urn:ietf:bcp:47 Lanuage CodeSystem&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会&#xA;&#xA;備考情報：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-insurance-eprescription"/>
+      </reference>
+      <name value="保険種別：MHLW 厚労省電子処方CDA規格別表11 保険種別コード"/>
+      <description value="説明自由文：MHLW 厚労省電子処方CDA規格別表11 保険種別コード&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/InsuranceMajorCategory&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：厚労省電子処方CDA規格別表11 保険種別コード&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-inpatient-outpatient-jmix"/>
+      </reference>
+      <name value="入外区分：J-MIX 入外区分表"/>
+      <description value="説明自由文：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：第1版（2000年）&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-patient-class-hl7v2"/>
+      </reference>
+      <name value="入外区分：v2 PATIENT CLASS"/>
+      <description value="説明自由文：v2 PATIENT CLASS&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0004&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0004 ( PATIENT CLASS)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0004/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-adt-movement-leave-event-hl7v2-1"/>
+      </reference>
+      <name value="入退院・病床移動・外泊のイベント"/>
+      <description value="https://hl7.org/fhir/R4/v2/0003/index.html&#xA;本成果物の業務用途別抽出案。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-admission-discharge-event-hl7v2"/>
+      </reference>
+      <name value="入退院区分：v2 EVENT TYPE CODE"/>
+      <description value="説明自由文：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-admission-status-fhir"/>
+      </reference>
+      <name value="入院・病床移動・外泊・退院ステータス：EncounterStatus"/>
+      <description value="説明自由文：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/encounter-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Current state of the encounter.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-adt-movement-leave-event-hl7v2"/>
+      </reference>
+      <name value="入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE"/>
+      <description value="説明自由文：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-admission-discharge-event-hl7v2-1"/>
+      </reference>
+      <name value="入院・退院・取消のADTイベント"/>
+      <description value="https://hl7.org/fhir/R4/v2/0003/index.html&#xA;本成果物の業務用途別抽出案。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-admit-source-fhir"/>
+      </reference>
+      <name value="入院経路：Admit source"/>
+      <description value="説明自由文：Admit source&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/admit-source&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：This value set defines a set of codes that can be used to indicate from where the patient came in.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-admit-source.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-admit-route-dpc"/>
+      </reference>
+      <name value="入院経路：DPC 入院経路"/>
+      <description value="説明自由文：DPC 入院経路&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026年度・2026-03-25版&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-first-repeat-visit-jmix"/>
+      </reference>
+      <name value="初再診区分：J-MIX 初再診区分表"/>
+      <description value="説明自由文：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：第1版（2000年）&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-reception-status-fhir-1"/>
+      </reference>
+      <name value="受付に関係する状態（抽出案）"/>
+      <description value="https://hl7.org/fhir/R4/codesystem-appointmentstatus.html&#xA;本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-smoking-snomed-uscore"/>
+      </reference>
+      <name value="喫煙歴：US Core Smoking Status"/>
+      <description value="説明自由文：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。&#xA;&#xA;コード体系URI：http://snomed.info/sct&#xA;&#xA;出典の版・時点：US Core 3.1.1&#xA;&#xA;収載範囲：公開ValueSetの明示列挙コンセプト全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.hl7.org/fhir/us/core/STU3.1.1/ValueSet-us-core-observation-smokingstatus.html&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-smoking-history-hl7yn"/>
+      </reference>
+      <name value="喫煙歴：v2 Y/N Indicator"/>
+      <description value="説明自由文：過去の喫煙習慣の有無。J-MIX MD0012870に相当する項目の値域として選定。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：過去の喫煙習慣の有無。J-MIX MD0012870に相当する項目の値域として選定。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-nationality-iso-alpha2"/>
+      </reference>
+      <name value="国籍：iso3166-part1-2"/>
+      <description value="説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。&#xA;&#xA;コード体系URI：urn:iso:std:iso:3166-2&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：iso3166-part1-N 2letters code&#xA;content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview&#xA;ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-nationality-iso-alpha3"/>
+      </reference>
+      <name value="国籍：iso3166-part1-3"/>
+      <description value="説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。&#xA;&#xA;コード体系URI：urn:iso:std:iso:3166-3&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：iso3166-part1-N 3letters code&#xA;content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview&#xA;ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-nationality-iso-numeric"/>
+      </reference>
+      <name value="国籍：iso3166-part1-N"/>
+      <description value="説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。&#xA;&#xA;コード体系URI：urn:iso:std:iso:3166-N&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：iso3166-part1-N 3digits numeric code&#xA;content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview&#xA;ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-gender-fhir"/>
+      </reference>
+      <name value="性別：AdministrativeGender"/>
+      <description value="説明自由文：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/administrative-gender&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The gender of a person used for administrative purposes.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-administrative-gender.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-gender-jmix"/>
+      </reference>
+      <name value="性別：J-MIX 性別区分表"/>
+      <description value="説明自由文：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：第1版（2000年）&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-gender-hl7v2"/>
+      </reference>
+      <name value="性別：v2 SEX"/>
+      <description value="説明自由文：v2 SEX&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0001&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0001 ( SEX)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0001/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-gender-receipt"/>
+      </reference>
+      <name value="性別：診療報酬請求 性別"/>
+      <description value="説明自由文：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：公開配布物に記載の版。取得日2026-11-30。&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/web/t_doc?dataId=00tb0188&amp;dataType=1&amp;pageNo=1&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-consciousness-jcs"/>
+      </reference>
+      <name value="意識レベル：Japan Coma Scale（JCS）"/>
+      <description value="説明自由文：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026年度・2026-03-25版&#xA;&#xA;収載範囲：JCS数値本体10値。付記R/I/Aの組合せ文字列は未列挙。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-infection-lab-jlac10"/>
+      </reference>
+      <name value="感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC10感染症検査項目セット"/>
+      <description value="説明自由文：CLINS感染症セットの収載範囲。日本の感染症検査項目すべてを網羅するものではない。&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/clins/CodeSystem/JLAC10/JP_CLINS_ObsLabResult_InfectionLabo_CS&#xA;&#xA;出典の版・時点：2026.11&#xA;&#xA;収載範囲：CLINS 電子カルテ共有サービス用 JLAC10感染症検査項目セット&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：（一社）日本医療情報学会. CC BY-ND 4.0&#xA;&#xA;備考情報：CLINS感染症セットの収載範囲。日本の感染症検査項目すべてを網羅するものではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-infection-lab-jlac11"/>
+      </reference>
+      <name value="感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC11感染症検査項目セット"/>
+      <description value="説明自由文：CLINS感染症セットの収載範囲。運用組織の公式コード表が配布された場合は公式版を優先。&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/clins/CodeSystem/JLAC11/JP_CLINS_ObsLabResult_InfectionLabo_CS&#xA;&#xA;出典の版・時点：2026.11&#xA;&#xA;収載範囲：CLINS 電子カルテ共有サービス用 JLAC11感染症検査項目セット&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：（一社）日本医療情報学会. CC BY-ND 4.0&#xA;&#xA;備考情報：CLINS感染症セットの収載範囲。運用組織の公式コード表が配布された場合は公式版を優先。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-breastfeeding-hl7yn"/>
+      </reference>
+      <name value="授乳婦：v2 Y/N Indicator"/>
+      <description value="説明自由文：授乳中の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：授乳中の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-radiotherapy-history-hl7yn"/>
+      </reference>
+      <name value="放射線治療歴：v2 Y/N Indicator"/>
+      <description value="説明自由文：放射線治療歴の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：放射線治療歴の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-ambulance-hl7yn"/>
+      </reference>
+      <name value="救急搬送有無：v2 Y/N Indicator"/>
+      <description value="説明自由文：救急搬送の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：救急搬送の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-relationship-hl7v2"/>
+      </reference>
+      <name value="本人との続柄：v2 Relationship"/>
+      <description value="説明自由文：v2 Relationship&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0063&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0063 ( Relationship)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0063/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-visit-status-fhir"/>
+      </reference>
+      <name value="来院状態：EncounterStatus"/>
+      <description value="説明自由文：来院から診療終了までのEncounter状態。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/encounter-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Current state of the encounter.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：来院から診療終了までのEncounter状態。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-lab-result-value-type-hl70125"/>
+      </reference>
+      <name value="検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）"/>
+      <description value="説明自由文：OBX-2用。HL7の全データ型一覧とは異なる。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：SS-MIX2 Ver.1.2i&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.jami.jp/wp-content/uploads/2024/05/SS-MIX2-標準化ストレージ-仕様書-Ver.1.2i_コード表.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：OBX-2用。HL7の全データ型一覧とは異なる。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-lab-units-ucum"/>
+      </reference>
+      <name value="検体検査結果単位：The Unified Code for Units of Measure (UCUM)"/>
+      <description value="説明自由文：JP配布のUCUM列挙表。UCUM文法で構成可能な単位式全体の網羅ではない。 公開FHIR ValueSetに含まれる不足コードを備考付きで補充。&#xA;&#xA;コード体系URI：http://unitsofmeasure.org&#xA;&#xA;出典の版・時点：3.0.3&#xA;&#xA;収載範囲：The Unified Code for Units of Measure (UCUM) is a code system intended to include all units of measures being contemporarily used in international science, engineering, and business. &#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright © 1999-2023 Regenstrief Institute, Inc. All rights reserved. https://ucum.org/&#xA;&#xA;備考情報：JP配布のUCUM列挙表。UCUM文法で構成可能な単位式全体の網羅ではない。 公開FHIR ValueSetに含まれる不足コードを備考付きで補充。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-lab-abnormal-flags"/>
+      </reference>
+      <name value="検体検査結果異常値マーク：v3 Code System ObservationInterpretation"/>
+      <description value="説明自由文： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation&#xA;&#xA;出典の版・時点：2018-08-12&#xA;&#xA;収載範囲：One or more codes providing a rough qualitative interpretation of the observation, such as &quot;normal&quot; / &quot;abnormal&quot;, &quot;low&quot; / &quot;high&quot;, &quot;better&quot; / &quot;worse&quot;, &quot;resistant&quot; /  &quot;susceptible&quot;, &quot;expected&quot; / &quot;not expected&quot;. The value set is intended to be for ANY use where coded representation of an interpretation is needed.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v3/ObservationInterpretation/cs.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;日本語名称: https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-lab-reception-task-status-fhir"/>
+      </reference>
+      <name value="検査受付状態：TaskStatus"/>
+      <description value="説明自由文：検査受付業務をTaskとして管理する場合の受付・受諾・却下・準備完了・実行状態。受領済みはreceived、受諾済みはaccepted。検体の品質状態は別属性。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/task-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The current status of the task.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-task-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：検査受付業務をTaskとして管理する場合の受付・受諾・却下・準備完了・実行状態。受領済みはreceived、受諾済みはaccepted。検体の品質状態は別属性。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-test-report-status-fhir"/>
+      </reference>
+      <name value="検査報告状態：DiagnosticReportStatus"/>
+      <description value="説明自由文：DiagnosticReportStatus&#xA;&#xA;コード体系URI：http://hl7.org/fhir/diagnostic-report-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The status of the diagnostic report.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-diagnostic-report-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-test-report-status-hl7v2"/>
+      </reference>
+      <name value="検査報告状態：v2 RESULT STATUS - OBR"/>
+      <description value="説明自由文：v2 RESULT STATUS - OBR&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0123&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0123 ( RESULT STATUS - OBR)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0123/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-test-execution-status-fhir"/>
+      </reference>
+      <name value="検査実施状態：EventStatus"/>
+      <description value="説明自由文：Procedure.status等で用いる実施状態。検査受付状態・結果確定状態とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/event-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Codes identifying the lifecycle stage of an event.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-event-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：Procedure.status等で用いる実施状態。検査受付状態・結果確定状態とは区別。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-test-major-category-fhir"/>
+      </reference>
+      <name value="検査種別（大区分）：Observation Category Codes"/>
+      <description value="説明自由文：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/observation-category&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Observation Category codes.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-observation-category.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-test-minor-category-hl7v2"/>
+      </reference>
+      <name value="検査種別（小区分）：v2 DIAGNOSTIC SERVICE SECTION ID"/>
+      <description value="説明自由文：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0074&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0074 ( DIAGNOSTIC SERVICE SECTION ID)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0074/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-specified-material-receipt"/>
+      </reference>
+      <name value="特定器材：特定器材マスター（レセプト電算処理）"/>
+      <description value="説明自由文：取得時点の全件ファイル。金額や有効期間は更新される。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026-11-30取得&#xA;&#xA;収載範囲：ダウンロードした全レコード。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/tFile&#xA;仕様: https://shinryohoshu.mhlw.go.jp/shinryohoshu/file/spec/R08rec1.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：取得時点の全件ファイル。金額や有効期間は更新される。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-alive-deceased-jmix"/>
+      </reference>
+      <name value="生存/死亡：J-MIX 死亡区分表"/>
+      <description value="説明自由文：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：第1版（2000年）&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-bed-status-hl7v2"/>
+      </reference>
+      <name value="病床空き状況：v2 BED STATUS"/>
+      <description value="説明自由文：v2 BED STATUS&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0116&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0116 ( BED STATUS)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0116/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-target-microorganism-jpcore"/>
+      </reference>
+      <name value="目的菌種：JP Core Microbiology InfectiousAgent CodeSystem"/>
+      <description value="説明自由文：JP Core Microbiology InfectiousAgent CodeSystem&#xA;&#xA;コード体系URI：urn:oid:1.2.392.100495.10.3.100.5.27.6.1&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：微生物学的検査感染性物質コード  &#xA;本コードは厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)で作成されているマスタを編集・加工して利用している&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG  &#xA;厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-mental-disability-grade"/>
+      </reference>
+      <name value="精神障害者障害等級：精神障害者保健福祉手帳 障害等級"/>
+      <description value="説明自由文：法定等級の数値を転記。独自のFHIR canonicalは割り当てていない。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：公開配布物に記載の版。取得日2026-11-30。&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/web/t_doc?dataId=00ta4614&amp;dataType=1&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：法定等級の数値を転記。独自のFHIR canonicalは割り当てていない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-radiation-exposure-history-hl7yn"/>
+      </reference>
+      <name value="被爆歴：v2 Y/N Indicator"/>
+      <description value="説明自由文：被爆歴（原爆等）の有無。放射線治療歴と区別。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：被爆歴（原爆等）の有無。放射線治療歴と区別。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-care-grade"/>
+      </reference>
+      <name value="要介護度：要介護状態区分コード（035）"/>
+      <description value="説明自由文：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026-03-24&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d12bde7e-a950-493b-987c-0f8d4bbd1b6b/e3e34c7d/20260324_laws_notice_text_01.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-care-eligibility-hl7yn"/>
+      </reference>
+      <name value="要介護該当可否：v2 Y/N Indicator"/>
+      <description value="説明自由文：要介護該当の有無。認定状態の不明と非該当を区別。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：要介護該当の有無。認定状態の不明と非該当を区別。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-reception-status-fhir"/>
+      </reference>
+      <name value="診療受付状態：AppointmentStatus"/>
+      <description value="説明自由文：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/appointmentstatus&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The free/busy status of an appointment.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-appointmentstatus.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-care-delivery-form-hl7v2"/>
+      </reference>
+      <name value="診療提供形態：v2 Visit user code"/>
+      <description value="説明自由文：訪問・移動・電話等のVisit User Codeを選定。オンライン診療の全分類ではない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0130&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0130 ( Visit user code)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0130/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：訪問・移動・電話等のVisit User Codeを選定。オンライン診療の全分類ではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-clinical-specialty-ssmix"/>
+      </reference>
+      <name value="診療科：JP Core Department SS-MIX CodeSystem"/>
+      <description value="説明自由文：JP Core Department SS-MIX CodeSystem&#xA;&#xA;コード体系URI：http://jami.jp/SS-MIX2/CodeSystem/ClinicalDepartment&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：SS-MIX統一診療科コード&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-clinical-specialty-eprescription"/>
+      </reference>
+      <name value="診療科：MHLW 厚労省電子処方CDA規格別表10 診療科コード"/>
+      <description value="説明自由文：MHLW 厚労省電子処方CDA規格別表10 診療科コード&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/MedicationRequestDepartment&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：厚労省電子処方CDA規格別表10 診療科コード&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-clinical-department-service"/>
+      </reference>
+      <name value="診療部門：v2 Hospital service"/>
+      <description value="説明自由文：Hospital Serviceの標準分類。施設内の実組織コードは別途必要。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0069&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0069 ( Hospital service)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0069/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：Hospital Serviceの標準分類。施設内の実組織コードは別途必要。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-medical-license-jpcore"/>
+      </reference>
+      <name value="資格・免許：JP Core MedicalLicenseCertificate CodeSystem"/>
+      <description value="説明自由文：JP Coreが定義する免許証識別子の種類3件。全医療職種の資格網羅表ではない。&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_MedicalLicenseCertificate_CS&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：医療関連免許証明に関するコードシステム。（現在作成中、今後医療系免許に関する情報追加する予定です。）&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会 https://www.jami.jp/jamistd/&#xA;&#xA;備考情報：JP Coreが定義する免許証識別子の種類3件。全医療職種の資格網羅表ではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-medical-profession-jpcore"/>
+      </reference>
+      <name value="資格・免許：JP Core Practitioner Role CodeSystem"/>
+      <description value="説明自由文：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_PractitionerRole_CS&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：実施者のロール（役割・職種））を示すコード&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG&#xA;&#xA;備考情報：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-physical-disability-grade"/>
+      </reference>
+      <name value="身体障害者障害等級：身体障害者障害程度等級"/>
+      <description value="説明自由文：法定等級の数値をコードとして転記。独自のFHIR canonicalは割り当てていない。7級単独は手帳交付対象外。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：公開配布物に記載の版。取得日2026-11-30。&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/10901000/001632248.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：法定等級の数値をコードとして転記。独自のFHIR canonicalは割り当てていない。7級単独は手帳交付対象外。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-patient-outcome-hl70241"/>
+      </reference>
+      <name value="転帰区分：JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem"/>
+      <description value="説明自由文：JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/HL70241&#xA;&#xA;出典の版・時点：1.0.0&#xA;&#xA;収載範囲：HL7表0241-Patient Outcome コードシステム&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright HL7 Japan (出典：HL7-0241)&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-transfusion-adverse-reaction"/>
+      </reference>
+      <name value="輸血副作用：v2 Transfusion Adverse Reaction"/>
+      <description value="説明自由文：v2 Transfusion Adverse Reaction&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0514&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0514 ( Transfusion Adverse Reaction)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0514/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-transfusion-history-hl7yn"/>
+      </reference>
+      <name value="輸血歴：v2 Y/N Indicator"/>
+      <description value="説明自由文：輸血歴の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：輸血歴の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-discharge-destination-fhir"/>
+      </reference>
+      <name value="退院先区分：Discharge disposition"/>
+      <description value="説明自由文：Discharge disposition&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition&#xA;&#xA;出典の版・時点：1.0.1&#xA;&#xA;収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://terminology.hl7.org/CodeSystem-discharge-disposition.html&#xA;配布元: https://terminology.hl7.org/package.tgz&#xA;&#xA;権利表示・利用条件：This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-discharge-destination-dpc"/>
+      </reference>
+      <name value="退院先区分：DPC 退院先"/>
+      <description value="説明自由文：DPC 退院先&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026年度・2026-03-25版&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-care-transition-destination-fhir"/>
+      </reference>
+      <name value="退院後の診療移行先区分：Discharge disposition"/>
+      <description value="説明自由文：退院後の継続診療・療養移行先区分。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition&#xA;&#xA;出典の版・時点：1.0.1&#xA;&#xA;収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://terminology.hl7.org/CodeSystem-discharge-disposition.html&#xA;配布元: https://terminology.hl7.org/package.tgz&#xA;&#xA;権利表示・利用条件：This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license&#xA;&#xA;備考情報：退院後の継続診療・療養移行先区分。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-discharge-disposition-fhir"/>
+      </reference>
+      <name value="退院時転帰（退院理由）：Discharge disposition"/>
+      <description value="説明自由文：退院理由・退院先を含むFHIR退院区分。病名転帰とは別。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-discharge-disposition.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：退院理由・退院先を含むFHIR退院区分。病名転帰とは別。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-discharge-outcome-dpc"/>
+      </reference>
+      <name value="退院時転帰（退院理由）：DPC 退院時転帰"/>
+      <description value="説明自由文：取得したDPC調査説明資料の版に固定。治癒と軽快を1にまとめる定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026年度・2026-03-25版&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：取得したDPC調査説明資料の版に固定。治癒と軽快を1にまとめる定義。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-prefecture-jpcore"/>
+      </reference>
+      <name value="都道府県：JP Core PrefectureNumber CodeSystem"/>
+      <description value="説明自由文：JP Core PrefectureNumber CodeSystem&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/PrefectureNo-2digits&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：全国地方公共団体コードの都道府県コード（ISO 3166-2:JP）&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-alcohol-type-jfagy-1"/>
+      </reference>
+      <name value="飲酒の種類（抽出案）"/>
+      <description value="https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-alcohol-type-jfagy"/>
+      </reference>
+      <name value="飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）"/>
+      <description value="説明自由文：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。&#xA;&#xA;コード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_JfagyFoodAllergen_CS&#xA;&#xA;出典の版・時点：2026.9.25&#xA;&#xA;収載範囲：JFAGY食品分類の酒類配下からビール酵母を除く19コードを収載。食品全体のコード表は収載しない。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright 東京大学大学院医学系研究科医療情報学分野, 一般社団法人日本医療情報学会&#xA;&#xA;備考情報：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-alcohol-hl7yn"/>
+      </reference>
+      <name value="飲酒：v2 Y/N Indicator"/>
+      <description value="説明自由文：現在の飲酒習慣の有無。頻度・量は別属性で管理。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：現在の飲酒習慣の有無。頻度・量は別属性で管理。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-bone-marrow-transplant-history-hl7yn"/>
+      </reference>
+      <name value="骨髄移植：v2 Y/N Indicator"/>
+      <description value="説明自由文：骨髄移植歴の有無。移植の種類は別属性。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：骨髄移植歴の有無。移植の種類は別属性。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="COSMOS-H 共通領域 Terminology Draft Sample 概要"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/pagecontent"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/intro-notes"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="fsh-generated/includes"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="template/config"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

@@ -1,0 +1,300 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "vs-implant-type-jmdn-1"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-implant-type-jmdn-1</b></p><a name=\"vs-implant-type-jmdn-1\"> </a><a name=\"hcvs-implant-type-jmdn-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-implant-type-jmdn.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-15874004\">15874004</a></td><td style=\"color: #cccccc\">植込み型脳脊髄液リザーバ</td><td>薬液等の注入や脳脊髄液を採取するために、脳脊髄液を貯留する器具をいう。カテーテルを接続して脳室、髄腔にアクセスする。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-32585020\">32585020</a></td><td style=\"color: #cccccc\">植込み型脳室用カテーテル</td><td>通常、植込み型薬液注入ポンプに接続して脳室内に薬液を投与するために永久的に配置するよう設計した半剛性又は剛性の管をいう。本品は単回使用である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35687000\">35687000</a></td><td style=\"color: #cccccc\">プログラム式植込み型輸液ポンプ</td><td>麻薬、短時間作用型麻酔薬、インスリン、抗腫瘍薬等の投与用に植込まれる装置をいう。投与量は薬物濃度又は体外プログラミング装置からの高周波(RF)信号によって制御される。ポンプのカテーテルは、脊柱管の硬膜上腔、髄腔内又は血管内に挿入する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911104\">35911104</a></td><td style=\"color: #cccccc\">長期的使用注入用植込みポート</td><td>長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製の器具をいう。ハウジング、セルフシールセプタム及びカテーテル接続部から成る。様々な解剖学的位置に植え込むことができる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911204\">35911204</a></td><td style=\"color: #cccccc\">ヘパリン使用長期的使用注入用植込みポート</td><td>長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製のヘパリン使用器具をいう。ハウジング、セルフシールセプタム、カテーテル接続部及びヘパリン使用カテーテルから成る。様々な解剖学的位置に植え込むことができる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70384000\">70384000</a></td><td style=\"color: #cccccc\">体内植込み用カテーテル</td><td>短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むカテーテルをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70385000\">70385000</a></td><td style=\"color: #cccccc\">ヘパリン使用体内植込み用カテーテル</td><td>短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むヘパリン使用カテーテルをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70386000\">70386000</a></td><td style=\"color: #cccccc\">ウロキナーゼ使用体内植込み用カテーテル</td><td>短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むウロキナーゼ使用カテーテルをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-12913000\">12913000</a></td><td style=\"color: #cccccc\">植込み型心臓ペースメーカ</td><td>皮下の外科的に作製したポケットに植込むパルスジェネレータと、心臓内または心臓上に留置する電極と接続するペースメーカをいう。植込み型ペーシングシステムは、密封パルスジェネレータから構成される。パルスジェネレータは電池と電気パルス発生回路を内蔵しており、心臓活動を感知する追加の回路を備えたものもある。永久ペースメーカ、ペーサ、植込み型パルスジェネレータともいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70484009\">70484009</a></td><td style=\"color: #cccccc\">植込み型両心室同期ペースメーカ</td><td>左右それぞれの心室を電気的に刺激する機能をもつ心臓再同期治療用の植込み型ペースメーカをいう。パルスジェネレータは、シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路を備えたものもある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35039000\">35039000</a></td><td style=\"color: #cccccc\">心外膜植込み型ペースメーカリード</td><td>非導電材料で絶縁されたリード（先端の電極部分を除く）で心外膜に留置するものをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35223000\">35223000</a></td><td style=\"color: #cccccc\">心内膜植込み型ペースメーカリード</td><td>非導電材料で絶縁されたリード（先端の電極部分を除く）で静脈経由で心腔に留置するものをいう。心内膜壁に接触させて留置し、ペースメーカから心筋へのペーシングパルスを伝達する。さらに、心臓の電気的反応をペースメーカに伝える働きもある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36102000\">36102000</a></td><td style=\"color: #cccccc\">植込み型ペースメーカアダプタ</td><td>植込み型除細動器・ペースメーカリードのコネクタを除細動器・ペースメーカに接続するために用いる器具をいう（通常、リードが特定の除細動器・ペースメーカシステムとの接続用に設計されていない場合に用いる）。アダプタ（アクセサリーを含む）は除細動器・ペースメーカシステムに沿って植え込まれる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36241000\">36241000</a></td><td style=\"color: #cccccc\">植込み型除細動器・ペースメーカリード</td><td>心臓から植込み機器への信号、及び除細動器・ペースメーカから心臓への治療電流を伝達するため、植込み型除細動器・ペースメーカと心臓とを接続する柔軟な絶縁導体をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-17756000\">17756000</a></td><td style=\"color: #cccccc\">コラーゲン使用人工骨</td><td>外傷、骨粗鬆症又は病的状態により欠損した骨を置換するために体内に挿入又は移植するコラーゲン使用材料をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44041000\">44041000</a></td><td style=\"color: #cccccc\">植込み型迷走神経刺激電極及びリード</td><td>電極部分を除き、非導電材料で絶縁されたリードで、神経組織に植え込むものをいう。刺激装置と迷走神経との間に電気接続を確立するために用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44044000\">44044000</a></td><td style=\"color: #cccccc\">植込み型心筋補助用刺激電極及びリード</td><td>電極部分を除き、非導電材料で絶縁されたリードで、心臓に取り付けるものをいう。心臓のポンプ機能を補助するため、刺激装置と心筋との間に電気接続を確立するために用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35945000\">35945000</a></td><td style=\"color: #cccccc\">医薬品投与用植込み型避妊具</td><td>ゴム製の小型中空ロッド等の器具をいう。レボノルゲストレルのような避妊ホルモン等の避妊薬を充填し、上腕の皮下に埋め込み避妊薬を定常的に全身に放出することを目的としている。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70514000\">70514000</a></td><td style=\"color: #cccccc\">除細動機能付植込み型両心室ペーシングパルスジェネレータ</td><td>左右それぞれの心室を電気的に刺激する機能をもつ、主目的が心不全治療用の植込み型パルスジェネレータをいう。シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路も備えている。頻拍が検出された場合には必要に応じて適切な除細動パルスを心筋に供給して、心拍数を正常まで低下させ、徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70515000\">70515000</a></td><td style=\"color: #cccccc\">除細動機能なし植込み型両心室ペーシングパルスジェネレータ</td><td>左右それぞれの心室を電気的に刺激する機能をもつ、主目的が心不全治療用の植込み型パルスジェネレータをいう。シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路も備えている。徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35852000\">35852000</a></td><td style=\"color: #cccccc\">自動植込み型除細動器</td><td>心電図(ECG)を監視するために体内に植込み、頻拍が検出された場合に、心筋に除細動パルスを供給して心拍数を正常に低下させる機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37265000\">37265000</a></td><td style=\"color: #cccccc\">デュアルチャンバ自動植込み型除細動器</td><td>心電図(ECG)を監視するために体内に植込み、頻拍が検出された場合には、心筋に除細動パルスを供給して心拍数を正常まで低下させ、徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34941000\">34941000</a></td><td style=\"color: #cccccc\">植込み型補助人工心臓システム</td><td>循環血流量維持のため、左心室または右心室を補助する完全な心室バイパスシステムをいう。本品は体内に植え込まれる。心臓機能の衰弱等のために循環補助が必要な患者に用いる。植込み型人工心臓、体外電源供給装置等から構成される。患者は本品を装着して帰宅することも可能である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35266000\">35266000</a></td><td style=\"color: #cccccc\">植込み型補助人工心臓ポンプ</td><td>循環血流量維持のため、左心室または右心室を補助する人工心臓ポンプ型の植込み型装置をいう。通常、心臓移植の待機中に心臓機能の衰弱等のために循環補助が必要な患者に用いる。本品は体外電源供給装置からエネルギーが供給される。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37315000\">37315000</a></td><td style=\"color: #cccccc\">植込み型補助人工心臓用電源供給ユニット</td><td>人工心臓ポンプ装置に電源を供給する機器で、適切な循環血流量の維持を補助するため、エネルギー源とともに全身的または局所的に植え込むものをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37856000\">37856000</a></td><td style=\"color: #cccccc\">植込み型歩行用神経筋電気刺激装置</td><td>片方または両方の下肢に植え込むことを目的とした電気神経筋歩行刺激装置をいう。本刺激装置は、通常、神経周囲に配置する電極を備えた植込み型受信器と経皮的に植込み型受信器に刺激パルスを送信する体外型送信器から構成される。体外型送信器は通常、靴のヒールにあるスイッチによって作動する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36175000\">36175000</a></td><td style=\"color: #cccccc\">植込み型失禁用神経筋電気刺激装置</td><td>尿失禁又は便失禁の治療を目的とした神経筋電気刺激装置をいう。腹部に植え込み、電極を膀胱壁又は骨盤底に設置する。体外型送信器から経皮的に植込み型受信器に刺激パルスが送信される。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70599000\">70599000</a></td><td style=\"color: #cccccc\">植込み型排尿・排便機能制御用スティミュレータ</td><td>植込型スティミュレータの1種で、通常、脊髄の円錐型の末端（脊髄円錐）を刺激して排尿又は排便を促す等、尿失禁又は便失禁の治療を目的とした神経筋電気刺激装置をいう。通常、スティミュレータを腹部に植え込み、電極を膀胱壁又は骨盤底に設置する。特定の神経根対を刺激することによって男性の勃起を促すことができるものもある。完全に脊髄が変性し、随意反射又はカテーテルによる排尿又は排便が困難な下半身不随患者にも用いられる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70600000\">70600000</a></td><td style=\"color: #cccccc\">植込み型疼痛緩和用スティミュレータ</td><td>植込型スティミュレータの1種で、疼痛緩和（除痛）のため、脳・脊髄の一部又は全部を刺激するシステムをいう。植込型リード・電極を含む。植込型リード・電極は硬膜外腔、又は頭蓋内に設置し、植込型スティミュレータ（独自のエネルギー源を有し、外部装置に固有依存がない）に接続する。薬物療法が望ましくないか、又は無効である場合の、急性又は慢性の難治性疼痛の治療に用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70615000\">70615000</a></td><td style=\"color: #cccccc\">植込み型骨電気刺激癒合推進装置</td><td>骨の形成（骨形成）を電気的に刺激する装置をいう。難治性骨折（骨折した骨の末端が結合していない状態）での骨移植の代替療法及び脊椎固定術の補助療法として用いられる。本品は、骨折又は固定部位周辺に弱い電流を流すか、又は電磁場（随伴する誘導電圧効果）を発生させる。骨形成刺激装置ともいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-38474000\">38474000</a></td><td style=\"color: #cccccc\">植込み型末梢神経無痛法用電気刺激装置</td><td>刺激装置の1種で、末梢神経周囲に配置した電極から刺激を供給するものをいう。通常、受動電子回路（エネルギーが体外から誘導結合される）に接続された植込み型リード・電極システム又は全身植え込み型の自己完結刺激装置（独自のエネルギー源を有し、外部装置に固有依存がない）のいずれかである。薬物療法が望ましくないか、又は無効である場合の重度慢性難治性疼痛の治療に用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006004\">34006004</a></td><td style=\"color: #cccccc\">吸収性歯科用骨再建インプラント材</td><td>顎骨内の欠損部を満たしたり(充填)、顎骨の築盛(補強)のための歯科治療に用いる吸収性の生体材料をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37278000\">37278000</a></td><td style=\"color: #cccccc\">植込み型血液透析用カテーテル</td><td>血液透析の体外循環用に設計された短期間又は長期間埋め込み可能な柔軟なチューブをいう。血液の抜き取り及び注入に使用する。血液は透析装置の体外血液循環回路を循環し、ループ閉鎖後に体内に戻る。通常、末梢血管系が適当でない場合、又は原疾患として心血管疾患を有する場合など動静脈瘻が適用されない場合に通常の透析治療のために植え込むものである。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34071000\">34071000</a></td><td style=\"color: #cccccc\">非プログラム式植込み型輸液ポンプ</td><td>麻薬・難治性疼痛治療薬のボーラス投与用に植込まれる非プログラム式の装置をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911003\">35911003</a></td><td style=\"color: #cccccc\">短期的使用注入用植込みポート</td><td>短期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製の器具をいう。ハウジング、セルフシールセプタム及びカテーテル接続部から成る。様々な解剖学的位置に植え込むことができる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70426000\">70426000</a></td><td style=\"color: #cccccc\">植込み型縫合糸固定用具</td><td>縫合糸の張力をより広範に分布させることで、創傷の治癒を補助することを目的とする固定ブリッジ、外科ボタン又は糸支え等の植込み型器具をいう。縫合糸の張力の分布は、縫合糸で皮膚や組織が切れるのを防止するのに役立つ。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70442000\">70442000</a></td><td style=\"color: #cccccc\">外眼眼窩インプラント</td><td>外傷等により網膜剥離を起こした眼球を圧迫するために使用する合成材料製器具をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-16038000\">16038000</a></td><td style=\"color: #cccccc\">植込み型ペースメーカバッグ</td><td>ペースメーカの固定に用いる植込み型器具をいう。本品は、ペースメーカの安定な植込み環境を得ることを目的としている。通常、ポリマーメッシュ製である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-33704000\">33704000</a></td><td style=\"color: #cccccc\">人工骨頭</td><td>大腿骨骨頭・頸部を置換する人工関節をいう。近位股関節骨折又は関節炎等の症例に使用する。一体型のものと、トラニオン付ステムと骨頭から構成されるものがある。骨頭(球)コンポーネント自体は、単体又は外殻やインナーライナー等からなる。金属、カーボン、ポリマー又はセラミック製等のものがある。セメント固定式のもの又はセメントレスのものがある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-17751000\">17751000</a></td><td style=\"color: #cccccc\">人工骨インプラント</td><td>外傷、骨粗鬆症等の病的状態により欠損した骨を置換するために体内に挿入又は移植する骨基質の合成材料製器具をいう。粉体、液状及びペースト状等のものを含む。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-16082000\">16082000</a></td><td style=\"color: #cccccc\">人工骨キャップ</td><td>若年切断患者の骨過成長を抑制するために上腕骨又は脛骨などの骨の切断端を覆うために用いる植込み型器具をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-38158000\">38158000</a></td><td style=\"color: #cccccc\">人工関節セット</td><td>特定の患者のために特別に製造した人工関節器具をいう。寸法、設計又は材料が通常のものとは異なる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44040000\">44040000</a></td><td style=\"color: #cccccc\">植込み型神経刺激電極及びリード</td><td>電極部分を除き、非導電材料で絶縁されたリードで、神経組織に植え込むものをいう。刺激装置と組織との間に電気接続を確立するために用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44045000\">44045000</a></td><td style=\"color: #cccccc\">植込み型失禁用刺激電極及びリード</td><td>括約筋に植え込む非導電材料で絶縁されたリードをいう。電極部分は絶縁されない。刺激装置と括約筋との間に電気接続を確立するために用いる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-18074000\">18074000</a></td><td style=\"color: #cccccc\">植込み型眼瞼ウェイト</td><td>上眼瞼の機能回復のため、瞼に錘りを負わせたり、又は瞼を圧迫する眼科用機器をいう。上眼瞼内に植え込むことを目的としている。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-31934000\">31934000</a></td><td style=\"color: #cccccc\">中耳用植込みモールド</td><td>鼓膜修復時に埋め込んで中耳腔を再建することを目的としたモールドとしての役割を果たす器具をいう。中耳に空気を十分に満たした腔を維持し、中耳腔粘膜の再生を促進することができる。ポリアミド、ポリテトラフルオロエチレン、シリコーンエラストマー又はポリエチレン製である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-31994000\">31994000</a></td><td style=\"color: #cccccc\">機械式・水圧式植込み失禁器具</td><td>尿道を閉塞するために連続的又は間欠的に圧力を加えることにより尿失禁を治療するために用いる埋め込み型器具をいう。完全植込み器具は静圧力パッドからなるものもあれば、腹部に埋め込んだ放射線不透過性液の容器及び皮膚表面下に埋め込み、チューブにより調節式圧力パッド又は尿道を囲むカフに接続した手動ポンプ及びバルブを備えたシステムからなるものもある。放射線不透過性液を必要に応じて容器から送り込み、パッド又はカフを膨張させて尿道を圧迫する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-40808000\">40808000</a></td><td style=\"color: #cccccc\">植込み型病変識別マーカ</td><td>フィルム又はデジタル画像上で確認することができる識別マークを作成するために体内に一時的又は永久的に植え込むことを目的としたワイヤ、針、クリップ又はビーズ状の器具をいう。腫瘍、病変などの関心領域の位置決定及び描出に用いる。磁気共鳴画像診断法(MRI)、X線又は核医学など、使用する撮像システムと互換性のある材料から作られる。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70512000\">70512000</a></td><td style=\"color: #cccccc\">非中心循環系塞栓形成インプラントキット</td><td>非中心循環系の動脈又は血管に永続的又は一時的な塞栓を形成する（血流を停止させる）塞栓形成インプラントを植え込むために組み合わせて用いる器具及び用品を集めたものをいう。通常、塞栓形成インプラント、挿入器、専用注射筒からなり、手術に必要な他の用品が含まれる場合もある。本品は単回使用である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36078000\">36078000</a></td><td style=\"color: #cccccc\">侵襲式植込み型除細動器システムアナライザ</td><td>植込み時に自動植込み型除細動器の性能を評価又は監視するために用いる機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70586000\">70586000</a></td><td style=\"color: #cccccc\">植込み能動型機器用プログラマ</td><td>植込み型のプログラム可能な能動機器本体にあらかじめ設定された範囲で、医師により、又は医師の指導の下で選択された1つ以上の電気作動特性を能動機器本体に非侵襲的に伝達し、変更するのに用いる装置をいう（ただし、治療装置全体を制御するものではなく、一定の範囲の機能についてのみ設定の変更ができるものに限る。）。能動機器に保存されたパラメータを読み出すことができ、患者のステートメントに関する情報が得られる場合もある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006009\">34006009</a></td><td style=\"color: #cccccc\">歯科用骨再建インプラント材</td><td>歯科治療で顎骨内の欠損部の充填や顎骨の築盛(補強)のために用いる吸収性又は非吸収性の生体材料をいう。ただし「非吸収性歯科用骨再建インプラント材」及び「吸収性歯科用骨再建インプラント材」を除く。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006003\">34006003</a></td><td style=\"color: #cccccc\">非吸収性歯科用骨再建インプラント材</td><td>顎骨内の欠損部を満たしたり(充填)、顎骨の築盛(補強)のための歯科治療に用いる非吸収性の生体材料をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42347000\">42347000</a></td><td style=\"color: #cccccc\">歯科用骨内インプラント材</td><td>部分的又は全体的に顎骨内に埋植する歯科用インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42348000\">42348000</a></td><td style=\"color: #cccccc\">歯科用インプラントフィクスチャ</td><td>外科的に骨内に埋植する歯科用インプラントの一部をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42349000\">42349000</a></td><td style=\"color: #cccccc\">歯科用粘膜下埋植型インプラント材</td><td>歯肉又は粘膜に完全に覆われる歯科用インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42350000\">42350000</a></td><td style=\"color: #cccccc\">歯科用粘膜内インプラント材</td><td>口腔の軟組織に埋植する歯科用インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42352000\">42352000</a></td><td style=\"color: #cccccc\">歯科用骨膜下インプラント材</td><td>骨膜と骨表面との間に埋植する歯科用インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42353000\">42353000</a></td><td style=\"color: #cccccc\">歯科用経根管及び経歯根インプラント材</td><td>歯根管又は歯根を経由して骨に挿入するために用いるロッド型インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42354000\">42354000</a></td><td style=\"color: #cccccc\">歯科用経歯肉インプラント材</td><td>歯科補綴物の脱離を防止するために、粘膜を経由して口腔内へ伸びる支台構造をもった歯科用インプラントをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70909000\">70909000</a></td><td style=\"color: #cccccc\">歯科用インプラントシステム</td><td>歯科用インプラント、歯科用インプラントアバットメント、インプラント埋植手術用器材及び上部構造の作製に用いる技工用器具から成るシステムをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70910000\">70910000</a></td><td style=\"color: #cccccc\">歯科用インプラントアバットメント</td><td>歯科用インプラントフィクスチャに固定して上部構造体の支台となるもの又は歯肉が治癒するまで暫間的に使用するものをいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71030000\">71030000</a></td><td style=\"color: #cccccc\">植込み型心電用データレコーダ</td><td>皮下に植え込み、心臓の活動や機能に関係する生体現象を測定・記録する装置をいう。電池及び心臓の活動や機能に関係する生体現象を感知する回路を内蔵し、信号は装置内部に保存される。一般にプログラミングや保存されたデータの表示には、非侵襲的なプログラマ等を使用する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44900003\">44900003</a></td><td style=\"color: #cccccc\">植込み型ペースメーカ用植込みアクセサリ</td><td>植込み型除細動器・ペースメーカシステムの植込み手技に使用するアクセサリをいう。アクセサリは、リード固定のために用いるスリーブ、使用しないコネクタポートを塞ぐために用いるプラグ、使用しないリードコネクタを絶縁処理するために用いるキャップその他の植込み型除細動器・ペースメーカシステムとともに植込まれる非能動型の機器をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71052003\">71052003</a></td><td style=\"color: #cccccc\">植込み能動型機器管理用プログラム</td><td>植込み型のプログラム可能な能動機器本体にあらかじめ設定された範囲で、医師により、又は医師の指導の下で選択された1つ以上の電気作動特性を能動機器本体に非侵襲的に伝達し、変更するのに用いるプログラムをいう（ただし、治療装置全体を制御するものではなく、一定の範囲の機能についてのみ設定の変更ができるものに限る。）。また、能動機器に保存されたパラメータを読み出し、外部装置へ伝送し、患者のステートメントに関する情報が得られる場合もある。当該プログラムを記録した記録媒体を含む場合もある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-60789004\">60789004</a></td><td style=\"color: #cccccc\">植込み型リードレス心臓ペースメーカ</td><td>カテーテルにより経皮的に心臓内に留置される電極一体型のペースメーカをいう。シールドケースに密閉され、電池、電気パルス発生回路、電極等を内蔵しており、心臓活動を感知する回路も備えている。デリバリーシステムを含む場合もある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71062004\">71062004</a></td><td style=\"color: #cccccc\">植込み医療機器用吸収性スペーサ</td><td>体内に一時的又は永久的に留置される機械器具と組み合わせて使用する吸収性器具をいう。機械器具を目的の間隔で配置するためのスペーサとして使用されるほか、視認性を向上させること等を意図して使用されることもある。別に名称を定めたものを除く。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-58882003\">58882003</a></td><td style=\"color: #cccccc\">植込み型前立腺組織牽引システム</td><td>尿道の開存性を維持するため、前立腺組織を牽引するインプラントを経尿道的に留置するシステムをいう。縫合糸及び金属等からなるインプラントと、それを送達するためのデリバリーデバイス等から構成される。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-45061004\">45061004</a></td><td style=\"color: #cccccc\">吸収性植込み型縫合糸固定用具</td><td>縫合糸の張力をより広範に分布させることで、創傷の治癒を補助することを目的とする固定ブリッジ、外科ボタン又は糸支え等の吸収性植込み型器具をいう。縫合糸の張力の分布は、縫合糸で皮膚や組織が切れるのを防止するのに役立つ。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71146004\">71146004</a></td><td style=\"color: #cccccc\">植込み型横隔神経電気刺激装置</td><td>刺激装置の1種で、横隔膜をリズミカルに収縮させて呼吸を誘発するため、患者の横隔神経に電気刺激を供給するものをいう。前胸壁に植込むパルスジェネレータ及び横隔神経近傍の血管内に留置するリード等から構成される。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-43978000\">43978000</a></td><td style=\"color: #cccccc\">塞栓形成インプラント挿入器</td><td>塞栓コイル等の塞栓形成インプラントを適切なカテーテル内に進めるために用いる長く細い手術器具をいう。このカテーテルを動脈又は静脈の標的部位に外科的に配置すると、塞栓形成インプラントが送り出し（植え込み）可能な状態となる。本品はプッシャとしても知られており、インプラントを送り出す前に抜去する。本品は単回使用である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70401000\">70401000</a></td><td style=\"color: #cccccc\">植込みポート用医薬品注入器具</td><td>植込みポートへの医薬品の注入に用いる注射針、チューブ等から成る器具をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70483009\">70483009</a></td><td style=\"color: #cccccc\">人工弁ローテータ</td><td>心臓弁置換術で用いる外科用器具をいう。人工弁の流路の向きを変更するために使用する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-43989000\">43989000</a></td><td style=\"color: #cccccc\">植込み用注射筒</td><td>塞栓形成インプラント等の他の器具を体内に植え込むためのネジ山つきのプランジャ及び圧力ゲージを備えた中空の容器をいう。本品は誘導管（適切なカテーテル等）を用いて外科的に標的部位に配置したのちに、植込み型器具を準備（パージング）し、送り出すための圧力を正確にコントロールする。プランジャにはさらにコントロールするためのロック機構があり、本品には軟性の高圧延長チューブが装備されている。圧力ゲージによりパージング、器具の配置及び器具の分離（送り出し）の設定が容易にできる。本品は単回使用である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70819000\">70819000</a></td><td style=\"color: #cccccc\">歯科インプラント用上部構造材</td><td>埋植後の歯科用インプラントから口腔内へ露出したアバットメントに固定するために用いる歯科補綴物及び固定器具をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70965002\">70965002</a></td><td style=\"color: #cccccc\">電動式歯科用インプラント手術器具</td><td>能動型機器に接続して、歯科用インプラントの外科手術に用いる器具をいう。単回使用のものもある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71043002\">71043002</a></td><td style=\"color: #cccccc\">歯科インプラント用治療計画支援プログラム</td><td>歯科インプラント治療において、画像診断装置等から得られた情報を基に、歯科インプラント治療計画の作成を支援する医療機器プログラム。当該プログラムを記録した記録媒体を含む場合もある。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-58988002\">58988002</a></td><td style=\"color: #cccccc\">人工関節置換術用荷重センサユニット</td><td>人工関節置換術において術者の補助具として使用する。通常、センサとコンピュータシステム等から構成され、術中にセンサを手術部位に直接設置し、動きの程度に比例した荷重及び動態等の位置情報を表示する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70482000\">70482000</a></td><td style=\"color: #cccccc\">人工弁テスタ</td><td>心臓弁置換術時に手動で用いる外科用器具をいう。人工弁の弁葉の可動性を確認するために使用する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70483000\">70483000</a></td><td style=\"color: #cccccc\">人工弁ホルダ及びハンドル</td><td>心臓弁置換術時に手動で用いる外科用器具をいう。人工弁の保持又は人工弁の方向を変更するために使用する。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70722000\">70722000</a></td><td style=\"color: #cccccc\">歯科インプラント補綴用器具</td><td>歯科インプラント用の補綴物の設計、製作、装着・固定などの目的に用いる器具をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70757000\">70757000</a></td><td style=\"color: #cccccc\">歯科インプラント技工用器材</td><td>歯科用インプラントの上部構造を作製するために用いる歯科技工用の器具・材料をいう。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36135000\">36135000</a></td><td style=\"color: #cccccc\">人工関節用トライアル</td><td>人工関節のコンポーネントのコピーをいい、患者が必要とする永久人工関節の適切なサイズを決定するため又は植込み部位が適切な寸法に切断されていることを確認するために用いる（なお、その他の整形外科手術で用いるトライアルも含む）。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70965001\">70965001</a></td><td style=\"color: #cccccc\">歯科用インプラント手術器具</td><td>歯科用インプラントの外科手術に用いる器具をいう。手動式で、非侵襲的に使用する器具も含む。本品は再使用可能である。</td></tr><tr><td><a href=\"CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-12696000\">12696000</a></td><td style=\"color: #cccccc\">整形外科インプラント抜去器</td><td>人工股関節、髄内釘等の整形外科インプラントの除去に用いる手術器具をいう。本品は再使用可能である。</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHImplantTypeJmdnVS1"] ;
+  fhir:ValueSet.title [ fhir:value "インプラント関連名称（抽出案）"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi\nhttps://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip\n本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。"] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "15874004" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "32585020" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35687000" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35911104" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35911204" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70384000" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70385000" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70386000" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "12913000" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70484009" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35039000" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35223000" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "36102000" ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "36241000" ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "17756000" ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "44041000" ]
+       ], [
+         fhir:index 16 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "44044000" ]
+       ], [
+         fhir:index 17 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35945000" ]
+       ], [
+         fhir:index 18 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70514000" ]
+       ], [
+         fhir:index 19 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70515000" ]
+       ], [
+         fhir:index 20 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35852000" ]
+       ], [
+         fhir:index 21 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "37265000" ]
+       ], [
+         fhir:index 22 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34941000" ]
+       ], [
+         fhir:index 23 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35266000" ]
+       ], [
+         fhir:index 24 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "37315000" ]
+       ], [
+         fhir:index 25 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "37856000" ]
+       ], [
+         fhir:index 26 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "36175000" ]
+       ], [
+         fhir:index 27 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70599000" ]
+       ], [
+         fhir:index 28 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70600000" ]
+       ], [
+         fhir:index 29 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70615000" ]
+       ], [
+         fhir:index 30 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "38474000" ]
+       ], [
+         fhir:index 31 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34006004" ]
+       ], [
+         fhir:index 32 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "37278000" ]
+       ], [
+         fhir:index 33 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34071000" ]
+       ], [
+         fhir:index 34 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "35911003" ]
+       ], [
+         fhir:index 35 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70426000" ]
+       ], [
+         fhir:index 36 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70442000" ]
+       ], [
+         fhir:index 37 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "16038000" ]
+       ], [
+         fhir:index 38 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "33704000" ]
+       ], [
+         fhir:index 39 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "17751000" ]
+       ], [
+         fhir:index 40 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "16082000" ]
+       ], [
+         fhir:index 41 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "38158000" ]
+       ], [
+         fhir:index 42 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "44040000" ]
+       ], [
+         fhir:index 43 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "44045000" ]
+       ], [
+         fhir:index 44 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "18074000" ]
+       ], [
+         fhir:index 45 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "31934000" ]
+       ], [
+         fhir:index 46 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "31994000" ]
+       ], [
+         fhir:index 47 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "40808000" ]
+       ], [
+         fhir:index 48 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70512000" ]
+       ], [
+         fhir:index 49 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "36078000" ]
+       ], [
+         fhir:index 50 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70586000" ]
+       ], [
+         fhir:index 51 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34006009" ]
+       ], [
+         fhir:index 52 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34006003" ]
+       ], [
+         fhir:index 53 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42347000" ]
+       ], [
+         fhir:index 54 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42348000" ]
+       ], [
+         fhir:index 55 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42349000" ]
+       ], [
+         fhir:index 56 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42350000" ]
+       ], [
+         fhir:index 57 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42352000" ]
+       ], [
+         fhir:index 58 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42353000" ]
+       ], [
+         fhir:index 59 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "42354000" ]
+       ], [
+         fhir:index 60 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70909000" ]
+       ], [
+         fhir:index 61 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70910000" ]
+       ], [
+         fhir:index 62 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "71030000" ]
+       ], [
+         fhir:index 63 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "44900003" ]
+       ], [
+         fhir:index 64 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "71052003" ]
+       ], [
+         fhir:index 65 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "60789004" ]
+       ], [
+         fhir:index 66 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "71062004" ]
+       ], [
+         fhir:index 67 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "58882003" ]
+       ], [
+         fhir:index 68 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "45061004" ]
+       ], [
+         fhir:index 69 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "71146004" ]
+       ], [
+         fhir:index 70 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "43978000" ]
+       ], [
+         fhir:index 71 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70401000" ]
+       ], [
+         fhir:index 72 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70483009" ]
+       ], [
+         fhir:index 73 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "43989000" ]
+       ], [
+         fhir:index 74 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70819000" ]
+       ], [
+         fhir:index 75 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70965002" ]
+       ], [
+         fhir:index 76 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "71043002" ]
+       ], [
+         fhir:index 77 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "58988002" ]
+       ], [
+         fhir:index 78 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70482000" ]
+       ], [
+         fhir:index 79 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70483000" ]
+       ], [
+         fhir:index 80 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70722000" ]
+       ], [
+         fhir:index 81 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70757000" ]
+       ], [
+         fhir:index 82 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "36135000" ]
+       ], [
+         fhir:index 83 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "70965001" ]
+       ], [
+         fhir:index 84 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "12696000" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

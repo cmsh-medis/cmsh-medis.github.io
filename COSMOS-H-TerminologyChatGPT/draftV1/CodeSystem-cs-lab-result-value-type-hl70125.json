@@ -1,0 +1,125 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-lab-result-value-type-hl70125",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-lab-result-value-type-hl70125</b></p><a name=\"cs-lab-result-value-type-hl70125\"> </a><a name=\"hccs-lab-result-value-type-hl70125\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AD<a name=\"cs-lab-result-value-type-hl70125-AD\"> </a></td><td>住所</td></tr><tr><td style=\"white-space:nowrap\">CWE<a name=\"cs-lab-result-value-type-hl70125-CWE\"> </a></td><td>例外を含むコード化値</td></tr><tr><td style=\"white-space:nowrap\">CF<a name=\"cs-lab-result-value-type-hl70125-CF\"> </a></td><td>書式付コード化値</td></tr><tr><td style=\"white-space:nowrap\">CK<a name=\"cs-lab-result-value-type-hl70125-CK\"> </a></td><td>点検数字付き複合 ID</td></tr><tr><td style=\"white-space:nowrap\">CN<a name=\"cs-lab-result-value-type-hl70125-CN\"> </a></td><td>複合 ID と名前</td></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-lab-result-value-type-hl70125-CP\"> </a></td><td>合成価格</td></tr><tr><td style=\"white-space:nowrap\">CX<a name=\"cs-lab-result-value-type-hl70125-CX\"> </a></td><td>検査数字を備えた拡張合成 ID</td></tr><tr><td style=\"white-space:nowrap\">DT<a name=\"cs-lab-result-value-type-hl70125-DT\"> </a></td><td>日付</td></tr><tr><td style=\"white-space:nowrap\">ED<a name=\"cs-lab-result-value-type-hl70125-ED\"> </a></td><td>カプセルに入れられたデータ</td></tr><tr><td style=\"white-space:nowrap\">FT<a name=\"cs-lab-result-value-type-hl70125-FT\"> </a></td><td>書式付テキスト（表示）</td></tr><tr><td style=\"white-space:nowrap\">MO<a name=\"cs-lab-result-value-type-hl70125-MO\"> </a></td><td>貨幣</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cs-lab-result-value-type-hl70125-NM\"> </a></td><td>数値</td></tr><tr><td style=\"white-space:nowrap\">PN<a name=\"cs-lab-result-value-type-hl70125-PN\"> </a></td><td>人名</td></tr><tr><td style=\"white-space:nowrap\">RP<a name=\"cs-lab-result-value-type-hl70125-RP\"> </a></td><td>参照ポインタ</td></tr><tr><td style=\"white-space:nowrap\">SN<a name=\"cs-lab-result-value-type-hl70125-SN\"> </a></td><td>構造化した数値</td></tr><tr><td style=\"white-space:nowrap\">ST<a name=\"cs-lab-result-value-type-hl70125-ST\"> </a></td><td>文字列データ</td></tr><tr><td style=\"white-space:nowrap\">TM<a name=\"cs-lab-result-value-type-hl70125-TM\"> </a></td><td>時間</td></tr><tr><td style=\"white-space:nowrap\">TN<a name=\"cs-lab-result-value-type-hl70125-TN\"> </a></td><td>電話番号</td></tr><tr><td style=\"white-space:nowrap\">TS<a name=\"cs-lab-result-value-type-hl70125-TS\"> </a></td><td>時間スタンプ（日時）</td></tr><tr><td style=\"white-space:nowrap\">TX<a name=\"cs-lab-result-value-type-hl70125-TX\"> </a></td><td>テキストデータ（表示）</td></tr><tr><td style=\"white-space:nowrap\">XAD<a name=\"cs-lab-result-value-type-hl70125-XAD\"> </a></td><td>拡張アドレス</td></tr><tr><td style=\"white-space:nowrap\">XCN<a name=\"cs-lab-result-value-type-hl70125-XCN\"> </a></td><td>人の拡張合成名前および番号</td></tr><tr><td style=\"white-space:nowrap\">XON<a name=\"cs-lab-result-value-type-hl70125-XON\"> </a></td><td>組織の拡張合成名前および番号</td></tr><tr><td style=\"white-space:nowrap\">XPN<a name=\"cs-lab-result-value-type-hl70125-XPN\"> </a></td><td>拡張人番号（人名）</td></tr><tr><td style=\"white-space:nowrap\">XTN<a name=\"cs-lab-result-value-type-hl70125-XTN\"> </a></td><td>地域遠隔通信番号</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125",
+  "name" : "CosmosHLabResultValueTypeHl70125CS",
+  "title" : "検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：OBX-2用。HL7の全データ型一覧とは異なる。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：SS-MIX2 Ver.1.2i\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.jami.jp/wp-content/uploads/2024/05/SS-MIX2-標準化ストレージ-仕様書-Ver.1.2i_コード表.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：OBX-2用。HL7の全データ型一覧とは異なる。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 25,
+  "concept" : [{
+    "code" : "AD",
+    "display" : "住所"
+  },
+  {
+    "code" : "CWE",
+    "display" : "例外を含むコード化値"
+  },
+  {
+    "code" : "CF",
+    "display" : "書式付コード化値"
+  },
+  {
+    "code" : "CK",
+    "display" : "点検数字付き複合 ID"
+  },
+  {
+    "code" : "CN",
+    "display" : "複合 ID と名前"
+  },
+  {
+    "code" : "CP",
+    "display" : "合成価格"
+  },
+  {
+    "code" : "CX",
+    "display" : "検査数字を備えた拡張合成 ID"
+  },
+  {
+    "code" : "DT",
+    "display" : "日付"
+  },
+  {
+    "code" : "ED",
+    "display" : "カプセルに入れられたデータ"
+  },
+  {
+    "code" : "FT",
+    "display" : "書式付テキスト（表示）"
+  },
+  {
+    "code" : "MO",
+    "display" : "貨幣"
+  },
+  {
+    "code" : "NM",
+    "display" : "数値"
+  },
+  {
+    "code" : "PN",
+    "display" : "人名"
+  },
+  {
+    "code" : "RP",
+    "display" : "参照ポインタ"
+  },
+  {
+    "code" : "SN",
+    "display" : "構造化した数値"
+  },
+  {
+    "code" : "ST",
+    "display" : "文字列データ"
+  },
+  {
+    "code" : "TM",
+    "display" : "時間"
+  },
+  {
+    "code" : "TN",
+    "display" : "電話番号"
+  },
+  {
+    "code" : "TS",
+    "display" : "時間スタンプ（日時）"
+  },
+  {
+    "code" : "TX",
+    "display" : "テキストデータ（表示）"
+  },
+  {
+    "code" : "XAD",
+    "display" : "拡張アドレス"
+  },
+  {
+    "code" : "XCN",
+    "display" : "人の拡張合成名前および番号"
+  },
+  {
+    "code" : "XON",
+    "display" : "組織の拡張合成名前および番号"
+  },
+  {
+    "code" : "XPN",
+    "display" : "拡張人番号（人名）"
+  },
+  {
+    "code" : "XTN",
+    "display" : "地域遠隔通信番号"
+  }]
+}

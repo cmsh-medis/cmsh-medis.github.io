@@ -1,0 +1,357 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-clinical-subdepartment-jp",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-clinical-subdepartment-jp</b></p><a name=\"cosmos-h-clinical-subdepartment-jp\"> </a><a name=\"hccosmos-h-clinical-subdepartment-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>親部門コード</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-subdepartment-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">ICU_G<a name=\"cosmos-h-clinical-subdepartment-jp-ICU_G\"> </a></td><td>一般集中治療室（ICU）</td><td>1</td><td>1</td><td>ICU</td><td>Intensive Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">HCU<a name=\"cosmos-h-clinical-subdepartment-jp-HCU\"> </a></td><td>高度治療室（HCU）</td><td>2</td><td>1</td><td>ICU</td><td>High Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">CCU<a name=\"cosmos-h-clinical-subdepartment-jp-CCU\"> </a></td><td>冠疾患集中治療室（CCU）</td><td>3</td><td>1</td><td>ICU</td><td>Coronary Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">SCU<a name=\"cosmos-h-clinical-subdepartment-jp-SCU\"> </a></td><td>脳卒中ケアユニット（SCU）</td><td>4</td><td>1</td><td>ICU</td><td>Stroke Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">NICU<a name=\"cosmos-h-clinical-subdepartment-jp-NICU\"> </a></td><td>新生児集中治療室（NICU）</td><td>5</td><td>1</td><td>ICU</td><td>Neonatal Intensive Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">GCU<a name=\"cosmos-h-clinical-subdepartment-jp-GCU\"> </a></td><td>新生児治療回復室（GCU）</td><td>6</td><td>1</td><td>ICU</td><td>Growing Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">MFICU<a name=\"cosmos-h-clinical-subdepartment-jp-MFICU\"> </a></td><td>母体・胎児集中治療室（MFICU）</td><td>7</td><td>1</td><td>ICU</td><td>Maternal-Fetal Intensive Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">PICU<a name=\"cosmos-h-clinical-subdepartment-jp-PICU\"> </a></td><td>小児集中治療室（PICU）</td><td>8</td><td>1</td><td>ICU</td><td>Pediatric Intensive Care Unit</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">RAD_DX<a name=\"cosmos-h-clinical-subdepartment-jp-RAD_DX\"> </a></td><td>画像診断部門（CT/MRI/一般撮影/RI）</td><td>9</td><td>1</td><td>RADIOLOGY</td><td>Diagnostic Radiology</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">RAD_TX<a name=\"cosmos-h-clinical-subdepartment-jp-RAD_TX\"> </a></td><td>放射線治療部門</td><td>10</td><td>1</td><td>RADIOLOGY</td><td>Radiation Oncology</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">LAB_CHEM<a name=\"cosmos-h-clinical-subdepartment-jp-LAB_CHEM\"> </a></td><td>検体検査部門（生化学・血液・免疫・微生物）</td><td>11</td><td>1</td><td>LABORATORY</td><td>Specimen Laboratory</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">LAB_PHYS<a name=\"cosmos-h-clinical-subdepartment-jp-LAB_PHYS\"> </a></td><td>生理機能検査部門（心電図・エコー・脳波・呼吸機能）</td><td>12</td><td>1</td><td>LABORATORY</td><td>Physiological Laboratory</td><td>特定入院料・部門サブ区分</td></tr><tr><td style=\"white-space:nowrap\">LAB_TRANS<a name=\"cosmos-h-clinical-subdepartment-jp-LAB_TRANS\"> </a></td><td>輸血・細胞治療検査部門</td><td>13</td><td>1</td><td>LABORATORY</td><td>Transfusion Service</td><td>特定入院料・部門サブ区分</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-subdepartment-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalSubdepartmentJpCS",
+  "title" : "診療サブ部門（厚生労働省 診療報酬特定入院料病室区分 / JAHIS 部門区分 / HL7 FHIR Location）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "特定入院料病室区分（ICU/HCU/CCU/NICU等）および検査・放射線サブ部門に準拠した診療サブ部門コードマスタ\n出典（原資料記載）: 厚生労働省 診療報酬点数表（特定入院料） / JAHIS 病院情報システム標準 / HL7 FHIR Location",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 13,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "親部門コード",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "ICU_G",
+    "display" : "一般集中治療室（ICU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Intensive Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "HCU",
+    "display" : "高度治療室（HCU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "High Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "CCU",
+    "display" : "冠疾患集中治療室（CCU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Coronary Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "SCU",
+    "display" : "脳卒中ケアユニット（SCU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Stroke Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "NICU",
+    "display" : "新生児集中治療室（NICU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Neonatal Intensive Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "GCU",
+    "display" : "新生児治療回復室（GCU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Growing Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "MFICU",
+    "display" : "母体・胎児集中治療室（MFICU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Maternal-Fetal Intensive Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "PICU",
+    "display" : "小児集中治療室（PICU）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ICU"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Pediatric Intensive Care Unit"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "RAD_DX",
+    "display" : "画像診断部門（CT/MRI/一般撮影/RI）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "RADIOLOGY"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Diagnostic Radiology"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "RAD_TX",
+    "display" : "放射線治療部門",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "RADIOLOGY"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Radiation Oncology"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "LAB_CHEM",
+    "display" : "検体検査部門（生化学・血液・免疫・微生物）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "LABORATORY"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Specimen Laboratory"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "LAB_PHYS",
+    "display" : "生理機能検査部門（心電図・エコー・脳波・呼吸機能）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "LABORATORY"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Physiological Laboratory"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  },
+  {
+    "code" : "LAB_TRANS",
+    "display" : "輸血・細胞治療検査部門",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "LABORATORY"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Transfusion Service"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "特定入院料・部門サブ区分"
+    }]
+  }]
+}

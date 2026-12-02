@@ -1,0 +1,511 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-healthcare-license-jp"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-healthcare-license-jp</b></p><a name=\"cosmos-h-healthcare-license-jp\"> </a><a name=\"hccosmos-h-healthcare-license-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>根拠法令</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">MD<a name=\"cosmos-h-healthcare-license-jp-MD\"> </a></td><td>医師</td><td>1</td><td>1</td><td>Physician / Medical Doctor</td><td>医師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">DDS<a name=\"cosmos-h-healthcare-license-jp-DDS\"> </a></td><td>歯科医師</td><td>2</td><td>1</td><td>Dentist</td><td>歯科医師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">RPH<a name=\"cosmos-h-healthcare-license-jp-RPH\"> </a></td><td>薬剤師</td><td>3</td><td>1</td><td>Pharmacist</td><td>薬剤師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">RN<a name=\"cosmos-h-healthcare-license-jp-RN\"> </a></td><td>看護師</td><td>4</td><td>1</td><td>Registered Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">PHN<a name=\"cosmos-h-healthcare-license-jp-PHN\"> </a></td><td>保健師</td><td>5</td><td>1</td><td>Public Health Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">MW<a name=\"cosmos-h-healthcare-license-jp-MW\"> </a></td><td>助産師</td><td>6</td><td>1</td><td>Midwife</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">LPN<a name=\"cosmos-h-healthcare-license-jp-LPN\"> </a></td><td>准看護師</td><td>7</td><td>1</td><td>Licensed Practical Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style=\"white-space:nowrap\">MT<a name=\"cosmos-h-healthcare-license-jp-MT\"> </a></td><td>臨床検査技師</td><td>8</td><td>1</td><td>Medical Technologist</td><td>臨床検査技師等に関する法律</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">RT<a name=\"cosmos-h-healthcare-license-jp-RT\"> </a></td><td>診療放射線技師</td><td>9</td><td>1</td><td>Radiological Technologist</td><td>診療放射線技師法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cosmos-h-healthcare-license-jp-PT\"> </a></td><td>理学療法士</td><td>10</td><td>1</td><td>Physical Therapist</td><td>理学療法士及び作業療法士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cosmos-h-healthcare-license-jp-OT\"> </a></td><td>作業療法士</td><td>11</td><td>1</td><td>Occupational Therapist</td><td>理学療法士及び作業療法士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">ST<a name=\"cosmos-h-healthcare-license-jp-ST\"> </a></td><td>言語聴覚士</td><td>12</td><td>1</td><td>Speech-Language-Hearing Therapist</td><td>言語聴覚士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">CE<a name=\"cosmos-h-healthcare-license-jp-CE\"> </a></td><td>臨床工学技士</td><td>13</td><td>1</td><td>Clinical Engineer</td><td>臨床工学技士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">RD<a name=\"cosmos-h-healthcare-license-jp-RD\"> </a></td><td>管理栄養士</td><td>14</td><td>1</td><td>Registered Dietitian</td><td>栄養士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">DH<a name=\"cosmos-h-healthcare-license-jp-DH\"> </a></td><td>歯科衛生士</td><td>15</td><td>1</td><td>Dental Hygienist</td><td>歯科衛生士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">DT<a name=\"cosmos-h-healthcare-license-jp-DT\"> </a></td><td>歯科歯科技工士</td><td>16</td><td>1</td><td>Dental Technician</td><td>歯科技工士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">OPT<a name=\"cosmos-h-healthcare-license-jp-OPT\"> </a></td><td>視能訓練士</td><td>17</td><td>1</td><td>Orthoptist</td><td>視能訓練士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cosmos-h-healthcare-license-jp-CP\"> </a></td><td>公認心理師</td><td>18</td><td>1</td><td>Certified Public Psychologist</td><td>公認心理師法</td><td>厚生労働省 医療従事者資格区分</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHHealthcareLicenseJpCS"] ;
+  fhir:CodeSystem.title [ fhir:value "医療資格・免許（厚生労働省 医療従事者資格 / HL7 FHIR JP Core Practitioner）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "日本の医療関係資格法および HL7 FHIR JP Core Practitioner 資格情報に準拠した医療資格・免許コードマスタ\n出典（原資料記載）: 厚生労働省 医療従事者免許制度 / HL7 FHIR JP Core Practitioner (qualification.code)"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "18"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "根拠法令" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-g" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "医師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Physician / Medical Doctor" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DDS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科医師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Dentist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "歯科医師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RPH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "薬剤師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Pharmacist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬剤師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "看護師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Registered Nurse" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "保健師助産師看護師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "保健師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Public Health Nurse" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "保健師助産師看護師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MW" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "助産師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Midwife" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "保健師助産師看護師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LPN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "准看護師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Licensed Practical Nurse" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "保健師助産師看護師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床検査技師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Medical Technologist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "臨床検査技師等に関する法律" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "診療放射線技師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Radiological Technologist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "診療放射線技師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "理学療法士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Physical Therapist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "理学療法士及び作業療法士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "作業療法士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Occupational Therapist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "理学療法士及び作業療法士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "言語聴覚士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Speech-Language-Hearing Therapist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "言語聴覚士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床工学技士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "13" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Clinical Engineer" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "臨床工学技士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "管理栄養士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "14" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Registered Dietitian" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "栄養士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科衛生士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "15" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Dental Hygienist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "歯科衛生士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科歯科技工士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "16" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Dental Technician" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "歯科技工士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "視能訓練士" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "17" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Orthoptist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "視能訓練士法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "公認心理師" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "18" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Certified Public Psychologist" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "公認心理師法" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 医療従事者資格区分" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

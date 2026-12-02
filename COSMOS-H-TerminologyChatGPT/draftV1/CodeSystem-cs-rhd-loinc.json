@@ -1,0 +1,33 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-rhd-loinc",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-rhd-loinc</b></p><a name=\"cs-rhd-loinc\"> </a><a name=\"hccs-rhd-loinc\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-rhd-loinc</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">LA6576-8<a name=\"cs-rhd-loinc-LA6576-8\"> </a></td><td>Positive</td></tr><tr><td style=\"white-space:nowrap\">LA6577-6<a name=\"cs-rhd-loinc-LA6577-6\"> </a></td><td>Negative</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-rhd-loinc",
+  "name" : "CosmosHRhdLoincCS",
+  "title" : "RhD血液型：LOINC LL360-9 陽性／陰性",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：RhD判定の陽性・陰性。検査項目は別に指定。 LOINC利用条件: https://loinc.org/license\n\nコード体系URI：http://loinc.org\n\n出典の版・時点：LOINC公開回答リスト\n\n収載範囲：LL360-9全2値\n\n引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL360-9/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：RhD判定の陽性・陰性。検査項目は別に指定。 LOINC利用条件: https://loinc.org/license",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "LA6576-8",
+    "display" : "Positive"
+  },
+  {
+    "code" : "LA6577-6",
+    "display" : "Negative"
+  }]
+}

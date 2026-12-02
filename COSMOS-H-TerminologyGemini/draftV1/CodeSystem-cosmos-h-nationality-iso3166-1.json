@@ -1,0 +1,1005 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-nationality-iso3166-1",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-nationality-iso3166-1</b></p><a name=\"cosmos-h-nationality-iso3166-1\"> </a><a name=\"hccosmos-h-nationality-iso3166-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>数字3桁コード</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">ARE<a name=\"cosmos-h-nationality-iso3166-1-ARE\"> </a></td><td>アラブ首長国連邦</td><td>38</td><td>1</td><td>784</td><td>United Arab Emirates</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">AUS<a name=\"cosmos-h-nationality-iso3166-1-AUS\"> </a></td><td>オーストラリア</td><td>18</td><td>1</td><td>036</td><td>Australia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">BGD<a name=\"cosmos-h-nationality-iso3166-1-BGD\"> </a></td><td>バングラデシュ</td><td>25</td><td>1</td><td>050</td><td>Bangladesh</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">BRA<a name=\"cosmos-h-nationality-iso3166-1-BRA\"> </a></td><td>ブラジル</td><td>8</td><td>1</td><td>076</td><td>Brazil</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">CAN<a name=\"cosmos-h-nationality-iso3166-1-CAN\"> </a></td><td>カナダ</td><td>17</td><td>1</td><td>124</td><td>Canada</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">CHE<a name=\"cosmos-h-nationality-iso3166-1-CHE\"> </a></td><td>スイス</td><td>30</td><td>1</td><td>756</td><td>Switzerland</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">CHN<a name=\"cosmos-h-nationality-iso3166-1-CHN\"> </a></td><td>中華人民共和国</td><td>3</td><td>1</td><td>156</td><td>China</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">DEU<a name=\"cosmos-h-nationality-iso3166-1-DEU\"> </a></td><td>ドイツ</td><td>16</td><td>1</td><td>276</td><td>Germany</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">EGY<a name=\"cosmos-h-nationality-iso3166-1-EGY\"> </a></td><td>エジプト</td><td>36</td><td>1</td><td>818</td><td>Egypt</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">ESP<a name=\"cosmos-h-nationality-iso3166-1-ESP\"> </a></td><td>スペイン</td><td>29</td><td>1</td><td>724</td><td>Spain</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">FRA<a name=\"cosmos-h-nationality-iso3166-1-FRA\"> </a></td><td>フランス</td><td>15</td><td>1</td><td>250</td><td>France</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">GBR<a name=\"cosmos-h-nationality-iso3166-1-GBR\"> </a></td><td>英国</td><td>14</td><td>1</td><td>826</td><td>United Kingdom</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">IDN<a name=\"cosmos-h-nationality-iso3166-1-IDN\"> </a></td><td>インドネシア</td><td>10</td><td>1</td><td>360</td><td>Indonesia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">IND<a name=\"cosmos-h-nationality-iso3166-1-IND\"> </a></td><td>インド</td><td>12</td><td>1</td><td>356</td><td>India</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">ITA<a name=\"cosmos-h-nationality-iso3166-1-ITA\"> </a></td><td>イタリア</td><td>28</td><td>1</td><td>380</td><td>Italy</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">JPN<a name=\"cosmos-h-nationality-iso3166-1-JPN\"> </a></td><td>日本</td><td>1</td><td>1</td><td>392</td><td>Japan</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">KHM<a name=\"cosmos-h-nationality-iso3166-1-KHM\"> </a></td><td>カンボジア</td><td>23</td><td>1</td><td>116</td><td>Cambodia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">KOR<a name=\"cosmos-h-nationality-iso3166-1-KOR\"> </a></td><td>大韓民国</td><td>4</td><td>1</td><td>410</td><td>Korea, Republic of</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">LKA<a name=\"cosmos-h-nationality-iso3166-1-LKA\"> </a></td><td>スリランカ</td><td>26</td><td>1</td><td>144</td><td>Sri Lanka</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">MEX<a name=\"cosmos-h-nationality-iso3166-1-MEX\"> </a></td><td>メキシコ</td><td>34</td><td>1</td><td>484</td><td>Mexico</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">MMR<a name=\"cosmos-h-nationality-iso3166-1-MMR\"> </a></td><td>ミャンマー</td><td>13</td><td>1</td><td>104</td><td>Myanmar</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">MNG<a name=\"cosmos-h-nationality-iso3166-1-MNG\"> </a></td><td>モンゴル</td><td>24</td><td>1</td><td>496</td><td>Mongolia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">MYS<a name=\"cosmos-h-nationality-iso3166-1-MYS\"> </a></td><td>マレーシア</td><td>22</td><td>1</td><td>458</td><td>Malaysia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">NLD<a name=\"cosmos-h-nationality-iso3166-1-NLD\"> </a></td><td>オランダ</td><td>31</td><td>1</td><td>528</td><td>Netherlands</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">NPL<a name=\"cosmos-h-nationality-iso3166-1-NPL\"> </a></td><td>ネパール</td><td>9</td><td>1</td><td>524</td><td>Nepal</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">NZL<a name=\"cosmos-h-nationality-iso3166-1-NZL\"> </a></td><td>ニュージーランド</td><td>33</td><td>1</td><td>554</td><td>New Zealand</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">PAK<a name=\"cosmos-h-nationality-iso3166-1-PAK\"> </a></td><td>パキスタン</td><td>27</td><td>1</td><td>586</td><td>Pakistan</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">PER<a name=\"cosmos-h-nationality-iso3166-1-PER\"> </a></td><td>ペルー</td><td>19</td><td>1</td><td>604</td><td>Peru</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">PHL<a name=\"cosmos-h-nationality-iso3166-1-PHL\"> </a></td><td>フィリピン</td><td>7</td><td>1</td><td>608</td><td>Philippines</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">RUS<a name=\"cosmos-h-nationality-iso3166-1-RUS\"> </a></td><td>ロシア連邦</td><td>20</td><td>1</td><td>643</td><td>Russian Federation</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">SAU<a name=\"cosmos-h-nationality-iso3166-1-SAU\"> </a></td><td>サウジアラビア</td><td>37</td><td>1</td><td>682</td><td>Saudi Arabia</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">SGP<a name=\"cosmos-h-nationality-iso3166-1-SGP\"> </a></td><td>シンガポール</td><td>21</td><td>1</td><td>702</td><td>Singapore</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">SWE<a name=\"cosmos-h-nationality-iso3166-1-SWE\"> </a></td><td>スウェーデン</td><td>32</td><td>1</td><td>752</td><td>Sweden</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">THA<a name=\"cosmos-h-nationality-iso3166-1-THA\"> </a></td><td>タイ</td><td>11</td><td>1</td><td>764</td><td>Thailand</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">TUR<a name=\"cosmos-h-nationality-iso3166-1-TUR\"> </a></td><td>トルコ</td><td>39</td><td>1</td><td>792</td><td>Türkiye</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">TWN<a name=\"cosmos-h-nationality-iso3166-1-TWN\"> </a></td><td>台湾</td><td>5</td><td>1</td><td>158</td><td>Taiwan, Province of China</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">USA<a name=\"cosmos-h-nationality-iso3166-1-USA\"> </a></td><td>アメリカ合衆国</td><td>2</td><td>1</td><td>840</td><td>United States of America</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">VNM<a name=\"cosmos-h-nationality-iso3166-1-VNM\"> </a></td><td>ベトナム</td><td>6</td><td>1</td><td>704</td><td>Viet Nam</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">ZAF<a name=\"cosmos-h-nationality-iso3166-1-ZAF\"> </a></td><td>南アフリカ</td><td>35</td><td>1</td><td>710</td><td>South Africa</td><td>ISO 3166-1 alpha-3 準拠</td></tr><tr><td style=\"white-space:nowrap\">ZZZ<a name=\"cosmos-h-nationality-iso3166-1-ZZZ\"> </a></td><td>国籍不明・無国籍</td><td>40</td><td>1</td><td>999</td><td>Unknown / Stateless</td><td>医療システム拡張コード（不明・無国籍）</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1",
+  "version" : "0.1.0",
+  "name" : "CosmosHNationalityIso31661CS",
+  "title" : "国籍（ISO 3166-1 / JIS X 0304 / HL7 FHIR）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "ISO 3166-1（JIS X 0304）および HL7 FHIR R4 Country ValueSet に準拠した国籍コードマスタ\n出典（原資料記載）: ISO 3166-1 alpha-3 / JIS X 0304（国名コード）/ HL7 FHIR ValueSet Country (urn:iso:std:iso:3166)",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 40,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "数字3桁コード",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "ARE",
+    "display" : "アラブ首長国連邦",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "38"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "784"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "United Arab Emirates"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "AUS",
+    "display" : "オーストラリア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "18"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "036"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Australia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "BGD",
+    "display" : "バングラデシュ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "25"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "050"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Bangladesh"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "BRA",
+    "display" : "ブラジル",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "076"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Brazil"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "CAN",
+    "display" : "カナダ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "17"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "124"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Canada"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "CHE",
+    "display" : "スイス",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "30"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "756"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Switzerland"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "CHN",
+    "display" : "中華人民共和国",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "156"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "China"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "DEU",
+    "display" : "ドイツ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "16"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "276"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Germany"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "EGY",
+    "display" : "エジプト",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "36"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "818"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Egypt"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "ESP",
+    "display" : "スペイン",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "29"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "724"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Spain"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "FRA",
+    "display" : "フランス",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "15"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "250"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "France"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "GBR",
+    "display" : "英国",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "14"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "826"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "United Kingdom"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "IDN",
+    "display" : "インドネシア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "360"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Indonesia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "IND",
+    "display" : "インド",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "356"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "India"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "ITA",
+    "display" : "イタリア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "28"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "380"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Italy"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "JPN",
+    "display" : "日本",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "392"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Japan"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "KHM",
+    "display" : "カンボジア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "23"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "116"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Cambodia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "KOR",
+    "display" : "大韓民国",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "410"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Korea, Republic of"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "LKA",
+    "display" : "スリランカ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "26"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "144"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Sri Lanka"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "MEX",
+    "display" : "メキシコ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "34"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "484"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Mexico"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "MMR",
+    "display" : "ミャンマー",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "104"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Myanmar"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "MNG",
+    "display" : "モンゴル",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "24"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "496"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Mongolia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "MYS",
+    "display" : "マレーシア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "22"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "458"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Malaysia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "NLD",
+    "display" : "オランダ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "31"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "528"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Netherlands"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "NPL",
+    "display" : "ネパール",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "524"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Nepal"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "NZL",
+    "display" : "ニュージーランド",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "33"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "554"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "New Zealand"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "PAK",
+    "display" : "パキスタン",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "27"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "586"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Pakistan"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "PER",
+    "display" : "ペルー",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "19"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "604"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Peru"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "PHL",
+    "display" : "フィリピン",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "608"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Philippines"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "RUS",
+    "display" : "ロシア連邦",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "20"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "643"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Russian Federation"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "SAU",
+    "display" : "サウジアラビア",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "37"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "682"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Saudi Arabia"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "SGP",
+    "display" : "シンガポール",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "21"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "702"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Singapore"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "SWE",
+    "display" : "スウェーデン",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "32"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "752"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Sweden"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "THA",
+    "display" : "タイ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "764"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Thailand"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "TUR",
+    "display" : "トルコ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "39"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "792"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Türkiye"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "TWN",
+    "display" : "台湾",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "158"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Taiwan, Province of China"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "USA",
+    "display" : "アメリカ合衆国",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "840"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "United States of America"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "VNM",
+    "display" : "ベトナム",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "704"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Viet Nam"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "ZAF",
+    "display" : "南アフリカ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "35"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "710"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "South Africa"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ISO 3166-1 alpha-3 準拠"
+    }]
+  },
+  {
+    "code" : "ZZZ",
+    "display" : "国籍不明・無国籍",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "40"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "999"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Unknown / Stateless"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "医療システム拡張コード（不明・無国籍）"
+    }]
+  }]
+}

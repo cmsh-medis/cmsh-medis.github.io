@@ -1,0 +1,241 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-modality-dicom-jpcore",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-modality-dicom-jpcore</b></p><a name=\"cs-modality-dicom-jpcore\"> </a><a name=\"hccs-modality-dicom-jpcore\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AR<a name=\"cs-modality-dicom-jpcore-AR\"> </a></td><td>Autorefraction</td></tr><tr><td style=\"white-space:nowrap\">AU<a name=\"cs-modality-dicom-jpcore-AU\"> </a></td><td>Basic Voice Audio</td></tr><tr><td style=\"white-space:nowrap\">BDUS<a name=\"cs-modality-dicom-jpcore-BDUS\"> </a></td><td>Ultrasound Bone Densitometry</td></tr><tr><td style=\"white-space:nowrap\">BI<a name=\"cs-modality-dicom-jpcore-BI\"> </a></td><td>Biomagnetic Imaging</td></tr><tr><td style=\"white-space:nowrap\">BMD<a name=\"cs-modality-dicom-jpcore-BMD\"> </a></td><td>Bone Mineral Densitometry</td></tr><tr><td style=\"white-space:nowrap\">CR<a name=\"cs-modality-dicom-jpcore-CR\"> </a></td><td>Computed Radiography</td></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cs-modality-dicom-jpcore-CT\"> </a></td><td>Computed Tomography</td></tr><tr><td style=\"white-space:nowrap\">DG<a name=\"cs-modality-dicom-jpcore-DG\"> </a></td><td>Diaphanography</td></tr><tr><td style=\"white-space:nowrap\">DX<a name=\"cs-modality-dicom-jpcore-DX\"> </a></td><td>Digital Radiography</td></tr><tr><td style=\"white-space:nowrap\">ECG<a name=\"cs-modality-dicom-jpcore-ECG\"> </a></td><td>Electrocardiography</td></tr><tr><td style=\"white-space:nowrap\">EPS<a name=\"cs-modality-dicom-jpcore-EPS\"> </a></td><td>Cardiac Electrophysiology</td></tr><tr><td style=\"white-space:nowrap\">ES<a name=\"cs-modality-dicom-jpcore-ES\"> </a></td><td>Endoscopy</td></tr><tr><td style=\"white-space:nowrap\">GM<a name=\"cs-modality-dicom-jpcore-GM\"> </a></td><td>General Microscopy</td></tr><tr><td style=\"white-space:nowrap\">HC<a name=\"cs-modality-dicom-jpcore-HC\"> </a></td><td>Hard Copy</td></tr><tr><td style=\"white-space:nowrap\">HD<a name=\"cs-modality-dicom-jpcore-HD\"> </a></td><td>Hemodynamic Waveform</td></tr><tr><td style=\"white-space:nowrap\">IO<a name=\"cs-modality-dicom-jpcore-IO\"> </a></td><td>Intra-oral Radiography</td></tr><tr><td style=\"white-space:nowrap\">IVOCT<a name=\"cs-modality-dicom-jpcore-IVOCT\"> </a></td><td>Intravascular Optical Coherence Tomography</td></tr><tr><td style=\"white-space:nowrap\">IVUS<a name=\"cs-modality-dicom-jpcore-IVUS\"> </a></td><td>Intravascular Ultrasound</td></tr><tr><td style=\"white-space:nowrap\">KER<a name=\"cs-modality-dicom-jpcore-KER\"> </a></td><td>Keratometry</td></tr><tr><td style=\"white-space:nowrap\">KO<a name=\"cs-modality-dicom-jpcore-KO\"> </a></td><td>Key Object Selection</td></tr><tr><td style=\"white-space:nowrap\">LEN<a name=\"cs-modality-dicom-jpcore-LEN\"> </a></td><td>Lensometry</td></tr><tr><td style=\"white-space:nowrap\">LS<a name=\"cs-modality-dicom-jpcore-LS\"> </a></td><td>Laser Scan</td></tr><tr><td style=\"white-space:nowrap\">MG<a name=\"cs-modality-dicom-jpcore-MG\"> </a></td><td>Mammography</td></tr><tr><td style=\"white-space:nowrap\">MR<a name=\"cs-modality-dicom-jpcore-MR\"> </a></td><td>Magnetic Resonance</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cs-modality-dicom-jpcore-NM\"> </a></td><td>Nuclear Medicine</td></tr><tr><td style=\"white-space:nowrap\">OAM<a name=\"cs-modality-dicom-jpcore-OAM\"> </a></td><td>Ophthalmic Axial Measurements</td></tr><tr><td style=\"white-space:nowrap\">OCT<a name=\"cs-modality-dicom-jpcore-OCT\"> </a></td><td>Optical Coherence Tomography</td></tr><tr><td style=\"white-space:nowrap\">OP<a name=\"cs-modality-dicom-jpcore-OP\"> </a></td><td>Ophthalmic Photography</td></tr><tr><td style=\"white-space:nowrap\">OPM<a name=\"cs-modality-dicom-jpcore-OPM\"> </a></td><td>Ophthalmic Mapping</td></tr><tr><td style=\"white-space:nowrap\">OPT<a name=\"cs-modality-dicom-jpcore-OPT\"> </a></td><td>Ophthalmic Tomography</td></tr><tr><td style=\"white-space:nowrap\">OPV<a name=\"cs-modality-dicom-jpcore-OPV\"> </a></td><td>Ophthalmic Visual Field</td></tr><tr><td style=\"white-space:nowrap\">OSS<a name=\"cs-modality-dicom-jpcore-OSS\"> </a></td><td>Optical Surface Scanner</td></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cs-modality-dicom-jpcore-OT\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">PR<a name=\"cs-modality-dicom-jpcore-PR\"> </a></td><td>Presentation State</td></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cs-modality-dicom-jpcore-PT\"> </a></td><td>Positron emission tomography</td></tr><tr><td style=\"white-space:nowrap\">PX<a name=\"cs-modality-dicom-jpcore-PX\"> </a></td><td>Panoramic X-Ray</td></tr><tr><td style=\"white-space:nowrap\">REG<a name=\"cs-modality-dicom-jpcore-REG\"> </a></td><td>Registration</td></tr><tr><td style=\"white-space:nowrap\">RF<a name=\"cs-modality-dicom-jpcore-RF\"> </a></td><td>Radiofluoroscopy</td></tr><tr><td style=\"white-space:nowrap\">RG<a name=\"cs-modality-dicom-jpcore-RG\"> </a></td><td>Radiographic imaging</td></tr><tr><td style=\"white-space:nowrap\">RTDOSE<a name=\"cs-modality-dicom-jpcore-RTDOSE\"> </a></td><td>RT Dose</td></tr><tr><td style=\"white-space:nowrap\">RTIMAGE<a name=\"cs-modality-dicom-jpcore-RTIMAGE\"> </a></td><td>RT Image</td></tr><tr><td style=\"white-space:nowrap\">RTPLAN<a name=\"cs-modality-dicom-jpcore-RTPLAN\"> </a></td><td>RT Plan</td></tr><tr><td style=\"white-space:nowrap\">RTRECORD<a name=\"cs-modality-dicom-jpcore-RTRECORD\"> </a></td><td>RT Treatment Record</td></tr><tr><td style=\"white-space:nowrap\">RTSTRUCT<a name=\"cs-modality-dicom-jpcore-RTSTRUCT\"> </a></td><td>RT Structure Set</td></tr><tr><td style=\"white-space:nowrap\">SEG<a name=\"cs-modality-dicom-jpcore-SEG\"> </a></td><td>Segmentation</td></tr><tr><td style=\"white-space:nowrap\">SM<a name=\"cs-modality-dicom-jpcore-SM\"> </a></td><td>Slide Microscopy</td></tr><tr><td style=\"white-space:nowrap\">SMR<a name=\"cs-modality-dicom-jpcore-SMR\"> </a></td><td>Stereometric Relationship</td></tr><tr><td style=\"white-space:nowrap\">SR<a name=\"cs-modality-dicom-jpcore-SR\"> </a></td><td>Structured Report Document</td></tr><tr><td style=\"white-space:nowrap\">SRF<a name=\"cs-modality-dicom-jpcore-SRF\"> </a></td><td>Subjective Refraction</td></tr><tr><td style=\"white-space:nowrap\">TG<a name=\"cs-modality-dicom-jpcore-TG\"> </a></td><td>Thermography</td></tr><tr><td style=\"white-space:nowrap\">US<a name=\"cs-modality-dicom-jpcore-US\"> </a></td><td>Ultrasound</td></tr><tr><td style=\"white-space:nowrap\">VA<a name=\"cs-modality-dicom-jpcore-VA\"> </a></td><td>Visual Acuity</td></tr><tr><td style=\"white-space:nowrap\">XA<a name=\"cs-modality-dicom-jpcore-XA\"> </a></td><td>X-Ray Angiography</td></tr><tr><td style=\"white-space:nowrap\">XC<a name=\"cs-modality-dicom-jpcore-XC\"> </a></td><td>External-camera Photography</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore",
+  "name" : "CosmosHModalityDicomJpcoreCS",
+  "title" : "モダリティ区分：JP Core Radiology Modality（DICOM）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。\n\nコード体系URI：http://dicom.nema.org/resources/ontology/DCM\n\n出典の版・時点：1.0.0\n\n収載範囲：JP Core Radiology Modality ValueSetの全明示コード\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 54,
+  "concept" : [{
+    "code" : "AR",
+    "display" : "Autorefraction"
+  },
+  {
+    "code" : "AU",
+    "display" : "Basic Voice Audio"
+  },
+  {
+    "code" : "BDUS",
+    "display" : "Ultrasound Bone Densitometry"
+  },
+  {
+    "code" : "BI",
+    "display" : "Biomagnetic Imaging"
+  },
+  {
+    "code" : "BMD",
+    "display" : "Bone Mineral Densitometry"
+  },
+  {
+    "code" : "CR",
+    "display" : "Computed Radiography"
+  },
+  {
+    "code" : "CT",
+    "display" : "Computed Tomography"
+  },
+  {
+    "code" : "DG",
+    "display" : "Diaphanography"
+  },
+  {
+    "code" : "DX",
+    "display" : "Digital Radiography"
+  },
+  {
+    "code" : "ECG",
+    "display" : "Electrocardiography"
+  },
+  {
+    "code" : "EPS",
+    "display" : "Cardiac Electrophysiology"
+  },
+  {
+    "code" : "ES",
+    "display" : "Endoscopy"
+  },
+  {
+    "code" : "GM",
+    "display" : "General Microscopy"
+  },
+  {
+    "code" : "HC",
+    "display" : "Hard Copy"
+  },
+  {
+    "code" : "HD",
+    "display" : "Hemodynamic Waveform"
+  },
+  {
+    "code" : "IO",
+    "display" : "Intra-oral Radiography"
+  },
+  {
+    "code" : "IVOCT",
+    "display" : "Intravascular Optical Coherence Tomography"
+  },
+  {
+    "code" : "IVUS",
+    "display" : "Intravascular Ultrasound"
+  },
+  {
+    "code" : "KER",
+    "display" : "Keratometry"
+  },
+  {
+    "code" : "KO",
+    "display" : "Key Object Selection"
+  },
+  {
+    "code" : "LEN",
+    "display" : "Lensometry"
+  },
+  {
+    "code" : "LS",
+    "display" : "Laser Scan"
+  },
+  {
+    "code" : "MG",
+    "display" : "Mammography"
+  },
+  {
+    "code" : "MR",
+    "display" : "Magnetic Resonance"
+  },
+  {
+    "code" : "NM",
+    "display" : "Nuclear Medicine"
+  },
+  {
+    "code" : "OAM",
+    "display" : "Ophthalmic Axial Measurements"
+  },
+  {
+    "code" : "OCT",
+    "display" : "Optical Coherence Tomography"
+  },
+  {
+    "code" : "OP",
+    "display" : "Ophthalmic Photography"
+  },
+  {
+    "code" : "OPM",
+    "display" : "Ophthalmic Mapping"
+  },
+  {
+    "code" : "OPT",
+    "display" : "Ophthalmic Tomography"
+  },
+  {
+    "code" : "OPV",
+    "display" : "Ophthalmic Visual Field"
+  },
+  {
+    "code" : "OSS",
+    "display" : "Optical Surface Scanner"
+  },
+  {
+    "code" : "OT",
+    "display" : "Other"
+  },
+  {
+    "code" : "PR",
+    "display" : "Presentation State"
+  },
+  {
+    "code" : "PT",
+    "display" : "Positron emission tomography"
+  },
+  {
+    "code" : "PX",
+    "display" : "Panoramic X-Ray"
+  },
+  {
+    "code" : "REG",
+    "display" : "Registration"
+  },
+  {
+    "code" : "RF",
+    "display" : "Radiofluoroscopy"
+  },
+  {
+    "code" : "RG",
+    "display" : "Radiographic imaging"
+  },
+  {
+    "code" : "RTDOSE",
+    "display" : "RT Dose"
+  },
+  {
+    "code" : "RTIMAGE",
+    "display" : "RT Image"
+  },
+  {
+    "code" : "RTPLAN",
+    "display" : "RT Plan"
+  },
+  {
+    "code" : "RTRECORD",
+    "display" : "RT Treatment Record"
+  },
+  {
+    "code" : "RTSTRUCT",
+    "display" : "RT Structure Set"
+  },
+  {
+    "code" : "SEG",
+    "display" : "Segmentation"
+  },
+  {
+    "code" : "SM",
+    "display" : "Slide Microscopy"
+  },
+  {
+    "code" : "SMR",
+    "display" : "Stereometric Relationship"
+  },
+  {
+    "code" : "SR",
+    "display" : "Structured Report Document"
+  },
+  {
+    "code" : "SRF",
+    "display" : "Subjective Refraction"
+  },
+  {
+    "code" : "TG",
+    "display" : "Thermography"
+  },
+  {
+    "code" : "US",
+    "display" : "Ultrasound"
+  },
+  {
+    "code" : "VA",
+    "display" : "Visual Acuity"
+  },
+  {
+    "code" : "XA",
+    "display" : "X-Ray Angiography"
+  },
+  {
+    "code" : "XC",
+    "display" : "External-camera Photography"
+  }]
+}

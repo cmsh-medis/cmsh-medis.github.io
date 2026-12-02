@@ -1,0 +1,220 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-adt-event-category-hl7-ssmix2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-adt-event-category-hl7-ssmix2</b></p><a name=\"cosmos-h-adt-event-category-hl7-ssmix2\"> </a><a name=\"hccosmos-h-adt-event-category-hl7-ssmix2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">A01<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A01\"> </a></td><td>入院（新規入院）</td><td>1</td><td>1</td><td>Admit / Visit Notification</td><td>HL7 V2.5 表0003 (A01) / SS-MIX2 入院通知</td></tr><tr><td style=\"white-space:nowrap\">A02<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A02\"> </a></td><td>転棟・転室・病床移動</td><td>2</td><td>1</td><td>Transfer a Patient</td><td>HL7 V2.5 表0003 (A02) / SS-MIX2 転棟通知</td></tr><tr><td style=\"white-space:nowrap\">A03<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A03\"> </a></td><td>退院</td><td>3</td><td>1</td><td>Discharge / End Visit</td><td>HL7 V2.5 表0003 (A03) / SS-MIX2 退院通知</td></tr><tr><td style=\"white-space:nowrap\">A08<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A08\"> </a></td><td>転科・担当医変更・患者情報更新</td><td>4</td><td>1</td><td>Update Patient Information</td><td>HL7 V2.5 表0003 (A08) / SS-MIX2 情報更新</td></tr><tr><td style=\"white-space:nowrap\">A11<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A11\"> </a></td><td>入院取消</td><td>5</td><td>1</td><td>Cancel Admit</td><td>HL7 V2.5 表0003 (A11) / SS-MIX2 入院取消</td></tr><tr><td style=\"white-space:nowrap\">A12<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A12\"> </a></td><td>転棟・転室取消</td><td>6</td><td>1</td><td>Cancel Transfer</td><td>HL7 V2.5 表0003 (A12) / SS-MIX2 転棟取消</td></tr><tr><td style=\"white-space:nowrap\">A13<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A13\"> </a></td><td>退院取消</td><td>7</td><td>1</td><td>Cancel Discharge</td><td>HL7 V2.5 表0003 (A13) / SS-MIX2 退院取消</td></tr><tr><td style=\"white-space:nowrap\">A21<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A21\"> </a></td><td>外出・外泊開始</td><td>8</td><td>1</td><td>Patient Goes on a Leave of Absence</td><td>HL7 V2.5 表0003 (A21) / SS-MIX2 外出・外泊開始</td></tr><tr><td style=\"white-space:nowrap\">A22<a name=\"cosmos-h-adt-event-category-hl7-ssmix2-A22\"> </a></td><td>外出・外泊帰院</td><td>9</td><td>1</td><td>Patient Returns from a Leave of Absence</td><td>HL7 V2.5 表0003 (A22) / SS-MIX2 帰院</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdtEventCategoryHl7Ssmix2CS",
+  "title" : "入退院区分（HL7 V2.5 表0003 ADT Event Type / SS-MIX2 標準化ストレージ規約）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 V2.5 表0003（ADTイベント種別）および厚生労働省標準規格 SS-MIX2 に準拠した入退院区分コードマスタ\n出典（原資料記載）: HL7 V2.5 表0003 (Event Type) / 厚生労働省標準規格 SS-MIX2 標準化ストレージ構成の説明と構築ガイドライン",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 9,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "A01",
+    "display" : "入院（新規入院）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Admit / Visit Notification"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A01) / SS-MIX2 入院通知"
+    }]
+  },
+  {
+    "code" : "A02",
+    "display" : "転棟・転室・病床移動",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Transfer a Patient"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A02) / SS-MIX2 転棟通知"
+    }]
+  },
+  {
+    "code" : "A03",
+    "display" : "退院",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Discharge / End Visit"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A03) / SS-MIX2 退院通知"
+    }]
+  },
+  {
+    "code" : "A08",
+    "display" : "転科・担当医変更・患者情報更新",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Update Patient Information"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A08) / SS-MIX2 情報更新"
+    }]
+  },
+  {
+    "code" : "A11",
+    "display" : "入院取消",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cancel Admit"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A11) / SS-MIX2 入院取消"
+    }]
+  },
+  {
+    "code" : "A12",
+    "display" : "転棟・転室取消",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cancel Transfer"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A12) / SS-MIX2 転棟取消"
+    }]
+  },
+  {
+    "code" : "A13",
+    "display" : "退院取消",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cancel Discharge"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A13) / SS-MIX2 退院取消"
+    }]
+  },
+  {
+    "code" : "A21",
+    "display" : "外出・外泊開始",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Patient Goes on a Leave of Absence"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A21) / SS-MIX2 外出・外泊開始"
+    }]
+  },
+  {
+    "code" : "A22",
+    "display" : "外出・外泊帰院",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Patient Returns from a Leave of Absence"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 V2.5 表0003 (A22) / SS-MIX2 帰院"
+    }]
+  }]
+}

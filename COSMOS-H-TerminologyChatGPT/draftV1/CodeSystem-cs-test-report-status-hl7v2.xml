@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-test-report-status-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-test-report-status-hl7v2</b></p><a name="cs-test-report-status-hl7v2"> </a><a name="hccs-test-report-status-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">A<a name="cs-test-report-status-hl7v2-A"> </a></td><td>Some, but not all, results available</td></tr><tr><td style="white-space:nowrap">C<a name="cs-test-report-status-hl7v2-C"> </a></td><td>Corrected, final</td></tr><tr><td style="white-space:nowrap">F<a name="cs-test-report-status-hl7v2-F"> </a></td><td>Final results</td></tr><tr><td style="white-space:nowrap">I<a name="cs-test-report-status-hl7v2-I"> </a></td><td>No results available; specimen received, procedure incomplete</td></tr><tr><td style="white-space:nowrap">M<a name="cs-test-report-status-hl7v2-M"> </a></td><td>Corrected, not final</td></tr><tr><td style="white-space:nowrap">N<a name="cs-test-report-status-hl7v2-N"> </a></td><td>Procedure completed, results pending</td></tr><tr><td style="white-space:nowrap">O<a name="cs-test-report-status-hl7v2-O"> </a></td><td>Order received; specimen not yet received</td></tr><tr><td style="white-space:nowrap">P<a name="cs-test-report-status-hl7v2-P"> </a></td><td>Preliminary</td></tr><tr><td style="white-space:nowrap">R<a name="cs-test-report-status-hl7v2-R"> </a></td><td>Results stored; not yet verified</td></tr><tr><td style="white-space:nowrap">S<a name="cs-test-report-status-hl7v2-S"> </a></td><td>No results available; procedure scheduled, but not done</td></tr><tr><td style="white-space:nowrap">X<a name="cs-test-report-status-hl7v2-X"> </a></td><td>No results available; Order canceled</td></tr><tr><td style="white-space:nowrap">Y<a name="cs-test-report-status-hl7v2-Y"> </a></td><td>No order on record for this test</td></tr><tr><td style="white-space:nowrap">Z<a name="cs-test-report-status-hl7v2-Z"> </a></td><td>No record of this patient</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2"/>
+  <name value="CosmosHTestReportStatusHl7v2CS"/>
+  <title value="検査報告状態：v2 RESULT STATUS - OBR"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：v2 RESULT STATUS - OBR&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0123&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0123 ( RESULT STATUS - OBR)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0123/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="13"/>
+  <concept>
+    <code value="A"/>
+    <display value="Some, but not all, results available"/>
+  </concept>
+  <concept>
+    <code value="C"/>
+    <display value="Corrected, final"/>
+  </concept>
+  <concept>
+    <code value="F"/>
+    <display value="Final results"/>
+  </concept>
+  <concept>
+    <code value="I"/>
+    <display value="No results available; specimen received, procedure incomplete"/>
+  </concept>
+  <concept>
+    <code value="M"/>
+    <display value="Corrected, not final"/>
+  </concept>
+  <concept>
+    <code value="N"/>
+    <display value="Procedure completed, results pending"/>
+  </concept>
+  <concept>
+    <code value="O"/>
+    <display value="Order received; specimen not yet received"/>
+  </concept>
+  <concept>
+    <code value="P"/>
+    <display value="Preliminary"/>
+  </concept>
+  <concept>
+    <code value="R"/>
+    <display value="Results stored; not yet verified"/>
+  </concept>
+  <concept>
+    <code value="S"/>
+    <display value="No results available; procedure scheduled, but not done"/>
+  </concept>
+  <concept>
+    <code value="X"/>
+    <display value="No results available; Order canceled"/>
+  </concept>
+  <concept>
+    <code value="Y"/>
+    <display value="No order on record for this test"/>
+  </concept>
+  <concept>
+    <code value="Z"/>
+    <display value="No record of this patient"/>
+  </concept>
+</CodeSystem>

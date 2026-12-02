@@ -1,0 +1,160 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-electronic-claim-type-mhlw",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-electronic-claim-type-mhlw</b></p><a name=\"cosmos-h-electronic-claim-type-mhlw\"> </a><a name=\"hccosmos-h-electronic-claim-type-mhlw\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-electronic-claim-type-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-electronic-claim-type-mhlw-1\"> </a></td><td>医科（医科診療報酬明細書）</td><td>1</td><td>1</td><td>Medical Claim</td><td>電子レセプト記録条件仕様（医科）</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-electronic-claim-type-mhlw-2\"> </a></td><td>DPC（DPC/PDPS 診断群分類包括評価）</td><td>2</td><td>1</td><td>DPC Claim</td><td>電子レセプト記録条件仕様（DPC）</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cosmos-h-electronic-claim-type-mhlw-3\"> </a></td><td>歯科（歯科診療報酬明細書）</td><td>3</td><td>1</td><td>Dental Claim</td><td>電子レセプト記録条件仕様（歯科）</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"cosmos-h-electronic-claim-type-mhlw-4\"> </a></td><td>調剤（調剤報酬明細書）</td><td>4</td><td>1</td><td>Dispensing / Pharmacy Claim</td><td>電子レセプト記録条件仕様（調剤）</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"cosmos-h-electronic-claim-type-mhlw-5\"> </a></td><td>訪問看護（訪問看護療養費明細書）</td><td>5</td><td>1</td><td>Home-visit Nursing Claim</td><td>電子レセプト記録条件仕様（訪問看護）</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"cosmos-h-electronic-claim-type-mhlw-9\"> </a></td><td>レセプト電算対象外（自費・労災紙様式等）</td><td>6</td><td>1</td><td>Non-electronic Claim</td><td>レセプト電算処理対象外</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-electronic-claim-type-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHElectronicClaimTypeMhlwCS",
+  "title" : "レセプト電算（厚生労働省 診療報酬情報提供サービス レセプト電算処理システム種別）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省 レセプト電算処理システム（医科・DPC・歯科・調剤・訪問看護）の請求種別に準拠したコードマスタ\n出典（原資料記載）: 厚生労働省 診療報酬情報提供サービス レセプト電算処理システム 記録条件仕様",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 6,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "1",
+    "display" : "医科（医科診療報酬明細書）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Medical Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "電子レセプト記録条件仕様（医科）"
+    }]
+  },
+  {
+    "code" : "2",
+    "display" : "DPC（DPC/PDPS 診断群分類包括評価）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "DPC Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "電子レセプト記録条件仕様（DPC）"
+    }]
+  },
+  {
+    "code" : "3",
+    "display" : "歯科（歯科診療報酬明細書）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Dental Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "電子レセプト記録条件仕様（歯科）"
+    }]
+  },
+  {
+    "code" : "4",
+    "display" : "調剤（調剤報酬明細書）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Dispensing / Pharmacy Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "電子レセプト記録条件仕様（調剤）"
+    }]
+  },
+  {
+    "code" : "5",
+    "display" : "訪問看護（訪問看護療養費明細書）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Home-visit Nursing Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "電子レセプト記録条件仕様（訪問看護）"
+    }]
+  },
+  {
+    "code" : "9",
+    "display" : "レセプト電算対象外（自費・労災紙様式等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Non-electronic Claim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "レセプト電算処理対象外"
+    }]
+  }]
+}

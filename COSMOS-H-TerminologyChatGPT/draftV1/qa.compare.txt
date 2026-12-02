@@ -1,0 +1,671 @@
+CosmosHCommonTerminologyDraftSample : Validation Results
+=========================================
+
+err = 32, warn = 200, info = 47, broken links = 0
+$--
+Generated $--. FHIR version $-- for cosmos-h.common.terminology#$-- (canonical = https://example.org/fhir/cosmos-h/common-terminology)
+ Build Errors : 2 / 14 / 0
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-abo-loinc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-admission-discharge-event-hl7v2 : 1 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-admission-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-admit-route-dpc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-admit-source-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-adt-movement-leave-event-hl7v2 : 1 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-alcohol-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-alcohol-type-jfagy : 0 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-alive-deceased-jmix : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-ambulance-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-appointment-priority-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-appointment-status : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-bed-status-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-bone-marrow-transplant-history-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-breastfeeding-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-care-delivery-form-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-care-eligibility-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-care-grade : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-care-transition-destination-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-clinical-department-service : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-clinical-specialty-eprescription : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-clinical-specialty-ssmix : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-consciousness-jcs : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-discharge-destination-dpc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-discharge-destination-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-discharge-disposition-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-discharge-outcome-dpc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-first-repeat-visit-jmix : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-gender-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-gender-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-gender-jmix : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-gender-receipt : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-implant-site-snomed : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-implant-type-jmdn : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-infection-lab-jlac10 : 0 / 2 / 9
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-infection-lab-jlac11 : 0 / 2 / 9
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-inpatient-outpatient-jmix : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-insurance-eprescription : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-irregular-antibody-screen-loinc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-lab-abnormal-flags : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-lab-reception-task-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-lab-result-value-type-hl70125 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-lab-units-ucum : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-language-bcp47 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-medical-license-jpcore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-medical-profession-jpcore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-mental-disability-grade : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-modality-dicom-jpcore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-modality-hl7v2 : 1 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-nationality-iso-alpha2 : 0 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-nationality-iso-alpha3 : 0 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-nationality-iso-numeric : 0 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-control-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-input-authorization-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-priority-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-priority-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-order-status-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-patient-class-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-patient-outcome-hl70241 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-physical-disability-grade : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-prefecture-jpcore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-radiation-exposure-history-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-radiotherapy-history-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-reception-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-relationship-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-rhd-loinc : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-scheduling-filler-status-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-smoking-history-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-smoking-snomed-uscore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-specified-material-receipt : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-target-microorganism-jpcore : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-test-execution-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-test-major-category-fhir : 0 / 3 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-test-minor-category-hl7v2 : 1 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-test-report-status-fhir : 0 / 2 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-test-report-status-hl7v2 : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-transfusion-adverse-reaction : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-transfusion-history-hl7yn : 1 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/CodeSystem-cs-visit-status-fhir : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ImplementationGuide-cosmos-h.common.terminology : 0 / 0 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-admission-discharge-event-hl7v2-1 : 1 / 1 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-adt-movement-leave-event-hl7v2-1 : 1 / 1 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-alcohol-type-jfagy-1 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-gender-hl7v2-1 : 1 / 1 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-implant-type-jmdn-1 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-1 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-2 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-3 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-4 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-5 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-6 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-7 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-lab-units-ucum-8 : 0 / 2 / 1
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/fsh-generated/resources/ValueSet-vs-reception-status-fhir-1 : 0 / 2 / 1
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has a script or program in sub-folders: template/scripts/plantuml.jar. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+ERROR: ImplementationGuide: The IG's repository has 2 scripts or programs in its root folder (/Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2): build.bat, build.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /Users/kohe/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+ERROR: ImplementationGuide.definition.parameter[41].value: Supressed messages file not found
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/cosmos-h-common-terminology-v2/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 5: The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/CodeSystem-cs-abo-loinc.json ==
+WARNING: CodeSystem/cs-abo-loinc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-abo-loinc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-admission-discharge-event-hl7v2.json ==
+ERROR: CodeSystem/cs-admission-discharge-event-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+INFORMATION: CodeSystem/cs-admission-discharge-event-hl7v2: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-admission-discharge-event-hl7v2: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: CodeSystem/cs-admission-discharge-event-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-admission-discharge-event-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-admission-status-fhir.json ==
+WARNING: CodeSystem/cs-admission-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-admission-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-admit-route-dpc.json ==
+WARNING: CodeSystem/cs-admit-route-dpc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-admit-route-dpc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-admit-source-fhir.json ==
+WARNING: CodeSystem/cs-admit-source-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-admit-source-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-adt-movement-leave-event-hl7v2.json ==
+ERROR: CodeSystem/cs-adt-movement-leave-event-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+INFORMATION: CodeSystem/cs-adt-movement-leave-event-hl7v2: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-adt-movement-leave-event-hl7v2: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: CodeSystem/cs-adt-movement-leave-event-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-adt-movement-leave-event-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-alcohol-hl7yn.json ==
+ERROR: CodeSystem/cs-alcohol-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-alcohol-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-alcohol-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-alcohol-type-jfagy.json ==
+WARNING: CodeSystem/cs-alcohol-type-jfagy: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-alcohol-type-jfagy: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-alcohol-type-jfagy: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-alcohol-type-jfagy should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-alive-deceased-jmix.json ==
+WARNING: CodeSystem/cs-alive-deceased-jmix: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-alive-deceased-jmix should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-ambulance-hl7yn.json ==
+ERROR: CodeSystem/cs-ambulance-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-ambulance-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-ambulance-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-appointment-priority-hl7v2.json ==
+ERROR: CodeSystem/cs-appointment-priority-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-appointment-priority-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-appointment-priority-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-appointment-status.json ==
+WARNING: CodeSystem/cs-appointment-status: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-appointment-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-bed-status-hl7v2.json ==
+ERROR: CodeSystem/cs-bed-status-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-bed-status-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-bed-status-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-bone-marrow-transplant-history-hl7yn.json ==
+ERROR: CodeSystem/cs-bone-marrow-transplant-history-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-bone-marrow-transplant-history-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-bone-marrow-transplant-history-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-breastfeeding-hl7yn.json ==
+ERROR: CodeSystem/cs-breastfeeding-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-breastfeeding-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-breastfeeding-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-care-delivery-form-hl7v2.json ==
+ERROR: CodeSystem/cs-care-delivery-form-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-care-delivery-form-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-care-delivery-form-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-care-eligibility-hl7yn.json ==
+ERROR: CodeSystem/cs-care-eligibility-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-care-eligibility-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-care-eligibility-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-care-grade.json ==
+WARNING: CodeSystem/cs-care-grade: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-care-grade should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-care-transition-destination-fhir.json ==
+WARNING: CodeSystem/cs-care-transition-destination-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-care-transition-destination-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-clinical-department-service.json ==
+WARNING: CodeSystem/cs-clinical-department-service: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-clinical-department-service should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-clinical-specialty-eprescription.json ==
+WARNING: CodeSystem/cs-clinical-specialty-eprescription: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-clinical-specialty-eprescription should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-clinical-specialty-ssmix.json ==
+WARNING: CodeSystem/cs-clinical-specialty-ssmix: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-clinical-specialty-ssmix should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-consciousness-jcs.json ==
+WARNING: CodeSystem/cs-consciousness-jcs: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-consciousness-jcs should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-discharge-destination-dpc.json ==
+WARNING: CodeSystem/cs-discharge-destination-dpc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-discharge-destination-dpc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-discharge-destination-fhir.json ==
+WARNING: CodeSystem/cs-discharge-destination-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-discharge-destination-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-discharge-disposition-fhir.json ==
+WARNING: CodeSystem/cs-discharge-disposition-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-discharge-disposition-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-discharge-outcome-dpc.json ==
+WARNING: CodeSystem/cs-discharge-outcome-dpc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-discharge-outcome-dpc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-first-repeat-visit-jmix.json ==
+WARNING: CodeSystem/cs-first-repeat-visit-jmix: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-first-repeat-visit-jmix should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-gender-fhir.json ==
+WARNING: CodeSystem/cs-gender-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-gender-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-gender-hl7v2.json ==
+ERROR: CodeSystem/cs-gender-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-gender-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-gender-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-gender-jmix.json ==
+WARNING: CodeSystem/cs-gender-jmix: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-gender-jmix should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-gender-receipt.json ==
+WARNING: CodeSystem/cs-gender-receipt: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-gender-receipt should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-implant-site-snomed.json ==
+WARNING: CodeSystem/cs-implant-site-snomed: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-implant-site-snomed should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-implant-type-jmdn.json ==
+WARNING: CodeSystem/cs-implant-type-jmdn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-implant-type-jmdn: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-implant-type-jmdn: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-implant-type-jmdn: CodeSystem.property[2]: This property has only a code ('source-9') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-implant-type-jmdn: CodeSystem.property[3]: This property has only a code ('source-10') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-implant-type-jmdn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-infection-lab-jlac10.json ==
+WARNING: CodeSystem/cs-infection-lab-jlac10: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[0]: This property has only a code ('source-6') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[1]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[2]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[3]: This property has only a code ('source-9') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[4]: This property has only a code ('source-10') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[5]: This property has only a code ('source-11') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[6]: This property has only a code ('source-12') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac10: CodeSystem.property[7]: This property has only a code ('source-13') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-infection-lab-jlac10 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-infection-lab-jlac11.json ==
+WARNING: CodeSystem/cs-infection-lab-jlac11: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[0]: This property has only a code ('source-6') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[1]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[2]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[3]: This property has only a code ('source-9') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[4]: This property has only a code ('source-10') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[5]: This property has only a code ('source-11') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[6]: This property has only a code ('source-12') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-infection-lab-jlac11: CodeSystem.property[7]: This property has only a code ('source-13') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-infection-lab-jlac11 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-inpatient-outpatient-jmix.json ==
+WARNING: CodeSystem/cs-inpatient-outpatient-jmix: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-inpatient-outpatient-jmix should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-insurance-eprescription.json ==
+WARNING: CodeSystem/cs-insurance-eprescription: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-insurance-eprescription should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-irregular-antibody-screen-loinc.json ==
+WARNING: CodeSystem/cs-irregular-antibody-screen-loinc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-irregular-antibody-screen-loinc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-lab-abnormal-flags.json ==
+WARNING: CodeSystem/cs-lab-abnormal-flags: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-lab-abnormal-flags: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-lab-abnormal-flags: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-lab-abnormal-flags: CodeSystem.property[2]: This property has only a code ('source-10') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-lab-abnormal-flags: CodeSystem.property[3]: This property has only a code ('source-11') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-lab-abnormal-flags: CodeSystem.property[4]: This property has only a code ('source-12') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-lab-abnormal-flags should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-lab-reception-task-status-fhir.json ==
+WARNING: CodeSystem/cs-lab-reception-task-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-lab-reception-task-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-lab-result-value-type-hl70125.json ==
+ERROR: CodeSystem/cs-lab-result-value-type-hl70125: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-lab-result-value-type-hl70125: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-lab-result-value-type-hl70125 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-lab-units-ucum.json ==
+WARNING: CodeSystem/cs-lab-units-ucum: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-lab-units-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-language-bcp47.json ==
+WARNING: CodeSystem/cs-language-bcp47: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-language-bcp47 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-medical-license-jpcore.json ==
+WARNING: CodeSystem/cs-medical-license-jpcore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-medical-license-jpcore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-medical-profession-jpcore.json ==
+WARNING: CodeSystem/cs-medical-profession-jpcore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-medical-profession-jpcore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-mental-disability-grade.json ==
+WARNING: CodeSystem/cs-mental-disability-grade: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-mental-disability-grade should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-modality-dicom-jpcore.json ==
+WARNING: CodeSystem/cs-modality-dicom-jpcore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-modality-dicom-jpcore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-modality-hl7v2.json ==
+ERROR: CodeSystem/cs-modality-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+INFORMATION: CodeSystem/cs-modality-hl7v2: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-modality-hl7v2: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: CodeSystem/cs-modality-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-modality-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-nationality-iso-alpha2.json ==
+WARNING: CodeSystem/cs-nationality-iso-alpha2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-nationality-iso-alpha2: CodeSystem.property[0]: This property has only a code ('source-6') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-nationality-iso-alpha2: CodeSystem.property[1]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-nationality-iso-alpha2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-nationality-iso-alpha3.json ==
+WARNING: CodeSystem/cs-nationality-iso-alpha3: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-nationality-iso-alpha3: CodeSystem.property[0]: This property has only a code ('source-6') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-nationality-iso-alpha3: CodeSystem.property[1]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-nationality-iso-alpha3 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-nationality-iso-numeric.json ==
+WARNING: CodeSystem/cs-nationality-iso-numeric: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-nationality-iso-numeric: CodeSystem.property[0]: This property has only a code ('source-6') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-nationality-iso-numeric: CodeSystem.property[1]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-nationality-iso-numeric should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-control-hl7v2.json ==
+ERROR: CodeSystem/cs-order-control-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-order-control-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-order-control-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-input-authorization-hl7v2.json ==
+ERROR: CodeSystem/cs-order-input-authorization-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-order-input-authorization-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-order-input-authorization-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-priority-fhir.json ==
+WARNING: CodeSystem/cs-order-priority-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-order-priority-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-priority-hl7v2.json ==
+ERROR: CodeSystem/cs-order-priority-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-order-priority-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-order-priority-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-status-fhir.json ==
+WARNING: CodeSystem/cs-order-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-order-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-order-status-hl7v2.json ==
+ERROR: CodeSystem/cs-order-status-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-order-status-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-order-status-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-patient-class-hl7v2.json ==
+ERROR: CodeSystem/cs-patient-class-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-patient-class-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-patient-class-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-patient-outcome-hl70241.json ==
+ERROR: CodeSystem/cs-patient-outcome-hl70241: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-patient-outcome-hl70241: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-patient-outcome-hl70241 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-physical-disability-grade.json ==
+WARNING: CodeSystem/cs-physical-disability-grade: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-physical-disability-grade should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-prefecture-jpcore.json ==
+WARNING: CodeSystem/cs-prefecture-jpcore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-prefecture-jpcore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-radiation-exposure-history-hl7yn.json ==
+ERROR: CodeSystem/cs-radiation-exposure-history-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-radiation-exposure-history-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-radiation-exposure-history-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-radiotherapy-history-hl7yn.json ==
+ERROR: CodeSystem/cs-radiotherapy-history-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-radiotherapy-history-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-radiotherapy-history-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-reception-status-fhir.json ==
+WARNING: CodeSystem/cs-reception-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-reception-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-relationship-hl7v2.json ==
+ERROR: CodeSystem/cs-relationship-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-relationship-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-relationship-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-rhd-loinc.json ==
+WARNING: CodeSystem/cs-rhd-loinc: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-rhd-loinc should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-scheduling-filler-status-hl7v2.json ==
+ERROR: CodeSystem/cs-scheduling-filler-status-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-scheduling-filler-status-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-scheduling-filler-status-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-smoking-history-hl7yn.json ==
+ERROR: CodeSystem/cs-smoking-history-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-smoking-history-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-smoking-history-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-smoking-snomed-uscore.json ==
+WARNING: CodeSystem/cs-smoking-snomed-uscore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-smoking-snomed-uscore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-specified-material-receipt.json ==
+WARNING: CodeSystem/cs-specified-material-receipt: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-specified-material-receipt: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-specified-material-receipt: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-specified-material-receipt: CodeSystem.property[2]: This property has only a code ('source-9') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-specified-material-receipt: CodeSystem.property[3]: This property has only a code ('source-10') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-specified-material-receipt should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-target-microorganism-jpcore.json ==
+WARNING: CodeSystem/cs-target-microorganism-jpcore: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-target-microorganism-jpcore should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-test-execution-status-fhir.json ==
+WARNING: CodeSystem/cs-test-execution-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-test-execution-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-test-major-category-fhir.json ==
+WARNING: CodeSystem/cs-test-major-category-fhir: CodeSystem.concept[1].definition: 値は空白で始まったり終わったりするべきではありません　 ' Clinical observations measure the body's basic functions such as blood pressure, heart rate, respiratory rate, height, weight, body mass index, head circumference, pulse oximetry, temperature, and body surface area.'
+WARNING: CodeSystem/cs-test-major-category-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-test-major-category-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-test-minor-category-hl7v2.json ==
+ERROR: CodeSystem/cs-test-minor-category-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+INFORMATION: CodeSystem/cs-test-minor-category-hl7v2: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+INFORMATION: CodeSystem/cs-test-minor-category-hl7v2: CodeSystem.property[1]: This property has only a code ('source-8') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: CodeSystem/cs-test-minor-category-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-test-minor-category-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-test-report-status-fhir.json ==
+WARNING: CodeSystem/cs-test-report-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+INFORMATION: CodeSystem/cs-test-report-status-fhir: CodeSystem.property[0]: This property has only a code ('source-7') and not a URI, so it has no clearly defined meaning in the terminology ecosystem
+WARNING: Resource: The resource CodeSystem/cs-test-report-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-test-report-status-hl7v2.json ==
+ERROR: CodeSystem/cs-test-report-status-hl7v2: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-test-report-status-hl7v2: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-test-report-status-hl7v2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-transfusion-adverse-reaction.json ==
+WARNING: CodeSystem/cs-transfusion-adverse-reaction: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-transfusion-adverse-reaction should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-transfusion-history-hl7yn.json ==
+ERROR: CodeSystem/cs-transfusion-history-hl7yn: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: CodeSystem/cs-transfusion-history-hl7yn: CodeSystem.concept[0]: HL7定義コードシステムでは、すべてのコンセプトにdefinitionが含まれていることを確認する必要があります
+WARNING: Resource: The resource CodeSystem/cs-transfusion-history-hl7yn should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-cs-visit-status-fhir.json ==
+WARNING: CodeSystem/cs-visit-status-fhir: CodeSystem: 公開されたcode systemsはCodeSystem.versionの存在を必須としているShareableCodeSystemプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource CodeSystem/cs-visit-status-fhir should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ImplementationGuide-cosmos-h.common.terminology.json ==
+INFORMATION: Resource: The resource ImplementationGuide/cosmos-h.common.terminology could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-admission-discharge-event-hl7v2-1.json ==
+ERROR: ValueSet/vs-admission-discharge-event-hl7v2-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-admission-discharge-event-hl7v2-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-adt-movement-leave-event-hl7v2-1.json ==
+ERROR: ValueSet/vs-adt-movement-leave-event-hl7v2-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-adt-movement-leave-event-hl7v2-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-alcohol-type-jfagy-1.json ==
+WARNING: ValueSet/vs-alcohol-type-jfagy-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-alcohol-type-jfagy-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-gender-hl7v2-1.json ==
+ERROR: ValueSet/vs-gender-hl7v2-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠しなければなりません(SHALL)が、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-gender-hl7v2-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-implant-type-jmdn-1.json ==
+WARNING: ValueSet/vs-implant-type-jmdn-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-implant-type-jmdn-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-1.json ==
+WARNING: ValueSet/vs-lab-units-ucum-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-2.json ==
+WARNING: ValueSet/vs-lab-units-ucum-2: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-3.json ==
+WARNING: ValueSet/vs-lab-units-ucum-3: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-3 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-4.json ==
+WARNING: ValueSet/vs-lab-units-ucum-4: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-4 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-5.json ==
+WARNING: ValueSet/vs-lab-units-ucum-5: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-5 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-6.json ==
+WARNING: ValueSet/vs-lab-units-ucum-6: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-6 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-7.json ==
+WARNING: ValueSet/vs-lab-units-ucum-7: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-7 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-lab-units-ucum-8.json ==
+WARNING: ValueSet/vs-lab-units-ucum-8: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-lab-units-ucum-8 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-vs-reception-status-fhir-1.json ==
+WARNING: ValueSet/vs-reception-status-fhir-1: ValueSet: 公開されたvalue setsはValueSet.versionの存在を必須としているShareableValueSetプロファイルに準拠すべき(SHOULD)ですが、要素が存在しません。
+WARNING: Resource: The resource ValueSet/vs-reception-status-fhir-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

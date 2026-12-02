@@ -1,0 +1,224 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-narcotic-poison-category-jp"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-narcotic-poison-category-jp</b></p><a name=\"cosmos-h-narcotic-poison-category-jp\"> </a><a name=\"hccosmos-h-narcotic-poison-category-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>根拠法令・備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">0<a name=\"cosmos-h-narcotic-poison-category-jp-0\"> </a></td><td>普通薬（規制区分なし）</td><td>1</td><td>1</td><td>Ordinary Drug</td><td>規制区分なし</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-narcotic-poison-category-jp-1\"> </a></td><td>麻薬</td><td>2</td><td>1</td><td>Narcotic</td><td>麻薬及び向精神薬取締法（処方箋施用者免許番号等必須）</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-narcotic-poison-category-jp-2\"> </a></td><td>毒薬</td><td>3</td><td>1</td><td>Poison</td><td>医薬品医療機器等法 第44条第1項（黒地に白枠白字表記）</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cosmos-h-narcotic-poison-category-jp-3\"> </a></td><td>劇薬</td><td>4</td><td>1</td><td>Deleterious Drug</td><td>医薬品医療機器等法 第44条第2項（白地に赤枠赤字表記）</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"cosmos-h-narcotic-poison-category-jp-4\"> </a></td><td>向精神薬（第1種・第2種・第3種）</td><td>5</td><td>1</td><td>Psychotropic Drug</td><td>麻薬及び向精神薬取締法（投与日数制限対象）</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"cosmos-h-narcotic-poison-category-jp-5\"> </a></td><td>覚せい剤原料</td><td>6</td><td>1</td><td>Stimulant Raw Material</td><td>覚醒剤取締法（セレギリン等）</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"cosmos-h-narcotic-poison-category-jp-6\"> </a></td><td>習慣性医薬品</td><td>7</td><td>1</td><td>Habit-forming Drug</td><td>医薬品医療機器等法 第50条第11号</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"cosmos-h-narcotic-poison-category-jp-7\"> </a></td><td>特定生物由来製品</td><td>8</td><td>1</td><td>Specified Biological Product</td><td>医薬品医療機器等法 第2条第11項（記録20年保存対象）</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHNarcoticPoisonCategoryJpCS"] ;
+  fhir:CodeSystem.title [ fhir:value "麻毒区分（医薬品医療機器等法・麻薬及び向精神薬取締法・覚醒剤取締法 / JAHIS 処方データ交換規約）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "薬機法および麻薬及び向精神薬取締法・覚醒剤取締法に基づく規制医薬品（麻薬・毒薬・劇薬・向精神薬・覚せい剤原料等）コードマスタ\n出典（原資料記載）: 医薬品医療機器等法 / 麻薬及び向精神薬取締法 / 覚醒剤取締法 / JAHIS 処方・注射データ交換規約"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "8"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "根拠法令・備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "0" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "普通薬（規制区分なし）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Ordinary Drug" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "規制区分なし" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "麻薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Narcotic" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "麻薬及び向精神薬取締法（処方箋施用者免許番号等必須）" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "毒薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Poison" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医薬品医療機器等法 第44条第1項（黒地に白枠白字表記）" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "劇薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Deleterious Drug" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医薬品医療機器等法 第44条第2項（白地に赤枠赤字表記）" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "向精神薬（第1種・第2種・第3種）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Psychotropic Drug" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "麻薬及び向精神薬取締法（投与日数制限対象）" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "覚せい剤原料" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Stimulant Raw Material" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "覚醒剤取締法（セレギリン等）" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "習慣性医薬品" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Habit-forming Drug" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医薬品医療機器等法 第50条第11号" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "特定生物由来製品" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Specified Biological Product" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医薬品医療機器等法 第2条第11項（記録20年保存対象）" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

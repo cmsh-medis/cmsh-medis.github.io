@@ -1,0 +1,274 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-order-control-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-order-control-hl7v2</b></p><a name=\"cs-order-control-hl7v2\"> </a><a name=\"hccs-order-control-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AF<a name=\"cs-order-control-hl7v2-AF\"> </a></td><td>Order/service refill request approval</td></tr><tr><td style=\"white-space:nowrap\">CA<a name=\"cs-order-control-hl7v2-CA\"> </a></td><td>Cancel order/service request</td></tr><tr><td style=\"white-space:nowrap\">CH<a name=\"cs-order-control-hl7v2-CH\"> </a></td><td>Child order/service</td></tr><tr><td style=\"white-space:nowrap\">CN<a name=\"cs-order-control-hl7v2-CN\"> </a></td><td>Combined result</td></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-order-control-hl7v2-CP\"> </a></td><td>Cancel process step</td></tr><tr><td style=\"white-space:nowrap\">CR<a name=\"cs-order-control-hl7v2-CR\"> </a></td><td>Canceled as requested</td></tr><tr><td style=\"white-space:nowrap\">DC<a name=\"cs-order-control-hl7v2-DC\"> </a></td><td>Discontinue order/service request</td></tr><tr><td style=\"white-space:nowrap\">DE<a name=\"cs-order-control-hl7v2-DE\"> </a></td><td>Data errors</td></tr><tr><td style=\"white-space:nowrap\">DF<a name=\"cs-order-control-hl7v2-DF\"> </a></td><td>Order/service refill request denied</td></tr><tr><td style=\"white-space:nowrap\">DR<a name=\"cs-order-control-hl7v2-DR\"> </a></td><td>Discontinued as requested</td></tr><tr><td style=\"white-space:nowrap\">FU<a name=\"cs-order-control-hl7v2-FU\"> </a></td><td>Order/service refilled, unsolicited</td></tr><tr><td style=\"white-space:nowrap\">HD<a name=\"cs-order-control-hl7v2-HD\"> </a></td><td>Hold order request</td></tr><tr><td style=\"white-space:nowrap\">HR<a name=\"cs-order-control-hl7v2-HR\"> </a></td><td>On hold as requested</td></tr><tr><td style=\"white-space:nowrap\">LI<a name=\"cs-order-control-hl7v2-LI\"> </a></td><td>Link order/service to patient care problem or goal</td></tr><tr><td style=\"white-space:nowrap\">MC<a name=\"cs-order-control-hl7v2-MC\"> </a></td><td>Miscellaneous Charge - not associated with an order</td></tr><tr><td style=\"white-space:nowrap\">NA<a name=\"cs-order-control-hl7v2-NA\"> </a></td><td>Number assigned</td></tr><tr><td style=\"white-space:nowrap\">NR<a name=\"cs-order-control-hl7v2-NR\"> </a></td><td>Notification Received</td></tr><tr><td style=\"white-space:nowrap\">NW<a name=\"cs-order-control-hl7v2-NW\"> </a></td><td>New order/service</td></tr><tr><td style=\"white-space:nowrap\">OC<a name=\"cs-order-control-hl7v2-OC\"> </a></td><td>Order/service canceled</td></tr><tr><td style=\"white-space:nowrap\">OD<a name=\"cs-order-control-hl7v2-OD\"> </a></td><td>Order/service discontinued</td></tr><tr><td style=\"white-space:nowrap\">OE<a name=\"cs-order-control-hl7v2-OE\"> </a></td><td>Order/service released</td></tr><tr><td style=\"white-space:nowrap\">OF<a name=\"cs-order-control-hl7v2-OF\"> </a></td><td>Order/service refilled as requested</td></tr><tr><td style=\"white-space:nowrap\">OH<a name=\"cs-order-control-hl7v2-OH\"> </a></td><td>Order/service held</td></tr><tr><td style=\"white-space:nowrap\">OK<a name=\"cs-order-control-hl7v2-OK\"> </a></td><td>Order/service accepted &amp; OK</td></tr><tr><td style=\"white-space:nowrap\">OP<a name=\"cs-order-control-hl7v2-OP\"> </a></td><td>Notification of order for outside dispense</td></tr><tr><td style=\"white-space:nowrap\">OR<a name=\"cs-order-control-hl7v2-OR\"> </a></td><td>Released as requested</td></tr><tr><td style=\"white-space:nowrap\">PA<a name=\"cs-order-control-hl7v2-PA\"> </a></td><td>Parent order/service</td></tr><tr><td style=\"white-space:nowrap\">PR<a name=\"cs-order-control-hl7v2-PR\"> </a></td><td>Previous Results with new order/service</td></tr><tr><td style=\"white-space:nowrap\">PY<a name=\"cs-order-control-hl7v2-PY\"> </a></td><td>Notification of replacement order for outside dispense</td></tr><tr><td style=\"white-space:nowrap\">RA<a name=\"cs-order-control-hl7v2-RA\"> </a></td><td>Recommendation Accepted</td></tr><tr><td style=\"white-space:nowrap\">RC<a name=\"cs-order-control-hl7v2-RC\"> </a></td><td>Recommended Change</td></tr><tr><td style=\"white-space:nowrap\">RD<a name=\"cs-order-control-hl7v2-RD\"> </a></td><td>Recommendation Declined</td></tr><tr><td style=\"white-space:nowrap\">RE<a name=\"cs-order-control-hl7v2-RE\"> </a></td><td>Observations/Performed Service to follow</td></tr><tr><td style=\"white-space:nowrap\">RF<a name=\"cs-order-control-hl7v2-RF\"> </a></td><td>Refill order/service request</td></tr><tr><td style=\"white-space:nowrap\">RL<a name=\"cs-order-control-hl7v2-RL\"> </a></td><td>Release previous hold</td></tr><tr><td style=\"white-space:nowrap\">RO<a name=\"cs-order-control-hl7v2-RO\"> </a></td><td>Replacement order</td></tr><tr><td style=\"white-space:nowrap\">RP<a name=\"cs-order-control-hl7v2-RP\"> </a></td><td>Order/service replace request</td></tr><tr><td style=\"white-space:nowrap\">RQ<a name=\"cs-order-control-hl7v2-RQ\"> </a></td><td>Replaced as requested</td></tr><tr><td style=\"white-space:nowrap\">RR<a name=\"cs-order-control-hl7v2-RR\"> </a></td><td>Request received</td></tr><tr><td style=\"white-space:nowrap\">RU<a name=\"cs-order-control-hl7v2-RU\"> </a></td><td>Replaced unsolicited</td></tr><tr><td style=\"white-space:nowrap\">SC<a name=\"cs-order-control-hl7v2-SC\"> </a></td><td>Status changed</td></tr><tr><td style=\"white-space:nowrap\">SN<a name=\"cs-order-control-hl7v2-SN\"> </a></td><td>Send order/service number</td></tr><tr><td style=\"white-space:nowrap\">SQ<a name=\"cs-order-control-hl7v2-SQ\"> </a></td><td>Supplemented as requested</td></tr><tr><td style=\"white-space:nowrap\">SR<a name=\"cs-order-control-hl7v2-SR\"> </a></td><td>Response to send order/service status request</td></tr><tr><td style=\"white-space:nowrap\">SS<a name=\"cs-order-control-hl7v2-SS\"> </a></td><td>Send order/service status request</td></tr><tr><td style=\"white-space:nowrap\">SU<a name=\"cs-order-control-hl7v2-SU\"> </a></td><td>Supplement this order</td></tr><tr><td style=\"white-space:nowrap\">UA<a name=\"cs-order-control-hl7v2-UA\"> </a></td><td>Unable to accept order/service</td></tr><tr><td style=\"white-space:nowrap\">UC<a name=\"cs-order-control-hl7v2-UC\"> </a></td><td>Unable to cancel</td></tr><tr><td style=\"white-space:nowrap\">UD<a name=\"cs-order-control-hl7v2-UD\"> </a></td><td>Unable to discontinue</td></tr><tr><td style=\"white-space:nowrap\">UF<a name=\"cs-order-control-hl7v2-UF\"> </a></td><td>Unable to refill</td></tr><tr><td style=\"white-space:nowrap\">UH<a name=\"cs-order-control-hl7v2-UH\"> </a></td><td>Unable to put on hold</td></tr><tr><td style=\"white-space:nowrap\">UM<a name=\"cs-order-control-hl7v2-UM\"> </a></td><td>Unable to replace</td></tr><tr><td style=\"white-space:nowrap\">UN<a name=\"cs-order-control-hl7v2-UN\"> </a></td><td>Unlink order/service from patient care problem or goal</td></tr><tr><td style=\"white-space:nowrap\">UR<a name=\"cs-order-control-hl7v2-UR\"> </a></td><td>Unable to release</td></tr><tr><td style=\"white-space:nowrap\">UX<a name=\"cs-order-control-hl7v2-UX\"> </a></td><td>Unable to change</td></tr><tr><td style=\"white-space:nowrap\">XO<a name=\"cs-order-control-hl7v2-XO\"> </a></td><td>Change order/service request</td></tr><tr><td style=\"white-space:nowrap\">XR<a name=\"cs-order-control-hl7v2-XR\"> </a></td><td>Changed as requested</td></tr><tr><td style=\"white-space:nowrap\">XX<a name=\"cs-order-control-hl7v2-XX\"> </a></td><td>Order/service changed, unsol.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHOrderControlHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "オーダ処理区分：v2 ORDER CONTROL"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：v2 ORDER CONTROL\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0119\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0119 ( ORDER CONTROL)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0119/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "58"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service refill request approval" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel order/service request" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Child order/service" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Combined result" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel process step" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Canceled as requested" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Discontinue order/service request" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Data errors" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service refill request denied" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Discontinued as requested" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service refilled, unsolicited" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hold order request" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "On hold as requested" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Link order/service to patient care problem or goal" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Miscellaneous Charge - not associated with an order" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Number assigned" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Notification Received" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NW" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "New order/service" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service canceled" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service discontinued" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service released" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service refilled as requested" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service held" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service accepted & OK" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Notification of order for outside dispense" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Released as requested" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parent order/service" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Previous Results with new order/service" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Notification of replacement order for outside dispense" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Recommendation Accepted" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Recommended Change" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Recommendation Declined" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Observations/Performed Service to follow" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Refill order/service request" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Release previous hold" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Replacement order" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service replace request" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Replaced as requested" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Request received" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Replaced unsolicited" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Status changed" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Send order/service number" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Supplemented as requested" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Response to send order/service status request" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Send order/service status request" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Supplement this order" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to accept order/service" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to cancel" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to discontinue" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to refill" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to put on hold" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to replace" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unlink order/service from patient care problem or goal" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to release" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to change" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Change order/service request" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Changed as requested" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order/service changed, unsol." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,1043 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-nationality-iso-alpha3",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-nationality-iso-alpha3</b></p><a name=\"cs-nationality-iso-alpha3\"> </a><a name=\"hccs-nationality-iso-alpha3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-6</td><td>source-6</td><td>string</td><td>備考</td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>原出典の表示名</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-6</b></td><td><b>source-7</b></td></tr><tr><td style=\"white-space:nowrap\">ABW<a name=\"cs-nationality-iso-alpha3-ABW\"> </a></td><td>Aruba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AFG<a name=\"cs-nationality-iso-alpha3-AFG\"> </a></td><td>Afghanistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AGO<a name=\"cs-nationality-iso-alpha3-AGO\"> </a></td><td>Angola</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AIA<a name=\"cs-nationality-iso-alpha3-AIA\"> </a></td><td>Anguilla</td><td>JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview</td><td>Anguilla\n* #ALA\tÅland Islands</td></tr><tr><td style=\"white-space:nowrap\">ALB<a name=\"cs-nationality-iso-alpha3-ALB\"> </a></td><td>Albania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AND<a name=\"cs-nationality-iso-alpha3-AND\"> </a></td><td>Andorra</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARE<a name=\"cs-nationality-iso-alpha3-ARE\"> </a></td><td>United Arab Emirates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARG<a name=\"cs-nationality-iso-alpha3-ARG\"> </a></td><td>Argentina</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARM<a name=\"cs-nationality-iso-alpha3-ARM\"> </a></td><td>Armenia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ASM<a name=\"cs-nationality-iso-alpha3-ASM\"> </a></td><td>American Samoa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATA<a name=\"cs-nationality-iso-alpha3-ATA\"> </a></td><td>Antarctica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATF<a name=\"cs-nationality-iso-alpha3-ATF\"> </a></td><td>French Southern Territories</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATG<a name=\"cs-nationality-iso-alpha3-ATG\"> </a></td><td>Antigua and Barbuda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AUS<a name=\"cs-nationality-iso-alpha3-AUS\"> </a></td><td>Australia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AUT<a name=\"cs-nationality-iso-alpha3-AUT\"> </a></td><td>Austria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AZE<a name=\"cs-nationality-iso-alpha3-AZE\"> </a></td><td>Azerbaijan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BDI<a name=\"cs-nationality-iso-alpha3-BDI\"> </a></td><td>Burundi</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BEL<a name=\"cs-nationality-iso-alpha3-BEL\"> </a></td><td>Belgium</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BEN<a name=\"cs-nationality-iso-alpha3-BEN\"> </a></td><td>Benin</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BES<a name=\"cs-nationality-iso-alpha3-BES\"> </a></td><td>Bonaire, Sint Eustatius and Saba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BFA<a name=\"cs-nationality-iso-alpha3-BFA\"> </a></td><td>Burkina Faso</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BGD<a name=\"cs-nationality-iso-alpha3-BGD\"> </a></td><td>Bangladesh</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BGR<a name=\"cs-nationality-iso-alpha3-BGR\"> </a></td><td>Bulgaria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BHR<a name=\"cs-nationality-iso-alpha3-BHR\"> </a></td><td>Bahrain</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BHS<a name=\"cs-nationality-iso-alpha3-BHS\"> </a></td><td>Bahamas</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BIH<a name=\"cs-nationality-iso-alpha3-BIH\"> </a></td><td>Bosnia and Herzegovina</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLM<a name=\"cs-nationality-iso-alpha3-BLM\"> </a></td><td>Saint Barthélemy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLR<a name=\"cs-nationality-iso-alpha3-BLR\"> </a></td><td>Belarus</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLZ<a name=\"cs-nationality-iso-alpha3-BLZ\"> </a></td><td>Belize</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BMU<a name=\"cs-nationality-iso-alpha3-BMU\"> </a></td><td>Bermuda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BOL<a name=\"cs-nationality-iso-alpha3-BOL\"> </a></td><td>Bolivia, Plurinational State of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRA<a name=\"cs-nationality-iso-alpha3-BRA\"> </a></td><td>Brazil</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRB<a name=\"cs-nationality-iso-alpha3-BRB\"> </a></td><td>Barbados</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRN<a name=\"cs-nationality-iso-alpha3-BRN\"> </a></td><td>Brunei Darussalam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BTN<a name=\"cs-nationality-iso-alpha3-BTN\"> </a></td><td>Bhutan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BVT<a name=\"cs-nationality-iso-alpha3-BVT\"> </a></td><td>Bouvet Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BWA<a name=\"cs-nationality-iso-alpha3-BWA\"> </a></td><td>Botswana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CAF<a name=\"cs-nationality-iso-alpha3-CAF\"> </a></td><td>Central African Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CAN<a name=\"cs-nationality-iso-alpha3-CAN\"> </a></td><td>Canada</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CCK<a name=\"cs-nationality-iso-alpha3-CCK\"> </a></td><td>Cocos (Keeling) Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHE<a name=\"cs-nationality-iso-alpha3-CHE\"> </a></td><td>Switzerland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHL<a name=\"cs-nationality-iso-alpha3-CHL\"> </a></td><td>Chile</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHN<a name=\"cs-nationality-iso-alpha3-CHN\"> </a></td><td>China</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CIV<a name=\"cs-nationality-iso-alpha3-CIV\"> </a></td><td>Côte d'Ivoire</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CMR<a name=\"cs-nationality-iso-alpha3-CMR\"> </a></td><td>Cameroon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COD<a name=\"cs-nationality-iso-alpha3-COD\"> </a></td><td>Congo, the Democratic Republic of the</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COG<a name=\"cs-nationality-iso-alpha3-COG\"> </a></td><td>Congo</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COK<a name=\"cs-nationality-iso-alpha3-COK\"> </a></td><td>Cook Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COL<a name=\"cs-nationality-iso-alpha3-COL\"> </a></td><td>Colombia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COM<a name=\"cs-nationality-iso-alpha3-COM\"> </a></td><td>Comoros</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CPV<a name=\"cs-nationality-iso-alpha3-CPV\"> </a></td><td>Cabo Verde</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CRI<a name=\"cs-nationality-iso-alpha3-CRI\"> </a></td><td>Costa Rica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUB<a name=\"cs-nationality-iso-alpha3-CUB\"> </a></td><td>Cuba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUW<a name=\"cs-nationality-iso-alpha3-CUW\"> </a></td><td>Curaçao</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CXR<a name=\"cs-nationality-iso-alpha3-CXR\"> </a></td><td>Christmas Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CYM<a name=\"cs-nationality-iso-alpha3-CYM\"> </a></td><td>Cayman Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CYP<a name=\"cs-nationality-iso-alpha3-CYP\"> </a></td><td>Cyprus</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CZE<a name=\"cs-nationality-iso-alpha3-CZE\"> </a></td><td>Czechia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DEU<a name=\"cs-nationality-iso-alpha3-DEU\"> </a></td><td>Germany</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DJI<a name=\"cs-nationality-iso-alpha3-DJI\"> </a></td><td>Djibouti</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DMA<a name=\"cs-nationality-iso-alpha3-DMA\"> </a></td><td>Dominica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DNK<a name=\"cs-nationality-iso-alpha3-DNK\"> </a></td><td>Denmark</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DOM<a name=\"cs-nationality-iso-alpha3-DOM\"> </a></td><td>Dominican Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DZA<a name=\"cs-nationality-iso-alpha3-DZA\"> </a></td><td>Algeria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ECU<a name=\"cs-nationality-iso-alpha3-ECU\"> </a></td><td>Ecuador</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EGY<a name=\"cs-nationality-iso-alpha3-EGY\"> </a></td><td>Egypt</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ERI<a name=\"cs-nationality-iso-alpha3-ERI\"> </a></td><td>Eritrea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ESH<a name=\"cs-nationality-iso-alpha3-ESH\"> </a></td><td>Western Sahara</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ESP<a name=\"cs-nationality-iso-alpha3-ESP\"> </a></td><td>Spain</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EST<a name=\"cs-nationality-iso-alpha3-EST\"> </a></td><td>Estonia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ETH<a name=\"cs-nationality-iso-alpha3-ETH\"> </a></td><td>Ethiopia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FIN<a name=\"cs-nationality-iso-alpha3-FIN\"> </a></td><td>Finland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FJI<a name=\"cs-nationality-iso-alpha3-FJI\"> </a></td><td>Fiji</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FLK<a name=\"cs-nationality-iso-alpha3-FLK\"> </a></td><td>Falkland Islands (Malvinas)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FRA<a name=\"cs-nationality-iso-alpha3-FRA\"> </a></td><td>France</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FRO<a name=\"cs-nationality-iso-alpha3-FRO\"> </a></td><td>Faroe Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FSM<a name=\"cs-nationality-iso-alpha3-FSM\"> </a></td><td>Micronesia, Federated States of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GAB<a name=\"cs-nationality-iso-alpha3-GAB\"> </a></td><td>Gabon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GBR<a name=\"cs-nationality-iso-alpha3-GBR\"> </a></td><td>United Kingdom</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GEO<a name=\"cs-nationality-iso-alpha3-GEO\"> </a></td><td>Georgia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GGY<a name=\"cs-nationality-iso-alpha3-GGY\"> </a></td><td>Guernsey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GHA<a name=\"cs-nationality-iso-alpha3-GHA\"> </a></td><td>Ghana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GIB<a name=\"cs-nationality-iso-alpha3-GIB\"> </a></td><td>Gibraltar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GIN<a name=\"cs-nationality-iso-alpha3-GIN\"> </a></td><td>Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GLP<a name=\"cs-nationality-iso-alpha3-GLP\"> </a></td><td>Guadeloupe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GMB<a name=\"cs-nationality-iso-alpha3-GMB\"> </a></td><td>Gambia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GNB<a name=\"cs-nationality-iso-alpha3-GNB\"> </a></td><td>Guinea-Bissau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GNQ<a name=\"cs-nationality-iso-alpha3-GNQ\"> </a></td><td>Equatorial Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRC<a name=\"cs-nationality-iso-alpha3-GRC\"> </a></td><td>Greece</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRD<a name=\"cs-nationality-iso-alpha3-GRD\"> </a></td><td>Grenada</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRL<a name=\"cs-nationality-iso-alpha3-GRL\"> </a></td><td>Greenland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GTM<a name=\"cs-nationality-iso-alpha3-GTM\"> </a></td><td>Guatemala</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUF<a name=\"cs-nationality-iso-alpha3-GUF\"> </a></td><td>French Guiana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUM<a name=\"cs-nationality-iso-alpha3-GUM\"> </a></td><td>Guam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUY<a name=\"cs-nationality-iso-alpha3-GUY\"> </a></td><td>Guyana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HKG<a name=\"cs-nationality-iso-alpha3-HKG\"> </a></td><td>Hong Kong</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HMD<a name=\"cs-nationality-iso-alpha3-HMD\"> </a></td><td>Heard Island and McDonald Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HND<a name=\"cs-nationality-iso-alpha3-HND\"> </a></td><td>Honduras</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HRV<a name=\"cs-nationality-iso-alpha3-HRV\"> </a></td><td>Croatia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HTI<a name=\"cs-nationality-iso-alpha3-HTI\"> </a></td><td>Haiti</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HUN<a name=\"cs-nationality-iso-alpha3-HUN\"> </a></td><td>Hungary</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IDN<a name=\"cs-nationality-iso-alpha3-IDN\"> </a></td><td>Indonesia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IMN<a name=\"cs-nationality-iso-alpha3-IMN\"> </a></td><td>Isle of Man</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IND<a name=\"cs-nationality-iso-alpha3-IND\"> </a></td><td>India</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IOT<a name=\"cs-nationality-iso-alpha3-IOT\"> </a></td><td>British Indian Ocean Territory</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRL<a name=\"cs-nationality-iso-alpha3-IRL\"> </a></td><td>Ireland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRN<a name=\"cs-nationality-iso-alpha3-IRN\"> </a></td><td>Iran, Islamic Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRQ<a name=\"cs-nationality-iso-alpha3-IRQ\"> </a></td><td>Iraq</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ISL<a name=\"cs-nationality-iso-alpha3-ISL\"> </a></td><td>Iceland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ISR<a name=\"cs-nationality-iso-alpha3-ISR\"> </a></td><td>Israel</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ITA<a name=\"cs-nationality-iso-alpha3-ITA\"> </a></td><td>Italy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JAM<a name=\"cs-nationality-iso-alpha3-JAM\"> </a></td><td>Jamaica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JEY<a name=\"cs-nationality-iso-alpha3-JEY\"> </a></td><td>Jersey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JOR<a name=\"cs-nationality-iso-alpha3-JOR\"> </a></td><td>Jordan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JPN<a name=\"cs-nationality-iso-alpha3-JPN\"> </a></td><td>Japan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KAZ<a name=\"cs-nationality-iso-alpha3-KAZ\"> </a></td><td>Kazakhstan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KEN<a name=\"cs-nationality-iso-alpha3-KEN\"> </a></td><td>Kenya</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KGZ<a name=\"cs-nationality-iso-alpha3-KGZ\"> </a></td><td>Kyrgyzstan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KHM<a name=\"cs-nationality-iso-alpha3-KHM\"> </a></td><td>Cambodia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KIR<a name=\"cs-nationality-iso-alpha3-KIR\"> </a></td><td>Kiribati</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KNA<a name=\"cs-nationality-iso-alpha3-KNA\"> </a></td><td>Saint Kitts and Nevis</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KOR<a name=\"cs-nationality-iso-alpha3-KOR\"> </a></td><td>Korea, Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KWT<a name=\"cs-nationality-iso-alpha3-KWT\"> </a></td><td>Kuwait</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LAO<a name=\"cs-nationality-iso-alpha3-LAO\"> </a></td><td>Lao People's Democratic Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBN<a name=\"cs-nationality-iso-alpha3-LBN\"> </a></td><td>Lebanon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBR<a name=\"cs-nationality-iso-alpha3-LBR\"> </a></td><td>Liberia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBY<a name=\"cs-nationality-iso-alpha3-LBY\"> </a></td><td>Libya</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LCA<a name=\"cs-nationality-iso-alpha3-LCA\"> </a></td><td>Saint Lucia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LIE<a name=\"cs-nationality-iso-alpha3-LIE\"> </a></td><td>Liechtenstein</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LKA<a name=\"cs-nationality-iso-alpha3-LKA\"> </a></td><td>Sri Lanka</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LSO<a name=\"cs-nationality-iso-alpha3-LSO\"> </a></td><td>Lesotho</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LTU<a name=\"cs-nationality-iso-alpha3-LTU\"> </a></td><td>Lithuania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LUX<a name=\"cs-nationality-iso-alpha3-LUX\"> </a></td><td>Luxembourg</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LVA<a name=\"cs-nationality-iso-alpha3-LVA\"> </a></td><td>Latvia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAC<a name=\"cs-nationality-iso-alpha3-MAC\"> </a></td><td>Macao</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAF<a name=\"cs-nationality-iso-alpha3-MAF\"> </a></td><td>Saint Martin (French part)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAR<a name=\"cs-nationality-iso-alpha3-MAR\"> </a></td><td>Morocco</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MCO<a name=\"cs-nationality-iso-alpha3-MCO\"> </a></td><td>Monaco</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDA<a name=\"cs-nationality-iso-alpha3-MDA\"> </a></td><td>Moldova, Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDG<a name=\"cs-nationality-iso-alpha3-MDG\"> </a></td><td>Madagascar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDV<a name=\"cs-nationality-iso-alpha3-MDV\"> </a></td><td>Maldives</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MEX<a name=\"cs-nationality-iso-alpha3-MEX\"> </a></td><td>Mexico</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MHL<a name=\"cs-nationality-iso-alpha3-MHL\"> </a></td><td>Marshall Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MKD<a name=\"cs-nationality-iso-alpha3-MKD\"> </a></td><td>Macedonia, the former Yugoslav Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MLI<a name=\"cs-nationality-iso-alpha3-MLI\"> </a></td><td>Mali</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MLT<a name=\"cs-nationality-iso-alpha3-MLT\"> </a></td><td>Malta</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MMR<a name=\"cs-nationality-iso-alpha3-MMR\"> </a></td><td>Myanmar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNE<a name=\"cs-nationality-iso-alpha3-MNE\"> </a></td><td>Montenegro</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNG<a name=\"cs-nationality-iso-alpha3-MNG\"> </a></td><td>Mongolia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNP<a name=\"cs-nationality-iso-alpha3-MNP\"> </a></td><td>Northern Mariana Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MOZ<a name=\"cs-nationality-iso-alpha3-MOZ\"> </a></td><td>Mozambique</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MRT<a name=\"cs-nationality-iso-alpha3-MRT\"> </a></td><td>Mauritania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MSR<a name=\"cs-nationality-iso-alpha3-MSR\"> </a></td><td>Montserrat</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MTQ<a name=\"cs-nationality-iso-alpha3-MTQ\"> </a></td><td>Martinique</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MUS<a name=\"cs-nationality-iso-alpha3-MUS\"> </a></td><td>Mauritius</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MWI<a name=\"cs-nationality-iso-alpha3-MWI\"> </a></td><td>Malawi</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYS<a name=\"cs-nationality-iso-alpha3-MYS\"> </a></td><td>Malaysia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYT<a name=\"cs-nationality-iso-alpha3-MYT\"> </a></td><td>Mayotte</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NAM<a name=\"cs-nationality-iso-alpha3-NAM\"> </a></td><td>Namibia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NCL<a name=\"cs-nationality-iso-alpha3-NCL\"> </a></td><td>New Caledonia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NER<a name=\"cs-nationality-iso-alpha3-NER\"> </a></td><td>Niger</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NFK<a name=\"cs-nationality-iso-alpha3-NFK\"> </a></td><td>Norfolk Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NGA<a name=\"cs-nationality-iso-alpha3-NGA\"> </a></td><td>Nigeria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NIC<a name=\"cs-nationality-iso-alpha3-NIC\"> </a></td><td>Nicaragua</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NIU<a name=\"cs-nationality-iso-alpha3-NIU\"> </a></td><td>Niue</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NLD<a name=\"cs-nationality-iso-alpha3-NLD\"> </a></td><td>Netherlands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NOR<a name=\"cs-nationality-iso-alpha3-NOR\"> </a></td><td>Norway</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NPL<a name=\"cs-nationality-iso-alpha3-NPL\"> </a></td><td>Nepal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NRU<a name=\"cs-nationality-iso-alpha3-NRU\"> </a></td><td>Nauru</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NZL<a name=\"cs-nationality-iso-alpha3-NZL\"> </a></td><td>New Zealand</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OMN<a name=\"cs-nationality-iso-alpha3-OMN\"> </a></td><td>Oman</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAK<a name=\"cs-nationality-iso-alpha3-PAK\"> </a></td><td>Pakistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAN<a name=\"cs-nationality-iso-alpha3-PAN\"> </a></td><td>Panama</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCN<a name=\"cs-nationality-iso-alpha3-PCN\"> </a></td><td>Pitcairn</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PER<a name=\"cs-nationality-iso-alpha3-PER\"> </a></td><td>Peru</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHL<a name=\"cs-nationality-iso-alpha3-PHL\"> </a></td><td>Philippines</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PLW<a name=\"cs-nationality-iso-alpha3-PLW\"> </a></td><td>Palau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PNG<a name=\"cs-nationality-iso-alpha3-PNG\"> </a></td><td>Papua New Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">POL<a name=\"cs-nationality-iso-alpha3-POL\"> </a></td><td>Poland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRI<a name=\"cs-nationality-iso-alpha3-PRI\"> </a></td><td>Puerto Rico</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRK<a name=\"cs-nationality-iso-alpha3-PRK\"> </a></td><td>Korea, Democratic People's Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRT<a name=\"cs-nationality-iso-alpha3-PRT\"> </a></td><td>Portugal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRY<a name=\"cs-nationality-iso-alpha3-PRY\"> </a></td><td>Paraguay</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PSE<a name=\"cs-nationality-iso-alpha3-PSE\"> </a></td><td>Palestine, State of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PYF<a name=\"cs-nationality-iso-alpha3-PYF\"> </a></td><td>French Polynesia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">QAT<a name=\"cs-nationality-iso-alpha3-QAT\"> </a></td><td>Qatar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">REU<a name=\"cs-nationality-iso-alpha3-REU\"> </a></td><td>Réunion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ROU<a name=\"cs-nationality-iso-alpha3-ROU\"> </a></td><td>Romania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RUS<a name=\"cs-nationality-iso-alpha3-RUS\"> </a></td><td>Russian Federation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RWA<a name=\"cs-nationality-iso-alpha3-RWA\"> </a></td><td>Rwanda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SAU<a name=\"cs-nationality-iso-alpha3-SAU\"> </a></td><td>Saudi Arabia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SDN<a name=\"cs-nationality-iso-alpha3-SDN\"> </a></td><td>Sudan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SEN<a name=\"cs-nationality-iso-alpha3-SEN\"> </a></td><td>Senegal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SGP<a name=\"cs-nationality-iso-alpha3-SGP\"> </a></td><td>Singapore</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SGS<a name=\"cs-nationality-iso-alpha3-SGS\"> </a></td><td>South Georgia and the South Sandwich Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SHN<a name=\"cs-nationality-iso-alpha3-SHN\"> </a></td><td>Saint Helena, Ascension and Tristan da Cunha</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SJM<a name=\"cs-nationality-iso-alpha3-SJM\"> </a></td><td>Svalbard and Jan Mayen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLB<a name=\"cs-nationality-iso-alpha3-SLB\"> </a></td><td>Solomon Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLE<a name=\"cs-nationality-iso-alpha3-SLE\"> </a></td><td>Sierra Leone</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLV<a name=\"cs-nationality-iso-alpha3-SLV\"> </a></td><td>El Salvador</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SMR<a name=\"cs-nationality-iso-alpha3-SMR\"> </a></td><td>San Marino</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SOM<a name=\"cs-nationality-iso-alpha3-SOM\"> </a></td><td>Somalia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SPM<a name=\"cs-nationality-iso-alpha3-SPM\"> </a></td><td>Saint Pierre and Miquelon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SRB<a name=\"cs-nationality-iso-alpha3-SRB\"> </a></td><td>Serbia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SSD<a name=\"cs-nationality-iso-alpha3-SSD\"> </a></td><td>South Sudan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">STP<a name=\"cs-nationality-iso-alpha3-STP\"> </a></td><td>Sao Tome and Principe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SUR<a name=\"cs-nationality-iso-alpha3-SUR\"> </a></td><td>Suriname</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SVK<a name=\"cs-nationality-iso-alpha3-SVK\"> </a></td><td>Slovakia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SVN<a name=\"cs-nationality-iso-alpha3-SVN\"> </a></td><td>Slovenia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SWE<a name=\"cs-nationality-iso-alpha3-SWE\"> </a></td><td>Sweden</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SWZ<a name=\"cs-nationality-iso-alpha3-SWZ\"> </a></td><td>Swaziland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SXM<a name=\"cs-nationality-iso-alpha3-SXM\"> </a></td><td>Sint Maarten (Dutch part)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SYC<a name=\"cs-nationality-iso-alpha3-SYC\"> </a></td><td>Seychelles</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SYR<a name=\"cs-nationality-iso-alpha3-SYR\"> </a></td><td>Syrian Arab Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TCA<a name=\"cs-nationality-iso-alpha3-TCA\"> </a></td><td>Turks and Caicos Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TCD<a name=\"cs-nationality-iso-alpha3-TCD\"> </a></td><td>Chad</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TGO<a name=\"cs-nationality-iso-alpha3-TGO\"> </a></td><td>Togo</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">THA<a name=\"cs-nationality-iso-alpha3-THA\"> </a></td><td>Thailand</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TJK<a name=\"cs-nationality-iso-alpha3-TJK\"> </a></td><td>Tajikistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TKL<a name=\"cs-nationality-iso-alpha3-TKL\"> </a></td><td>Tokelau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TKM<a name=\"cs-nationality-iso-alpha3-TKM\"> </a></td><td>Turkmenistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TLS<a name=\"cs-nationality-iso-alpha3-TLS\"> </a></td><td>Timor-Leste</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TON<a name=\"cs-nationality-iso-alpha3-TON\"> </a></td><td>Tonga</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TTO<a name=\"cs-nationality-iso-alpha3-TTO\"> </a></td><td>Trinidad and Tobago</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUN<a name=\"cs-nationality-iso-alpha3-TUN\"> </a></td><td>Tunisia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUR<a name=\"cs-nationality-iso-alpha3-TUR\"> </a></td><td>Turkey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUV<a name=\"cs-nationality-iso-alpha3-TUV\"> </a></td><td>Tuvalu</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TWN<a name=\"cs-nationality-iso-alpha3-TWN\"> </a></td><td>Taiwan, Province of China</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TZA<a name=\"cs-nationality-iso-alpha3-TZA\"> </a></td><td>Tanzania, United Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UGA<a name=\"cs-nationality-iso-alpha3-UGA\"> </a></td><td>Uganda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UKR<a name=\"cs-nationality-iso-alpha3-UKR\"> </a></td><td>Ukraine</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UMI<a name=\"cs-nationality-iso-alpha3-UMI\"> </a></td><td>United States Minor Outlying Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">URY<a name=\"cs-nationality-iso-alpha3-URY\"> </a></td><td>Uruguay</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">USA<a name=\"cs-nationality-iso-alpha3-USA\"> </a></td><td>United States of America</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UZB<a name=\"cs-nationality-iso-alpha3-UZB\"> </a></td><td>Uzbekistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VAT<a name=\"cs-nationality-iso-alpha3-VAT\"> </a></td><td>Holy See</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VCT<a name=\"cs-nationality-iso-alpha3-VCT\"> </a></td><td>Saint Vincent and the Grenadines</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VEN<a name=\"cs-nationality-iso-alpha3-VEN\"> </a></td><td>Venezuela, Bolivarian Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VGB<a name=\"cs-nationality-iso-alpha3-VGB\"> </a></td><td>Virgin Islands, British</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VIR<a name=\"cs-nationality-iso-alpha3-VIR\"> </a></td><td>Virgin Islands, U.S.</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VNM<a name=\"cs-nationality-iso-alpha3-VNM\"> </a></td><td>Viet Nam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VUT<a name=\"cs-nationality-iso-alpha3-VUT\"> </a></td><td>Vanuatu</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">WLF<a name=\"cs-nationality-iso-alpha3-WLF\"> </a></td><td>Wallis and Futuna</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">WSM<a name=\"cs-nationality-iso-alpha3-WSM\"> </a></td><td>Samoa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">YEM<a name=\"cs-nationality-iso-alpha3-YEM\"> </a></td><td>Yemen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZAF<a name=\"cs-nationality-iso-alpha3-ZAF\"> </a></td><td>South Africa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZMB<a name=\"cs-nationality-iso-alpha3-ZMB\"> </a></td><td>Zambia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZWE<a name=\"cs-nationality-iso-alpha3-ZWE\"> </a></td><td>Zimbabwe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ALA<a name=\"cs-nationality-iso-alpha3-ALA\"> </a></td><td>Åland Islands</td><td>JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview</td><td/></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3",
+  "name" : "CosmosHNationalityIsoAlpha3CS",
+  "title" : "国籍：iso3166-part1-3",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。\n\nコード体系URI：urn:iso:std:iso:3166-3\n\n出典の版・時点：1.1.1\n\n収載範囲：iso3166-part1-N 3letters code\ncontent=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview\nISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 249,
+  "property" : [{
+    "code" : "source-6",
+    "description" : "備考",
+    "type" : "string"
+  },
+  {
+    "code" : "source-7",
+    "description" : "原出典の表示名",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "ABW",
+    "display" : "Aruba"
+  },
+  {
+    "code" : "AFG",
+    "display" : "Afghanistan"
+  },
+  {
+    "code" : "AGO",
+    "display" : "Angola"
+  },
+  {
+    "code" : "AIA",
+    "display" : "Anguilla",
+    "property" : [{
+      "code" : "source-6",
+      "valueString" : "JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview"
+    },
+    {
+      "code" : "source-7",
+      "valueString" : "Anguilla\n* #ALA\tÅland Islands"
+    }]
+  },
+  {
+    "code" : "ALB",
+    "display" : "Albania"
+  },
+  {
+    "code" : "AND",
+    "display" : "Andorra"
+  },
+  {
+    "code" : "ARE",
+    "display" : "United Arab Emirates"
+  },
+  {
+    "code" : "ARG",
+    "display" : "Argentina"
+  },
+  {
+    "code" : "ARM",
+    "display" : "Armenia"
+  },
+  {
+    "code" : "ASM",
+    "display" : "American Samoa"
+  },
+  {
+    "code" : "ATA",
+    "display" : "Antarctica"
+  },
+  {
+    "code" : "ATF",
+    "display" : "French Southern Territories"
+  },
+  {
+    "code" : "ATG",
+    "display" : "Antigua and Barbuda"
+  },
+  {
+    "code" : "AUS",
+    "display" : "Australia"
+  },
+  {
+    "code" : "AUT",
+    "display" : "Austria"
+  },
+  {
+    "code" : "AZE",
+    "display" : "Azerbaijan"
+  },
+  {
+    "code" : "BDI",
+    "display" : "Burundi"
+  },
+  {
+    "code" : "BEL",
+    "display" : "Belgium"
+  },
+  {
+    "code" : "BEN",
+    "display" : "Benin"
+  },
+  {
+    "code" : "BES",
+    "display" : "Bonaire, Sint Eustatius and Saba"
+  },
+  {
+    "code" : "BFA",
+    "display" : "Burkina Faso"
+  },
+  {
+    "code" : "BGD",
+    "display" : "Bangladesh"
+  },
+  {
+    "code" : "BGR",
+    "display" : "Bulgaria"
+  },
+  {
+    "code" : "BHR",
+    "display" : "Bahrain"
+  },
+  {
+    "code" : "BHS",
+    "display" : "Bahamas"
+  },
+  {
+    "code" : "BIH",
+    "display" : "Bosnia and Herzegovina"
+  },
+  {
+    "code" : "BLM",
+    "display" : "Saint Barthélemy"
+  },
+  {
+    "code" : "BLR",
+    "display" : "Belarus"
+  },
+  {
+    "code" : "BLZ",
+    "display" : "Belize"
+  },
+  {
+    "code" : "BMU",
+    "display" : "Bermuda"
+  },
+  {
+    "code" : "BOL",
+    "display" : "Bolivia, Plurinational State of"
+  },
+  {
+    "code" : "BRA",
+    "display" : "Brazil"
+  },
+  {
+    "code" : "BRB",
+    "display" : "Barbados"
+  },
+  {
+    "code" : "BRN",
+    "display" : "Brunei Darussalam"
+  },
+  {
+    "code" : "BTN",
+    "display" : "Bhutan"
+  },
+  {
+    "code" : "BVT",
+    "display" : "Bouvet Island"
+  },
+  {
+    "code" : "BWA",
+    "display" : "Botswana"
+  },
+  {
+    "code" : "CAF",
+    "display" : "Central African Republic"
+  },
+  {
+    "code" : "CAN",
+    "display" : "Canada"
+  },
+  {
+    "code" : "CCK",
+    "display" : "Cocos (Keeling) Islands"
+  },
+  {
+    "code" : "CHE",
+    "display" : "Switzerland"
+  },
+  {
+    "code" : "CHL",
+    "display" : "Chile"
+  },
+  {
+    "code" : "CHN",
+    "display" : "China"
+  },
+  {
+    "code" : "CIV",
+    "display" : "Côte d'Ivoire"
+  },
+  {
+    "code" : "CMR",
+    "display" : "Cameroon"
+  },
+  {
+    "code" : "COD",
+    "display" : "Congo, the Democratic Republic of the"
+  },
+  {
+    "code" : "COG",
+    "display" : "Congo"
+  },
+  {
+    "code" : "COK",
+    "display" : "Cook Islands"
+  },
+  {
+    "code" : "COL",
+    "display" : "Colombia"
+  },
+  {
+    "code" : "COM",
+    "display" : "Comoros"
+  },
+  {
+    "code" : "CPV",
+    "display" : "Cabo Verde"
+  },
+  {
+    "code" : "CRI",
+    "display" : "Costa Rica"
+  },
+  {
+    "code" : "CUB",
+    "display" : "Cuba"
+  },
+  {
+    "code" : "CUW",
+    "display" : "Curaçao"
+  },
+  {
+    "code" : "CXR",
+    "display" : "Christmas Island"
+  },
+  {
+    "code" : "CYM",
+    "display" : "Cayman Islands"
+  },
+  {
+    "code" : "CYP",
+    "display" : "Cyprus"
+  },
+  {
+    "code" : "CZE",
+    "display" : "Czechia"
+  },
+  {
+    "code" : "DEU",
+    "display" : "Germany"
+  },
+  {
+    "code" : "DJI",
+    "display" : "Djibouti"
+  },
+  {
+    "code" : "DMA",
+    "display" : "Dominica"
+  },
+  {
+    "code" : "DNK",
+    "display" : "Denmark"
+  },
+  {
+    "code" : "DOM",
+    "display" : "Dominican Republic"
+  },
+  {
+    "code" : "DZA",
+    "display" : "Algeria"
+  },
+  {
+    "code" : "ECU",
+    "display" : "Ecuador"
+  },
+  {
+    "code" : "EGY",
+    "display" : "Egypt"
+  },
+  {
+    "code" : "ERI",
+    "display" : "Eritrea"
+  },
+  {
+    "code" : "ESH",
+    "display" : "Western Sahara"
+  },
+  {
+    "code" : "ESP",
+    "display" : "Spain"
+  },
+  {
+    "code" : "EST",
+    "display" : "Estonia"
+  },
+  {
+    "code" : "ETH",
+    "display" : "Ethiopia"
+  },
+  {
+    "code" : "FIN",
+    "display" : "Finland"
+  },
+  {
+    "code" : "FJI",
+    "display" : "Fiji"
+  },
+  {
+    "code" : "FLK",
+    "display" : "Falkland Islands (Malvinas)"
+  },
+  {
+    "code" : "FRA",
+    "display" : "France"
+  },
+  {
+    "code" : "FRO",
+    "display" : "Faroe Islands"
+  },
+  {
+    "code" : "FSM",
+    "display" : "Micronesia, Federated States of"
+  },
+  {
+    "code" : "GAB",
+    "display" : "Gabon"
+  },
+  {
+    "code" : "GBR",
+    "display" : "United Kingdom"
+  },
+  {
+    "code" : "GEO",
+    "display" : "Georgia"
+  },
+  {
+    "code" : "GGY",
+    "display" : "Guernsey"
+  },
+  {
+    "code" : "GHA",
+    "display" : "Ghana"
+  },
+  {
+    "code" : "GIB",
+    "display" : "Gibraltar"
+  },
+  {
+    "code" : "GIN",
+    "display" : "Guinea"
+  },
+  {
+    "code" : "GLP",
+    "display" : "Guadeloupe"
+  },
+  {
+    "code" : "GMB",
+    "display" : "Gambia"
+  },
+  {
+    "code" : "GNB",
+    "display" : "Guinea-Bissau"
+  },
+  {
+    "code" : "GNQ",
+    "display" : "Equatorial Guinea"
+  },
+  {
+    "code" : "GRC",
+    "display" : "Greece"
+  },
+  {
+    "code" : "GRD",
+    "display" : "Grenada"
+  },
+  {
+    "code" : "GRL",
+    "display" : "Greenland"
+  },
+  {
+    "code" : "GTM",
+    "display" : "Guatemala"
+  },
+  {
+    "code" : "GUF",
+    "display" : "French Guiana"
+  },
+  {
+    "code" : "GUM",
+    "display" : "Guam"
+  },
+  {
+    "code" : "GUY",
+    "display" : "Guyana"
+  },
+  {
+    "code" : "HKG",
+    "display" : "Hong Kong"
+  },
+  {
+    "code" : "HMD",
+    "display" : "Heard Island and McDonald Islands"
+  },
+  {
+    "code" : "HND",
+    "display" : "Honduras"
+  },
+  {
+    "code" : "HRV",
+    "display" : "Croatia"
+  },
+  {
+    "code" : "HTI",
+    "display" : "Haiti"
+  },
+  {
+    "code" : "HUN",
+    "display" : "Hungary"
+  },
+  {
+    "code" : "IDN",
+    "display" : "Indonesia"
+  },
+  {
+    "code" : "IMN",
+    "display" : "Isle of Man"
+  },
+  {
+    "code" : "IND",
+    "display" : "India"
+  },
+  {
+    "code" : "IOT",
+    "display" : "British Indian Ocean Territory"
+  },
+  {
+    "code" : "IRL",
+    "display" : "Ireland"
+  },
+  {
+    "code" : "IRN",
+    "display" : "Iran, Islamic Republic of"
+  },
+  {
+    "code" : "IRQ",
+    "display" : "Iraq"
+  },
+  {
+    "code" : "ISL",
+    "display" : "Iceland"
+  },
+  {
+    "code" : "ISR",
+    "display" : "Israel"
+  },
+  {
+    "code" : "ITA",
+    "display" : "Italy"
+  },
+  {
+    "code" : "JAM",
+    "display" : "Jamaica"
+  },
+  {
+    "code" : "JEY",
+    "display" : "Jersey"
+  },
+  {
+    "code" : "JOR",
+    "display" : "Jordan"
+  },
+  {
+    "code" : "JPN",
+    "display" : "Japan"
+  },
+  {
+    "code" : "KAZ",
+    "display" : "Kazakhstan"
+  },
+  {
+    "code" : "KEN",
+    "display" : "Kenya"
+  },
+  {
+    "code" : "KGZ",
+    "display" : "Kyrgyzstan"
+  },
+  {
+    "code" : "KHM",
+    "display" : "Cambodia"
+  },
+  {
+    "code" : "KIR",
+    "display" : "Kiribati"
+  },
+  {
+    "code" : "KNA",
+    "display" : "Saint Kitts and Nevis"
+  },
+  {
+    "code" : "KOR",
+    "display" : "Korea, Republic of"
+  },
+  {
+    "code" : "KWT",
+    "display" : "Kuwait"
+  },
+  {
+    "code" : "LAO",
+    "display" : "Lao People's Democratic Republic"
+  },
+  {
+    "code" : "LBN",
+    "display" : "Lebanon"
+  },
+  {
+    "code" : "LBR",
+    "display" : "Liberia"
+  },
+  {
+    "code" : "LBY",
+    "display" : "Libya"
+  },
+  {
+    "code" : "LCA",
+    "display" : "Saint Lucia"
+  },
+  {
+    "code" : "LIE",
+    "display" : "Liechtenstein"
+  },
+  {
+    "code" : "LKA",
+    "display" : "Sri Lanka"
+  },
+  {
+    "code" : "LSO",
+    "display" : "Lesotho"
+  },
+  {
+    "code" : "LTU",
+    "display" : "Lithuania"
+  },
+  {
+    "code" : "LUX",
+    "display" : "Luxembourg"
+  },
+  {
+    "code" : "LVA",
+    "display" : "Latvia"
+  },
+  {
+    "code" : "MAC",
+    "display" : "Macao"
+  },
+  {
+    "code" : "MAF",
+    "display" : "Saint Martin (French part)"
+  },
+  {
+    "code" : "MAR",
+    "display" : "Morocco"
+  },
+  {
+    "code" : "MCO",
+    "display" : "Monaco"
+  },
+  {
+    "code" : "MDA",
+    "display" : "Moldova, Republic of"
+  },
+  {
+    "code" : "MDG",
+    "display" : "Madagascar"
+  },
+  {
+    "code" : "MDV",
+    "display" : "Maldives"
+  },
+  {
+    "code" : "MEX",
+    "display" : "Mexico"
+  },
+  {
+    "code" : "MHL",
+    "display" : "Marshall Islands"
+  },
+  {
+    "code" : "MKD",
+    "display" : "Macedonia, the former Yugoslav Republic of"
+  },
+  {
+    "code" : "MLI",
+    "display" : "Mali"
+  },
+  {
+    "code" : "MLT",
+    "display" : "Malta"
+  },
+  {
+    "code" : "MMR",
+    "display" : "Myanmar"
+  },
+  {
+    "code" : "MNE",
+    "display" : "Montenegro"
+  },
+  {
+    "code" : "MNG",
+    "display" : "Mongolia"
+  },
+  {
+    "code" : "MNP",
+    "display" : "Northern Mariana Islands"
+  },
+  {
+    "code" : "MOZ",
+    "display" : "Mozambique"
+  },
+  {
+    "code" : "MRT",
+    "display" : "Mauritania"
+  },
+  {
+    "code" : "MSR",
+    "display" : "Montserrat"
+  },
+  {
+    "code" : "MTQ",
+    "display" : "Martinique"
+  },
+  {
+    "code" : "MUS",
+    "display" : "Mauritius"
+  },
+  {
+    "code" : "MWI",
+    "display" : "Malawi"
+  },
+  {
+    "code" : "MYS",
+    "display" : "Malaysia"
+  },
+  {
+    "code" : "MYT",
+    "display" : "Mayotte"
+  },
+  {
+    "code" : "NAM",
+    "display" : "Namibia"
+  },
+  {
+    "code" : "NCL",
+    "display" : "New Caledonia"
+  },
+  {
+    "code" : "NER",
+    "display" : "Niger"
+  },
+  {
+    "code" : "NFK",
+    "display" : "Norfolk Island"
+  },
+  {
+    "code" : "NGA",
+    "display" : "Nigeria"
+  },
+  {
+    "code" : "NIC",
+    "display" : "Nicaragua"
+  },
+  {
+    "code" : "NIU",
+    "display" : "Niue"
+  },
+  {
+    "code" : "NLD",
+    "display" : "Netherlands"
+  },
+  {
+    "code" : "NOR",
+    "display" : "Norway"
+  },
+  {
+    "code" : "NPL",
+    "display" : "Nepal"
+  },
+  {
+    "code" : "NRU",
+    "display" : "Nauru"
+  },
+  {
+    "code" : "NZL",
+    "display" : "New Zealand"
+  },
+  {
+    "code" : "OMN",
+    "display" : "Oman"
+  },
+  {
+    "code" : "PAK",
+    "display" : "Pakistan"
+  },
+  {
+    "code" : "PAN",
+    "display" : "Panama"
+  },
+  {
+    "code" : "PCN",
+    "display" : "Pitcairn"
+  },
+  {
+    "code" : "PER",
+    "display" : "Peru"
+  },
+  {
+    "code" : "PHL",
+    "display" : "Philippines"
+  },
+  {
+    "code" : "PLW",
+    "display" : "Palau"
+  },
+  {
+    "code" : "PNG",
+    "display" : "Papua New Guinea"
+  },
+  {
+    "code" : "POL",
+    "display" : "Poland"
+  },
+  {
+    "code" : "PRI",
+    "display" : "Puerto Rico"
+  },
+  {
+    "code" : "PRK",
+    "display" : "Korea, Democratic People's Republic of"
+  },
+  {
+    "code" : "PRT",
+    "display" : "Portugal"
+  },
+  {
+    "code" : "PRY",
+    "display" : "Paraguay"
+  },
+  {
+    "code" : "PSE",
+    "display" : "Palestine, State of"
+  },
+  {
+    "code" : "PYF",
+    "display" : "French Polynesia"
+  },
+  {
+    "code" : "QAT",
+    "display" : "Qatar"
+  },
+  {
+    "code" : "REU",
+    "display" : "Réunion"
+  },
+  {
+    "code" : "ROU",
+    "display" : "Romania"
+  },
+  {
+    "code" : "RUS",
+    "display" : "Russian Federation"
+  },
+  {
+    "code" : "RWA",
+    "display" : "Rwanda"
+  },
+  {
+    "code" : "SAU",
+    "display" : "Saudi Arabia"
+  },
+  {
+    "code" : "SDN",
+    "display" : "Sudan"
+  },
+  {
+    "code" : "SEN",
+    "display" : "Senegal"
+  },
+  {
+    "code" : "SGP",
+    "display" : "Singapore"
+  },
+  {
+    "code" : "SGS",
+    "display" : "South Georgia and the South Sandwich Islands"
+  },
+  {
+    "code" : "SHN",
+    "display" : "Saint Helena, Ascension and Tristan da Cunha"
+  },
+  {
+    "code" : "SJM",
+    "display" : "Svalbard and Jan Mayen"
+  },
+  {
+    "code" : "SLB",
+    "display" : "Solomon Islands"
+  },
+  {
+    "code" : "SLE",
+    "display" : "Sierra Leone"
+  },
+  {
+    "code" : "SLV",
+    "display" : "El Salvador"
+  },
+  {
+    "code" : "SMR",
+    "display" : "San Marino"
+  },
+  {
+    "code" : "SOM",
+    "display" : "Somalia"
+  },
+  {
+    "code" : "SPM",
+    "display" : "Saint Pierre and Miquelon"
+  },
+  {
+    "code" : "SRB",
+    "display" : "Serbia"
+  },
+  {
+    "code" : "SSD",
+    "display" : "South Sudan"
+  },
+  {
+    "code" : "STP",
+    "display" : "Sao Tome and Principe"
+  },
+  {
+    "code" : "SUR",
+    "display" : "Suriname"
+  },
+  {
+    "code" : "SVK",
+    "display" : "Slovakia"
+  },
+  {
+    "code" : "SVN",
+    "display" : "Slovenia"
+  },
+  {
+    "code" : "SWE",
+    "display" : "Sweden"
+  },
+  {
+    "code" : "SWZ",
+    "display" : "Swaziland"
+  },
+  {
+    "code" : "SXM",
+    "display" : "Sint Maarten (Dutch part)"
+  },
+  {
+    "code" : "SYC",
+    "display" : "Seychelles"
+  },
+  {
+    "code" : "SYR",
+    "display" : "Syrian Arab Republic"
+  },
+  {
+    "code" : "TCA",
+    "display" : "Turks and Caicos Islands"
+  },
+  {
+    "code" : "TCD",
+    "display" : "Chad"
+  },
+  {
+    "code" : "TGO",
+    "display" : "Togo"
+  },
+  {
+    "code" : "THA",
+    "display" : "Thailand"
+  },
+  {
+    "code" : "TJK",
+    "display" : "Tajikistan"
+  },
+  {
+    "code" : "TKL",
+    "display" : "Tokelau"
+  },
+  {
+    "code" : "TKM",
+    "display" : "Turkmenistan"
+  },
+  {
+    "code" : "TLS",
+    "display" : "Timor-Leste"
+  },
+  {
+    "code" : "TON",
+    "display" : "Tonga"
+  },
+  {
+    "code" : "TTO",
+    "display" : "Trinidad and Tobago"
+  },
+  {
+    "code" : "TUN",
+    "display" : "Tunisia"
+  },
+  {
+    "code" : "TUR",
+    "display" : "Turkey"
+  },
+  {
+    "code" : "TUV",
+    "display" : "Tuvalu"
+  },
+  {
+    "code" : "TWN",
+    "display" : "Taiwan, Province of China"
+  },
+  {
+    "code" : "TZA",
+    "display" : "Tanzania, United Republic of"
+  },
+  {
+    "code" : "UGA",
+    "display" : "Uganda"
+  },
+  {
+    "code" : "UKR",
+    "display" : "Ukraine"
+  },
+  {
+    "code" : "UMI",
+    "display" : "United States Minor Outlying Islands"
+  },
+  {
+    "code" : "URY",
+    "display" : "Uruguay"
+  },
+  {
+    "code" : "USA",
+    "display" : "United States of America"
+  },
+  {
+    "code" : "UZB",
+    "display" : "Uzbekistan"
+  },
+  {
+    "code" : "VAT",
+    "display" : "Holy See"
+  },
+  {
+    "code" : "VCT",
+    "display" : "Saint Vincent and the Grenadines"
+  },
+  {
+    "code" : "VEN",
+    "display" : "Venezuela, Bolivarian Republic of"
+  },
+  {
+    "code" : "VGB",
+    "display" : "Virgin Islands, British"
+  },
+  {
+    "code" : "VIR",
+    "display" : "Virgin Islands, U.S."
+  },
+  {
+    "code" : "VNM",
+    "display" : "Viet Nam"
+  },
+  {
+    "code" : "VUT",
+    "display" : "Vanuatu"
+  },
+  {
+    "code" : "WLF",
+    "display" : "Wallis and Futuna"
+  },
+  {
+    "code" : "WSM",
+    "display" : "Samoa"
+  },
+  {
+    "code" : "YEM",
+    "display" : "Yemen"
+  },
+  {
+    "code" : "ZAF",
+    "display" : "South Africa"
+  },
+  {
+    "code" : "ZMB",
+    "display" : "Zambia"
+  },
+  {
+    "code" : "ZWE",
+    "display" : "Zimbabwe"
+  },
+  {
+    "code" : "ALA",
+    "display" : "Åland Islands",
+    "property" : [{
+      "code" : "source-6",
+      "valueString" : "JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview"
+    }]
+  }]
+}

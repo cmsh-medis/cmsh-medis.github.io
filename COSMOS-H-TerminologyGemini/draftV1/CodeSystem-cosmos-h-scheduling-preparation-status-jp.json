@@ -1,0 +1,140 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-scheduling-preparation-status-jp",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-scheduling-preparation-status-jp</b></p><a name=\"cosmos-h-scheduling-preparation-status-jp\"> </a><a name=\"hccosmos-h-scheduling-preparation-status-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-scheduling-preparation-status-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">NOT_STARTED<a name=\"cosmos-h-scheduling-preparation-status-jp-NOT_STARTED\"> </a></td><td>事前準備未着手</td><td>1</td><td>1</td><td>Preparation Not Started</td><td>前処置・絶食・休薬・同意書確認未実施</td></tr><tr><td style=\"white-space:nowrap\">IN_PROGRESS<a name=\"cosmos-h-scheduling-preparation-status-jp-IN_PROGRESS\"> </a></td><td>事前準備進行中（前処置・休薬中）</td><td>2</td><td>1</td><td>Preparation In Progress</td><td>下剤服用・絶食開始・抗血栓薬休薬期間中</td></tr><tr><td style=\"white-space:nowrap\">READY<a name=\"cosmos-h-scheduling-preparation-status-jp-READY\"> </a></td><td>準備完了（実施可能）</td><td>3</td><td>1</td><td>Ready for Procedure / Exam</td><td>同意書・絶食・腎機能確認等すべての事前準備完了</td></tr><tr><td style=\"white-space:nowrap\">INCOMPLETE<a name=\"cosmos-h-scheduling-preparation-status-jp-INCOMPLETE\"> </a></td><td>準備不十分（要確認・延期検討）</td><td>4</td><td>1</td><td>Preparation Incomplete</td><td>食事摂取・休薬未了・同意書未取得等</td></tr><tr><td style=\"white-space:nowrap\">NOT_REQUIRED<a name=\"cosmos-h-scheduling-preparation-status-jp-NOT_REQUIRED\"> </a></td><td>事前準備不要</td><td>5</td><td>1</td><td>Preparation Not Required</td><td>特別な前処置・事前準備を要しない項目</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-scheduling-preparation-status-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHSchedulingPreparationStatusJpCS",
+  "title" : "スケジューリング・事前準備状態（IHE RAD Scheduled Workflow / HL7 FHIR ServiceRequest・Appointment）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "放射線・内視鏡・手術等のスケジューリングおよび前処置・事前準備管理に準拠した状態コードマスタ\n出典（原資料記載）: IHE Radiology Technical Framework (Scheduled Workflow) / HL7 FHIR ServiceRequest・Appointment",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 5,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "NOT_STARTED",
+    "display" : "事前準備未着手",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Preparation Not Started"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "前処置・絶食・休薬・同意書確認未実施"
+    }]
+  },
+  {
+    "code" : "IN_PROGRESS",
+    "display" : "事前準備進行中（前処置・休薬中）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Preparation In Progress"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "下剤服用・絶食開始・抗血栓薬休薬期間中"
+    }]
+  },
+  {
+    "code" : "READY",
+    "display" : "準備完了（実施可能）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Ready for Procedure / Exam"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "同意書・絶食・腎機能確認等すべての事前準備完了"
+    }]
+  },
+  {
+    "code" : "INCOMPLETE",
+    "display" : "準備不十分（要確認・延期検討）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Preparation Incomplete"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "食事摂取・休薬未了・同意書未取得等"
+    }]
+  },
+  {
+    "code" : "NOT_REQUIRED",
+    "display" : "事前準備不要",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Preparation Not Required"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特別な前処置・事前準備を要しない項目"
+    }]
+  }]
+}

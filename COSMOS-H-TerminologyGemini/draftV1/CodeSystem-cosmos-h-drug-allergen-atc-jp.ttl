@@ -1,0 +1,336 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-drug-allergen-atc-jp> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-drug-allergen-atc-jp"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-drug-allergen-atc-jp</b></p><a name=\"cosmos-h-drug-allergen-atc-jp\"> </a><a name=\"hccosmos-h-drug-allergen-atc-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>分類体系</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-drug-allergen-atc-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">J01CA<a name=\"cosmos-h-drug-allergen-atc-jp-J01CA\"> </a></td><td>ペニシリン系抗菌薬</td><td>1</td><td>1</td><td>Penicillins</td><td>ATC / 薬効分類</td><td>薬物アレルギー問診・禁忌チェック用</td></tr><tr><td style=\"white-space:nowrap\">J01DB<a name=\"cosmos-h-drug-allergen-atc-jp-J01DB\"> </a></td><td>第1世代セファロスポリン系抗菌薬</td><td>2</td><td>1</td><td>First-generation cephalosporins</td><td>ATC / 薬効分類</td><td>薬物アレルギー問診・禁忌チェック用</td></tr><tr><td style=\"white-space:nowrap\">J01DC<a name=\"cosmos-h-drug-allergen-atc-jp-J01DC\"> </a></td><td>第2世代セファロスポリン系抗菌薬</td><td>3</td><td>1</td><td>Second-generation cephalosporins</td><td>ATC / 薬効分類</td><td>薬物アレルギー問診・禁忌チェック用</td></tr><tr><td style=\"white-space:nowrap\">J01DD<a name=\"cosmos-h-drug-allergen-atc-jp-J01DD\"> </a></td><td>第3世代セファロスポリン系抗菌薬</td><td>4</td><td>1</td><td>Third-generation cephalosporins</td><td>ATC / 薬効分類</td><td>薬物アレルギー問診・禁忌チェック用</td></tr><tr><td style=\"white-space:nowrap\">J01MA<a name=\"cosmos-h-drug-allergen-atc-jp-J01MA\"> </a></td><td>フルオロキノロン系抗菌薬</td><td>5</td><td>1</td><td>Fluoroquinolones</td><td>ATC / 薬効分類</td><td>薬物アレルギー問診・禁忌チェック用</td></tr><tr><td style=\"white-space:nowrap\">J01EE<a name=\"cosmos-h-drug-allergen-atc-jp-J01EE\"> </a></td><td>ST合剤（スルファメトキサゾール・トリメトプリム）</td><td>6</td><td>1</td><td>Sulfonamides and trimethoprim</td><td>ATC / 薬効分類</td><td>サルファ剤・抗菌薬アレルギー</td></tr><tr><td style=\"white-space:nowrap\">M01A<a name=\"cosmos-h-drug-allergen-atc-jp-M01A\"> </a></td><td>NSAIDs（非ステロイド性抗炎症薬・アスピリン等）</td><td>7</td><td>1</td><td>NSAIDs</td><td>ATC / 薬効分類</td><td>解熱鎮痛剤・アスピリン喘息/蕁麻疹確認用</td></tr><tr><td style=\"white-space:nowrap\">N02AA<a name=\"cosmos-h-drug-allergen-atc-jp-N02AA\"> </a></td><td>オピオイド系鎮痛薬（モルヒネ・オキシコドン等）</td><td>8</td><td>1</td><td>Natural opium alkaloids</td><td>ATC / 薬効分類</td><td>鎮痛薬アレルギー・副作用確認用</td></tr><tr><td style=\"white-space:nowrap\">N01BB<a name=\"cosmos-h-drug-allergen-atc-jp-N01BB\"> </a></td><td>局所麻酔薬（リドカイン等・アミド型/エステル型）</td><td>9</td><td>1</td><td>Local anesthetics (Amides)</td><td>ATC / 薬効分類</td><td>歯科・処置・手術前確認用</td></tr><tr><td style=\"white-space:nowrap\">V08A<a name=\"cosmos-h-drug-allergen-atc-jp-V08A\"> </a></td><td>X線造影剤（ヨード造影剤等）</td><td>10</td><td>1</td><td>X-ray contrast media</td><td>ATC / 薬効分類</td><td>造影検査前確認用（造影剤アレルギーと連携）</td></tr><tr><td style=\"white-space:nowrap\">99<a name=\"cosmos-h-drug-allergen-atc-jp-99\"> </a></td><td>その他の薬剤</td><td>11</td><td>1</td><td>Other medications</td><td>その他</td><td>医療情報システム拡張コード</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-drug-allergen-atc-jp"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHDrugAllergenAtcJpCS"] ;
+  fhir:CodeSystem.title [ fhir:value "アレルギー薬剤（WHO ATC分類 / 厚生労働省 薬効分類 / HL7 FHIR AllergyIntolerance）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "WHO ATC薬効分類および厚生労働省 薬効分類・HL7 FHIR AllergyIntolerance に準拠した薬剤アレルギーコードマスタ\n出典（原資料記載）: WHO ATC Classification / 厚生労働省 薬効分類 / HL7 FHIR R4 AllergyIntolerance"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "11"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "分類体系" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-g" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01CA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ペニシリン系抗菌薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Penicillins" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬物アレルギー問診・禁忌チェック用" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01DB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "第1世代セファロスポリン系抗菌薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "First-generation cephalosporins" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬物アレルギー問診・禁忌チェック用" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01DC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "第2世代セファロスポリン系抗菌薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Second-generation cephalosporins" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬物アレルギー問診・禁忌チェック用" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01DD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "第3世代セファロスポリン系抗菌薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Third-generation cephalosporins" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬物アレルギー問診・禁忌チェック用" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01MA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "フルオロキノロン系抗菌薬" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Fluoroquinolones" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "薬物アレルギー問診・禁忌チェック用" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01EE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ST合剤（スルファメトキサゾール・トリメトプリム）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Sulfonamides and trimethoprim" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "サルファ剤・抗菌薬アレルギー" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M01A" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "NSAIDs（非ステロイド性抗炎症薬・アスピリン等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "NSAIDs" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "解熱鎮痛剤・アスピリン喘息/蕁麻疹確認用" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N02AA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "オピオイド系鎮痛薬（モルヒネ・オキシコドン等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Natural opium alkaloids" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "鎮痛薬アレルギー・副作用確認用" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N01BB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "局所麻酔薬（リドカイン等・アミド型/エステル型）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Local anesthetics (Amides)" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "歯科・処置・手術前確認用" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "V08A" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X線造影剤（ヨード造影剤等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "X-ray contrast media" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ATC / 薬効分類" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "造影検査前確認用（造影剤アレルギーと連携）" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "99" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "その他の薬剤" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Other medications" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "その他" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "医療情報システム拡張コード" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-drug-allergen-atc-jp.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

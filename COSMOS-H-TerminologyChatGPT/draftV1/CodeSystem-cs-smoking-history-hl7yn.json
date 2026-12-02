@@ -1,0 +1,33 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-smoking-history-hl7yn",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-smoking-history-hl7yn</b></p><a name=\"cs-smoking-history-hl7yn\"> </a><a name=\"hccs-smoking-history-hl7yn\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-history-hl7yn</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">N<a name=\"cs-smoking-history-hl7yn-N\"> </a></td><td>No</td></tr><tr><td style=\"white-space:nowrap\">Y<a name=\"cs-smoking-history-hl7yn-Y\"> </a></td><td>Yes</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-history-hl7yn",
+  "name" : "CosmosHSmokingHistoryHl7ynCS",
+  "title" : "喫煙歴：v2 Y/N Indicator",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：過去の喫煙習慣の有無。J-MIX MD0012870に相当する項目の値域として選定。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：過去の喫煙習慣の有無。J-MIX MD0012870に相当する項目の値域として選定。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "N",
+    "display" : "No"
+  },
+  {
+    "code" : "Y",
+    "display" : "Yes"
+  }]
+}

@@ -1,0 +1,1429 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-prefecture-jis-x0401"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-prefecture-jis-x0401</b></p><a name=\"cosmos-h-prefecture-jis-x0401\"> </a><a name=\"hccosmos-h-prefecture-jis-x0401\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>カナ名称</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>略称</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>地方区分</td></tr><tr><td>column-h</td><td>column-h</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td><td><b>column-h</b></td></tr><tr><td style=\"white-space:nowrap\">01<a name=\"cosmos-h-prefecture-jis-x0401-01\"> </a></td><td>北海道</td><td>1</td><td>1</td><td>ホッカイドウ</td><td>北海道</td><td>北海道</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">02<a name=\"cosmos-h-prefecture-jis-x0401-02\"> </a></td><td>青森県</td><td>2</td><td>1</td><td>アオモリケン</td><td>青森</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">03<a name=\"cosmos-h-prefecture-jis-x0401-03\"> </a></td><td>岩手県</td><td>3</td><td>1</td><td>イワテケン</td><td>岩手</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">04<a name=\"cosmos-h-prefecture-jis-x0401-04\"> </a></td><td>宮城県</td><td>4</td><td>1</td><td>ミヤギケン</td><td>宮城</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">05<a name=\"cosmos-h-prefecture-jis-x0401-05\"> </a></td><td>秋田県</td><td>5</td><td>1</td><td>アキタケン</td><td>秋田</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">06<a name=\"cosmos-h-prefecture-jis-x0401-06\"> </a></td><td>山形県</td><td>6</td><td>1</td><td>ヤマガタケン</td><td>山形</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">07<a name=\"cosmos-h-prefecture-jis-x0401-07\"> </a></td><td>福島県</td><td>7</td><td>1</td><td>フクシマケン</td><td>福島</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">08<a name=\"cosmos-h-prefecture-jis-x0401-08\"> </a></td><td>茨城県</td><td>8</td><td>1</td><td>イバラキケン</td><td>茨城</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">09<a name=\"cosmos-h-prefecture-jis-x0401-09\"> </a></td><td>栃木県</td><td>9</td><td>1</td><td>トチギケン</td><td>栃木</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"cosmos-h-prefecture-jis-x0401-10\"> </a></td><td>群馬県</td><td>10</td><td>1</td><td>グンマケン</td><td>群馬</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"cosmos-h-prefecture-jis-x0401-11\"> </a></td><td>埼玉県</td><td>11</td><td>1</td><td>サイタマケン</td><td>埼玉</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"cosmos-h-prefecture-jis-x0401-12\"> </a></td><td>千葉県</td><td>12</td><td>1</td><td>チバケン</td><td>千葉</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"cosmos-h-prefecture-jis-x0401-13\"> </a></td><td>東京都</td><td>13</td><td>1</td><td>トウキョウト</td><td>東京</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"cosmos-h-prefecture-jis-x0401-14\"> </a></td><td>神奈川県</td><td>14</td><td>1</td><td>カナガワケン</td><td>神奈川</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"cosmos-h-prefecture-jis-x0401-15\"> </a></td><td>新潟県</td><td>15</td><td>1</td><td>ニイガタケン</td><td>新潟</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"cosmos-h-prefecture-jis-x0401-16\"> </a></td><td>富山県</td><td>16</td><td>1</td><td>トヤマケン</td><td>富山</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"cosmos-h-prefecture-jis-x0401-17\"> </a></td><td>石川県</td><td>17</td><td>1</td><td>イシカワケン</td><td>石川</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">18<a name=\"cosmos-h-prefecture-jis-x0401-18\"> </a></td><td>福井県</td><td>18</td><td>1</td><td>フクイケン</td><td>福井</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">19<a name=\"cosmos-h-prefecture-jis-x0401-19\"> </a></td><td>山梨県</td><td>19</td><td>1</td><td>ヤマナシケン</td><td>山梨</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">20<a name=\"cosmos-h-prefecture-jis-x0401-20\"> </a></td><td>長野県</td><td>20</td><td>1</td><td>ナガノケン</td><td>長野</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">21<a name=\"cosmos-h-prefecture-jis-x0401-21\"> </a></td><td>岐阜県</td><td>21</td><td>1</td><td>ギフケン</td><td>岐阜</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">22<a name=\"cosmos-h-prefecture-jis-x0401-22\"> </a></td><td>静岡県</td><td>22</td><td>1</td><td>シズオカケン</td><td>静岡</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">23<a name=\"cosmos-h-prefecture-jis-x0401-23\"> </a></td><td>愛知県</td><td>23</td><td>1</td><td>アイチケン</td><td>愛知</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">24<a name=\"cosmos-h-prefecture-jis-x0401-24\"> </a></td><td>三重県</td><td>24</td><td>1</td><td>ミエケン</td><td>三重</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">25<a name=\"cosmos-h-prefecture-jis-x0401-25\"> </a></td><td>滋賀県</td><td>25</td><td>1</td><td>シガケン</td><td>滋賀</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">26<a name=\"cosmos-h-prefecture-jis-x0401-26\"> </a></td><td>京都府</td><td>26</td><td>1</td><td>キョウトフ</td><td>京都</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">27<a name=\"cosmos-h-prefecture-jis-x0401-27\"> </a></td><td>大阪府</td><td>27</td><td>1</td><td>オオサカフ</td><td>大阪</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">28<a name=\"cosmos-h-prefecture-jis-x0401-28\"> </a></td><td>兵庫県</td><td>28</td><td>1</td><td>ヒョウゴケン</td><td>兵庫</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">29<a name=\"cosmos-h-prefecture-jis-x0401-29\"> </a></td><td>奈良県</td><td>29</td><td>1</td><td>ナラケン</td><td>奈良</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">30<a name=\"cosmos-h-prefecture-jis-x0401-30\"> </a></td><td>和歌山県</td><td>30</td><td>1</td><td>ワカヤマケン</td><td>和歌山</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">31<a name=\"cosmos-h-prefecture-jis-x0401-31\"> </a></td><td>鳥取県</td><td>31</td><td>1</td><td>トットリケン</td><td>鳥取</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">32<a name=\"cosmos-h-prefecture-jis-x0401-32\"> </a></td><td>島根県</td><td>32</td><td>1</td><td>シマネケン</td><td>島根</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">33<a name=\"cosmos-h-prefecture-jis-x0401-33\"> </a></td><td>岡山県</td><td>33</td><td>1</td><td>オカヤマケン</td><td>岡山</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">34<a name=\"cosmos-h-prefecture-jis-x0401-34\"> </a></td><td>広島県</td><td>34</td><td>1</td><td>ヒロシマケン</td><td>広島</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">35<a name=\"cosmos-h-prefecture-jis-x0401-35\"> </a></td><td>山口県</td><td>35</td><td>1</td><td>ヤマグチケン</td><td>山口</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">36<a name=\"cosmos-h-prefecture-jis-x0401-36\"> </a></td><td>徳島県</td><td>36</td><td>1</td><td>トクシマケン</td><td>徳島</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">37<a name=\"cosmos-h-prefecture-jis-x0401-37\"> </a></td><td>香川県</td><td>37</td><td>1</td><td>カガワケン</td><td>香川</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">38<a name=\"cosmos-h-prefecture-jis-x0401-38\"> </a></td><td>愛媛県</td><td>38</td><td>1</td><td>エヒメケン</td><td>愛媛</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">39<a name=\"cosmos-h-prefecture-jis-x0401-39\"> </a></td><td>高知県</td><td>39</td><td>1</td><td>コウチケン</td><td>高知</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">40<a name=\"cosmos-h-prefecture-jis-x0401-40\"> </a></td><td>福岡県</td><td>40</td><td>1</td><td>フクオカケン</td><td>福岡</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">41<a name=\"cosmos-h-prefecture-jis-x0401-41\"> </a></td><td>佐賀県</td><td>41</td><td>1</td><td>サガケン</td><td>佐賀</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">42<a name=\"cosmos-h-prefecture-jis-x0401-42\"> </a></td><td>長崎県</td><td>42</td><td>1</td><td>ナガサキケン</td><td>長崎</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">43<a name=\"cosmos-h-prefecture-jis-x0401-43\"> </a></td><td>熊本県</td><td>43</td><td>1</td><td>クマモトケン</td><td>熊本</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">44<a name=\"cosmos-h-prefecture-jis-x0401-44\"> </a></td><td>大分県</td><td>44</td><td>1</td><td>オオイタケン</td><td>大分</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">45<a name=\"cosmos-h-prefecture-jis-x0401-45\"> </a></td><td>宮崎県</td><td>45</td><td>1</td><td>ミヤザキケン</td><td>宮崎</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">46<a name=\"cosmos-h-prefecture-jis-x0401-46\"> </a></td><td>鹿児島県</td><td>46</td><td>1</td><td>カゴシマケン</td><td>鹿児島</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style=\"white-space:nowrap\">47<a name=\"cosmos-h-prefecture-jis-x0401-47\"> </a></td><td>沖縄県</td><td>47</td><td>1</td><td>オキナワケン</td><td>沖縄</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHPrefectureJisX0401CS"] ;
+  fhir:CodeSystem.title [ fhir:value "都道府県（JIS X 0401 / 厚生労働省レセプト電算 / FHIR JP Core）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "JIS X 0401（都道府県コード）および厚生労働省レセプト電算処理システム・FHIR JP Core に準拠した都道府県コードマスタ\n出典（原資料記載）: JIS X 0401（都道府県コード）/ 厚生労働省 レセプト電算処理システム 都道府県コード / HL7 FHIR JP Core"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "47"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "カナ名称" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "略称" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-g" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "地方区分" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-h" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "北海道" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ホッカイドウ" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "北海道" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "北海道" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "青森県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "アオモリケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "青森" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "岩手県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "イワテケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "岩手" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "宮城県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ミヤギケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "宮城" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "秋田県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "アキタケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "秋田" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "山形県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ヤマガタケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "山形" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "福島県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "フクシマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "福島" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東北" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "茨城県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "イバラキケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "茨城" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "栃木県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "トチギケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "栃木" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "群馬県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "グンマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "群馬" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "埼玉県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "サイタマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "埼玉" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "千葉県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "チバケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "千葉" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "東京都" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "13" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "トウキョウト" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "東京" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "神奈川県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "14" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "カナガワケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "神奈川" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "関東" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "新潟県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "15" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ニイガタケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "新潟" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "富山県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "16" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "トヤマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "富山" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "石川県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "17" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "イシカワケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "石川" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "福井県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "18" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "フクイケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "福井" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "山梨県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "19" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ヤマナシケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "山梨" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "長野県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "20" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ナガノケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "長野" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "岐阜県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "21" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ギフケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "岐阜" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "静岡県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "22" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "シズオカケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "静岡" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "愛知県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "23" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "アイチケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "愛知" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中部" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "三重県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "24" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ミエケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "三重" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "滋賀県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "25" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "シガケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "滋賀" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "京都府" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "26" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "キョウトフ" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "京都" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "大阪府" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "27" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "オオサカフ" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "大阪" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "兵庫県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "28" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ヒョウゴケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "兵庫" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "奈良県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "29" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ナラケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "奈良" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "和歌山県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "30" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ワカヤマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "和歌山" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "近畿" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "鳥取県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "31" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "トットリケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "鳥取" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "島根県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "32" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "シマネケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "島根" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "岡山県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "33" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "オカヤマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "岡山" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "広島県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "34" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ヒロシマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "広島" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "山口県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "35" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ヤマグチケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "山口" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "徳島県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "36" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "トクシマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "徳島" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "四国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "香川県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "37" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "カガワケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "香川" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "四国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "愛媛県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "38" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "エヒメケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "愛媛" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "四国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "高知県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "39" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "コウチケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "高知" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "四国" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "40" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "福岡県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "40" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "フクオカケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "福岡" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "41" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "佐賀県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "41" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "サガケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "佐賀" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "42" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "長崎県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "42" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ナガサキケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "長崎" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "熊本県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "43" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "クマモトケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "熊本" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "44" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "大分県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "44" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "オオイタケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "大分" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "宮崎県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "45" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ミヤザキケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "宮崎" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "46" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "鹿児島県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "46" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "カゴシマケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "鹿児島" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "47" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "沖縄県" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "47" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "オキナワケン" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "沖縄" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "九州・沖縄" ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-h" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JIS X 0401 / レセプト電算都道府県コード共通" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

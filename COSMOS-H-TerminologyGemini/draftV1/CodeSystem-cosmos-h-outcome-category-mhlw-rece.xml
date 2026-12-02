@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-outcome-category-mhlw-rece"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-outcome-category-mhlw-rece</b></p><a name="cosmos-h-outcome-category-mhlw-rece"> </a><a name="hccosmos-h-outcome-category-mhlw-rece"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-outcome-category-mhlw-rece</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">1<a name="cosmos-h-outcome-category-mhlw-rece-1"> </a></td><td>治癒（治ゆ・軽快含む）</td><td>1</td><td>1</td><td>Cured / Improved</td><td>厚生労働省 レセプト電算処理システム 転帰区分（1:治ゆ 等）</td></tr><tr><td style="white-space:nowrap">2<a name="cosmos-h-outcome-category-mhlw-rece-2"> </a></td><td>死亡</td><td>2</td><td>1</td><td>Died</td><td>厚生労働省 レセプト電算処理システム 転帰区分（2:死亡）</td></tr><tr><td style="white-space:nowrap">3<a name="cosmos-h-outcome-category-mhlw-rece-3"> </a></td><td>中止（自己中止・転医等）</td><td>3</td><td>1</td><td>Discontinued / Transferred</td><td>厚生労働省 レセプト電算処理システム 転帰区分（3:中止）</td></tr><tr><td style="white-space:nowrap">4<a name="cosmos-h-outcome-category-mhlw-rece-4"> </a></td><td>移行（継続・他傷病移行等）</td><td>4</td><td>1</td><td>Transferred / Continued</td><td>厚生労働省 レセプト電算処理システム 転帰区分（4:移行）</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-outcome-category-mhlw-rece"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHOutcomeCategoryMhlwReceCS"/>
+  <title value="転帰区分（厚生労働省 レセプト電算処理システム 転帰区分）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="厚生労働省 レセプト電算処理システム 傷病名・診療行為明細における転帰区分に準拠したコードマスタ&#xA;出典（原資料記載）: 厚生労働省 診療報酬情報提供サービス レセプト電算処理システム 転帰区分"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="4"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="1"/>
+    <display value="治癒（治ゆ・軽快含む）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Cured / Improved"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="厚生労働省 レセプト電算処理システム 転帰区分（1:治ゆ 等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="死亡"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Died"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="厚生労働省 レセプト電算処理システム 転帰区分（2:死亡）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="中止（自己中止・転医等）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Discontinued / Transferred"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="厚生労働省 レセプト電算処理システム 転帰区分（3:中止）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="移行（継続・他傷病移行等）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Transferred / Continued"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="厚生労働省 レセプト電算処理システム 転帰区分（4:移行）"/>
+    </property>
+  </concept>
+</CodeSystem>

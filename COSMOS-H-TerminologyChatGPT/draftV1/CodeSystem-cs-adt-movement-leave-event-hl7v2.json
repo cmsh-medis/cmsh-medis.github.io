@@ -1,0 +1,2019 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-adt-movement-leave-event-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-adt-movement-leave-event-hl7v2</b></p><a name=\"cs-adt-movement-leave-event-hl7v2\"> </a><a name=\"hccs-adt-movement-leave-event-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style=\"white-space:nowrap\">A01<a name=\"cs-adt-movement-leave-event-hl7v2-A01\"> </a></td><td>ADT/ACK - Admit/visit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A02<a name=\"cs-adt-movement-leave-event-hl7v2-A02\"> </a></td><td>ADT/ACK - Transfer a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A03<a name=\"cs-adt-movement-leave-event-hl7v2-A03\"> </a></td><td>ADT/ACK -  Discharge/end visit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A04<a name=\"cs-adt-movement-leave-event-hl7v2-A04\"> </a></td><td>ADT/ACK -  Register a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A05<a name=\"cs-adt-movement-leave-event-hl7v2-A05\"> </a></td><td>ADT/ACK -  Pre-admit a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A06<a name=\"cs-adt-movement-leave-event-hl7v2-A06\"> </a></td><td>ADT/ACK -  Change an outpatient to an inpatient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A07<a name=\"cs-adt-movement-leave-event-hl7v2-A07\"> </a></td><td>ADT/ACK -  Change an inpatient to an outpatient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A08<a name=\"cs-adt-movement-leave-event-hl7v2-A08\"> </a></td><td>ADT/ACK -  Update patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A09<a name=\"cs-adt-movement-leave-event-hl7v2-A09\"> </a></td><td>ADT/ACK -  Patient departing - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A10<a name=\"cs-adt-movement-leave-event-hl7v2-A10\"> </a></td><td>ADT/ACK -  Patient arriving - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A11<a name=\"cs-adt-movement-leave-event-hl7v2-A11\"> </a></td><td>ADT/ACK -  Cancel admit/visit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A12<a name=\"cs-adt-movement-leave-event-hl7v2-A12\"> </a></td><td>ADT/ACK -  Cancel transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A13<a name=\"cs-adt-movement-leave-event-hl7v2-A13\"> </a></td><td>ADT/ACK -  Cancel discharge/end visit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A14<a name=\"cs-adt-movement-leave-event-hl7v2-A14\"> </a></td><td>ADT/ACK -  Pending admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A15<a name=\"cs-adt-movement-leave-event-hl7v2-A15\"> </a></td><td>ADT/ACK -  Pending transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A16<a name=\"cs-adt-movement-leave-event-hl7v2-A16\"> </a></td><td>ADT/ACK -  Pending discharge</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A17<a name=\"cs-adt-movement-leave-event-hl7v2-A17\"> </a></td><td>ADT/ACK -  Swap patients</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A18<a name=\"cs-adt-movement-leave-event-hl7v2-A18\"> </a></td><td>ADT/ACK -  Merge patient information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A19<a name=\"cs-adt-movement-leave-event-hl7v2-A19\"> </a></td><td>QRY/ADR -  Patient query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A20<a name=\"cs-adt-movement-leave-event-hl7v2-A20\"> </a></td><td>ADT/ACK -  Bed status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A21<a name=\"cs-adt-movement-leave-event-hl7v2-A21\"> </a></td><td>ADT/ACK -  Patient goes on a &quot;leave of absence&quot;</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A22<a name=\"cs-adt-movement-leave-event-hl7v2-A22\"> </a></td><td>ADT/ACK -  Patient returns from a &quot;leave of absence&quot;</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A23<a name=\"cs-adt-movement-leave-event-hl7v2-A23\"> </a></td><td>ADT/ACK -  Delete a patient record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A24<a name=\"cs-adt-movement-leave-event-hl7v2-A24\"> </a></td><td>ADT/ACK -  Link patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A25<a name=\"cs-adt-movement-leave-event-hl7v2-A25\"> </a></td><td>ADT/ACK -  Cancel pending discharge</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A26<a name=\"cs-adt-movement-leave-event-hl7v2-A26\"> </a></td><td>ADT/ACK -  Cancel pending transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A27<a name=\"cs-adt-movement-leave-event-hl7v2-A27\"> </a></td><td>ADT/ACK -  Cancel pending admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A28<a name=\"cs-adt-movement-leave-event-hl7v2-A28\"> </a></td><td>ADT/ACK -  Add person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A29<a name=\"cs-adt-movement-leave-event-hl7v2-A29\"> </a></td><td>ADT/ACK -  Delete person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A30<a name=\"cs-adt-movement-leave-event-hl7v2-A30\"> </a></td><td>ADT/ACK -  Merge person information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A31<a name=\"cs-adt-movement-leave-event-hl7v2-A31\"> </a></td><td>ADT/ACK -  Update person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A32<a name=\"cs-adt-movement-leave-event-hl7v2-A32\"> </a></td><td>ADT/ACK -  Cancel patient arriving - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A33<a name=\"cs-adt-movement-leave-event-hl7v2-A33\"> </a></td><td>ADT/ACK -  Cancel patient departing - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A34<a name=\"cs-adt-movement-leave-event-hl7v2-A34\"> </a></td><td>ADT/ACK -  Merge patient information - patient ID only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A35<a name=\"cs-adt-movement-leave-event-hl7v2-A35\"> </a></td><td>ADT/ACK -  Merge patient information - account number only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A36<a name=\"cs-adt-movement-leave-event-hl7v2-A36\"> </a></td><td>ADT/ACK -  Merge patient information - patient ID and account number</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A37<a name=\"cs-adt-movement-leave-event-hl7v2-A37\"> </a></td><td>ADT/ACK -  Unlink patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A38<a name=\"cs-adt-movement-leave-event-hl7v2-A38\"> </a></td><td>ADT/ACK - Cancel pre-admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A39<a name=\"cs-adt-movement-leave-event-hl7v2-A39\"> </a></td><td>ADT/ACK - Merge person - patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A40<a name=\"cs-adt-movement-leave-event-hl7v2-A40\"> </a></td><td>ADT/ACK - Merge patient - patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A41<a name=\"cs-adt-movement-leave-event-hl7v2-A41\"> </a></td><td>ADT/ACK - Merge account - patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A42<a name=\"cs-adt-movement-leave-event-hl7v2-A42\"> </a></td><td>ADT/ACK - Merge visit - visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A43<a name=\"cs-adt-movement-leave-event-hl7v2-A43\"> </a></td><td>ADT/ACK - Move patient information - patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A44<a name=\"cs-adt-movement-leave-event-hl7v2-A44\"> </a></td><td>ADT/ACK - Move account information - patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A45<a name=\"cs-adt-movement-leave-event-hl7v2-A45\"> </a></td><td>ADT/ACK - Move visit information - visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A46<a name=\"cs-adt-movement-leave-event-hl7v2-A46\"> </a></td><td>ADT/ACK - Change patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A47<a name=\"cs-adt-movement-leave-event-hl7v2-A47\"> </a></td><td>ADT/ACK - Change patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A48<a name=\"cs-adt-movement-leave-event-hl7v2-A48\"> </a></td><td>ADT/ACK - Change alternate patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A49<a name=\"cs-adt-movement-leave-event-hl7v2-A49\"> </a></td><td>ADT/ACK - Change patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A50<a name=\"cs-adt-movement-leave-event-hl7v2-A50\"> </a></td><td>ADT/ACK - Change visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A51<a name=\"cs-adt-movement-leave-event-hl7v2-A51\"> </a></td><td>ADT/ACK - Change alternate visit ID</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A52<a name=\"cs-adt-movement-leave-event-hl7v2-A52\"> </a></td><td>ADT/ACK - Cancel leave of absence for a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A53<a name=\"cs-adt-movement-leave-event-hl7v2-A53\"> </a></td><td>ADT/ACK - Cancel patient returns from a leave of absence</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A54<a name=\"cs-adt-movement-leave-event-hl7v2-A54\"> </a></td><td>ADT/ACK - Change attending doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A55<a name=\"cs-adt-movement-leave-event-hl7v2-A55\"> </a></td><td>ADT/ACK - Cancel change attending doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A60<a name=\"cs-adt-movement-leave-event-hl7v2-A60\"> </a></td><td>ADT/ACK - Update allergy information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A61<a name=\"cs-adt-movement-leave-event-hl7v2-A61\"> </a></td><td>ADT/ACK - Change consulting doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A62<a name=\"cs-adt-movement-leave-event-hl7v2-A62\"> </a></td><td>ADT/ACK - Cancel change consulting doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B01<a name=\"cs-adt-movement-leave-event-hl7v2-B01\"> </a></td><td>PMU/ACK - Add personnel record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B02<a name=\"cs-adt-movement-leave-event-hl7v2-B02\"> </a></td><td>PMU/ACK - Update personnel record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B03<a name=\"cs-adt-movement-leave-event-hl7v2-B03\"> </a></td><td>PMU/ACK - Delete personnel re cord</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B04<a name=\"cs-adt-movement-leave-event-hl7v2-B04\"> </a></td><td>PMU/ACK - Active practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B05<a name=\"cs-adt-movement-leave-event-hl7v2-B05\"> </a></td><td>PMU/ACK - Deactivate practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B06<a name=\"cs-adt-movement-leave-event-hl7v2-B06\"> </a></td><td>PMU/ACK - Terminate practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B07<a name=\"cs-adt-movement-leave-event-hl7v2-B07\"> </a></td><td>PMU/ACK - Grant Certificate/Permission</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B08<a name=\"cs-adt-movement-leave-event-hl7v2-B08\"> </a></td><td>PMU/ACK - Revoke Certificate/Permission</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C01<a name=\"cs-adt-movement-leave-event-hl7v2-C01\"> </a></td><td>CRM - Register a patient on a clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C02<a name=\"cs-adt-movement-leave-event-hl7v2-C02\"> </a></td><td>CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C03<a name=\"cs-adt-movement-leave-event-hl7v2-C03\"> </a></td><td>CRM - Correct/update registration information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C04<a name=\"cs-adt-movement-leave-event-hl7v2-C04\"> </a></td><td>CRM - Patient has gone off a clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C05<a name=\"cs-adt-movement-leave-event-hl7v2-C05\"> </a></td><td>CRM - Patient enters phase of clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C06<a name=\"cs-adt-movement-leave-event-hl7v2-C06\"> </a></td><td>CRM - Cancel patient entering a phase (clerical mistake)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C07<a name=\"cs-adt-movement-leave-event-hl7v2-C07\"> </a></td><td>CRM - Correct/update phase information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C08<a name=\"cs-adt-movement-leave-event-hl7v2-C08\"> </a></td><td>CRM - Patient has gone off phase of clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C09<a name=\"cs-adt-movement-leave-event-hl7v2-C09\"> </a></td><td>CSU - Automated time intervals for reporting, like monthly</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C10<a name=\"cs-adt-movement-leave-event-hl7v2-C10\"> </a></td><td>CSU - Patient completes the clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C11<a name=\"cs-adt-movement-leave-event-hl7v2-C11\"> </a></td><td>CSU - Patient completes a phase of the clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C12<a name=\"cs-adt-movement-leave-event-hl7v2-C12\"> </a></td><td>CSU - Update/correction of patient order/result information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CNQ<a name=\"cs-adt-movement-leave-event-hl7v2-CNQ\"> </a></td><td>Cancel Query</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E01<a name=\"cs-adt-movement-leave-event-hl7v2-E01\"> </a></td><td>Submit HealthCare Services Invoice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E02<a name=\"cs-adt-movement-leave-event-hl7v2-E02\"> </a></td><td>Cancel HealthCare Services Invoice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E03<a name=\"cs-adt-movement-leave-event-hl7v2-E03\"> </a></td><td>HealthCare Services Invoice Status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E04<a name=\"cs-adt-movement-leave-event-hl7v2-E04\"> </a></td><td>Re-Assess HealthCare Services Invoice Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E10<a name=\"cs-adt-movement-leave-event-hl7v2-E10\"> </a></td><td>Edit/Adjudication Results</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E12<a name=\"cs-adt-movement-leave-event-hl7v2-E12\"> </a></td><td>Request Additional Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E13<a name=\"cs-adt-movement-leave-event-hl7v2-E13\"> </a></td><td>Additional Information Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E15<a name=\"cs-adt-movement-leave-event-hl7v2-E15\"> </a></td><td>Payment/Remittance Advice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E20<a name=\"cs-adt-movement-leave-event-hl7v2-E20\"> </a></td><td>Submit Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E21<a name=\"cs-adt-movement-leave-event-hl7v2-E21\"> </a></td><td>Cancel Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E22<a name=\"cs-adt-movement-leave-event-hl7v2-E22\"> </a></td><td>Authorization Request Status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E24<a name=\"cs-adt-movement-leave-event-hl7v2-E24\"> </a></td><td>Authorization Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E30<a name=\"cs-adt-movement-leave-event-hl7v2-E30\"> </a></td><td>Submit Health Document related to Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E31<a name=\"cs-adt-movement-leave-event-hl7v2-E31\"> </a></td><td>Cancel Health Document related to Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I01<a name=\"cs-adt-movement-leave-event-hl7v2-I01\"> </a></td><td>RQI/RPI - Request for insurance information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I02<a name=\"cs-adt-movement-leave-event-hl7v2-I02\"> </a></td><td>RQI/RPL - Request/receipt of patient selection display list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I03<a name=\"cs-adt-movement-leave-event-hl7v2-I03\"> </a></td><td>RQI/RPR - Request/receipt of patient selection list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I04<a name=\"cs-adt-movement-leave-event-hl7v2-I04\"> </a></td><td>RQD/RPI - Request for patient demographic data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I05<a name=\"cs-adt-movement-leave-event-hl7v2-I05\"> </a></td><td>RQC/RCI - Request for patient clinical information</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">I06<a name=\"cs-adt-movement-leave-event-hl7v2-I06\"> </a></td><td>RQC/RCL - Request/receipt of clinical data listing</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">I07<a name=\"cs-adt-movement-leave-event-hl7v2-I07\"> </a></td><td>PIN/ACK - Unsolicited insurance information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I08<a name=\"cs-adt-movement-leave-event-hl7v2-I08\"> </a></td><td>RQA/RPA - Request for treatment authorization information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I09<a name=\"cs-adt-movement-leave-event-hl7v2-I09\"> </a></td><td>RQA/RPA - Request for modification to an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I10<a name=\"cs-adt-movement-leave-event-hl7v2-I10\"> </a></td><td>RQA/RPA - Request for resubmission of an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I11<a name=\"cs-adt-movement-leave-event-hl7v2-I11\"> </a></td><td>RQA/RPA - Request for cancellation of an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I12<a name=\"cs-adt-movement-leave-event-hl7v2-I12\"> </a></td><td>REF/RRI - Patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I13<a name=\"cs-adt-movement-leave-event-hl7v2-I13\"> </a></td><td>REF/RRI - Modify patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I14<a name=\"cs-adt-movement-leave-event-hl7v2-I14\"> </a></td><td>REF/RRI - Cancel patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I15<a name=\"cs-adt-movement-leave-event-hl7v2-I15\"> </a></td><td>REF/RRI - Request patient referral status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I16<a name=\"cs-adt-movement-leave-event-hl7v2-I16\"> </a></td><td>Collaborative Care Referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I17<a name=\"cs-adt-movement-leave-event-hl7v2-I17\"> </a></td><td>Modify Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">I18<a name=\"cs-adt-movement-leave-event-hl7v2-I18\"> </a></td><td>Cancel Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">I19<a name=\"cs-adt-movement-leave-event-hl7v2-I19\"> </a></td><td>Collaborative Care Query/Collaborative Care Query Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I20<a name=\"cs-adt-movement-leave-event-hl7v2-I20\"> </a></td><td>Asynchronous Collaborative Care Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I21<a name=\"cs-adt-movement-leave-event-hl7v2-I21\"> </a></td><td>Collaborative Care Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I22<a name=\"cs-adt-movement-leave-event-hl7v2-I22\"> </a></td><td>Collaborative Care Fetch / Collaborative Care Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">J01<a name=\"cs-adt-movement-leave-event-hl7v2-J01\"> </a></td><td>QCN/ACK - Cancel query/acknowledge message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">J02<a name=\"cs-adt-movement-leave-event-hl7v2-J02\"> </a></td><td>QSX/ACK - Cancel subscription/acknowledge message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K11<a name=\"cs-adt-movement-leave-event-hl7v2-K11\"> </a></td><td>RSP - Segment pattern response in response to QBP^Q11</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K13<a name=\"cs-adt-movement-leave-event-hl7v2-K13\"> </a></td><td>RTB - Tabular response in response to QBP^Q13</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K15<a name=\"cs-adt-movement-leave-event-hl7v2-K15\"> </a></td><td>RDY - Display response in response to QBP^Q15</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K21<a name=\"cs-adt-movement-leave-event-hl7v2-K21\"> </a></td><td>RSP - Get person demographics response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K22<a name=\"cs-adt-movement-leave-event-hl7v2-K22\"> </a></td><td>RSP - Find candidates response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K23<a name=\"cs-adt-movement-leave-event-hl7v2-K23\"> </a></td><td>RSP - Get corresponding identifiers response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K24<a name=\"cs-adt-movement-leave-event-hl7v2-K24\"> </a></td><td>RSP - Allocate identifiers response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K25<a name=\"cs-adt-movement-leave-event-hl7v2-K25\"> </a></td><td>RSP - Personnel Information by Segment Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K31<a name=\"cs-adt-movement-leave-event-hl7v2-K31\"> </a></td><td>RSP -Dispense History Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K32<a name=\"cs-adt-movement-leave-event-hl7v2-K32\"> </a></td><td>Find Candidates including Visit Information Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K33<a name=\"cs-adt-movement-leave-event-hl7v2-K33\"> </a></td><td>Get Donor Record Candidates Response Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K34<a name=\"cs-adt-movement-leave-event-hl7v2-K34\"> </a></td><td>Segment Pattern Response Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M01<a name=\"cs-adt-movement-leave-event-hl7v2-M01\"> </a></td><td>MFN/MFK - Master file not otherwise specified</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">M02<a name=\"cs-adt-movement-leave-event-hl7v2-M02\"> </a></td><td>MFN/MFK - Master file - staff practitioner</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M03<a name=\"cs-adt-movement-leave-event-hl7v2-M03\"> </a></td><td>MFN/MFK - Master file - test/observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">M04<a name=\"cs-adt-movement-leave-event-hl7v2-M04\"> </a></td><td>MFN/MFK - Master files charge description</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M05<a name=\"cs-adt-movement-leave-event-hl7v2-M05\"> </a></td><td>MFN/MFK - Patient location master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M06<a name=\"cs-adt-movement-leave-event-hl7v2-M06\"> </a></td><td>MFN/MFK - Clinical study with phases and schedules master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M07<a name=\"cs-adt-movement-leave-event-hl7v2-M07\"> </a></td><td>MFN/MFK - Clinical study without phases but with schedules master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M08<a name=\"cs-adt-movement-leave-event-hl7v2-M08\"> </a></td><td>MFN/MFK - Test/observation (numeric) master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M09<a name=\"cs-adt-movement-leave-event-hl7v2-M09\"> </a></td><td>MFN/MFK - Test/observation (categorical) master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M10<a name=\"cs-adt-movement-leave-event-hl7v2-M10\"> </a></td><td>MFN/MFK - Test /observation batteries master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M11<a name=\"cs-adt-movement-leave-event-hl7v2-M11\"> </a></td><td>MFN/MFK - Test/calculated observations master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M12<a name=\"cs-adt-movement-leave-event-hl7v2-M12\"> </a></td><td>MFN/MFK - Master file notification message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M13<a name=\"cs-adt-movement-leave-event-hl7v2-M13\"> </a></td><td>MFN/MFK - Master file notification - general</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M14<a name=\"cs-adt-movement-leave-event-hl7v2-M14\"> </a></td><td>MFN/MFK - Master file notification - site defined</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M15<a name=\"cs-adt-movement-leave-event-hl7v2-M15\"> </a></td><td>MFN/MFK - Inventory item master file notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M16<a name=\"cs-adt-movement-leave-event-hl7v2-M16\"> </a></td><td>MFN/MFK - Master File Notification Inventory Item Enhanced</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M17<a name=\"cs-adt-movement-leave-event-hl7v2-M17\"> </a></td><td>DRG Master File Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M18<a name=\"cs-adt-movement-leave-event-hl7v2-M18\"> </a></td><td>MFN/MFK - Master file notification - Test/Observation (Payer)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">N01<a name=\"cs-adt-movement-leave-event-hl7v2-N01\"> </a></td><td>NMQ/NMR - Application management query message</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">N02<a name=\"cs-adt-movement-leave-event-hl7v2-N02\"> </a></td><td>NMD/ACK - Application management data message (unsolicited)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O01<a name=\"cs-adt-movement-leave-event-hl7v2-O01\"> </a></td><td>ORM - Order message (also RDE, RDS, RGV, RAS)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">O02<a name=\"cs-adt-movement-leave-event-hl7v2-O02\"> </a></td><td>ORR - Order response (also RRE, RRD, RRG, RRA)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">O03<a name=\"cs-adt-movement-leave-event-hl7v2-O03\"> </a></td><td>OMD - Diet order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O04<a name=\"cs-adt-movement-leave-event-hl7v2-O04\"> </a></td><td>ORD - Diet order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O05<a name=\"cs-adt-movement-leave-event-hl7v2-O05\"> </a></td><td>OMS - Stock requisition order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O06<a name=\"cs-adt-movement-leave-event-hl7v2-O06\"> </a></td><td>ORS - Stock requisition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O07<a name=\"cs-adt-movement-leave-event-hl7v2-O07\"> </a></td><td>OMN - Non-stock requisition order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O08<a name=\"cs-adt-movement-leave-event-hl7v2-O08\"> </a></td><td>ORN - Non-stock requisition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O09<a name=\"cs-adt-movement-leave-event-hl7v2-O09\"> </a></td><td>OMP - Pharmacy/treatment order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O10<a name=\"cs-adt-movement-leave-event-hl7v2-O10\"> </a></td><td>ORP - Pharmacy/treatment order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O11<a name=\"cs-adt-movement-leave-event-hl7v2-O11\"> </a></td><td>RDE - Pharmacy/treatment encoded order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O12<a name=\"cs-adt-movement-leave-event-hl7v2-O12\"> </a></td><td>RRE - Pharmacy/treatment encoded order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O13<a name=\"cs-adt-movement-leave-event-hl7v2-O13\"> </a></td><td>RDS - Pharmacy/treatment dispense</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O14<a name=\"cs-adt-movement-leave-event-hl7v2-O14\"> </a></td><td>RRD - Pharmacy/treatment dispense acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O15<a name=\"cs-adt-movement-leave-event-hl7v2-O15\"> </a></td><td>RGV - Pharmacy/treatment give</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O16<a name=\"cs-adt-movement-leave-event-hl7v2-O16\"> </a></td><td>RRG - Pharmacy/treatment give acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O17<a name=\"cs-adt-movement-leave-event-hl7v2-O17\"> </a></td><td>RAS - Pharmacy/treatment administration</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O18<a name=\"cs-adt-movement-leave-event-hl7v2-O18\"> </a></td><td>RRA - Pharmacy/treatment administration acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O19<a name=\"cs-adt-movement-leave-event-hl7v2-O19\"> </a></td><td>OMG - General clinical order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O20<a name=\"cs-adt-movement-leave-event-hl7v2-O20\"> </a></td><td>ORG/ORL - General clinical order response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O21<a name=\"cs-adt-movement-leave-event-hl7v2-O21\"> </a></td><td>OML - Laboratory order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O22<a name=\"cs-adt-movement-leave-event-hl7v2-O22\"> </a></td><td>ORL - General laboratory order response message to any OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O23<a name=\"cs-adt-movement-leave-event-hl7v2-O23\"> </a></td><td>OMI - Imaging order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O24<a name=\"cs-adt-movement-leave-event-hl7v2-O24\"> </a></td><td>ORI - Imaging order response message to any OMI</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O25<a name=\"cs-adt-movement-leave-event-hl7v2-O25\"> </a></td><td>RDE - Pharmacy/treatment refill authorization request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O26<a name=\"cs-adt-movement-leave-event-hl7v2-O26\"> </a></td><td>RRE - Pharmacy/Treatment Refill Authorization Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O27<a name=\"cs-adt-movement-leave-event-hl7v2-O27\"> </a></td><td>OMB - Blood product order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O28<a name=\"cs-adt-movement-leave-event-hl7v2-O28\"> </a></td><td>ORB - Blood product order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O29<a name=\"cs-adt-movement-leave-event-hl7v2-O29\"> </a></td><td>BPS - Blood product dispense status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O30<a name=\"cs-adt-movement-leave-event-hl7v2-O30\"> </a></td><td>BRP - Blood product dispense status acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O31<a name=\"cs-adt-movement-leave-event-hl7v2-O31\"> </a></td><td>BTS - Blood product transfusion/disposition</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O32<a name=\"cs-adt-movement-leave-event-hl7v2-O32\"> </a></td><td>BRT - Blood product transfusion/disposition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O33<a name=\"cs-adt-movement-leave-event-hl7v2-O33\"> </a></td><td>OML - Laboratory order for multiple orders related to a single specimen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O34<a name=\"cs-adt-movement-leave-event-hl7v2-O34\"> </a></td><td>ORL - Laboratory order response message to a multiple order related to single specimen OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O35<a name=\"cs-adt-movement-leave-event-hl7v2-O35\"> </a></td><td>OML - Laboratory order for multiple orders related to a single container of a specimen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O36<a name=\"cs-adt-movement-leave-event-hl7v2-O36\"> </a></td><td>ORL - Laboratory order response message to a single container of a specimen OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O37<a name=\"cs-adt-movement-leave-event-hl7v2-O37\"> </a></td><td>OPL - Population/Location-Based Laboratory Order Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O38<a name=\"cs-adt-movement-leave-event-hl7v2-O38\"> </a></td><td>OPR - Population/Location-Based Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O39<a name=\"cs-adt-movement-leave-event-hl7v2-O39\"> </a></td><td>Specimen shipment centric laboratory order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O40<a name=\"cs-adt-movement-leave-event-hl7v2-O40\"> </a></td><td>Specimen Shipment Centric Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O41<a name=\"cs-adt-movement-leave-event-hl7v2-O41\"> </a></td><td>DBC - Create Donor Record Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O42<a name=\"cs-adt-movement-leave-event-hl7v2-O42\"> </a></td><td>DBU - Update Donor Record Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O43<a name=\"cs-adt-movement-leave-event-hl7v2-O43\"> </a></td><td>General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O44<a name=\"cs-adt-movement-leave-event-hl7v2-O44\"> </a></td><td>Donor Registration - Minimal Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O45<a name=\"cs-adt-movement-leave-event-hl7v2-O45\"> </a></td><td>Donor Eligibility Observations Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O46<a name=\"cs-adt-movement-leave-event-hl7v2-O46\"> </a></td><td>Donor Eligiblity Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O47<a name=\"cs-adt-movement-leave-event-hl7v2-O47\"> </a></td><td>Donor Request to Collect Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O48<a name=\"cs-adt-movement-leave-event-hl7v2-O48\"> </a></td><td>Donation Procedure Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O49<a name=\"cs-adt-movement-leave-event-hl7v2-O49\"> </a></td><td>Pharmacy/Treatment Dispense Request Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O50<a name=\"cs-adt-movement-leave-event-hl7v2-O50\"> </a></td><td>Pharmacy/Treatment Encoded Order Acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O51<a name=\"cs-adt-movement-leave-event-hl7v2-O51\"> </a></td><td>OSU – Order Status Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O52<a name=\"cs-adt-movement-leave-event-hl7v2-O52\"> </a></td><td>OSU – Order Status Update Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O53<a name=\"cs-adt-movement-leave-event-hl7v2-O53\"> </a></td><td>ORL - General Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O54<a name=\"cs-adt-movement-leave-event-hl7v2-O54\"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O55<a name=\"cs-adt-movement-leave-event-hl7v2-O55\"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O56<a name=\"cs-adt-movement-leave-event-hl7v2-O56\"> </a></td><td>ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O57<a name=\"cs-adt-movement-leave-event-hl7v2-O57\"> </a></td><td>OMQ- General Order Message with Document Payload</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O58<a name=\"cs-adt-movement-leave-event-hl7v2-O58\"> </a></td><td>ORX - General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O59<a name=\"cs-adt-movement-leave-event-hl7v2-O59\"> </a></td><td>OML - Laboratory order for additional work up</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P01<a name=\"cs-adt-movement-leave-event-hl7v2-P01\"> </a></td><td>BAR/ACK - Add patient accounts</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P02<a name=\"cs-adt-movement-leave-event-hl7v2-P02\"> </a></td><td>BAR/ACK - Purge patient accounts</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P03<a name=\"cs-adt-movement-leave-event-hl7v2-P03\"> </a></td><td>DFT/ACK - Post detail financial transaction</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P04<a name=\"cs-adt-movement-leave-event-hl7v2-P04\"> </a></td><td>QRY/DSP - Generate bill and A/R statements</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">P05<a name=\"cs-adt-movement-leave-event-hl7v2-P05\"> </a></td><td>BAR/ACK - Update account</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P06<a name=\"cs-adt-movement-leave-event-hl7v2-P06\"> </a></td><td>BAR/ACK - End account</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P07<a name=\"cs-adt-movement-leave-event-hl7v2-P07\"> </a></td><td>PEX - Unsolicited initial individual product experience report</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P08<a name=\"cs-adt-movement-leave-event-hl7v2-P08\"> </a></td><td>PEX - Unsolicited update individual product experience report</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P09<a name=\"cs-adt-movement-leave-event-hl7v2-P09\"> </a></td><td>SUR - Summary product experience report</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">P10<a name=\"cs-adt-movement-leave-event-hl7v2-P10\"> </a></td><td>BAR/ACK -Transmit Ambulatory Payment  Classification(APC)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P11<a name=\"cs-adt-movement-leave-event-hl7v2-P11\"> </a></td><td>DFT/ACK - Post Detail Financial Transactions - New</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P12<a name=\"cs-adt-movement-leave-event-hl7v2-P12\"> </a></td><td>BAR/ACK - Update Diagnosis/Procedure</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC1<a name=\"cs-adt-movement-leave-event-hl7v2-PC1\"> </a></td><td>PPR - PC/ problem add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC2<a name=\"cs-adt-movement-leave-event-hl7v2-PC2\"> </a></td><td>PPR - PC/ problem update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC3<a name=\"cs-adt-movement-leave-event-hl7v2-PC3\"> </a></td><td>PPR - PC/ problem delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC4<a name=\"cs-adt-movement-leave-event-hl7v2-PC4\"> </a></td><td>QRY - PC/ problem query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PC5<a name=\"cs-adt-movement-leave-event-hl7v2-PC5\"> </a></td><td>PRR - PC/ problem response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PC6<a name=\"cs-adt-movement-leave-event-hl7v2-PC6\"> </a></td><td>PGL - PC/ goal add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC7<a name=\"cs-adt-movement-leave-event-hl7v2-PC7\"> </a></td><td>PGL - PC/ goal update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC8<a name=\"cs-adt-movement-leave-event-hl7v2-PC8\"> </a></td><td>PGL - PC/ goal delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC9<a name=\"cs-adt-movement-leave-event-hl7v2-PC9\"> </a></td><td>QRY - PC/ goal query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCA<a name=\"cs-adt-movement-leave-event-hl7v2-PCA\"> </a></td><td>PPV - PC/ goal response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCB<a name=\"cs-adt-movement-leave-event-hl7v2-PCB\"> </a></td><td>PPP - PC/ pathway (problem-oriented) add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCC<a name=\"cs-adt-movement-leave-event-hl7v2-PCC\"> </a></td><td>PPP - PC/ pathway (problem-oriented) update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCD<a name=\"cs-adt-movement-leave-event-hl7v2-PCD\"> </a></td><td>PPP - PC/ pathway (problem-oriented) delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCE<a name=\"cs-adt-movement-leave-event-hl7v2-PCE\"> </a></td><td>QRY - PC/ pathway (problem-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCF<a name=\"cs-adt-movement-leave-event-hl7v2-PCF\"> </a></td><td>PTR - PC/ pathway (problem-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCG<a name=\"cs-adt-movement-leave-event-hl7v2-PCG\"> </a></td><td>PPG - PC/ pathway (goal-oriented) add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCH<a name=\"cs-adt-movement-leave-event-hl7v2-PCH\"> </a></td><td>PPG - PC/ pathway (goal-oriented) update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCJ<a name=\"cs-adt-movement-leave-event-hl7v2-PCJ\"> </a></td><td>PPG - PC/ pathway (goal-oriented) delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCK<a name=\"cs-adt-movement-leave-event-hl7v2-PCK\"> </a></td><td>QRY - PC/ pathway (goal-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCL<a name=\"cs-adt-movement-leave-event-hl7v2-PCL\"> </a></td><td>PPT - PC/ pathway (goal-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">Q01<a name=\"cs-adt-movement-leave-event-hl7v2-Q01\"> </a></td><td>QRY/DSR - Query sent for immediate response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q02<a name=\"cs-adt-movement-leave-event-hl7v2-Q02\"> </a></td><td>QRY/QCK - Query sent for deferred response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q03<a name=\"cs-adt-movement-leave-event-hl7v2-Q03\"> </a></td><td>DSR/ACK - Deferred response to a query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q04<a name=\"cs-adt-movement-leave-event-hl7v2-Q04\"> </a></td><td>EQQ - Embedded query language query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q05<a name=\"cs-adt-movement-leave-event-hl7v2-Q05\"> </a></td><td>UDM/ACK - Unsolicited display update message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q06<a name=\"cs-adt-movement-leave-event-hl7v2-Q06\"> </a></td><td>OSQ/OSR - Query for order status</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q07<a name=\"cs-adt-movement-leave-event-hl7v2-Q07\"> </a></td><td>VQQ - Virtual table query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q08<a name=\"cs-adt-movement-leave-event-hl7v2-Q08\"> </a></td><td>SPQ - Stored procedure request</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q09<a name=\"cs-adt-movement-leave-event-hl7v2-Q09\"> </a></td><td>RQQ - event replay query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q11<a name=\"cs-adt-movement-leave-event-hl7v2-Q11\"> </a></td><td>QBP - Query by parameter requesting an RSP segment pattern response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q13<a name=\"cs-adt-movement-leave-event-hl7v2-Q13\"> </a></td><td>QBP - Query by parameter requesting an  RTB - tabular response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q15<a name=\"cs-adt-movement-leave-event-hl7v2-Q15\"> </a></td><td>QBP - Query by parameter requesting an RDY display response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q16<a name=\"cs-adt-movement-leave-event-hl7v2-Q16\"> </a></td><td>QSB - Create subscription</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q17<a name=\"cs-adt-movement-leave-event-hl7v2-Q17\"> </a></td><td>QVR - Query for previous events</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q21<a name=\"cs-adt-movement-leave-event-hl7v2-Q21\"> </a></td><td>QBP - Get person demographics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q22<a name=\"cs-adt-movement-leave-event-hl7v2-Q22\"> </a></td><td>QBP - Find candidates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q23<a name=\"cs-adt-movement-leave-event-hl7v2-Q23\"> </a></td><td>QBP - Get corresponding identifiers</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q24<a name=\"cs-adt-movement-leave-event-hl7v2-Q24\"> </a></td><td>QBP - Allocate identifiers</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q25<a name=\"cs-adt-movement-leave-event-hl7v2-Q25\"> </a></td><td>QBP - Personnel Information by Segment Query</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q26<a name=\"cs-adt-movement-leave-event-hl7v2-Q26\"> </a></td><td>ROR - Pharmacy/treatment order response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q27<a name=\"cs-adt-movement-leave-event-hl7v2-Q27\"> </a></td><td>RAR - Pharmacy/treatment administration information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q28<a name=\"cs-adt-movement-leave-event-hl7v2-Q28\"> </a></td><td>RDR - Pharmacy/treatment dispense information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q29<a name=\"cs-adt-movement-leave-event-hl7v2-Q29\"> </a></td><td>RER - Pharmacy/treatment encoded order information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q30<a name=\"cs-adt-movement-leave-event-hl7v2-Q30\"> </a></td><td>RGR - Pharmacy/treatment dose information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q31<a name=\"cs-adt-movement-leave-event-hl7v2-Q31\"> </a></td><td>QBP Query Dispense history</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q32<a name=\"cs-adt-movement-leave-event-hl7v2-Q32\"> </a></td><td>Find Candidates including Visit Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q33<a name=\"cs-adt-movement-leave-event-hl7v2-Q33\"> </a></td><td>QBP - Get Donor Record Candidates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q34<a name=\"cs-adt-movement-leave-event-hl7v2-Q34\"> </a></td><td>QBP - Get Donor Record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R01<a name=\"cs-adt-movement-leave-event-hl7v2-R01\"> </a></td><td>ORU/ACK - Unsolicited transmission of an observation message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R02<a name=\"cs-adt-movement-leave-event-hl7v2-R02\"> </a></td><td>QRY - Query for results of observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R03<a name=\"cs-adt-movement-leave-event-hl7v2-R03\"> </a></td><td>QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R04<a name=\"cs-adt-movement-leave-event-hl7v2-R04\"> </a></td><td>ORF - Response to query; transmission of requested observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R05<a name=\"cs-adt-movement-leave-event-hl7v2-R05\"> </a></td><td>QRY/DSR - query for display results (See Q01)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">R06<a name=\"cs-adt-movement-leave-event-hl7v2-R06\"> </a></td><td>UDM - unsolicited update/display results (See Q05)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">R07<a name=\"cs-adt-movement-leave-event-hl7v2-R07\"> </a></td><td>EDR - Enhanced Display Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R08<a name=\"cs-adt-movement-leave-event-hl7v2-R08\"> </a></td><td>TBR - Tabular Data Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R09<a name=\"cs-adt-movement-leave-event-hl7v2-R09\"> </a></td><td>ERP - Event Replay Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R0R<a name=\"cs-adt-movement-leave-event-hl7v2-R0R\"> </a></td><td>R0R - Pharmacy prescription order query response</td><td>deprecated</td><td>1999-05</td></tr><tr><td style=\"white-space:nowrap\">R21<a name=\"cs-adt-movement-leave-event-hl7v2-R21\"> </a></td><td>OUL - Unsolicited laboratory observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R22<a name=\"cs-adt-movement-leave-event-hl7v2-R22\"> </a></td><td>OUL - Unsolicited Specimen Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R23<a name=\"cs-adt-movement-leave-event-hl7v2-R23\"> </a></td><td>OUL - Unsolicited Specimen Container Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R24<a name=\"cs-adt-movement-leave-event-hl7v2-R24\"> </a></td><td>OUL - Unsolicited Order Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R25<a name=\"cs-adt-movement-leave-event-hl7v2-R25\"> </a></td><td>OPU - Unsolicited Population/Location-Based Laboratory Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R26<a name=\"cs-adt-movement-leave-event-hl7v2-R26\"> </a></td><td>OSM - Unsolicited Specimen Shipment Manifest Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R30<a name=\"cs-adt-movement-leave-event-hl7v2-R30\"> </a></td><td>ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R31<a name=\"cs-adt-movement-leave-event-hl7v2-R31\"> </a></td><td>ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R32<a name=\"cs-adt-movement-leave-event-hl7v2-R32\"> </a></td><td>ORU - Unsolicited Pre-Ordered Point-Of-Care Observation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R33<a name=\"cs-adt-movement-leave-event-hl7v2-R33\"> </a></td><td>ORA - Observation Report Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R40<a name=\"cs-adt-movement-leave-event-hl7v2-R40\"> </a></td><td>ORU - Unsolicited Report Alarm</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R41<a name=\"cs-adt-movement-leave-event-hl7v2-R41\"> </a></td><td>Observation Report Alert Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R42<a name=\"cs-adt-movement-leave-event-hl7v2-R42\"> </a></td><td>ORU – Unsolicited Device Event Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R43<a name=\"cs-adt-movement-leave-event-hl7v2-R43\"> </a></td><td>ORU – Unsolicited Patient-Device Association Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RAR<a name=\"cs-adt-movement-leave-event-hl7v2-RAR\"> </a></td><td>RAR - Pharmacy administration information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RDR<a name=\"cs-adt-movement-leave-event-hl7v2-RDR\"> </a></td><td>RDR - Pharmacy dispense information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RER<a name=\"cs-adt-movement-leave-event-hl7v2-RER\"> </a></td><td>RER - Pharmacy encoded order information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RGR<a name=\"cs-adt-movement-leave-event-hl7v2-RGR\"> </a></td><td>RGR - Pharmacy dose information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">ROR<a name=\"cs-adt-movement-leave-event-hl7v2-ROR\"> </a></td><td>ROR - Pharmacy prescription order query response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">S01<a name=\"cs-adt-movement-leave-event-hl7v2-S01\"> </a></td><td>SRM/SRR - Request new appointment booking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S02<a name=\"cs-adt-movement-leave-event-hl7v2-S02\"> </a></td><td>SRM/SRR - Request appointment rescheduling</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S03<a name=\"cs-adt-movement-leave-event-hl7v2-S03\"> </a></td><td>SRM/SRR - Request appointment modification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S04<a name=\"cs-adt-movement-leave-event-hl7v2-S04\"> </a></td><td>SRM/SRR - Request appointment cancellation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S05<a name=\"cs-adt-movement-leave-event-hl7v2-S05\"> </a></td><td>SRM/SRR - Request appointment discontinuation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S06<a name=\"cs-adt-movement-leave-event-hl7v2-S06\"> </a></td><td>SRM/SRR - Request appointment deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S07<a name=\"cs-adt-movement-leave-event-hl7v2-S07\"> </a></td><td>SRM/SRR - Request addition of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S08<a name=\"cs-adt-movement-leave-event-hl7v2-S08\"> </a></td><td>SRM/SRR - Request modification of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S09<a name=\"cs-adt-movement-leave-event-hl7v2-S09\"> </a></td><td>SRM/SRR - Request cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S10<a name=\"cs-adt-movement-leave-event-hl7v2-S10\"> </a></td><td>SRM/SRR - Request discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S11<a name=\"cs-adt-movement-leave-event-hl7v2-S11\"> </a></td><td>SRM/SRR - Request deletion of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S12<a name=\"cs-adt-movement-leave-event-hl7v2-S12\"> </a></td><td>SIU/ACK - Notification of new appointment booking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S13<a name=\"cs-adt-movement-leave-event-hl7v2-S13\"> </a></td><td>SIU/ACK - Notification of appointment rescheduling</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S14<a name=\"cs-adt-movement-leave-event-hl7v2-S14\"> </a></td><td>SIU/ACK - Notification of appointment modification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S15<a name=\"cs-adt-movement-leave-event-hl7v2-S15\"> </a></td><td>SIU/ACK - Notification of appointment cancellation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S16<a name=\"cs-adt-movement-leave-event-hl7v2-S16\"> </a></td><td>SIU/ACK - Notification of appointment discontinuation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S17<a name=\"cs-adt-movement-leave-event-hl7v2-S17\"> </a></td><td>SIU/ACK - Notification of appointment deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S18<a name=\"cs-adt-movement-leave-event-hl7v2-S18\"> </a></td><td>SIU/ACK - Notification of addition of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S19<a name=\"cs-adt-movement-leave-event-hl7v2-S19\"> </a></td><td>SIU/ACK - Notification of modification of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S20<a name=\"cs-adt-movement-leave-event-hl7v2-S20\"> </a></td><td>SIU/ACK - Notification of cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S21<a name=\"cs-adt-movement-leave-event-hl7v2-S21\"> </a></td><td>SIU/ACK - Notification of discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S22<a name=\"cs-adt-movement-leave-event-hl7v2-S22\"> </a></td><td>SIU/ACK - Notification of deletion of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S23<a name=\"cs-adt-movement-leave-event-hl7v2-S23\"> </a></td><td>SIU/ACK - Notification of blocked schedule time slot(s)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S24<a name=\"cs-adt-movement-leave-event-hl7v2-S24\"> </a></td><td>SIU/ACK - Notification of opened (&quot;unblocked&quot;) schedule time slot(s)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S25<a name=\"cs-adt-movement-leave-event-hl7v2-S25\"> </a></td><td>SQM/SQR - Schedule query message and response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">S26<a name=\"cs-adt-movement-leave-event-hl7v2-S26\"> </a></td><td>SIU/ACK Notification that patient did not show up for schedule appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S27<a name=\"cs-adt-movement-leave-event-hl7v2-S27\"> </a></td><td>SIU/ACK - Broadcast Notification of Scheduled Appointments</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S28<a name=\"cs-adt-movement-leave-event-hl7v2-S28\"> </a></td><td>SLR/SLS - Request new sterilization lot</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S29<a name=\"cs-adt-movement-leave-event-hl7v2-S29\"> </a></td><td>SLR/SLS - Request Sterilization lot deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S30<a name=\"cs-adt-movement-leave-event-hl7v2-S30\"> </a></td><td>STI/STS - Request item</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S31<a name=\"cs-adt-movement-leave-event-hl7v2-S31\"> </a></td><td>SDR/SDS - Request anti-microbial device data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S32<a name=\"cs-adt-movement-leave-event-hl7v2-S32\"> </a></td><td>SMD/SMS - Request anti-microbial device cycle data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S33<a name=\"cs-adt-movement-leave-event-hl7v2-S33\"> </a></td><td>STC/ACK - Notification of sterilization configuration</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S34<a name=\"cs-adt-movement-leave-event-hl7v2-S34\"> </a></td><td>SLN/ACK - Notification of sterilization lot</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S35<a name=\"cs-adt-movement-leave-event-hl7v2-S35\"> </a></td><td>SLN/ACK - Notification of sterilization lot deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S36<a name=\"cs-adt-movement-leave-event-hl7v2-S36\"> </a></td><td>SDN/ACK - Notification of anti-microbial device data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S37<a name=\"cs-adt-movement-leave-event-hl7v2-S37\"> </a></td><td>SCN/ACK - Notification of anti-microbial device cycle data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T01<a name=\"cs-adt-movement-leave-event-hl7v2-T01\"> </a></td><td>MDM/ACK - Original document notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T02<a name=\"cs-adt-movement-leave-event-hl7v2-T02\"> </a></td><td>MDM/ACK - Original document notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T03<a name=\"cs-adt-movement-leave-event-hl7v2-T03\"> </a></td><td>MDM/ACK - Document status change notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T04<a name=\"cs-adt-movement-leave-event-hl7v2-T04\"> </a></td><td>MDM/ACK - Document status change notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T05<a name=\"cs-adt-movement-leave-event-hl7v2-T05\"> </a></td><td>MDM/ACK - Document addendum notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T06<a name=\"cs-adt-movement-leave-event-hl7v2-T06\"> </a></td><td>MDM/ACK - Document addendum notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T07<a name=\"cs-adt-movement-leave-event-hl7v2-T07\"> </a></td><td>MDM/ACK - Document edit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T08<a name=\"cs-adt-movement-leave-event-hl7v2-T08\"> </a></td><td>MDM/ACK - Document edit notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T09<a name=\"cs-adt-movement-leave-event-hl7v2-T09\"> </a></td><td>MDM/ACK - Document replacement notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T10<a name=\"cs-adt-movement-leave-event-hl7v2-T10\"> </a></td><td>MDM/ACK - Document replacement notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T11<a name=\"cs-adt-movement-leave-event-hl7v2-T11\"> </a></td><td>MDM/ACK - Document cancel notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T12<a name=\"cs-adt-movement-leave-event-hl7v2-T12\"> </a></td><td>QRY/DOC - Document query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">U01<a name=\"cs-adt-movement-leave-event-hl7v2-U01\"> </a></td><td>ESU/ACK - Automated equipment status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U02<a name=\"cs-adt-movement-leave-event-hl7v2-U02\"> </a></td><td>ESR/ACK - Automated equipment status request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U03<a name=\"cs-adt-movement-leave-event-hl7v2-U03\"> </a></td><td>SSU/ACK - Specimen status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U04<a name=\"cs-adt-movement-leave-event-hl7v2-U04\"> </a></td><td>SSR/ACK - specimen status request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U05<a name=\"cs-adt-movement-leave-event-hl7v2-U05\"> </a></td><td>INU/ACK  - Automated equipment inventory update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U06<a name=\"cs-adt-movement-leave-event-hl7v2-U06\"> </a></td><td>INR/ACK - Automated equipment inventory request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U07<a name=\"cs-adt-movement-leave-event-hl7v2-U07\"> </a></td><td>EAC/ACK - Automated equipment command</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U08<a name=\"cs-adt-movement-leave-event-hl7v2-U08\"> </a></td><td>EAR/ACK - Automated equipment response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U09<a name=\"cs-adt-movement-leave-event-hl7v2-U09\"> </a></td><td>EAN/ACK - Automated equipment notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U10<a name=\"cs-adt-movement-leave-event-hl7v2-U10\"> </a></td><td>TCU/ACK - Automated equipment test code settings update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U11<a name=\"cs-adt-movement-leave-event-hl7v2-U11\"> </a></td><td>TCR/ACK - Automated equipment test code settings request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U12<a name=\"cs-adt-movement-leave-event-hl7v2-U12\"> </a></td><td>LSU/ACK - Automated equipment log/service update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U13<a name=\"cs-adt-movement-leave-event-hl7v2-U13\"> </a></td><td>LSR/ACK - Automated equipment log/service request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U14<a name=\"cs-adt-movement-leave-event-hl7v2-U14\"> </a></td><td>INR/ACK – Automated Equipment Inventory Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">V01<a name=\"cs-adt-movement-leave-event-hl7v2-V01\"> </a></td><td>VXQ - Query for vaccination record</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V02<a name=\"cs-adt-movement-leave-event-hl7v2-V02\"> </a></td><td>VXX - Response to vaccination query returning multiple PID matches</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V03<a name=\"cs-adt-movement-leave-event-hl7v2-V03\"> </a></td><td>VXR - Vaccination record response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V04<a name=\"cs-adt-movement-leave-event-hl7v2-V04\"> </a></td><td>VXU - Unsolicited vaccination record update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Varies<a name=\"cs-adt-movement-leave-event-hl7v2-Varies\"> </a></td><td>MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">W01<a name=\"cs-adt-movement-leave-event-hl7v2-W01\"> </a></td><td>ORU - Waveform result, unsolicited transmission of requested information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">W02<a name=\"cs-adt-movement-leave-event-hl7v2-W02\"> </a></td><td>QRF - Waveform result, response to query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">X01<a name=\"cs-adt-movement-leave-event-hl7v2-X01\"> </a></td><td>PEX - Product experience</td><td>deprecated</td><td>1997-03</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2",
+  "name" : "CosmosHAdtMovementLeaveEventHl7v2CS",
+  "title" : "入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 368,
+  "property" : [{
+    "code" : "source-7",
+    "description" : "属性:status",
+    "type" : "string"
+  },
+  {
+    "code" : "source-8",
+    "description" : "属性:deprecationDate",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "A01",
+    "display" : "ADT/ACK - Admit/visit notification"
+  },
+  {
+    "code" : "A02",
+    "display" : "ADT/ACK - Transfer a patient"
+  },
+  {
+    "code" : "A03",
+    "display" : "ADT/ACK -  Discharge/end visit"
+  },
+  {
+    "code" : "A04",
+    "display" : "ADT/ACK -  Register a patient"
+  },
+  {
+    "code" : "A05",
+    "display" : "ADT/ACK -  Pre-admit a patient"
+  },
+  {
+    "code" : "A06",
+    "display" : "ADT/ACK -  Change an outpatient to an inpatient"
+  },
+  {
+    "code" : "A07",
+    "display" : "ADT/ACK -  Change an inpatient to an outpatient"
+  },
+  {
+    "code" : "A08",
+    "display" : "ADT/ACK -  Update patient information"
+  },
+  {
+    "code" : "A09",
+    "display" : "ADT/ACK -  Patient departing - tracking"
+  },
+  {
+    "code" : "A10",
+    "display" : "ADT/ACK -  Patient arriving - tracking"
+  },
+  {
+    "code" : "A11",
+    "display" : "ADT/ACK -  Cancel admit/visit notification"
+  },
+  {
+    "code" : "A12",
+    "display" : "ADT/ACK -  Cancel transfer"
+  },
+  {
+    "code" : "A13",
+    "display" : "ADT/ACK -  Cancel discharge/end visit"
+  },
+  {
+    "code" : "A14",
+    "display" : "ADT/ACK -  Pending admit"
+  },
+  {
+    "code" : "A15",
+    "display" : "ADT/ACK -  Pending transfer"
+  },
+  {
+    "code" : "A16",
+    "display" : "ADT/ACK -  Pending discharge"
+  },
+  {
+    "code" : "A17",
+    "display" : "ADT/ACK -  Swap patients"
+  },
+  {
+    "code" : "A18",
+    "display" : "ADT/ACK -  Merge patient information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A19",
+    "display" : "QRY/ADR -  Patient query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A20",
+    "display" : "ADT/ACK -  Bed status update"
+  },
+  {
+    "code" : "A21",
+    "display" : "ADT/ACK -  Patient goes on a \"leave of absence\""
+  },
+  {
+    "code" : "A22",
+    "display" : "ADT/ACK -  Patient returns from a \"leave of absence\""
+  },
+  {
+    "code" : "A23",
+    "display" : "ADT/ACK -  Delete a patient record"
+  },
+  {
+    "code" : "A24",
+    "display" : "ADT/ACK -  Link patient information"
+  },
+  {
+    "code" : "A25",
+    "display" : "ADT/ACK -  Cancel pending discharge"
+  },
+  {
+    "code" : "A26",
+    "display" : "ADT/ACK -  Cancel pending transfer"
+  },
+  {
+    "code" : "A27",
+    "display" : "ADT/ACK -  Cancel pending admit"
+  },
+  {
+    "code" : "A28",
+    "display" : "ADT/ACK -  Add person information"
+  },
+  {
+    "code" : "A29",
+    "display" : "ADT/ACK -  Delete person information"
+  },
+  {
+    "code" : "A30",
+    "display" : "ADT/ACK -  Merge person information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A31",
+    "display" : "ADT/ACK -  Update person information"
+  },
+  {
+    "code" : "A32",
+    "display" : "ADT/ACK -  Cancel patient arriving - tracking"
+  },
+  {
+    "code" : "A33",
+    "display" : "ADT/ACK -  Cancel patient departing - tracking"
+  },
+  {
+    "code" : "A34",
+    "display" : "ADT/ACK -  Merge patient information - patient ID only",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A35",
+    "display" : "ADT/ACK -  Merge patient information - account number only",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A36",
+    "display" : "ADT/ACK -  Merge patient information - patient ID and account number",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A37",
+    "display" : "ADT/ACK -  Unlink patient information"
+  },
+  {
+    "code" : "A38",
+    "display" : "ADT/ACK - Cancel pre-admit"
+  },
+  {
+    "code" : "A39",
+    "display" : "ADT/ACK - Merge person - patient ID",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A40",
+    "display" : "ADT/ACK - Merge patient - patient identifier list"
+  },
+  {
+    "code" : "A41",
+    "display" : "ADT/ACK - Merge account - patient account number"
+  },
+  {
+    "code" : "A42",
+    "display" : "ADT/ACK - Merge visit - visit number"
+  },
+  {
+    "code" : "A43",
+    "display" : "ADT/ACK - Move patient information - patient identifier list"
+  },
+  {
+    "code" : "A44",
+    "display" : "ADT/ACK - Move account information - patient account number"
+  },
+  {
+    "code" : "A45",
+    "display" : "ADT/ACK - Move visit information - visit number"
+  },
+  {
+    "code" : "A46",
+    "display" : "ADT/ACK - Change patient ID",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A47",
+    "display" : "ADT/ACK - Change patient identifier list"
+  },
+  {
+    "code" : "A48",
+    "display" : "ADT/ACK - Change alternate patient ID",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "A49",
+    "display" : "ADT/ACK - Change patient account number"
+  },
+  {
+    "code" : "A50",
+    "display" : "ADT/ACK - Change visit number"
+  },
+  {
+    "code" : "A51",
+    "display" : "ADT/ACK - Change alternate visit ID"
+  },
+  {
+    "code" : "A52",
+    "display" : "ADT/ACK - Cancel leave of absence for a patient"
+  },
+  {
+    "code" : "A53",
+    "display" : "ADT/ACK - Cancel patient returns from a leave of absence"
+  },
+  {
+    "code" : "A54",
+    "display" : "ADT/ACK - Change attending doctor"
+  },
+  {
+    "code" : "A55",
+    "display" : "ADT/ACK - Cancel change attending doctor"
+  },
+  {
+    "code" : "A60",
+    "display" : "ADT/ACK - Update allergy information"
+  },
+  {
+    "code" : "A61",
+    "display" : "ADT/ACK - Change consulting doctor"
+  },
+  {
+    "code" : "A62",
+    "display" : "ADT/ACK - Cancel change consulting doctor"
+  },
+  {
+    "code" : "B01",
+    "display" : "PMU/ACK - Add personnel record"
+  },
+  {
+    "code" : "B02",
+    "display" : "PMU/ACK - Update personnel record"
+  },
+  {
+    "code" : "B03",
+    "display" : "PMU/ACK - Delete personnel re cord"
+  },
+  {
+    "code" : "B04",
+    "display" : "PMU/ACK - Active practicing person"
+  },
+  {
+    "code" : "B05",
+    "display" : "PMU/ACK - Deactivate practicing person"
+  },
+  {
+    "code" : "B06",
+    "display" : "PMU/ACK - Terminate practicing person"
+  },
+  {
+    "code" : "B07",
+    "display" : "PMU/ACK - Grant Certificate/Permission"
+  },
+  {
+    "code" : "B08",
+    "display" : "PMU/ACK - Revoke Certificate/Permission"
+  },
+  {
+    "code" : "C01",
+    "display" : "CRM - Register a patient on a clinical trial"
+  },
+  {
+    "code" : "C02",
+    "display" : "CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)"
+  },
+  {
+    "code" : "C03",
+    "display" : "CRM - Correct/update registration information"
+  },
+  {
+    "code" : "C04",
+    "display" : "CRM - Patient has gone off a clinical trial"
+  },
+  {
+    "code" : "C05",
+    "display" : "CRM - Patient enters phase of clinical trial"
+  },
+  {
+    "code" : "C06",
+    "display" : "CRM - Cancel patient entering a phase (clerical mistake)"
+  },
+  {
+    "code" : "C07",
+    "display" : "CRM - Correct/update phase information"
+  },
+  {
+    "code" : "C08",
+    "display" : "CRM - Patient has gone off phase of clinical trial"
+  },
+  {
+    "code" : "C09",
+    "display" : "CSU - Automated time intervals for reporting, like monthly"
+  },
+  {
+    "code" : "C10",
+    "display" : "CSU - Patient completes the clinical trial"
+  },
+  {
+    "code" : "C11",
+    "display" : "CSU - Patient completes a phase of the clinical trial"
+  },
+  {
+    "code" : "C12",
+    "display" : "CSU - Update/correction of patient order/result information"
+  },
+  {
+    "code" : "CNQ",
+    "display" : "Cancel Query"
+  },
+  {
+    "code" : "E01",
+    "display" : "Submit HealthCare Services Invoice"
+  },
+  {
+    "code" : "E02",
+    "display" : "Cancel HealthCare Services Invoice"
+  },
+  {
+    "code" : "E03",
+    "display" : "HealthCare Services Invoice Status"
+  },
+  {
+    "code" : "E04",
+    "display" : "Re-Assess HealthCare Services Invoice Request"
+  },
+  {
+    "code" : "E10",
+    "display" : "Edit/Adjudication Results"
+  },
+  {
+    "code" : "E12",
+    "display" : "Request Additional Information"
+  },
+  {
+    "code" : "E13",
+    "display" : "Additional Information Response"
+  },
+  {
+    "code" : "E15",
+    "display" : "Payment/Remittance Advice"
+  },
+  {
+    "code" : "E20",
+    "display" : "Submit Authorization Request"
+  },
+  {
+    "code" : "E21",
+    "display" : "Cancel Authorization Request"
+  },
+  {
+    "code" : "E22",
+    "display" : "Authorization Request Status"
+  },
+  {
+    "code" : "E24",
+    "display" : "Authorization Response"
+  },
+  {
+    "code" : "E30",
+    "display" : "Submit Health Document related to Authorization Request"
+  },
+  {
+    "code" : "E31",
+    "display" : "Cancel Health Document related to Authorization Request"
+  },
+  {
+    "code" : "I01",
+    "display" : "RQI/RPI - Request for insurance information"
+  },
+  {
+    "code" : "I02",
+    "display" : "RQI/RPL - Request/receipt of patient selection display list"
+  },
+  {
+    "code" : "I03",
+    "display" : "RQI/RPR - Request/receipt of patient selection list"
+  },
+  {
+    "code" : "I04",
+    "display" : "RQD/RPI - Request for patient demographic data"
+  },
+  {
+    "code" : "I05",
+    "display" : "RQC/RCI - Request for patient clinical information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "I06",
+    "display" : "RQC/RCL - Request/receipt of clinical data listing",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "I07",
+    "display" : "PIN/ACK - Unsolicited insurance information"
+  },
+  {
+    "code" : "I08",
+    "display" : "RQA/RPA - Request for treatment authorization information"
+  },
+  {
+    "code" : "I09",
+    "display" : "RQA/RPA - Request for modification to an authorization"
+  },
+  {
+    "code" : "I10",
+    "display" : "RQA/RPA - Request for resubmission of an authorization"
+  },
+  {
+    "code" : "I11",
+    "display" : "RQA/RPA - Request for cancellation of an authorization"
+  },
+  {
+    "code" : "I12",
+    "display" : "REF/RRI - Patient referral"
+  },
+  {
+    "code" : "I13",
+    "display" : "REF/RRI - Modify patient referral"
+  },
+  {
+    "code" : "I14",
+    "display" : "REF/RRI - Cancel patient referral"
+  },
+  {
+    "code" : "I15",
+    "display" : "REF/RRI - Request patient referral status"
+  },
+  {
+    "code" : "I16",
+    "display" : "Collaborative Care Referral"
+  },
+  {
+    "code" : "I17",
+    "display" : "Modify Collaborative Care Referral",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "I18",
+    "display" : "Cancel Collaborative Care Referral",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "I19",
+    "display" : "Collaborative Care Query/Collaborative Care Query Update"
+  },
+  {
+    "code" : "I20",
+    "display" : "Asynchronous Collaborative Care Update"
+  },
+  {
+    "code" : "I21",
+    "display" : "Collaborative Care Message"
+  },
+  {
+    "code" : "I22",
+    "display" : "Collaborative Care Fetch / Collaborative Care Information"
+  },
+  {
+    "code" : "J01",
+    "display" : "QCN/ACK - Cancel query/acknowledge message"
+  },
+  {
+    "code" : "J02",
+    "display" : "QSX/ACK - Cancel subscription/acknowledge message"
+  },
+  {
+    "code" : "K11",
+    "display" : "RSP - Segment pattern response in response to QBP^Q11"
+  },
+  {
+    "code" : "K13",
+    "display" : "RTB - Tabular response in response to QBP^Q13"
+  },
+  {
+    "code" : "K15",
+    "display" : "RDY - Display response in response to QBP^Q15"
+  },
+  {
+    "code" : "K21",
+    "display" : "RSP - Get person demographics response"
+  },
+  {
+    "code" : "K22",
+    "display" : "RSP - Find candidates response"
+  },
+  {
+    "code" : "K23",
+    "display" : "RSP - Get corresponding identifiers response"
+  },
+  {
+    "code" : "K24",
+    "display" : "RSP - Allocate identifiers response"
+  },
+  {
+    "code" : "K25",
+    "display" : "RSP - Personnel Information by Segment Response"
+  },
+  {
+    "code" : "K31",
+    "display" : "RSP -Dispense History Response"
+  },
+  {
+    "code" : "K32",
+    "display" : "Find Candidates including Visit Information Response"
+  },
+  {
+    "code" : "K33",
+    "display" : "Get Donor Record Candidates Response Message"
+  },
+  {
+    "code" : "K34",
+    "display" : "Segment Pattern Response Message"
+  },
+  {
+    "code" : "M01",
+    "display" : "MFN/MFK - Master file not otherwise specified",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "M02",
+    "display" : "MFN/MFK - Master file - staff practitioner"
+  },
+  {
+    "code" : "M03",
+    "display" : "MFN/MFK - Master file - test/observation",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "M04",
+    "display" : "MFN/MFK - Master files charge description"
+  },
+  {
+    "code" : "M05",
+    "display" : "MFN/MFK - Patient location master file"
+  },
+  {
+    "code" : "M06",
+    "display" : "MFN/MFK - Clinical study with phases and schedules master file"
+  },
+  {
+    "code" : "M07",
+    "display" : "MFN/MFK - Clinical study without phases but with schedules master file"
+  },
+  {
+    "code" : "M08",
+    "display" : "MFN/MFK - Test/observation (numeric) master file"
+  },
+  {
+    "code" : "M09",
+    "display" : "MFN/MFK - Test/observation (categorical) master file"
+  },
+  {
+    "code" : "M10",
+    "display" : "MFN/MFK - Test /observation batteries master file"
+  },
+  {
+    "code" : "M11",
+    "display" : "MFN/MFK - Test/calculated observations master file"
+  },
+  {
+    "code" : "M12",
+    "display" : "MFN/MFK - Master file notification message"
+  },
+  {
+    "code" : "M13",
+    "display" : "MFN/MFK - Master file notification - general"
+  },
+  {
+    "code" : "M14",
+    "display" : "MFN/MFK - Master file notification - site defined"
+  },
+  {
+    "code" : "M15",
+    "display" : "MFN/MFK - Inventory item master file notification"
+  },
+  {
+    "code" : "M16",
+    "display" : "MFN/MFK - Master File Notification Inventory Item Enhanced"
+  },
+  {
+    "code" : "M17",
+    "display" : "DRG Master File Message"
+  },
+  {
+    "code" : "M18",
+    "display" : "MFN/MFK - Master file notification - Test/Observation (Payer)"
+  },
+  {
+    "code" : "N01",
+    "display" : "NMQ/NMR - Application management query message",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "N02",
+    "display" : "NMD/ACK - Application management data message (unsolicited)"
+  },
+  {
+    "code" : "O01",
+    "display" : "ORM - Order message (also RDE, RDS, RGV, RAS)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "O02",
+    "display" : "ORR - Order response (also RRE, RRD, RRG, RRA)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "O03",
+    "display" : "OMD - Diet order"
+  },
+  {
+    "code" : "O04",
+    "display" : "ORD - Diet order acknowledgment"
+  },
+  {
+    "code" : "O05",
+    "display" : "OMS - Stock requisition order"
+  },
+  {
+    "code" : "O06",
+    "display" : "ORS - Stock requisition acknowledgment"
+  },
+  {
+    "code" : "O07",
+    "display" : "OMN - Non-stock requisition order"
+  },
+  {
+    "code" : "O08",
+    "display" : "ORN - Non-stock requisition acknowledgment"
+  },
+  {
+    "code" : "O09",
+    "display" : "OMP - Pharmacy/treatment order"
+  },
+  {
+    "code" : "O10",
+    "display" : "ORP - Pharmacy/treatment order acknowledgment"
+  },
+  {
+    "code" : "O11",
+    "display" : "RDE - Pharmacy/treatment encoded order"
+  },
+  {
+    "code" : "O12",
+    "display" : "RRE - Pharmacy/treatment encoded order acknowledgment"
+  },
+  {
+    "code" : "O13",
+    "display" : "RDS - Pharmacy/treatment dispense"
+  },
+  {
+    "code" : "O14",
+    "display" : "RRD - Pharmacy/treatment dispense acknowledgment"
+  },
+  {
+    "code" : "O15",
+    "display" : "RGV - Pharmacy/treatment give"
+  },
+  {
+    "code" : "O16",
+    "display" : "RRG - Pharmacy/treatment give acknowledgment"
+  },
+  {
+    "code" : "O17",
+    "display" : "RAS - Pharmacy/treatment administration"
+  },
+  {
+    "code" : "O18",
+    "display" : "RRA - Pharmacy/treatment administration acknowledgment"
+  },
+  {
+    "code" : "O19",
+    "display" : "OMG - General clinical order"
+  },
+  {
+    "code" : "O20",
+    "display" : "ORG/ORL - General clinical order response"
+  },
+  {
+    "code" : "O21",
+    "display" : "OML - Laboratory order"
+  },
+  {
+    "code" : "O22",
+    "display" : "ORL - General laboratory order response message to any OML"
+  },
+  {
+    "code" : "O23",
+    "display" : "OMI - Imaging order"
+  },
+  {
+    "code" : "O24",
+    "display" : "ORI - Imaging order response message to any OMI"
+  },
+  {
+    "code" : "O25",
+    "display" : "RDE - Pharmacy/treatment refill authorization request"
+  },
+  {
+    "code" : "O26",
+    "display" : "RRE - Pharmacy/Treatment Refill Authorization Acknowledgement"
+  },
+  {
+    "code" : "O27",
+    "display" : "OMB - Blood product order"
+  },
+  {
+    "code" : "O28",
+    "display" : "ORB - Blood product order acknowledgment"
+  },
+  {
+    "code" : "O29",
+    "display" : "BPS - Blood product dispense status"
+  },
+  {
+    "code" : "O30",
+    "display" : "BRP - Blood product dispense status acknowledgment"
+  },
+  {
+    "code" : "O31",
+    "display" : "BTS - Blood product transfusion/disposition"
+  },
+  {
+    "code" : "O32",
+    "display" : "BRT - Blood product transfusion/disposition acknowledgment"
+  },
+  {
+    "code" : "O33",
+    "display" : "OML - Laboratory order for multiple orders related to a single specimen"
+  },
+  {
+    "code" : "O34",
+    "display" : "ORL - Laboratory order response message to a multiple order related to single specimen OML"
+  },
+  {
+    "code" : "O35",
+    "display" : "OML - Laboratory order for multiple orders related to a single container of a specimen"
+  },
+  {
+    "code" : "O36",
+    "display" : "ORL - Laboratory order response message to a single container of a specimen OML"
+  },
+  {
+    "code" : "O37",
+    "display" : "OPL - Population/Location-Based Laboratory Order Message"
+  },
+  {
+    "code" : "O38",
+    "display" : "OPR - Population/Location-Based Laboratory Order Acknowledgment Message"
+  },
+  {
+    "code" : "O39",
+    "display" : "Specimen shipment centric laboratory order"
+  },
+  {
+    "code" : "O40",
+    "display" : "Specimen Shipment Centric Laboratory Order Acknowledgment Message"
+  },
+  {
+    "code" : "O41",
+    "display" : "DBC - Create Donor Record Message"
+  },
+  {
+    "code" : "O42",
+    "display" : "DBU - Update Donor Record Message"
+  },
+  {
+    "code" : "O43",
+    "display" : "General Order Message with Document Payload Acknowledgement Message"
+  },
+  {
+    "code" : "O44",
+    "display" : "Donor Registration - Minimal Message"
+  },
+  {
+    "code" : "O45",
+    "display" : "Donor Eligibility Observations Message"
+  },
+  {
+    "code" : "O46",
+    "display" : "Donor Eligiblity Message"
+  },
+  {
+    "code" : "O47",
+    "display" : "Donor Request to Collect Message"
+  },
+  {
+    "code" : "O48",
+    "display" : "Donation Procedure Message"
+  },
+  {
+    "code" : "O49",
+    "display" : "Pharmacy/Treatment Dispense Request Message"
+  },
+  {
+    "code" : "O50",
+    "display" : "Pharmacy/Treatment Encoded Order Acknowledgment"
+  },
+  {
+    "code" : "O51",
+    "display" : "OSU – Order Status Update"
+  },
+  {
+    "code" : "O52",
+    "display" : "OSU – Order Status Update Acknowledgement"
+  },
+  {
+    "code" : "O53",
+    "display" : "ORL - General Laboratory Order Acknowledgment Message (Patient Optional)"
+  },
+  {
+    "code" : "O54",
+    "display" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)"
+  },
+  {
+    "code" : "O55",
+    "display" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)"
+  },
+  {
+    "code" : "O56",
+    "display" : "ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)"
+  },
+  {
+    "code" : "O57",
+    "display" : "OMQ- General Order Message with Document Payload"
+  },
+  {
+    "code" : "O58",
+    "display" : "ORX - General Order Message with Document Payload Acknowledgement Message"
+  },
+  {
+    "code" : "O59",
+    "display" : "OML - Laboratory order for additional work up"
+  },
+  {
+    "code" : "P01",
+    "display" : "BAR/ACK - Add patient accounts"
+  },
+  {
+    "code" : "P02",
+    "display" : "BAR/ACK - Purge patient accounts"
+  },
+  {
+    "code" : "P03",
+    "display" : "DFT/ACK - Post detail financial transaction"
+  },
+  {
+    "code" : "P04",
+    "display" : "QRY/DSP - Generate bill and A/R statements",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "P05",
+    "display" : "BAR/ACK - Update account"
+  },
+  {
+    "code" : "P06",
+    "display" : "BAR/ACK - End account"
+  },
+  {
+    "code" : "P07",
+    "display" : "PEX - Unsolicited initial individual product experience report"
+  },
+  {
+    "code" : "P08",
+    "display" : "PEX - Unsolicited update individual product experience report"
+  },
+  {
+    "code" : "P09",
+    "display" : "SUR - Summary product experience report",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "P10",
+    "display" : "BAR/ACK -Transmit Ambulatory Payment  Classification(APC)"
+  },
+  {
+    "code" : "P11",
+    "display" : "DFT/ACK - Post Detail Financial Transactions - New"
+  },
+  {
+    "code" : "P12",
+    "display" : "BAR/ACK - Update Diagnosis/Procedure"
+  },
+  {
+    "code" : "PC1",
+    "display" : "PPR - PC/ problem add"
+  },
+  {
+    "code" : "PC2",
+    "display" : "PPR - PC/ problem update"
+  },
+  {
+    "code" : "PC3",
+    "display" : "PPR - PC/ problem delete"
+  },
+  {
+    "code" : "PC4",
+    "display" : "QRY - PC/ problem query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PC5",
+    "display" : "PRR - PC/ problem response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PC6",
+    "display" : "PGL - PC/ goal add"
+  },
+  {
+    "code" : "PC7",
+    "display" : "PGL - PC/ goal update"
+  },
+  {
+    "code" : "PC8",
+    "display" : "PGL - PC/ goal delete"
+  },
+  {
+    "code" : "PC9",
+    "display" : "QRY - PC/ goal query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PCA",
+    "display" : "PPV - PC/ goal response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PCB",
+    "display" : "PPP - PC/ pathway (problem-oriented) add"
+  },
+  {
+    "code" : "PCC",
+    "display" : "PPP - PC/ pathway (problem-oriented) update"
+  },
+  {
+    "code" : "PCD",
+    "display" : "PPP - PC/ pathway (problem-oriented) delete"
+  },
+  {
+    "code" : "PCE",
+    "display" : "QRY - PC/ pathway (problem-oriented) query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PCF",
+    "display" : "PTR - PC/ pathway (problem-oriented) query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PCG",
+    "display" : "PPG - PC/ pathway (goal-oriented) add"
+  },
+  {
+    "code" : "PCH",
+    "display" : "PPG - PC/ pathway (goal-oriented) update"
+  },
+  {
+    "code" : "PCJ",
+    "display" : "PPG - PC/ pathway (goal-oriented) delete"
+  },
+  {
+    "code" : "PCK",
+    "display" : "QRY - PC/ pathway (goal-oriented) query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "PCL",
+    "display" : "PPT - PC/ pathway (goal-oriented) query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2014-02"
+    }]
+  },
+  {
+    "code" : "Q01",
+    "display" : "QRY/DSR - Query sent for immediate response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q02",
+    "display" : "QRY/QCK - Query sent for deferred response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q03",
+    "display" : "DSR/ACK - Deferred response to a query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q04",
+    "display" : "EQQ - Embedded query language query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "Q05",
+    "display" : "UDM/ACK - Unsolicited display update message"
+  },
+  {
+    "code" : "Q06",
+    "display" : "OSQ/OSR - Query for order status",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q07",
+    "display" : "VQQ - Virtual table query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "Q08",
+    "display" : "SPQ - Stored procedure request",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "Q09",
+    "display" : "RQQ - event replay query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "Q11",
+    "display" : "QBP - Query by parameter requesting an RSP segment pattern response"
+  },
+  {
+    "code" : "Q13",
+    "display" : "QBP - Query by parameter requesting an  RTB - tabular response"
+  },
+  {
+    "code" : "Q15",
+    "display" : "QBP - Query by parameter requesting an RDY display response"
+  },
+  {
+    "code" : "Q16",
+    "display" : "QSB - Create subscription"
+  },
+  {
+    "code" : "Q17",
+    "display" : "QVR - Query for previous events"
+  },
+  {
+    "code" : "Q21",
+    "display" : "QBP - Get person demographics"
+  },
+  {
+    "code" : "Q22",
+    "display" : "QBP - Find candidates"
+  },
+  {
+    "code" : "Q23",
+    "display" : "QBP - Get corresponding identifiers"
+  },
+  {
+    "code" : "Q24",
+    "display" : "QBP - Allocate identifiers"
+  },
+  {
+    "code" : "Q25",
+    "display" : "QBP - Personnel Information by Segment Query"
+  },
+  {
+    "code" : "Q26",
+    "display" : "ROR - Pharmacy/treatment order response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q27",
+    "display" : "RAR - Pharmacy/treatment administration information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q28",
+    "display" : "RDR - Pharmacy/treatment dispense information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q29",
+    "display" : "RER - Pharmacy/treatment encoded order information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q30",
+    "display" : "RGR - Pharmacy/treatment dose information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "Q31",
+    "display" : "QBP Query Dispense history"
+  },
+  {
+    "code" : "Q32",
+    "display" : "Find Candidates including Visit Information"
+  },
+  {
+    "code" : "Q33",
+    "display" : "QBP - Get Donor Record Candidates"
+  },
+  {
+    "code" : "Q34",
+    "display" : "QBP - Get Donor Record"
+  },
+  {
+    "code" : "R01",
+    "display" : "ORU/ACK - Unsolicited transmission of an observation message"
+  },
+  {
+    "code" : "R02",
+    "display" : "QRY - Query for results of observation",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "R03",
+    "display" : "QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "R04",
+    "display" : "ORF - Response to query; transmission of requested observation",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "R05",
+    "display" : "QRY/DSR - query for display results (See Q01)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "R06",
+    "display" : "UDM - unsolicited update/display results (See Q05)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "R07",
+    "display" : "EDR - Enhanced Display Response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "R08",
+    "display" : "TBR - Tabular Data Response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "R09",
+    "display" : "ERP - Event Replay Response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2007-04"
+    }]
+  },
+  {
+    "code" : "R0R",
+    "display" : "R0R - Pharmacy prescription order query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "1999-05"
+    }]
+  },
+  {
+    "code" : "R21",
+    "display" : "OUL - Unsolicited laboratory observation",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "R22",
+    "display" : "OUL - Unsolicited Specimen Oriented Observation Message"
+  },
+  {
+    "code" : "R23",
+    "display" : "OUL - Unsolicited Specimen Container Oriented Observation Message"
+  },
+  {
+    "code" : "R24",
+    "display" : "OUL - Unsolicited Order Oriented Observation Message"
+  },
+  {
+    "code" : "R25",
+    "display" : "OPU - Unsolicited Population/Location-Based Laboratory Observation Message"
+  },
+  {
+    "code" : "R26",
+    "display" : "OSM - Unsolicited Specimen Shipment Manifest Message"
+  },
+  {
+    "code" : "R30",
+    "display" : "ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order"
+  },
+  {
+    "code" : "R31",
+    "display" : "ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order"
+  },
+  {
+    "code" : "R32",
+    "display" : "ORU - Unsolicited Pre-Ordered Point-Of-Care Observation"
+  },
+  {
+    "code" : "R33",
+    "display" : "ORA - Observation Report Acknowledgement"
+  },
+  {
+    "code" : "R40",
+    "display" : "ORU - Unsolicited Report Alarm"
+  },
+  {
+    "code" : "R41",
+    "display" : "Observation Report Alert Acknowledgement"
+  },
+  {
+    "code" : "R42",
+    "display" : "ORU – Unsolicited Device Event Observation Message"
+  },
+  {
+    "code" : "R43",
+    "display" : "ORU – Unsolicited Patient-Device Association Observation Message"
+  },
+  {
+    "code" : "RAR",
+    "display" : "RAR - Pharmacy administration information query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "RDR",
+    "display" : "RDR - Pharmacy dispense information query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "RER",
+    "display" : "RER - Pharmacy encoded order information query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "RGR",
+    "display" : "RGR - Pharmacy dose information query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "ROR",
+    "display" : "ROR - Pharmacy prescription order query response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "S01",
+    "display" : "SRM/SRR - Request new appointment booking"
+  },
+  {
+    "code" : "S02",
+    "display" : "SRM/SRR - Request appointment rescheduling"
+  },
+  {
+    "code" : "S03",
+    "display" : "SRM/SRR - Request appointment modification"
+  },
+  {
+    "code" : "S04",
+    "display" : "SRM/SRR - Request appointment cancellation"
+  },
+  {
+    "code" : "S05",
+    "display" : "SRM/SRR - Request appointment discontinuation"
+  },
+  {
+    "code" : "S06",
+    "display" : "SRM/SRR - Request appointment deletion"
+  },
+  {
+    "code" : "S07",
+    "display" : "SRM/SRR - Request addition of service/resource on appointment"
+  },
+  {
+    "code" : "S08",
+    "display" : "SRM/SRR - Request modification of service/resource on appointment"
+  },
+  {
+    "code" : "S09",
+    "display" : "SRM/SRR - Request cancellation of service/resource on appointment"
+  },
+  {
+    "code" : "S10",
+    "display" : "SRM/SRR - Request discontinuation of service/resource on appointment"
+  },
+  {
+    "code" : "S11",
+    "display" : "SRM/SRR - Request deletion of service/resource on appointment"
+  },
+  {
+    "code" : "S12",
+    "display" : "SIU/ACK - Notification of new appointment booking"
+  },
+  {
+    "code" : "S13",
+    "display" : "SIU/ACK - Notification of appointment rescheduling"
+  },
+  {
+    "code" : "S14",
+    "display" : "SIU/ACK - Notification of appointment modification"
+  },
+  {
+    "code" : "S15",
+    "display" : "SIU/ACK - Notification of appointment cancellation"
+  },
+  {
+    "code" : "S16",
+    "display" : "SIU/ACK - Notification of appointment discontinuation"
+  },
+  {
+    "code" : "S17",
+    "display" : "SIU/ACK - Notification of appointment deletion"
+  },
+  {
+    "code" : "S18",
+    "display" : "SIU/ACK - Notification of addition of service/resource on appointment"
+  },
+  {
+    "code" : "S19",
+    "display" : "SIU/ACK - Notification of modification of service/resource on appointment"
+  },
+  {
+    "code" : "S20",
+    "display" : "SIU/ACK - Notification of cancellation of service/resource on appointment"
+  },
+  {
+    "code" : "S21",
+    "display" : "SIU/ACK - Notification of discontinuation of service/resource on appointment"
+  },
+  {
+    "code" : "S22",
+    "display" : "SIU/ACK - Notification of deletion of service/resource on appointment"
+  },
+  {
+    "code" : "S23",
+    "display" : "SIU/ACK - Notification of blocked schedule time slot(s)"
+  },
+  {
+    "code" : "S24",
+    "display" : "SIU/ACK - Notification of opened (\"unblocked\") schedule time slot(s)"
+  },
+  {
+    "code" : "S25",
+    "display" : "SQM/SQR - Schedule query message and response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "S26",
+    "display" : "SIU/ACK Notification that patient did not show up for schedule appointment"
+  },
+  {
+    "code" : "S27",
+    "display" : "SIU/ACK - Broadcast Notification of Scheduled Appointments"
+  },
+  {
+    "code" : "S28",
+    "display" : "SLR/SLS - Request new sterilization lot"
+  },
+  {
+    "code" : "S29",
+    "display" : "SLR/SLS - Request Sterilization lot deletion"
+  },
+  {
+    "code" : "S30",
+    "display" : "STI/STS - Request item"
+  },
+  {
+    "code" : "S31",
+    "display" : "SDR/SDS - Request anti-microbial device data"
+  },
+  {
+    "code" : "S32",
+    "display" : "SMD/SMS - Request anti-microbial device cycle data"
+  },
+  {
+    "code" : "S33",
+    "display" : "STC/ACK - Notification of sterilization configuration"
+  },
+  {
+    "code" : "S34",
+    "display" : "SLN/ACK - Notification of sterilization lot"
+  },
+  {
+    "code" : "S35",
+    "display" : "SLN/ACK - Notification of sterilization lot deletion"
+  },
+  {
+    "code" : "S36",
+    "display" : "SDN/ACK - Notification of anti-microbial device data"
+  },
+  {
+    "code" : "S37",
+    "display" : "SCN/ACK - Notification of anti-microbial device cycle data"
+  },
+  {
+    "code" : "T01",
+    "display" : "MDM/ACK - Original document notification"
+  },
+  {
+    "code" : "T02",
+    "display" : "MDM/ACK - Original document notification and content"
+  },
+  {
+    "code" : "T03",
+    "display" : "MDM/ACK - Document status change notification"
+  },
+  {
+    "code" : "T04",
+    "display" : "MDM/ACK - Document status change notification and content"
+  },
+  {
+    "code" : "T05",
+    "display" : "MDM/ACK - Document addendum notification"
+  },
+  {
+    "code" : "T06",
+    "display" : "MDM/ACK - Document addendum notification and content"
+  },
+  {
+    "code" : "T07",
+    "display" : "MDM/ACK - Document edit notification"
+  },
+  {
+    "code" : "T08",
+    "display" : "MDM/ACK - Document edit notification and content"
+  },
+  {
+    "code" : "T09",
+    "display" : "MDM/ACK - Document replacement notification"
+  },
+  {
+    "code" : "T10",
+    "display" : "MDM/ACK - Document replacement notification and content"
+  },
+  {
+    "code" : "T11",
+    "display" : "MDM/ACK - Document cancel notification"
+  },
+  {
+    "code" : "T12",
+    "display" : "QRY/DOC - Document query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "U01",
+    "display" : "ESU/ACK - Automated equipment status update"
+  },
+  {
+    "code" : "U02",
+    "display" : "ESR/ACK - Automated equipment status request"
+  },
+  {
+    "code" : "U03",
+    "display" : "SSU/ACK - Specimen status update"
+  },
+  {
+    "code" : "U04",
+    "display" : "SSR/ACK - specimen status request"
+  },
+  {
+    "code" : "U05",
+    "display" : "INU/ACK  - Automated equipment inventory update"
+  },
+  {
+    "code" : "U06",
+    "display" : "INR/ACK - Automated equipment inventory request"
+  },
+  {
+    "code" : "U07",
+    "display" : "EAC/ACK - Automated equipment command"
+  },
+  {
+    "code" : "U08",
+    "display" : "EAR/ACK - Automated equipment response"
+  },
+  {
+    "code" : "U09",
+    "display" : "EAN/ACK - Automated equipment notification"
+  },
+  {
+    "code" : "U10",
+    "display" : "TCU/ACK - Automated equipment test code settings update"
+  },
+  {
+    "code" : "U11",
+    "display" : "TCR/ACK - Automated equipment test code settings request"
+  },
+  {
+    "code" : "U12",
+    "display" : "LSU/ACK - Automated equipment log/service update"
+  },
+  {
+    "code" : "U13",
+    "display" : "LSR/ACK - Automated equipment log/service request"
+  },
+  {
+    "code" : "U14",
+    "display" : "INR/ACK – Automated Equipment Inventory Request"
+  },
+  {
+    "code" : "V01",
+    "display" : "VXQ - Query for vaccination record",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "V02",
+    "display" : "VXX - Response to vaccination query returning multiple PID matches",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "V03",
+    "display" : "VXR - Vaccination record response",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "V04",
+    "display" : "VXU - Unsolicited vaccination record update"
+  },
+  {
+    "code" : "Varies",
+    "display" : "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)"
+  },
+  {
+    "code" : "W01",
+    "display" : "ORU - Waveform result, unsolicited transmission of requested information",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "W02",
+    "display" : "QRF - Waveform result, response to query",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2011-01"
+    }]
+  },
+  {
+    "code" : "X01",
+    "display" : "PEX - Product experience",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "1997-03"
+    }]
+  }]
+}

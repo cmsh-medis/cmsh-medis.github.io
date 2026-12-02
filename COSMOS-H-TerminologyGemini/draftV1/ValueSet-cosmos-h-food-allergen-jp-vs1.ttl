@@ -1,0 +1,62 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-food-allergen-jp-vs1> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-food-allergen-jp-vs1"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet cosmos-h-food-allergen-jp-vs1</b></p><a name=\"cosmos-h-food-allergen-jp-vs1\"> </a><a name=\"hccosmos-h-food-allergen-jp-vs1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cosmos-h-food-allergen-jp.html\"><code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-01\">01</a></td><td style=\"color: #cccccc\">卵（鶏卵・全卵等）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-02\">02</a></td><td style=\"color: #cccccc\">乳（牛乳・乳製品）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-03\">03</a></td><td style=\"color: #cccccc\">小麦</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-04\">04</a></td><td style=\"color: #cccccc\">えび</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-05\">05</a></td><td style=\"color: #cccccc\">かに</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-06\">06</a></td><td style=\"color: #cccccc\">落花生（ピーナッツ）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-07\">07</a></td><td style=\"color: #cccccc\">そば</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-food-allergen-jp.html#cosmos-h-food-allergen-jp-08\">08</a></td><td style=\"color: #cccccc\">くるみ</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-food-allergen-jp-vs1"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHFoodAllergenJpVS1"] ;
+  fhir:ValueSet.title [ fhir:value "アレルギー食物_特定原材料8品目サブセット"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "アレルギー食物（食物アレルギー診療ガイドライン / 食品表示法 / HL7 FHIR AllergyIntolerance） の派生コード・マスタ: アレルギー食物_特定原材料8品目サブセット"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "01" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "02" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "03" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "04" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "05" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "06" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "07" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "08" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-food-allergen-jp-vs1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

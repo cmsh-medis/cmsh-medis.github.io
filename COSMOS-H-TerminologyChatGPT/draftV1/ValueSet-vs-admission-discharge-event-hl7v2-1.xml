@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="vs-admission-discharge-event-hl7v2-1"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ValueSet vs-admission-discharge-event-hl7v2-1</b></p><a name="vs-admission-discharge-event-hl7v2-1"> </a><a name="hcvs-admission-discharge-event-hl7v2-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><ul><li>Include these codes as defined in <a href="CodeSystem-cs-admission-discharge-event-hl7v2.html"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-cs-admission-discharge-event-hl7v2.html#cs-admission-discharge-event-hl7v2-A01">A01</a></td><td style="color: #cccccc">ADT/ACK - Admit/visit notification</td></tr><tr><td><a href="CodeSystem-cs-admission-discharge-event-hl7v2.html#cs-admission-discharge-event-hl7v2-A03">A03</a></td><td style="color: #cccccc">ADT/ACK -  Discharge/end visit</td></tr><tr><td><a href="CodeSystem-cs-admission-discharge-event-hl7v2.html#cs-admission-discharge-event-hl7v2-A11">A11</a></td><td style="color: #cccccc">ADT/ACK -  Cancel admit/visit notification</td></tr><tr><td><a href="CodeSystem-cs-admission-discharge-event-hl7v2.html#cs-admission-discharge-event-hl7v2-A13">A13</a></td><td style="color: #cccccc">ADT/ACK -  Cancel discharge/end visit</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1"/>
+  <name value="CosmosHAdmissionDischargeEventHl7v2VS1"/>
+  <title value="入院・退院・取消のADTイベント"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="https://hl7.org/fhir/R4/v2/0003/index.html&#xA;本成果物の業務用途別抽出案。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2"/>
+      <concept>
+        <code value="A01"/>
+      </concept>
+      <concept>
+        <code value="A03"/>
+      </concept>
+      <concept>
+        <code value="A11"/>
+      </concept>
+      <concept>
+        <code value="A13"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

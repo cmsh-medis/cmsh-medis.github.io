@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-first-or-revisit-category-mhlw"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-first-or-revisit-category-mhlw</b></p><a name="cosmos-h-first-or-revisit-category-mhlw"> </a><a name="hccosmos-h-first-or-revisit-category-mhlw"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">1<a name="cosmos-h-first-or-revisit-category-mhlw-1"> </a></td><td>初診</td><td>1</td><td>1</td><td>First Visit / Initial Consultation</td><td>診療報酬点数表 A000 初診料対象</td></tr><tr><td style="white-space:nowrap">2<a name="cosmos-h-first-or-revisit-category-mhlw-2"> </a></td><td>再診</td><td>2</td><td>1</td><td>Revisit / Follow-up Consultation</td><td>診療報酬点数表 A001 再診料対象</td></tr><tr><td style="white-space:nowrap">3<a name="cosmos-h-first-or-revisit-category-mhlw-3"> </a></td><td>外来診療料対象（200床以上病院再診）</td><td>3</td><td>1</td><td>Outpatient Clinic Fee (200+ beds)</td><td>診療報酬点数表 A002 外来診療料対象</td></tr><tr><td style="white-space:nowrap">4<a name="cosmos-h-first-or-revisit-category-mhlw-4"> </a></td><td>同日再診（2回目以降受診）</td><td>4</td><td>1</td><td>Same-day Revisit</td><td>同日複数科・同日再受診</td></tr><tr><td style="white-space:nowrap">5<a name="cosmos-h-first-or-revisit-category-mhlw-5"> </a></td><td>電話等再診・オンライン診療</td><td>5</td><td>1</td><td>Telemedicine / Phone Revisit</td><td>情報通信機器を用いた診療</td></tr><tr><td style="white-space:nowrap">9<a name="cosmos-h-first-or-revisit-category-mhlw-9"> </a></td><td>初再診区分対象外（健診・自費・書類のみ等）</td><td>6</td><td>1</td><td>Not Applicable</td><td>保険診療初再診対象外</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHFirstOrRevisitCategoryMhlwCS"/>
+  <title value="初再診区分（厚生労働省 診療報酬点数表 基本診療料 / JAHIS 外来データ交換規約）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="厚生労働省 診療報酬点数表（初診料・再診料・外来診療料）および JAHIS に準拠した初再診区分コードマスタ&#xA;出典（原資料記載）: 厚生労働省 診療報酬点数表 第1章 第1部 初・再診料 / JAHIS 外来オーダデータ交換規約"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="6"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="1"/>
+    <display value="初診"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="First Visit / Initial Consultation"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="診療報酬点数表 A000 初診料対象"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="再診"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Revisit / Follow-up Consultation"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="診療報酬点数表 A001 再診料対象"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="外来診療料対象（200床以上病院再診）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Outpatient Clinic Fee (200+ beds)"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="診療報酬点数表 A002 外来診療料対象"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="同日再診（2回目以降受診）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Same-day Revisit"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="同日複数科・同日再受診"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="電話等再診・オンライン診療"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Telemedicine / Phone Revisit"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="情報通信機器を用いた診療"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="9"/>
+    <display value="初再診区分対象外（健診・自費・書類のみ等）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Not Applicable"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="保険診療初再診対象外"/>
+    </property>
+  </concept>
+</CodeSystem>

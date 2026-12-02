@@ -1,0 +1,70 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-admission-status-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-admission-status-fhir</b></p><a name=\"cs-admission-status-fhir\"> </a><a name=\"hccs-admission-status-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">planned<a name=\"cs-admission-status-fhir-planned\"> </a></td><td>Planned</td><td>The Encounter has not yet started.</td></tr><tr><td style=\"white-space:nowrap\">arrived<a name=\"cs-admission-status-fhir-arrived\"> </a></td><td>Arrived</td><td>The Patient is present for the encounter, however is not currently meeting with a practitioner.</td></tr><tr><td style=\"white-space:nowrap\">triaged<a name=\"cs-admission-status-fhir-triaged\"> </a></td><td>Triaged</td><td>The patient has been assessed for the priority of their treatment based on the severity of their condition.</td></tr><tr><td style=\"white-space:nowrap\">in-progress<a name=\"cs-admission-status-fhir-in-progress\"> </a></td><td>In Progress</td><td>The Encounter has begun and the patient is present / the practitioner and the patient are meeting.</td></tr><tr><td style=\"white-space:nowrap\">onleave<a name=\"cs-admission-status-fhir-onleave\"> </a></td><td>On Leave</td><td>The Encounter has begun, but the patient is temporarily on leave.</td></tr><tr><td style=\"white-space:nowrap\">finished<a name=\"cs-admission-status-fhir-finished\"> </a></td><td>Finished</td><td>The Encounter has ended.</td></tr><tr><td style=\"white-space:nowrap\">cancelled<a name=\"cs-admission-status-fhir-cancelled\"> </a></td><td>Cancelled</td><td>The Encounter has ended before it has begun.</td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cs-admission-status-fhir-entered-in-error\"> </a></td><td>Entered in Error</td><td>This instance should not have been part of this patient's medical record.</td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"cs-admission-status-fhir-unknown\"> </a></td><td>Unknown</td><td>The encounter status is unknown. Note that &quot;unknown&quot; is a value of last resort and every attempt should be made to provide a meaningful value other than &quot;unknown&quot;.</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir",
+  "name" : "CosmosHAdmissionStatusFhirCS",
+  "title" : "入院・病床移動・外泊・退院ステータス：EncounterStatus",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。\n\nコード体系URI：http://hl7.org/fhir/encounter-status\n\n出典の版・時点：4.0.1\n\n収載範囲：Current state of the encounter.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 9,
+  "concept" : [{
+    "code" : "planned",
+    "display" : "Planned",
+    "definition" : "The Encounter has not yet started."
+  },
+  {
+    "code" : "arrived",
+    "display" : "Arrived",
+    "definition" : "The Patient is present for the encounter, however is not currently meeting with a practitioner."
+  },
+  {
+    "code" : "triaged",
+    "display" : "Triaged",
+    "definition" : "The patient has been assessed for the priority of their treatment based on the severity of their condition."
+  },
+  {
+    "code" : "in-progress",
+    "display" : "In Progress",
+    "definition" : "The Encounter has begun and the patient is present / the practitioner and the patient are meeting."
+  },
+  {
+    "code" : "onleave",
+    "display" : "On Leave",
+    "definition" : "The Encounter has begun, but the patient is temporarily on leave."
+  },
+  {
+    "code" : "finished",
+    "display" : "Finished",
+    "definition" : "The Encounter has ended."
+  },
+  {
+    "code" : "cancelled",
+    "display" : "Cancelled",
+    "definition" : "The Encounter has ended before it has begun."
+  },
+  {
+    "code" : "entered-in-error",
+    "display" : "Entered in Error",
+    "definition" : "This instance should not have been part of this patient's medical record."
+  },
+  {
+    "code" : "unknown",
+    "display" : "Unknown",
+    "definition" : "The encounter status is unknown. Note that \"unknown\" is a value of last resort and every attempt should be made to provide a meaningful value other than \"unknown\"."
+  }]
+}

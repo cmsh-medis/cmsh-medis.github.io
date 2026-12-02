@@ -1,0 +1,45 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-order-priority-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-order-priority-hl7v2</b></p><a name=\"cs-order-priority-hl7v2\"> </a><a name=\"hccs-order-priority-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"cs-order-priority-hl7v2-A\"> </a></td><td>As soon as possible (a priority lower than stat)</td></tr><tr><td style=\"white-space:nowrap\">P<a name=\"cs-order-priority-hl7v2-P\"> </a></td><td>Preoperative (to be done prior to surgery)</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"cs-order-priority-hl7v2-R\"> </a></td><td>Routine</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"cs-order-priority-hl7v2-S\"> </a></td><td>Stat (do immediately)</td></tr><tr><td style=\"white-space:nowrap\">T<a name=\"cs-order-priority-hl7v2-T\"> </a></td><td>Timing critical (do as near as possible to requested time)</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2",
+  "name" : "CosmosHOrderPriorityHl7v2CS",
+  "title" : "オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0027\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0027 ( PRIORITY (COMPONENT 6 QTY/TIMING[735]))\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0027/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 5,
+  "concept" : [{
+    "code" : "A",
+    "display" : "As soon as possible (a priority lower than stat)"
+  },
+  {
+    "code" : "P",
+    "display" : "Preoperative (to be done prior to surgery)"
+  },
+  {
+    "code" : "R",
+    "display" : "Routine"
+  },
+  {
+    "code" : "S",
+    "display" : "Stat (do immediately)"
+  },
+  {
+    "code" : "T",
+    "display" : "Timing critical (do as near as possible to requested time)"
+  }]
+}

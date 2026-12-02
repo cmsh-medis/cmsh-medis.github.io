@@ -1,0 +1,41 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-abo-loinc",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-abo-loinc</b></p><a name=\"cs-abo-loinc\"> </a><a name=\"hccs-abo-loinc\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">LA19710-5<a name=\"cs-abo-loinc-LA19710-5\"> </a></td><td>Group A</td></tr><tr><td style=\"white-space:nowrap\">LA19709-7<a name=\"cs-abo-loinc-LA19709-7\"> </a></td><td>Group B</td></tr><tr><td style=\"white-space:nowrap\">LA19708-9<a name=\"cs-abo-loinc-LA19708-9\"> </a></td><td>Group O</td></tr><tr><td style=\"white-space:nowrap\">LA28449-9<a name=\"cs-abo-loinc-LA28449-9\"> </a></td><td>Group AB</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc",
+  "name" : "CosmosHAboLoincCS",
+  "title" : "ABO血液型：ABO血液型（LOINC LL2419-1）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。\n\nコード体系URI：http://loinc.org\n\n出典の版・時点：LOINC 2.81\n\n収載範囲：回答リストLL2419-1全4値\n\n引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL2419-1/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "LA19710-5",
+    "display" : "Group A"
+  },
+  {
+    "code" : "LA19709-7",
+    "display" : "Group B"
+  },
+  {
+    "code" : "LA19708-9",
+    "display" : "Group O"
+  },
+  {
+    "code" : "LA28449-9",
+    "display" : "Group AB"
+  }]
+}

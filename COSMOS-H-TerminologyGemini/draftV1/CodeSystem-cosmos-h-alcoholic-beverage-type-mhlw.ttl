@@ -1,0 +1,311 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcoholic-beverage-type-mhlw> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-alcoholic-beverage-type-mhlw"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-alcoholic-beverage-type-mhlw</b></p><a name=\"cosmos-h-alcoholic-beverage-type-mhlw\"> </a><a name=\"hccosmos-h-alcoholic-beverage-type-mhlw\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>標準アルコール度数</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>純アルコール約20g換算目安</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcoholic-beverage-type-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">01<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-01\"> </a></td><td>清酒（日本酒）</td><td>1</td><td>1</td><td>15%</td><td>1合（180mL）あたり約22g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">02<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-02\"> </a></td><td>ビール</td><td>2</td><td>1</td><td>5%</td><td>中瓶1本（500mL）あたり約20g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">03<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-03\"> </a></td><td>焼酎（25度）</td><td>3</td><td>1</td><td>25%</td><td>0.6合（約110mL）あたり約22g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">04<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-04\"> </a></td><td>焼酎（35度）</td><td>4</td><td>1</td><td>35%</td><td>約80mLあたり約22g</td><td>厚生労働省 国民健康・栄養調査 飲酒区分</td></tr><tr><td style=\"white-space:nowrap\">05<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-05\"> </a></td><td>ウイスキー・ブランデー</td><td>5</td><td>1</td><td>43%</td><td>ダブル1杯（60mL）あたり約20g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">06<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-06\"> </a></td><td>ワイン（果実酒）</td><td>6</td><td>1</td><td>12%</td><td>グラス2杯（240mL）あたり約23g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">07<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-07\"> </a></td><td>チューハイ・サワー</td><td>7</td><td>1</td><td>7%</td><td>缶1本（350mL）あたり約20g</td><td>厚生労働省 特定保健指導 飲酒量換算（1単位目安）</td></tr><tr><td style=\"white-space:nowrap\">08<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-08\"> </a></td><td>発泡酒・第3のビール</td><td>8</td><td>1</td><td>5%</td><td>500mLあたり約20g</td><td>厚生労働省 国民健康・栄養調査 飲酒区分</td></tr><tr><td style=\"white-space:nowrap\">09<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-09\"> </a></td><td>梅酒・リキュール類</td><td>9</td><td>1</td><td>12%</td><td>200mLあたり約19g</td><td>厚生労働省 国民健康・栄養調査 飲酒区分</td></tr><tr><td style=\"white-space:nowrap\">99<a name=\"cosmos-h-alcoholic-beverage-type-mhlw-99\"> </a></td><td>その他の酒類</td><td>10</td><td>1</td><td>-</td><td>-</td><td>その他アルコール飲料</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcoholic-beverage-type-mhlw"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAlcoholicBeverageTypeMhlwCS"] ;
+  fhir:CodeSystem.title [ fhir:value "飲酒の種類（厚生労働省 特定保健指導・国民健康栄養調査準拠）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "厚生労働省 特定健康診査・特定保健指導（純アルコール量換算目安）および国民健康・栄養調査に準拠した酒類コードマスタ\n出典（原資料記載）: 厚生労働省 標準的な健診・保健指導プログラム / 厚生労働省 健康に配慮した飲酒に関するガイドライン"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "10"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "標準アルコール度数" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "純アルコール約20g換算目安" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-g" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "清酒（日本酒）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "15%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1合（180mL）あたり約22g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ビール" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "中瓶1本（500mL）あたり約20g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "焼酎（25度）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "25%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "0.6合（約110mL）あたり約22g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "焼酎（35度）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "35%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "約80mLあたり約22g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 国民健康・栄養調査 飲酒区分" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ウイスキー・ブランデー" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "43%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "ダブル1杯（60mL）あたり約20g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ワイン（果実酒）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "グラス2杯（240mL）あたり約23g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "チューハイ・サワー" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "缶1本（350mL）あたり約20g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 特定保健指導 飲酒量換算（1単位目安）" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "発泡酒・第3のビール" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "500mLあたり約20g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 国民健康・栄養調査 飲酒区分" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "梅酒・リキュール類" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12%" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "200mLあたり約19g" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "厚生労働省 国民健康・栄養調査 飲酒区分" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "99" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "その他の酒類" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "-" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "-" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "その他アルコール飲料" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcoholic-beverage-type-mhlw.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

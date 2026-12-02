@@ -1,0 +1,247 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-test-minor-category-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-test-minor-category-hl7v2</b></p><a name=\"cs-test-minor-category-hl7v2\"> </a><a name=\"hccs-test-minor-category-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style=\"white-space:nowrap\">AU<a name=\"cs-test-minor-category-hl7v2-AU\"> </a></td><td>Audiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BG<a name=\"cs-test-minor-category-hl7v2-BG\"> </a></td><td>Blood Gases</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLB<a name=\"cs-test-minor-category-hl7v2-BLB\"> </a></td><td>Blood Bank</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CG<a name=\"cs-test-minor-category-hl7v2-CG\"> </a></td><td>Cytogenetics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CH<a name=\"cs-test-minor-category-hl7v2-CH\"> </a></td><td>Chemistry</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-test-minor-category-hl7v2-CP\"> </a></td><td>Cytopathology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cs-test-minor-category-hl7v2-CT\"> </a></td><td>CAT Scan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CTH<a name=\"cs-test-minor-category-hl7v2-CTH\"> </a></td><td>Cardiac Catheterization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUS<a name=\"cs-test-minor-category-hl7v2-CUS\"> </a></td><td>Cardiac Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EC<a name=\"cs-test-minor-category-hl7v2-EC\"> </a></td><td>Electrocardiac (e.g., EKG,  EEC, Holter)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EN<a name=\"cs-test-minor-category-hl7v2-EN\"> </a></td><td>Electroneuro (EEG, EMG,EP,PSG)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GE<a name=\"cs-test-minor-category-hl7v2-GE\"> </a></td><td>Genetics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HM<a name=\"cs-test-minor-category-hl7v2-HM\"> </a></td><td>Hematology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ICU<a name=\"cs-test-minor-category-hl7v2-ICU\"> </a></td><td>Bedside ICU Monitoring</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IMG<a name=\"cs-test-minor-category-hl7v2-IMG\"> </a></td><td>Diagnostic Imaging</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">IMM<a name=\"cs-test-minor-category-hl7v2-IMM\"> </a></td><td>Immunology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LAB<a name=\"cs-test-minor-category-hl7v2-LAB\"> </a></td><td>Laboratory</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MB<a name=\"cs-test-minor-category-hl7v2-MB\"> </a></td><td>Microbiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MCB<a name=\"cs-test-minor-category-hl7v2-MCB\"> </a></td><td>Mycobacteriology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYC<a name=\"cs-test-minor-category-hl7v2-MYC\"> </a></td><td>Mycology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NMR<a name=\"cs-test-minor-category-hl7v2-NMR\"> </a></td><td>Nuclear Magnetic Resonance</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NMS<a name=\"cs-test-minor-category-hl7v2-NMS\"> </a></td><td>Nuclear Medicine Scan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NRS<a name=\"cs-test-minor-category-hl7v2-NRS\"> </a></td><td>Nursing Service Measures</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OSL<a name=\"cs-test-minor-category-hl7v2-OSL\"> </a></td><td>Outside Lab</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cs-test-minor-category-hl7v2-OT\"> </a></td><td>Occupational Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OTH<a name=\"cs-test-minor-category-hl7v2-OTH\"> </a></td><td>Other</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OUS<a name=\"cs-test-minor-category-hl7v2-OUS\"> </a></td><td>OB Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAR<a name=\"cs-test-minor-category-hl7v2-PAR\"> </a></td><td>Parasitology</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">PAT<a name=\"cs-test-minor-category-hl7v2-PAT\"> </a></td><td>Pathology (gross &amp; histopath, not surgical)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">PF<a name=\"cs-test-minor-category-hl7v2-PF\"> </a></td><td>Pulmonary Function</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHR<a name=\"cs-test-minor-category-hl7v2-PHR\"> </a></td><td>Pharmacy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHY<a name=\"cs-test-minor-category-hl7v2-PHY\"> </a></td><td>Physician (Hx. Dx, admission note, etc.)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cs-test-minor-category-hl7v2-PT\"> </a></td><td>Physical Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RAD<a name=\"cs-test-minor-category-hl7v2-RAD\"> </a></td><td>Radiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RC<a name=\"cs-test-minor-category-hl7v2-RC\"> </a></td><td>Respiratory Care (therapy)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RT<a name=\"cs-test-minor-category-hl7v2-RT\"> </a></td><td>Radiation Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RUS<a name=\"cs-test-minor-category-hl7v2-RUS\"> </a></td><td>Radiology Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RX<a name=\"cs-test-minor-category-hl7v2-RX\"> </a></td><td>Radiograph</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SP<a name=\"cs-test-minor-category-hl7v2-SP\"> </a></td><td>Surgical Pathology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SR<a name=\"cs-test-minor-category-hl7v2-SR\"> </a></td><td>Serology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TX<a name=\"cs-test-minor-category-hl7v2-TX\"> </a></td><td>Toxicology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">URN<a name=\"cs-test-minor-category-hl7v2-URN\"> </a></td><td>Urinalysis</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">VR<a name=\"cs-test-minor-category-hl7v2-VR\"> </a></td><td>Virology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VUS<a name=\"cs-test-minor-category-hl7v2-VUS\"> </a></td><td>Vascular Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">XRC<a name=\"cs-test-minor-category-hl7v2-XRC\"> </a></td><td>Cineradiograph</td><td/><td/></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2",
+  "name" : "CosmosHTestMinorCategoryHl7v2CS",
+  "title" : "検査種別（小区分）：v2 DIAGNOSTIC SERVICE SECTION ID",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0074\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0074 ( DIAGNOSTIC SERVICE SECTION ID)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0074/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 45,
+  "property" : [{
+    "code" : "source-7",
+    "description" : "属性:status",
+    "type" : "string"
+  },
+  {
+    "code" : "source-8",
+    "description" : "属性:deprecationDate",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "AU",
+    "display" : "Audiology"
+  },
+  {
+    "code" : "BG",
+    "display" : "Blood Gases"
+  },
+  {
+    "code" : "BLB",
+    "display" : "Blood Bank"
+  },
+  {
+    "code" : "CG",
+    "display" : "Cytogenetics"
+  },
+  {
+    "code" : "CH",
+    "display" : "Chemistry"
+  },
+  {
+    "code" : "CP",
+    "display" : "Cytopathology"
+  },
+  {
+    "code" : "CT",
+    "display" : "CAT Scan"
+  },
+  {
+    "code" : "CTH",
+    "display" : "Cardiac Catheterization"
+  },
+  {
+    "code" : "CUS",
+    "display" : "Cardiac Ultrasound"
+  },
+  {
+    "code" : "EC",
+    "display" : "Electrocardiac (e.g., EKG,  EEC, Holter)"
+  },
+  {
+    "code" : "EN",
+    "display" : "Electroneuro (EEG, EMG,EP,PSG)"
+  },
+  {
+    "code" : "GE",
+    "display" : "Genetics"
+  },
+  {
+    "code" : "HM",
+    "display" : "Hematology"
+  },
+  {
+    "code" : "ICU",
+    "display" : "Bedside ICU Monitoring"
+  },
+  {
+    "code" : "IMG",
+    "display" : "Diagnostic Imaging",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "IMM",
+    "display" : "Immunology"
+  },
+  {
+    "code" : "LAB",
+    "display" : "Laboratory"
+  },
+  {
+    "code" : "MB",
+    "display" : "Microbiology"
+  },
+  {
+    "code" : "MCB",
+    "display" : "Mycobacteriology"
+  },
+  {
+    "code" : "MYC",
+    "display" : "Mycology"
+  },
+  {
+    "code" : "NMR",
+    "display" : "Nuclear Magnetic Resonance"
+  },
+  {
+    "code" : "NMS",
+    "display" : "Nuclear Medicine Scan"
+  },
+  {
+    "code" : "NRS",
+    "display" : "Nursing Service Measures"
+  },
+  {
+    "code" : "OSL",
+    "display" : "Outside Lab"
+  },
+  {
+    "code" : "OT",
+    "display" : "Occupational Therapy"
+  },
+  {
+    "code" : "OTH",
+    "display" : "Other"
+  },
+  {
+    "code" : "OUS",
+    "display" : "OB Ultrasound"
+  },
+  {
+    "code" : "PAR",
+    "display" : "Parasitology",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "PAT",
+    "display" : "Pathology (gross & histopath, not surgical)",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "PF",
+    "display" : "Pulmonary Function"
+  },
+  {
+    "code" : "PHR",
+    "display" : "Pharmacy"
+  },
+  {
+    "code" : "PHY",
+    "display" : "Physician (Hx. Dx, admission note, etc.)"
+  },
+  {
+    "code" : "PT",
+    "display" : "Physical Therapy"
+  },
+  {
+    "code" : "RAD",
+    "display" : "Radiology"
+  },
+  {
+    "code" : "RC",
+    "display" : "Respiratory Care (therapy)"
+  },
+  {
+    "code" : "RT",
+    "display" : "Radiation Therapy"
+  },
+  {
+    "code" : "RUS",
+    "display" : "Radiology Ultrasound"
+  },
+  {
+    "code" : "RX",
+    "display" : "Radiograph"
+  },
+  {
+    "code" : "SP",
+    "display" : "Surgical Pathology"
+  },
+  {
+    "code" : "SR",
+    "display" : "Serology"
+  },
+  {
+    "code" : "TX",
+    "display" : "Toxicology"
+  },
+  {
+    "code" : "URN",
+    "display" : "Urinalysis",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "deprecated"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "2000-11"
+    }]
+  },
+  {
+    "code" : "VR",
+    "display" : "Virology"
+  },
+  {
+    "code" : "VUS",
+    "display" : "Vascular Ultrasound"
+  },
+  {
+    "code" : "XRC",
+    "display" : "Cineradiograph"
+  }]
+}

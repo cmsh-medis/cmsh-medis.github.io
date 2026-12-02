@@ -1,0 +1,938 @@
+[{
+  "id" : "cosmos-h-abo-blood-type-jahis-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-abo-blood-type-jahis-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHAboBloodTypeJahisHl7CS"
+},
+{
+  "id" : "cosmos-h-active-antimicrobial-agent-atc",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc",
+  "version" : "0.1.0",
+  "name" : "CosmosHActiveAntimicrobialAgentAtcCS"
+},
+{
+  "id" : "cosmos-h-administration-device-hl7-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-device-hl7-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdministrationDeviceHl7JahisCS"
+},
+{
+  "id" : "cosmos-h-administration-method-hl7-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-method-hl7-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdministrationMethodHl7JahisCS"
+},
+{
+  "id" : "cosmos-h-administrative-gender-hl7fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administrative-gender-hl7fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdministrativeGenderHl7fhirCS"
+},
+{
+  "id" : "cosmos-h-administrative-gender-hl7v25",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administrative-gender-hl7v25",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdministrativeGenderHl7v25CS"
+},
+{
+  "id" : "cosmos-h-admission-source-dpc-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-admission-source-dpc-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdmissionSourceDpcFhirCS"
+},
+{
+  "id" : "cosmos-h-adt-event-category-hl7-ssmix2",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdtEventCategoryHl7Ssmix2CS"
+},
+{
+  "id" : "cosmos-h-alcohol-use-status-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHAlcoholUseStatusMhlwCS"
+},
+{
+  "id" : "cosmos-h-alcoholic-beverage-type-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcoholic-beverage-type-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHAlcoholicBeverageTypeMhlwCS"
+},
+{
+  "id" : "cosmos-h-allergy-severity-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-allergy-severity-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAllergySeverityFhirCS"
+},
+{
+  "id" : "cosmos-h-ambulance-transport-status-dpc",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-ambulance-transport-status-dpc",
+  "version" : "0.1.0",
+  "name" : "CosmosHAmbulanceTransportStatusDpcCS"
+},
+{
+  "id" : "cosmos-h-appointment-priority-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-priority-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAppointmentPriorityFhirCS"
+},
+{
+  "id" : "cosmos-h-appointment-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-status-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAppointmentStatusFhirCS"
+},
+{
+  "id" : "cosmos-h-bed-availability-status-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-bed-availability-status-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHBedAvailabilityStatusHl7CS"
+},
+{
+  "id" : "cosmos-h-bone-marrow-transplant-status",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-bone-marrow-transplant-status",
+  "version" : "0.1.0",
+  "name" : "CosmosHBoneMarrowTransplantStatusCS"
+},
+{
+  "id" : "cosmos-h-care-delivery-modality-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-care-delivery-modality-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHCareDeliveryModalityFhirCS"
+},
+{
+  "id" : "cosmos-h-clinical-department-category-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-category-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalDepartmentCategoryJpCS"
+},
+{
+  "id" : "cosmos-h-clinical-department-mhlw-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalDepartmentMhlwJahisCS"
+},
+{
+  "id" : "cosmos-h-clinical-pathway-outcome-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-pathway-outcome-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalPathwayOutcomeJpCS"
+},
+{
+  "id" : "cosmos-h-clinical-subdepartment-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-subdepartment-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalSubdepartmentJpCS"
+},
+{
+  "id" : "cosmos-h-condition-outcome-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-condition-outcome-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHConditionOutcomeJpCS"
+},
+{
+  "id" : "cosmos-h-consciousness-level-gcs",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-consciousness-level-gcs",
+  "version" : "0.1.0",
+  "name" : "CosmosHConsciousnessLevelGcsCS"
+},
+{
+  "id" : "cosmos-h-consciousness-level-jcs",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-consciousness-level-jcs",
+  "version" : "0.1.0",
+  "name" : "CosmosHConsciousnessLevelJcsCS"
+},
+{
+  "id" : "cosmos-h-contrast-media-allergen-category",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-contrast-media-allergen-category",
+  "version" : "0.1.0",
+  "name" : "CosmosHContrastMediaAllergenCategoryCS"
+},
+{
+  "id" : "cosmos-h-diagnosis-category-dpc-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-category-dpc-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosisCategoryDpcFhirCS"
+},
+{
+  "id" : "cosmos-h-diagnosis-modifier-medis-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-modifier-medis-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosisModifierMedisMhlwCS"
+},
+{
+  "id" : "cosmos-h-diagnosis-past-history-medis-icd10",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-past-history-medis-icd10",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosisPastHistoryMedisIcd10CS"
+},
+{
+  "id" : "cosmos-h-diagnostic-report-status-fhir-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosticReportStatusFhirHl7CS"
+},
+{
+  "id" : "cosmos-h-discharge-destination-dpc-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-destination-dpc-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHDischargeDestinationDpcFhirCS"
+},
+{
+  "id" : "cosmos-h-discharge-outcome-dpc",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-outcome-dpc",
+  "version" : "0.1.0",
+  "name" : "CosmosHDischargeOutcomeDpcCS"
+},
+{
+  "id" : "cosmos-h-dosage-form-abbreviation-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHDosageFormAbbreviationJahisCS"
+},
+{
+  "id" : "cosmos-h-dpc-classification-category-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dpc-classification-category-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHDpcClassificationCategoryMhlwCS"
+},
+{
+  "id" : "cosmos-h-drug-allergen-atc-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-drug-allergen-atc-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHDrugAllergenAtcJpCS"
+},
+{
+  "id" : "cosmos-h-electronic-claim-type-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-electronic-claim-type-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHElectronicClaimTypeMhlwCS"
+},
+{
+  "id" : "cosmos-h-encounter-location-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-encounter-location-status-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHEncounterLocationStatusFhirCS"
+},
+{
+  "id" : "cosmos-h-encounter-visit-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-encounter-visit-status-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHEncounterVisitStatusFhirCS"
+},
+{
+  "id" : "cosmos-h-examination-execution-status-ihe-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-execution-status-ihe-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHExaminationExecutionStatusIheFhirCS"
+},
+{
+  "id" : "cosmos-h-examination-major-category-jahis-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-major-category-jahis-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHExaminationMajorCategoryJahisHl7CS"
+},
+{
+  "id" : "cosmos-h-examination-minor-category-jahis-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-minor-category-jahis-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHExaminationMinorCategoryJahisHl7CS"
+},
+{
+  "id" : "cosmos-h-examination-reception-status-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-reception-status-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHExaminationReceptionStatusJahisCS"
+},
+{
+  "id" : "cosmos-h-first-or-revisit-category-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHFirstOrRevisitCategoryMhlwCS"
+},
+{
+  "id" : "cosmos-h-food-allergen-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHFoodAllergenJpCS"
+},
+{
+  "id" : "cosmos-h-gender-iso",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-gender-iso",
+  "version" : "0.1.0",
+  "name" : "CosmosHGenderIsoCS"
+},
+{
+  "id" : "cosmos-h-healthcare-license-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHHealthcareLicenseJpCS"
+},
+{
+  "id" : "cosmos-h-imaging-modality-dicom-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHImagingModalityDicomJahisCS"
+},
+{
+  "id" : "cosmos-h-implant-anatomical-site-snomed-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-implant-anatomical-site-snomed-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHImplantAnatomicalSiteSnomedFhirCS"
+},
+{
+  "id" : "cosmos-h-implantable-medical-device-fhir-udi",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-implantable-medical-device-fhir-udi",
+  "version" : "0.1.0",
+  "name" : "CosmosHImplantableMedicalDeviceFhirUdiCS"
+},
+{
+  "id" : "cosmos-h-infectious-disease-test-jlac",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-infectious-disease-test-jlac",
+  "version" : "0.1.0",
+  "name" : "CosmosHInfectiousDiseaseTestJlacCS"
+},
+{
+  "id" : "cosmos-h-injection-procedure-type-mhlw-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-injection-procedure-type-mhlw-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHInjectionProcedureTypeMhlwJahisCS"
+},
+{
+  "id" : "cosmos-h-inpatient-outpatient-class-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHInpatientOutpatientClassHl7CS"
+},
+{
+  "id" : "cosmos-h-insurance-category-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-insurance-category-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHInsuranceCategoryJpCS"
+},
+{
+  "id" : "cosmos-h-irregular-antibody-transfusion-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-irregular-antibody-transfusion-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHIrregularAntibodyTransfusionJpCS"
+},
+{
+  "id" : "cosmos-h-lab-abnormal-flag-hl7-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHLabAbnormalFlagHl7FhirCS"
+},
+{
+  "id" : "cosmos-h-lab-result-unit-ucum-jlac",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-result-unit-ucum-jlac",
+  "version" : "0.1.0",
+  "name" : "CosmosHLabResultUnitUcumJlacCS"
+},
+{
+  "id" : "cosmos-h-lab-result-value-type-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-result-value-type-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHLabResultValueTypeHl7CS"
+},
+{
+  "id" : "cosmos-h-lactation-status-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lactation-status-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHLactationStatusJahisCS"
+},
+{
+  "id" : "cosmos-h-language-bcp47",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47",
+  "version" : "0.1.0",
+  "name" : "CosmosHLanguageBcp47CS"
+},
+{
+  "id" : "cosmos-h-long-term-care-eligibility-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-long-term-care-eligibility-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHLongTermCareEligibilityJpCS"
+},
+{
+  "id" : "cosmos-h-long-term-care-level-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-long-term-care-level-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHLongTermCareLevelMhlwCS"
+},
+{
+  "id" : "cosmos-h-medical-institution-type-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medical-institution-type-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHMedicalInstitutionTypeJpCS"
+},
+{
+  "id" : "cosmos-h-medication-dose-unit-jahis-ucum",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-dose-unit-jahis-ucum",
+  "version" : "0.1.0",
+  "name" : "CosmosHMedicationDoseUnitJahisUcumCS"
+},
+{
+  "id" : "cosmos-h-medication-master-hot-yj",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-master-hot-yj",
+  "version" : "0.1.0",
+  "name" : "CosmosHMedicationMasterHotYjCS"
+},
+{
+  "id" : "cosmos-h-mental-disability-grade-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-mental-disability-grade-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHMentalDisabilityGradeJpCS"
+},
+{
+  "id" : "cosmos-h-narcotic-poison-category-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHNarcoticPoisonCategoryJpCS"
+},
+{
+  "id" : "cosmos-h-nationality-iso3166-1",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1",
+  "version" : "0.1.0",
+  "name" : "CosmosHNationalityIso31661CS"
+},
+{
+  "id" : "cosmos-h-nhi-drug-price-standard-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nhi-drug-price-standard-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHNhiDrugPriceStandardMhlwCS"
+},
+{
+  "id" : "cosmos-h-order-control-code-hl7-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-control-code-hl7-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderControlCodeHl7JahisCS"
+},
+{
+  "id" : "cosmos-h-order-entry-intent-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-entry-intent-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderEntryIntentFhirCS"
+},
+{
+  "id" : "cosmos-h-order-priority-hl7-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderPriorityHl7FhirCS"
+},
+{
+  "id" : "cosmos-h-order-status-fhir-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-status-fhir-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderStatusFhirHl7CS"
+},
+{
+  "id" : "cosmos-h-other-allergen-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-other-allergen-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHOtherAllergenFhirCS"
+},
+{
+  "id" : "cosmos-h-outcome-category-mhlw-rece",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-outcome-category-mhlw-rece",
+  "version" : "0.1.0",
+  "name" : "CosmosHOutcomeCategoryMhlwReceCS"
+},
+{
+  "id" : "cosmos-h-outpatient-reception-status-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-outpatient-reception-status-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHOutpatientReceptionStatusJpCS"
+},
+{
+  "id" : "cosmos-h-patient-relationship-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHPatientRelationshipHl7CS"
+},
+{
+  "id" : "cosmos-h-pharmacy-type-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-pharmacy-type-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHPharmacyTypeJpCS"
+},
+{
+  "id" : "cosmos-h-physical-disability-grade-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-physical-disability-grade-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHPhysicalDisabilityGradeJpCS"
+},
+{
+  "id" : "cosmos-h-post-discharge-care-transition-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-post-discharge-care-transition-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHPostDischargeCareTransitionJpCS"
+},
+{
+  "id" : "cosmos-h-postal-code-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-postal-code-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHPostalCodeJpCS"
+},
+{
+  "id" : "cosmos-h-prefecture-jis-x0401",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrefectureJisX0401CS"
+},
+{
+  "id" : "cosmos-h-prescription-category-jahis-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-category-jahis-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrescriptionCategoryJahisFhirCS"
+},
+{
+  "id" : "cosmos-h-prescription-dosage-instruction-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrescriptionDosageInstructionJahisCS"
+},
+{
+  "id" : "cosmos-h-prn-indication-instruction-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prn-indication-instruction-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrnIndicationInstructionJahisCS"
+},
+{
+  "id" : "cosmos-h-radiation-exposure-history-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-radiation-exposure-history-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHRadiationExposureHistoryJpCS"
+},
+{
+  "id" : "cosmos-h-radiation-therapy-history",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-radiation-therapy-history",
+  "version" : "0.1.0",
+  "name" : "CosmosHRadiationTherapyHistoryCS"
+},
+{
+  "id" : "cosmos-h-rhd-blood-type-jahis-hl7",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-rhd-blood-type-jahis-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHRhdBloodTypeJahisHl7CS"
+},
+{
+  "id" : "cosmos-h-route-of-administration-hl7-jahis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-route-of-administration-hl7-jahis",
+  "version" : "0.1.0",
+  "name" : "CosmosHRouteOfAdministrationHl7JahisCS"
+},
+{
+  "id" : "cosmos-h-scheduling-preparation-status-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-scheduling-preparation-status-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHSchedulingPreparationStatusJpCS"
+},
+{
+  "id" : "cosmos-h-smoking-status-fhir-snomed",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed",
+  "version" : "0.1.0",
+  "name" : "CosmosHSmokingStatusFhirSnomedCS"
+},
+{
+  "id" : "cosmos-h-smoking-status-fhir-snomed-health-check",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed-health-check",
+  "version" : "0.1.0",
+  "name" : "CosmosHSmokingStatusFhirSnomedHealthCheckCS"
+},
+{
+  "id" : "cosmos-h-specific-insurance-medical-material-mhlw",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-specific-insurance-medical-material-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHSpecificInsuranceMedicalMaterialMhlwCS"
+},
+{
+  "id" : "cosmos-h-target-microorganism-janis",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis",
+  "version" : "0.1.0",
+  "name" : "CosmosHTargetMicroorganismJanisCS"
+},
+{
+  "id" : "cosmos-h-transfusion-adverse-reaction-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-transfusion-adverse-reaction-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHTransfusionAdverseReactionJpCS"
+},
+{
+  "id" : "cosmos-h-transfusion-history-jp",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-transfusion-history-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHTransfusionHistoryJpCS"
+},
+{
+  "id" : "cosmos-h-vital-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-vital-status-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHVitalStatusFhirCS"
+},
+{
+  "id" : "jp.cosmos-h.common.terminology",
+  "type" : "ImplementationGuide",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ImplementationGuide/jp.cosmos-h.common.terminology",
+  "version" : "0.1.0",
+  "name" : "CosmosHCommonTerminologyDraftSamplegeneratedbyGemini"
+},
+{
+  "id" : "cosmos-h-abo-blood-type-jahis-hl7-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-abo-blood-type-jahis-hl7-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAboBloodTypeJahisHl7VS1"
+},
+{
+  "id" : "cosmos-h-active-antimicrobial-agent-atc-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-active-antimicrobial-agent-atc-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHActiveAntimicrobialAgentAtcVS1"
+},
+{
+  "id" : "cosmos-h-administrative-gender-hl7fhir-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-administrative-gender-hl7fhir-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdministrativeGenderHl7fhirVS1"
+},
+{
+  "id" : "cosmos-h-adt-event-category-hl7-ssmix2-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-adt-event-category-hl7-ssmix2-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAdtEventCategoryHl7Ssmix2VS1"
+},
+{
+  "id" : "cosmos-h-alcohol-use-status-mhlw-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-alcohol-use-status-mhlw-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAlcoholUseStatusMhlwVS1"
+},
+{
+  "id" : "cosmos-h-ambulance-transport-status-dpc-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-ambulance-transport-status-dpc-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAmbulanceTransportStatusDpcVS1"
+},
+{
+  "id" : "cosmos-h-appointment-status-fhir-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-appointment-status-fhir-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHAppointmentStatusFhirVS1"
+},
+{
+  "id" : "cosmos-h-clinical-department-mhlw-jahis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHClinicalDepartmentMhlwJahisVS1"
+},
+{
+  "id" : "cosmos-h-diagnosis-modifier-medis-mhlw-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-diagnosis-modifier-medis-mhlw-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosisModifierMedisMhlwVS1"
+},
+{
+  "id" : "cosmos-h-diagnosis-past-history-medis-icd10-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-diagnosis-past-history-medis-icd10-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosisPastHistoryMedisIcd10VS1"
+},
+{
+  "id" : "cosmos-h-diagnostic-report-status-fhir-hl7-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-diagnostic-report-status-fhir-hl7-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDiagnosticReportStatusFhirHl7VS1"
+},
+{
+  "id" : "cosmos-h-discharge-outcome-dpc-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-discharge-outcome-dpc-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDischargeOutcomeDpcVS1"
+},
+{
+  "id" : "cosmos-h-dosage-form-abbreviation-jahis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-dosage-form-abbreviation-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDosageFormAbbreviationJahisVS1"
+},
+{
+  "id" : "cosmos-h-first-or-revisit-category-mhlw-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-first-or-revisit-category-mhlw-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHFirstOrRevisitCategoryMhlwVS1"
+},
+{
+  "id" : "cosmos-h-food-allergen-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-food-allergen-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHFoodAllergenJpVS1"
+},
+{
+  "id" : "cosmos-h-gender-iso-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-gender-iso-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHGenderIsoVS1"
+},
+{
+  "id" : "cosmos-h-healthcare-license-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-healthcare-license-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHHealthcareLicenseJpVS1"
+},
+{
+  "id" : "cosmos-h-imaging-modality-dicom-jahis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-imaging-modality-dicom-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHImagingModalityDicomJahisVS1"
+},
+{
+  "id" : "cosmos-h-implantable-medical-device-fhir-udi-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-implantable-medical-device-fhir-udi-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHImplantableMedicalDeviceFhirUdiVS1"
+},
+{
+  "id" : "cosmos-h-infectious-disease-test-jlac-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-infectious-disease-test-jlac-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHInfectiousDiseaseTestJlacVS1"
+},
+{
+  "id" : "cosmos-h-inpatient-outpatient-class-hl7-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-inpatient-outpatient-class-hl7-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHInpatientOutpatientClassHl7VS1"
+},
+{
+  "id" : "cosmos-h-insurance-category-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-insurance-category-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHInsuranceCategoryJpVS1"
+},
+{
+  "id" : "cosmos-h-lab-abnormal-flag-hl7-fhir-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHLabAbnormalFlagHl7FhirVS1"
+},
+{
+  "id" : "cosmos-h-language-bcp47-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-language-bcp47-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHLanguageBcp47VS1"
+},
+{
+  "id" : "cosmos-h-long-term-care-level-mhlw-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-long-term-care-level-mhlw-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHLongTermCareLevelMhlwVS1"
+},
+{
+  "id" : "cosmos-h-medical-institution-type-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-medical-institution-type-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHMedicalInstitutionTypeJpVS1"
+},
+{
+  "id" : "cosmos-h-mental-disability-grade-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-mental-disability-grade-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHMentalDisabilityGradeJpVS1"
+},
+{
+  "id" : "cosmos-h-narcotic-poison-category-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-narcotic-poison-category-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHNarcoticPoisonCategoryJpVS1"
+},
+{
+  "id" : "cosmos-h-nationality-iso3166-1-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-nationality-iso3166-1-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHNationalityIso31661VS1"
+},
+{
+  "id" : "cosmos-h-order-control-code-hl7-jahis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-order-control-code-hl7-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderControlCodeHl7JahisVS1"
+},
+{
+  "id" : "cosmos-h-order-priority-hl7-fhir-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-order-priority-hl7-fhir-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderPriorityHl7FhirVS1"
+},
+{
+  "id" : "cosmos-h-patient-relationship-hl7-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-patient-relationship-hl7-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPatientRelationshipHl7VS1"
+},
+{
+  "id" : "cosmos-h-pharmacy-type-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-pharmacy-type-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPharmacyTypeJpVS1"
+},
+{
+  "id" : "cosmos-h-physical-disability-grade-jp-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-physical-disability-grade-jp-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPhysicalDisabilityGradeJpVS1"
+},
+{
+  "id" : "cosmos-h-prefecture-jis-x0401-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-prefecture-jis-x0401-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrefectureJisX0401VS1"
+},
+{
+  "id" : "cosmos-h-prescription-category-jahis-fhir-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-prescription-category-jahis-fhir-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrescriptionCategoryJahisFhirVS1"
+},
+{
+  "id" : "cosmos-h-prescription-dosage-instruction-jahis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-prescription-dosage-instruction-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHPrescriptionDosageInstructionJahisVS1"
+},
+{
+  "id" : "cosmos-h-target-microorganism-janis-vs1",
+  "type" : "ValueSet",
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-target-microorganism-janis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHTargetMicroorganismJanisVS1"
+}]

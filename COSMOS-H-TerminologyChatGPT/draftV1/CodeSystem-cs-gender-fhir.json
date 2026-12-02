@@ -1,0 +1,45 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-gender-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-gender-fhir</b></p><a name=\"cs-gender-fhir\"> </a><a name=\"hccs-gender-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">male<a name=\"cs-gender-fhir-male\"> </a></td><td>Male</td><td>Male.</td></tr><tr><td style=\"white-space:nowrap\">female<a name=\"cs-gender-fhir-female\"> </a></td><td>Female</td><td>Female.</td></tr><tr><td style=\"white-space:nowrap\">other<a name=\"cs-gender-fhir-other\"> </a></td><td>Other</td><td>Other.</td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"cs-gender-fhir-unknown\"> </a></td><td>Unknown</td><td>Unknown.</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir",
+  "name" : "CosmosHGenderFhirCS",
+  "title" : "性別：AdministrativeGender",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。\n\nコード体系URI：http://hl7.org/fhir/administrative-gender\n\n出典の版・時点：4.0.1\n\n収載範囲：The gender of a person used for administrative purposes.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-administrative-gender.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "male",
+    "display" : "Male",
+    "definition" : "Male."
+  },
+  {
+    "code" : "female",
+    "display" : "Female",
+    "definition" : "Female."
+  },
+  {
+    "code" : "other",
+    "display" : "Other",
+    "definition" : "Other."
+  },
+  {
+    "code" : "unknown",
+    "display" : "Unknown",
+    "definition" : "Unknown."
+  }]
+}

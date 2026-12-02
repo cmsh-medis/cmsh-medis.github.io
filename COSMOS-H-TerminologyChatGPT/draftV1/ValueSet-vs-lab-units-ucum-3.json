@@ -1,0 +1,33 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "vs-lab-units-ucum-3",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-lab-units-ucum-3</b></p><a name=\"vs-lab-units-ucum-3\"> </a><a name=\"hcvs-lab-units-ucum-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-lab-units-ucum.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.91degF.93\">[degF]</a></td><td style=\"color: #cccccc\">[degF]</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-Cel\">Cel</a></td><td style=\"color: #cccccc\">Cel</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-3",
+  "name" : "CosmosHLabUnitsUcumVS3",
+  "title" : "Body Temperature Units",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "https://hl7.org/fhir/R4/valueset-ucum-bodytemp.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum",
+      "concept" : [{
+        "code" : "[degF]"
+      },
+      {
+        "code" : "Cel"
+      }]
+    }]
+  }
+}

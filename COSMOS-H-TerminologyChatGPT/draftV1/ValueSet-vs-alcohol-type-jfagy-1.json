@@ -1,0 +1,75 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "vs-alcohol-type-jfagy-1",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-alcohol-type-jfagy-1</b></p><a name=\"vs-alcohol-type-jfagy-1\"> </a><a name=\"hcvs-alcohol-type-jfagy-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-alcohol-type-jfagy.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13110000\">J9FH13110000</a></td><td style=\"color: #cccccc\">ビール</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13120000\">J9FH13120000</a></td><td style=\"color: #cccccc\">果実酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13121100\">J9FH13121100</a></td><td style=\"color: #cccccc\">ぶどう酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13130000\">J9FH13130000</a></td><td style=\"color: #cccccc\">清酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13140000\">J9FH13140000</a></td><td style=\"color: #cccccc\">濁酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13150000\">J9FH13150000</a></td><td style=\"color: #cccccc\">焼酎</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13160000\">J9FH13160000</a></td><td style=\"color: #cccccc\">ウイスキー</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13170000\">J9FH13170000</a></td><td style=\"color: #cccccc\">ブランデー</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13180000\">J9FH13180000</a></td><td style=\"color: #cccccc\">ジン</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13190000\">J9FH13190000</a></td><td style=\"color: #cccccc\">ラム</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13210000\">J9FH13210000</a></td><td style=\"color: #cccccc\">ウオッカ</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13240000\">J9FH13240000</a></td><td style=\"color: #cccccc\">合成清酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13250000\">J9FH13250000</a></td><td style=\"color: #cccccc\">白酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13260000\">J9FH13260000</a></td><td style=\"color: #cccccc\">リキュール</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13980000\">J9FH13980000</a></td><td style=\"color: #cccccc\">アルコール飲料（その他）</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13990000\">J9FH13990000</a></td><td style=\"color: #cccccc\">アルコール飲料（詳細不明）</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1",
+  "name" : "CosmosHAlcoholTypeJfagyVS1",
+  "title" : "飲酒の種類（抽出案）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy",
+      "concept" : [{
+        "code" : "J9FH13110000"
+      },
+      {
+        "code" : "J9FH13120000"
+      },
+      {
+        "code" : "J9FH13121100"
+      },
+      {
+        "code" : "J9FH13130000"
+      },
+      {
+        "code" : "J9FH13140000"
+      },
+      {
+        "code" : "J9FH13150000"
+      },
+      {
+        "code" : "J9FH13160000"
+      },
+      {
+        "code" : "J9FH13170000"
+      },
+      {
+        "code" : "J9FH13180000"
+      },
+      {
+        "code" : "J9FH13190000"
+      },
+      {
+        "code" : "J9FH13210000"
+      },
+      {
+        "code" : "J9FH13240000"
+      },
+      {
+        "code" : "J9FH13250000"
+      },
+      {
+        "code" : "J9FH13260000"
+      },
+      {
+        "code" : "J9FH13980000"
+      },
+      {
+        "code" : "J9FH13990000"
+      }]
+    }]
+  }
+}

@@ -1,0 +1,202 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-medical-profession-jpcore"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-medical-profession-jpcore</b></p><a name=\"cs-medical-profession-jpcore\"> </a><a name=\"hccs-medical-profession-jpcore\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">JPR10000<a name=\"cs-medical-profession-jpcore-JPR10000\"> </a></td><td>医師</td></tr><tr><td style=\"white-space:nowrap\">JPR10100<a name=\"cs-medical-profession-jpcore-JPR10100\"> </a></td><td>研修医</td></tr><tr><td style=\"white-space:nowrap\">JPR10101<a name=\"cs-medical-profession-jpcore-JPR10101\"> </a></td><td>研修医（１年目）</td></tr><tr><td style=\"white-space:nowrap\">JPR10102<a name=\"cs-medical-profession-jpcore-JPR10102\"> </a></td><td>研修医（２年目）</td></tr><tr><td style=\"white-space:nowrap\">JPR10200<a name=\"cs-medical-profession-jpcore-JPR10200\"> </a></td><td>歯科医師</td></tr><tr><td style=\"white-space:nowrap\">JPR10300<a name=\"cs-medical-profession-jpcore-JPR10300\"> </a></td><td>非常勤医師</td></tr><tr><td style=\"white-space:nowrap\">JPR10400<a name=\"cs-medical-profession-jpcore-JPR10400\"> </a></td><td>登録医</td></tr><tr><td style=\"white-space:nowrap\">JPR10500<a name=\"cs-medical-profession-jpcore-JPR10500\"> </a></td><td>医学生</td></tr><tr><td style=\"white-space:nowrap\">JPR20000<a name=\"cs-medical-profession-jpcore-JPR20000\"> </a></td><td>看護師</td></tr><tr><td style=\"white-space:nowrap\">JPR20001<a name=\"cs-medical-profession-jpcore-JPR20001\"> </a></td><td>看護師（学生・実習生）</td></tr><tr><td style=\"white-space:nowrap\">JPR20100<a name=\"cs-medical-profession-jpcore-JPR20100\"> </a></td><td>准看護師</td></tr><tr><td style=\"white-space:nowrap\">JPR20200<a name=\"cs-medical-profession-jpcore-JPR20200\"> </a></td><td>看護助手</td></tr><tr><td style=\"white-space:nowrap\">JPR20300<a name=\"cs-medical-profession-jpcore-JPR20300\"> </a></td><td>保健師</td></tr><tr><td style=\"white-space:nowrap\">JPR20400<a name=\"cs-medical-profession-jpcore-JPR20400\"> </a></td><td>助産師</td></tr><tr><td style=\"white-space:nowrap\">JPR20600<a name=\"cs-medical-profession-jpcore-JPR20600\"> </a></td><td>介護士</td></tr><tr><td style=\"white-space:nowrap\">JPR20700<a name=\"cs-medical-profession-jpcore-JPR20700\"> </a></td><td>歯科技工士</td></tr><tr><td style=\"white-space:nowrap\">JPR20800<a name=\"cs-medical-profession-jpcore-JPR20800\"> </a></td><td>歯科衛生士</td></tr><tr><td style=\"white-space:nowrap\">JPR30000<a name=\"cs-medical-profession-jpcore-JPR30000\"> </a></td><td>薬剤師</td></tr><tr><td style=\"white-space:nowrap\">JPR30100<a name=\"cs-medical-profession-jpcore-JPR30100\"> </a></td><td>臨床検査技師</td></tr><tr><td style=\"white-space:nowrap\">JPR30200<a name=\"cs-medical-profession-jpcore-JPR30200\"> </a></td><td>診療放射線技師</td></tr><tr><td style=\"white-space:nowrap\">JPR30300<a name=\"cs-medical-profession-jpcore-JPR30300\"> </a></td><td>臨床工学技士</td></tr><tr><td style=\"white-space:nowrap\">JPR30400<a name=\"cs-medical-profession-jpcore-JPR30400\"> </a></td><td>理学療法士</td></tr><tr><td style=\"white-space:nowrap\">JPR30500<a name=\"cs-medical-profession-jpcore-JPR30500\"> </a></td><td>作業療法士</td></tr><tr><td style=\"white-space:nowrap\">JPR30600<a name=\"cs-medical-profession-jpcore-JPR30600\"> </a></td><td>言語聴覚士</td></tr><tr><td style=\"white-space:nowrap\">JPR30700<a name=\"cs-medical-profession-jpcore-JPR30700\"> </a></td><td>視能訓練士</td></tr><tr><td style=\"white-space:nowrap\">JPR30800<a name=\"cs-medical-profession-jpcore-JPR30800\"> </a></td><td>臨床心理士</td></tr><tr><td style=\"white-space:nowrap\">JPR30900<a name=\"cs-medical-profession-jpcore-JPR30900\"> </a></td><td>管理栄養士</td></tr><tr><td style=\"white-space:nowrap\">JPR40000<a name=\"cs-medical-profession-jpcore-JPR40000\"> </a></td><td>栄養士</td></tr><tr><td style=\"white-space:nowrap\">JPR50000<a name=\"cs-medical-profession-jpcore-JPR50000\"> </a></td><td>事務職</td></tr><tr><td style=\"white-space:nowrap\">JPR50100<a name=\"cs-medical-profession-jpcore-JPR50100\"> </a></td><td>医事会計</td></tr><tr><td style=\"white-space:nowrap\">JPR50200<a name=\"cs-medical-profession-jpcore-JPR50200\"> </a></td><td>診療情報管理士</td></tr><tr><td style=\"white-space:nowrap\">JPR50300<a name=\"cs-medical-profession-jpcore-JPR50300\"> </a></td><td>医療社会福祉士（ＭＳＷ）</td></tr><tr><td style=\"white-space:nowrap\">JPR70100<a name=\"cs-medical-profession-jpcore-JPR70100\"> </a></td><td>治験依頼者</td></tr><tr><td style=\"white-space:nowrap\">JPR70200<a name=\"cs-medical-profession-jpcore-JPR70200\"> </a></td><td>大学教員</td></tr><tr><td style=\"white-space:nowrap\">JPR80100<a name=\"cs-medical-profession-jpcore-JPR80100\"> </a></td><td>臨床開発モニター</td></tr><tr><td style=\"white-space:nowrap\">JPR80200<a name=\"cs-medical-profession-jpcore-JPR80200\"> </a></td><td>閲覧用</td></tr><tr><td style=\"white-space:nowrap\">JPR90100<a name=\"cs-medical-profession-jpcore-JPR90100\"> </a></td><td>他専門職</td></tr><tr><td style=\"white-space:nowrap\">JPR90200<a name=\"cs-medical-profession-jpcore-JPR90200\"> </a></td><td>その他</td></tr><tr><td style=\"white-space:nowrap\">JPR90908<a name=\"cs-medical-profession-jpcore-JPR90908\"> </a></td><td>ベンダーＳＥ</td></tr><tr><td style=\"white-space:nowrap\">JPR90909<a name=\"cs-medical-profession-jpcore-JPR90909\"> </a></td><td>システム管理者</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHMedicalProfessionJpcoreCS"] ;
+  fhir:CodeSystem.title [ fhir:value "資格・免許：JP Core Practitioner Role CodeSystem"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_PractitionerRole_CS\n\n出典の版・時点：1.1.1\n\n収載範囲：実施者のロール（役割・職種））を示すコード\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG\n\n備考情報：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "40"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "医師" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "研修医" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "研修医（１年目）" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "研修医（２年目）" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科医師" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "非常勤医師" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "登録医" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR10500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "医学生" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "看護師" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "看護師（学生・実習生）" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "准看護師" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "看護助手" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "保健師" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "助産師" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "介護士" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20700" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科技工士" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR20800" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科衛生士" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "薬剤師" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床検査技師" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "診療放射線技師" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床工学技士" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "理学療法士" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "作業療法士" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "言語聴覚士" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30700" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "視能訓練士" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30800" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床心理士" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR30900" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "管理栄養士" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR40000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "栄養士" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR50000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "事務職" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR50100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "医事会計" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR50200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "診療情報管理士" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR50300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "医療社会福祉士（ＭＳＷ）" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR70100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "治験依頼者" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR70200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "大学教員" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR80100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床開発モニター" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR80200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "閲覧用" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR90100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "他専門職" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR90200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "その他" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR90908" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ベンダーＳＥ" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPR90909" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "システム管理者" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-language-bcp47"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-language-bcp47</b></p><a name="cosmos-h-language-bcp47"> </a><a name="hccosmos-h-language-bcp47"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>ISO639-2(3文字)</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">ja<a name="cosmos-h-language-bcp47-ja"> </a></td><td>日本語</td><td>1</td><td>1</td><td>jpn</td><td>Japanese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">en<a name="cosmos-h-language-bcp47-en"> </a></td><td>英語</td><td>2</td><td>1</td><td>eng</td><td>English</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">zh<a name="cosmos-h-language-bcp47-zh"> </a></td><td>中国語</td><td>3</td><td>1</td><td>zho</td><td>Chinese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">zh-Hans<a name="cosmos-h-language-bcp47-zh-Hans"> </a></td><td>中国語（簡体字）</td><td>4</td><td>1</td><td>zho</td><td>Chinese (Simplified)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">zh-Hant<a name="cosmos-h-language-bcp47-zh-Hant"> </a></td><td>中国語（繁体字）</td><td>5</td><td>1</td><td>zho</td><td>Chinese (Traditional)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ko<a name="cosmos-h-language-bcp47-ko"> </a></td><td>韓国語</td><td>6</td><td>1</td><td>kor</td><td>Korean</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">vi<a name="cosmos-h-language-bcp47-vi"> </a></td><td>ベトナム語</td><td>7</td><td>1</td><td>vie</td><td>Vietnamese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">tl<a name="cosmos-h-language-bcp47-tl"> </a></td><td>タガログ語（フィリピン語）</td><td>8</td><td>1</td><td>tgl</td><td>Tagalog</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">pt<a name="cosmos-h-language-bcp47-pt"> </a></td><td>ポルトガル語</td><td>9</td><td>1</td><td>por</td><td>Portuguese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">es<a name="cosmos-h-language-bcp47-es"> </a></td><td>スペイン語</td><td>10</td><td>1</td><td>spa</td><td>Spanish</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ne<a name="cosmos-h-language-bcp47-ne"> </a></td><td>ネパール語</td><td>11</td><td>1</td><td>nep</td><td>Nepali</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">id<a name="cosmos-h-language-bcp47-id"> </a></td><td>インドネシア語</td><td>12</td><td>1</td><td>ind</td><td>Indonesian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">th<a name="cosmos-h-language-bcp47-th"> </a></td><td>タイ語</td><td>13</td><td>1</td><td>tha</td><td>Thai</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">hi<a name="cosmos-h-language-bcp47-hi"> </a></td><td>ヒンディー語</td><td>14</td><td>1</td><td>hin</td><td>Hindi</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">my<a name="cosmos-h-language-bcp47-my"> </a></td><td>ビルマ語（ミャンマー語）</td><td>15</td><td>1</td><td>mya</td><td>Burmese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">fr<a name="cosmos-h-language-bcp47-fr"> </a></td><td>フランス語</td><td>16</td><td>1</td><td>fra</td><td>French</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">de<a name="cosmos-h-language-bcp47-de"> </a></td><td>ドイツ語</td><td>17</td><td>1</td><td>deu</td><td>German</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ru<a name="cosmos-h-language-bcp47-ru"> </a></td><td>ロシア語</td><td>18</td><td>1</td><td>rus</td><td>Russian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ar<a name="cosmos-h-language-bcp47-ar"> </a></td><td>アラビア語</td><td>19</td><td>1</td><td>ara</td><td>Arabic</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">it<a name="cosmos-h-language-bcp47-it"> </a></td><td>イタリア語</td><td>20</td><td>1</td><td>ita</td><td>Italian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ms<a name="cosmos-h-language-bcp47-ms"> </a></td><td>マレー語</td><td>21</td><td>1</td><td>msa</td><td>Malay</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">km<a name="cosmos-h-language-bcp47-km"> </a></td><td>クメール語</td><td>22</td><td>1</td><td>khm</td><td>Central Khmer</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">mn<a name="cosmos-h-language-bcp47-mn"> </a></td><td>モンゴル語</td><td>23</td><td>1</td><td>mon</td><td>Mongolian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">bn<a name="cosmos-h-language-bcp47-bn"> </a></td><td>ベンガル語</td><td>24</td><td>1</td><td>ben</td><td>Bengali</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">si<a name="cosmos-h-language-bcp47-si"> </a></td><td>シンハラ語</td><td>25</td><td>1</td><td>sin</td><td>Sinhala</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ur<a name="cosmos-h-language-bcp47-ur"> </a></td><td>ウルドゥー語</td><td>26</td><td>1</td><td>urd</td><td>Urdu</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">tr<a name="cosmos-h-language-bcp47-tr"> </a></td><td>トルコ語</td><td>27</td><td>1</td><td>tur</td><td>Turkish</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">ja-JP<a name="cosmos-h-language-bcp47-ja-JP"> </a></td><td>日本語（日本）</td><td>28</td><td>1</td><td>jpn</td><td>Japanese (Japan)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">en-US<a name="cosmos-h-language-bcp47-en-US"> </a></td><td>英語（米国）</td><td>29</td><td>1</td><td>eng</td><td>English (United States)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style="white-space:nowrap">en-GB<a name="cosmos-h-language-bcp47-en-GB"> </a></td><td>英語（英国）</td><td>30</td><td>1</td><td>eng</td><td>English (United Kingdom)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHLanguageBcp47CS"/>
+  <title value="使用言語（BCP 47 / ISO 639-1 / HL7 FHIR）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="IETF BCP 47（ISO 639-1）および HL7 FHIR R4 CommonLanguages に準拠した使用言語コードマスタ&#xA;出典（原資料記載）: IETF BCP 47 (urn:ietf:bcp:47) / ISO 639-1 / JIS X 0412 / HL7 FHIR ValueSet CommonLanguages"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="30"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="ISO639-2(3文字)"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="ja"/>
+    <display value="日本語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="jpn"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Japanese"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="en"/>
+    <display value="英語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="eng"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="English"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="zh"/>
+    <display value="中国語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="zho"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Chinese"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="zh-Hans"/>
+    <display value="中国語（簡体字）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="zho"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Chinese (Simplified)"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="zh-Hant"/>
+    <display value="中国語（繁体字）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="zho"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Chinese (Traditional)"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ko"/>
+    <display value="韓国語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="kor"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Korean"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="vi"/>
+    <display value="ベトナム語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="vie"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Vietnamese"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="tl"/>
+    <display value="タガログ語（フィリピン語）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="tgl"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Tagalog"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="pt"/>
+    <display value="ポルトガル語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="por"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Portuguese"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="es"/>
+    <display value="スペイン語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="spa"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Spanish"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ne"/>
+    <display value="ネパール語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="nep"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Nepali"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="id"/>
+    <display value="インドネシア語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ind"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Indonesian"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="th"/>
+    <display value="タイ語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="tha"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Thai"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="hi"/>
+    <display value="ヒンディー語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="hin"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Hindi"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="my"/>
+    <display value="ビルマ語（ミャンマー語）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="mya"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Burmese"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="fr"/>
+    <display value="フランス語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="fra"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="French"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="de"/>
+    <display value="ドイツ語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="deu"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="German"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ru"/>
+    <display value="ロシア語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="18"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="rus"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Russian"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ar"/>
+    <display value="アラビア語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="19"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ara"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Arabic"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="it"/>
+    <display value="イタリア語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="20"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ita"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Italian"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ms"/>
+    <display value="マレー語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="21"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="msa"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Malay"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="km"/>
+    <display value="クメール語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="22"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="khm"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Central Khmer"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="mn"/>
+    <display value="モンゴル語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="23"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="mon"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Mongolian"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="bn"/>
+    <display value="ベンガル語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="24"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ben"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Bengali"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="si"/>
+    <display value="シンハラ語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="25"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="sin"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Sinhala"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ur"/>
+    <display value="ウルドゥー語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="26"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="urd"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Urdu"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="tr"/>
+    <display value="トルコ語"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="27"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="tur"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Turkish"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ja-JP"/>
+    <display value="日本語（日本）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="28"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="jpn"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="Japanese (Japan)"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="en-US"/>
+    <display value="英語（米国）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="29"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="eng"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="English (United States)"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="en-GB"/>
+    <display value="英語（英国）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="30"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="eng"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="English (United Kingdom)"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="IETF BCP 47 / ISO 639-1 準拠"/>
+    </property>
+  </concept>
+</CodeSystem>

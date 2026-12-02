@@ -1,0 +1,220 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-encounter-visit-status-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-encounter-visit-status-fhir</b></p><a name=\"cosmos-h-encounter-visit-status-fhir\"> </a><a name=\"hccosmos-h-encounter-visit-status-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-encounter-visit-status-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">planned<a name=\"cosmos-h-encounter-visit-status-fhir-planned\"> </a></td><td>来院予定（未到着）</td><td>1</td><td>1</td><td>Planned</td><td>HL7 FHIR EncounterStatus (planned)</td></tr><tr><td style=\"white-space:nowrap\">arrived<a name=\"cosmos-h-encounter-visit-status-fhir-arrived\"> </a></td><td>到着済（来院済・受付前）</td><td>2</td><td>1</td><td>Arrived</td><td>HL7 FHIR EncounterStatus (arrived)</td></tr><tr><td style=\"white-space:nowrap\">triaged<a name=\"cosmos-h-encounter-visit-status-fhir-triaged\"> </a></td><td>トリアージ済</td><td>3</td><td>1</td><td>Triaged</td><td>HL7 FHIR EncounterStatus (triaged)</td></tr><tr><td style=\"white-space:nowrap\">in-progress<a name=\"cosmos-h-encounter-visit-status-fhir-in-progress\"> </a></td><td>診察中・滞在中の診療中</td><td>4</td><td>1</td><td>In Progress</td><td>HL7 FHIR EncounterStatus (in-progress)</td></tr><tr><td style=\"white-space:nowrap\">onleave<a name=\"cosmos-h-encounter-visit-status-fhir-onleave\"> </a></td><td>外出・外泊中</td><td>5</td><td>1</td><td>On Leave</td><td>HL7 FHIR EncounterStatus (onleave)</td></tr><tr><td style=\"white-space:nowrap\">finished<a name=\"cosmos-h-encounter-visit-status-fhir-finished\"> </a></td><td>診療終了・帰宅/退院済</td><td>6</td><td>1</td><td>Finished</td><td>HL7 FHIR EncounterStatus (finished)</td></tr><tr><td style=\"white-space:nowrap\">cancelled<a name=\"cosmos-h-encounter-visit-status-fhir-cancelled\"> </a></td><td>来院取消・キャンセル</td><td>7</td><td>1</td><td>Cancelled</td><td>HL7 FHIR EncounterStatus (cancelled)</td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cosmos-h-encounter-visit-status-fhir-entered-in-error\"> </a></td><td>誤登録取消</td><td>8</td><td>1</td><td>Entered in Error</td><td>HL7 FHIR EncounterStatus (entered-in-error)</td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"cosmos-h-encounter-visit-status-fhir-unknown\"> </a></td><td>不明</td><td>9</td><td>1</td><td>Unknown</td><td>HL7 FHIR EncounterStatus (unknown)</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-encounter-visit-status-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHEncounterVisitStatusFhirCS",
+  "title" : "来院状態（HL7 FHIR EncounterStatus / JAHIS 受付・来院管理）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 FHIR R4 EncounterStatus に準拠した患者の来院・受診状態コードマスタ\n出典（原資料記載）: HL7 FHIR R4 ValueSet EncounterStatus (http://hl7.org/fhir/encounter-status)",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 9,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "planned",
+    "display" : "来院予定（未到着）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Planned"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (planned)"
+    }]
+  },
+  {
+    "code" : "arrived",
+    "display" : "到着済（来院済・受付前）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Arrived"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (arrived)"
+    }]
+  },
+  {
+    "code" : "triaged",
+    "display" : "トリアージ済",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Triaged"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (triaged)"
+    }]
+  },
+  {
+    "code" : "in-progress",
+    "display" : "診察中・滞在中の診療中",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "In Progress"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (in-progress)"
+    }]
+  },
+  {
+    "code" : "onleave",
+    "display" : "外出・外泊中",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "On Leave"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (onleave)"
+    }]
+  },
+  {
+    "code" : "finished",
+    "display" : "診療終了・帰宅/退院済",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Finished"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (finished)"
+    }]
+  },
+  {
+    "code" : "cancelled",
+    "display" : "来院取消・キャンセル",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cancelled"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (cancelled)"
+    }]
+  },
+  {
+    "code" : "entered-in-error",
+    "display" : "誤登録取消",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Entered in Error"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (entered-in-error)"
+    }]
+  },
+  {
+    "code" : "unknown",
+    "display" : "不明",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR EncounterStatus (unknown)"
+    }]
+  }]
+}

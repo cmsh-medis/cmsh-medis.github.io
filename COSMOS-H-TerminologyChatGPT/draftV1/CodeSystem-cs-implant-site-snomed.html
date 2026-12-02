@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.17"}
+    h3,h4,h5,h6{--heading-prefix:"2.17"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHImplantSiteSnomedCS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。</p>
+
+<p>コード体系URI：http://snomed.info/sct</p>
+
+<p>出典の版・時点：DICOM 2025e</p>
+
+<p>収載範囲：CID4および参照CIDの明示コードを再帰展開し、同一体系・コードで重複排除。</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4.html
+https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4030.html
+https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4031.html
+https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4040.html
+https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4042.html
+https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_3010.html</p>
+
+<p>権利表示・利用条件：引用先の公開条件・利用条件を参照。</p>
+
+<p>備考情報：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul><li>This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)</li></ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-implant-site-snomed"> </a><a name="hccs-implant-site-snomed"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">818981001<a name="cs-implant-site-snomed-818981001"> </a></td>
+<td>Abdomen</td></tr>
+<tr><td style="white-space:nowrap">818982008<a name="cs-implant-site-snomed-818982008"> </a></td>
+<td>Abdomen and Pelvis</td></tr>
+<tr><td style="white-space:nowrap">85856004<a name="cs-implant-site-snomed-85856004"> </a></td>
+<td>Acromioclavicular joint</td></tr>
+<tr><td style="white-space:nowrap">70258002<a name="cs-implant-site-snomed-70258002"> </a></td>
+<td>Ankle joint</td></tr>
+<tr><td style="white-space:nowrap">53505006<a name="cs-implant-site-snomed-53505006"> </a></td>
+<td>Anus</td></tr>
+<tr><td style="white-space:nowrap">86598002<a name="cs-implant-site-snomed-86598002"> </a></td>
+<td>Apex of Lung</td></tr>
+<tr><td style="white-space:nowrap">28273000<a name="cs-implant-site-snomed-28273000"> </a></td>
+<td>Bile duct</td></tr>
+<tr><td style="white-space:nowrap">34707002<a name="cs-implant-site-snomed-34707002"> </a></td>
+<td>Biliary tract</td></tr>
+<tr><td style="white-space:nowrap">89837001<a name="cs-implant-site-snomed-89837001"> </a></td>
+<td>Bladder</td></tr>
+<tr><td style="white-space:nowrap">72001000<a name="cs-implant-site-snomed-72001000"> </a></td>
+<td>Bone of lower limb</td></tr>
+<tr><td style="white-space:nowrap">371195002<a name="cs-implant-site-snomed-371195002"> </a></td>
+<td>Bone of upper limb</td></tr>
+<tr><td style="white-space:nowrap">76752008<a name="cs-implant-site-snomed-76752008"> </a></td>
+<td>Breast</td></tr>
+<tr><td style="white-space:nowrap">955009<a name="cs-implant-site-snomed-955009"> </a></td>
+<td>Bronchus</td></tr>
+<tr><td style="white-space:nowrap">80144004<a name="cs-implant-site-snomed-80144004"> </a></td>
+<td>Calcaneus</td></tr>
+<tr><td style="white-space:nowrap">113257007<a name="cs-implant-site-snomed-113257007"> </a></td>
+<td>Cardiovascular system</td></tr>
+<tr><td style="white-space:nowrap">122494005<a name="cs-implant-site-snomed-122494005"> </a></td>
+<td>Cervical spine</td></tr>
+<tr><td style="white-space:nowrap">1217257000<a name="cs-implant-site-snomed-1217257000"> </a></td>
+<td>Cervico-thoracic spine</td></tr>
+<tr><td style="white-space:nowrap">816094009<a name="cs-implant-site-snomed-816094009"> </a></td>
+<td>Chest</td></tr>
+<tr><td style="white-space:nowrap">416775004<a name="cs-implant-site-snomed-416775004"> </a></td>
+<td>Chest, Abdomen and Pelvis</td></tr>
+<tr><td style="white-space:nowrap">416550000<a name="cs-implant-site-snomed-416550000"> </a></td>
+<td>Chest and Abdomen</td></tr>
+<tr><td style="white-space:nowrap">51299004<a name="cs-implant-site-snomed-51299004"> </a></td>
+<td>Clavicle</td></tr>
+<tr><td style="white-space:nowrap">64688005<a name="cs-implant-site-snomed-64688005"> </a></td>
+<td>Coccyx</td></tr>
+<tr><td style="white-space:nowrap">71854001<a name="cs-implant-site-snomed-71854001"> </a></td>
+<td>Colon</td></tr>
+<tr><td style="white-space:nowrap">79741001<a name="cs-implant-site-snomed-79741001"> </a></td>
+<td>Common bile duct</td></tr>
+<tr><td style="white-space:nowrap">38848004<a name="cs-implant-site-snomed-38848004"> </a></td>
+<td>Duodenum</td></tr>
+<tr><td style="white-space:nowrap">16953009<a name="cs-implant-site-snomed-16953009"> </a></td>
+<td>Elbow joint</td></tr>
+<tr><td style="white-space:nowrap">38266002<a name="cs-implant-site-snomed-38266002"> </a></td>
+<td>Entire body</td></tr>
+<tr><td style="white-space:nowrap">32849002<a name="cs-implant-site-snomed-32849002"> </a></td>
+<td>Intra-esophageal</td></tr>
+<tr><td style="white-space:nowrap">110861005<a name="cs-implant-site-snomed-110861005"> </a></td>
+<td>Esophagus, stomach and duodenum</td></tr>
+<tr><td style="white-space:nowrap">66019005<a name="cs-implant-site-snomed-66019005"> </a></td>
+<td>Extremity</td></tr>
+<tr><td style="white-space:nowrap">81745001<a name="cs-implant-site-snomed-81745001"> </a></td>
+<td>Eye</td></tr>
+<tr><td style="white-space:nowrap">371398005<a name="cs-implant-site-snomed-371398005"> </a></td>
+<td>Eye region</td></tr>
+<tr><td style="white-space:nowrap">91397008<a name="cs-implant-site-snomed-91397008"> </a></td>
+<td>Facial bones</td></tr>
+<tr><td style="white-space:nowrap">71341001<a name="cs-implant-site-snomed-71341001"> </a></td>
+<td>Femur</td></tr>
+<tr><td style="white-space:nowrap">87342007<a name="cs-implant-site-snomed-87342007"> </a></td>
+<td>Fibula</td></tr>
+<tr><td style="white-space:nowrap">7569003<a name="cs-implant-site-snomed-7569003"> </a></td>
+<td>Finger</td></tr>
+<tr><td style="white-space:nowrap">56459004<a name="cs-implant-site-snomed-56459004"> </a></td>
+<td>Foot</td></tr>
+<tr><td style="white-space:nowrap">14975008<a name="cs-implant-site-snomed-14975008"> </a></td>
+<td>Forearm</td></tr>
+<tr><td style="white-space:nowrap">28231008<a name="cs-implant-site-snomed-28231008"> </a></td>
+<td>Gallbladder</td></tr>
+<tr><td style="white-space:nowrap">85562004<a name="cs-implant-site-snomed-85562004"> </a></td>
+<td>Hand</td></tr>
+<tr><td style="white-space:nowrap">69536005<a name="cs-implant-site-snomed-69536005"> </a></td>
+<td>Head</td></tr>
+<tr><td style="white-space:nowrap">774007<a name="cs-implant-site-snomed-774007"> </a></td>
+<td>Head and Neck</td></tr>
+<tr><td style="white-space:nowrap">80891009<a name="cs-implant-site-snomed-80891009"> </a></td>
+<td>Endo-cardiac</td></tr>
+<tr><td style="white-space:nowrap">29836001<a name="cs-implant-site-snomed-29836001"> </a></td>
+<td>Hip</td></tr>
+<tr><td style="white-space:nowrap">24136001<a name="cs-implant-site-snomed-24136001"> </a></td>
+<td>Hip joint</td></tr>
+<tr><td style="white-space:nowrap">85050009<a name="cs-implant-site-snomed-85050009"> </a></td>
+<td>Humerus</td></tr>
+<tr><td style="white-space:nowrap">34516001<a name="cs-implant-site-snomed-34516001"> </a></td>
+<td>Ileum</td></tr>
+<tr><td style="white-space:nowrap">22356005<a name="cs-implant-site-snomed-22356005"> </a></td>
+<td>Ilium</td></tr>
+<tr><td style="white-space:nowrap">361078006<a name="cs-implant-site-snomed-361078006"> </a></td>
+<td>Internal Auditory Canal</td></tr>
+<tr><td style="white-space:nowrap">661005<a name="cs-implant-site-snomed-661005"> </a></td>
+<td>Jaw region</td></tr>
+<tr><td style="white-space:nowrap">21306003<a name="cs-implant-site-snomed-21306003"> </a></td>
+<td>Jejunum</td></tr>
+<tr><td style="white-space:nowrap">72696002<a name="cs-implant-site-snomed-72696002"> </a></td>
+<td>Knee</td></tr>
+<tr><td style="white-space:nowrap">14742008<a name="cs-implant-site-snomed-14742008"> </a></td>
+<td>Large intestine</td></tr>
+<tr><td style="white-space:nowrap">4596009<a name="cs-implant-site-snomed-4596009"> </a></td>
+<td>Larynx</td></tr>
+<tr><td style="white-space:nowrap">303270005<a name="cs-implant-site-snomed-303270005"> </a></td>
+<td>Liver and biliary structure</td></tr>
+<tr><td style="white-space:nowrap">30021000<a name="cs-implant-site-snomed-30021000"> </a></td>
+<td>Lower leg</td></tr>
+<tr><td style="white-space:nowrap">61685007<a name="cs-implant-site-snomed-61685007"> </a></td>
+<td>Lower limb</td></tr>
+<tr><td style="white-space:nowrap">63337009<a name="cs-implant-site-snomed-63337009"> </a></td>
+<td>Lower trunk</td></tr>
+<tr><td style="white-space:nowrap">122496007<a name="cs-implant-site-snomed-122496007"> </a></td>
+<td>Lumbar spine</td></tr>
+<tr><td style="white-space:nowrap">1217253001<a name="cs-implant-site-snomed-1217253001"> </a></td>
+<td>Lumbo-sacral spine</td></tr>
+<tr><td style="white-space:nowrap">91609006<a name="cs-implant-site-snomed-91609006"> </a></td>
+<td>Mandible</td></tr>
+<tr><td style="white-space:nowrap">59066005<a name="cs-implant-site-snomed-59066005"> </a></td>
+<td>Mastoid bone</td></tr>
+<tr><td style="white-space:nowrap">70925003<a name="cs-implant-site-snomed-70925003"> </a></td>
+<td>Maxilla</td></tr>
+<tr><td style="white-space:nowrap">72410000<a name="cs-implant-site-snomed-72410000"> </a></td>
+<td>Mediastinum</td></tr>
+<tr><td style="white-space:nowrap">102292000<a name="cs-implant-site-snomed-102292000"> </a></td>
+<td>Muscle of lower limb</td></tr>
+<tr><td style="white-space:nowrap">30608006<a name="cs-implant-site-snomed-30608006"> </a></td>
+<td>Muscle of upper limb</td></tr>
+<tr><td style="white-space:nowrap">74386004<a name="cs-implant-site-snomed-74386004"> </a></td>
+<td>Nasal bone</td></tr>
+<tr><td style="white-space:nowrap">45048000<a name="cs-implant-site-snomed-45048000"> </a></td>
+<td>Neck</td></tr>
+<tr><td style="white-space:nowrap">416319003<a name="cs-implant-site-snomed-416319003"> </a></td>
+<td>Neck, Chest, Abdomen and Pelvis</td></tr>
+<tr><td style="white-space:nowrap">416152001<a name="cs-implant-site-snomed-416152001"> </a></td>
+<td>Neck, Chest and Abdomen</td></tr>
+<tr><td style="white-space:nowrap">417437006<a name="cs-implant-site-snomed-417437006"> </a></td>
+<td>Neck and Chest</td></tr>
+<tr><td style="white-space:nowrap">55024004<a name="cs-implant-site-snomed-55024004"> </a></td>
+<td>Optic canal</td></tr>
+<tr><td style="white-space:nowrap">363654007<a name="cs-implant-site-snomed-363654007"> </a></td>
+<td>Orbital structure</td></tr>
+<tr><td style="white-space:nowrap">15776009<a name="cs-implant-site-snomed-15776009"> </a></td>
+<td>Pancreas</td></tr>
+<tr><td style="white-space:nowrap">69930009<a name="cs-implant-site-snomed-69930009"> </a></td>
+<td>Pancreatic duct</td></tr>
+<tr><td style="white-space:nowrap">110621006<a name="cs-implant-site-snomed-110621006"> </a></td>
+<td>Pancreatic duct and bile duct systems</td></tr>
+<tr><td style="white-space:nowrap">2095001<a name="cs-implant-site-snomed-2095001"> </a></td>
+<td>Paranasal sinus</td></tr>
+<tr><td style="white-space:nowrap">45289007<a name="cs-implant-site-snomed-45289007"> </a></td>
+<td>Parotid gland</td></tr>
+<tr><td style="white-space:nowrap">64234005<a name="cs-implant-site-snomed-64234005"> </a></td>
+<td>Patella</td></tr>
+<tr><td style="white-space:nowrap">816092008<a name="cs-implant-site-snomed-816092008"> </a></td>
+<td>Pelvis</td></tr>
+<tr><td style="white-space:nowrap">1231522001<a name="cs-implant-site-snomed-1231522001"> </a></td>
+<td>Pelvis and lower extremities</td></tr>
+<tr><td style="white-space:nowrap">706342009<a name="cs-implant-site-snomed-706342009"> </a></td>
+<td>Phantom</td></tr>
+<tr><td style="white-space:nowrap">41216001<a name="cs-implant-site-snomed-41216001"> </a></td>
+<td>Prostate</td></tr>
+<tr><td style="white-space:nowrap">34402009<a name="cs-implant-site-snomed-34402009"> </a></td>
+<td>Endo-rectal</td></tr>
+<tr><td style="white-space:nowrap">113197003<a name="cs-implant-site-snomed-113197003"> </a></td>
+<td>Rib</td></tr>
+<tr><td style="white-space:nowrap">1217254007<a name="cs-implant-site-snomed-1217254007"> </a></td>
+<td>Sacro-coccygeal Spine</td></tr>
+<tr><td style="white-space:nowrap">39723000<a name="cs-implant-site-snomed-39723000"> </a></td>
+<td>Sacroiliac joint</td></tr>
+<tr><td style="white-space:nowrap">54735007<a name="cs-implant-site-snomed-54735007"> </a></td>
+<td>Sacrum</td></tr>
+<tr><td style="white-space:nowrap">79601000<a name="cs-implant-site-snomed-79601000"> </a></td>
+<td>Scapula</td></tr>
+<tr><td style="white-space:nowrap">42575006<a name="cs-implant-site-snomed-42575006"> </a></td>
+<td>Sella turcica</td></tr>
+<tr><td style="white-space:nowrap">58742003<a name="cs-implant-site-snomed-58742003"> </a></td>
+<td>Sesamoid bones of foot</td></tr>
+<tr><td style="white-space:nowrap">16982005<a name="cs-implant-site-snomed-16982005"> </a></td>
+<td>Shoulder</td></tr>
+<tr><td style="white-space:nowrap">89546000<a name="cs-implant-site-snomed-89546000"> </a></td>
+<td>Skull</td></tr>
+<tr><td style="white-space:nowrap">30315005<a name="cs-implant-site-snomed-30315005"> </a></td>
+<td>Small intestine</td></tr>
+<tr><td style="white-space:nowrap">421060004<a name="cs-implant-site-snomed-421060004"> </a></td>
+<td>Spine</td></tr>
+<tr><td style="white-space:nowrap">737561001<a name="cs-implant-site-snomed-737561001"> </a></td>
+<td>Spine and/or cord</td></tr>
+<tr><td style="white-space:nowrap">7844006<a name="cs-implant-site-snomed-7844006"> </a></td>
+<td>Sternoclavicular joint</td></tr>
+<tr><td style="white-space:nowrap">56873002<a name="cs-implant-site-snomed-56873002"> </a></td>
+<td>Sternum</td></tr>
+<tr><td style="white-space:nowrap">69695003<a name="cs-implant-site-snomed-69695003"> </a></td>
+<td>Stomach</td></tr>
+<tr><td style="white-space:nowrap">54019009<a name="cs-implant-site-snomed-54019009"> </a></td>
+<td>Submandibular gland</td></tr>
+<tr><td style="white-space:nowrap">27949001<a name="cs-implant-site-snomed-27949001"> </a></td>
+<td>Tarsal joint</td></tr>
+<tr><td style="white-space:nowrap">53620006<a name="cs-implant-site-snomed-53620006"> </a></td>
+<td>Temporomandibular joint</td></tr>
+<tr><td style="white-space:nowrap">68367000<a name="cs-implant-site-snomed-68367000"> </a></td>
+<td>Thigh</td></tr>
+<tr><td style="white-space:nowrap">122495006<a name="cs-implant-site-snomed-122495006"> </a></td>
+<td>Thoracic spine</td></tr>
+<tr><td style="white-space:nowrap">1217256009<a name="cs-implant-site-snomed-1217256009"> </a></td>
+<td>Thoraco-lumbar spine</td></tr>
+<tr><td style="white-space:nowrap">76505004<a name="cs-implant-site-snomed-76505004"> </a></td>
+<td>Thumb</td></tr>
+<tr><td style="white-space:nowrap">29707007<a name="cs-implant-site-snomed-29707007"> </a></td>
+<td>Toe</td></tr>
+<tr><td style="white-space:nowrap">44567001<a name="cs-implant-site-snomed-44567001"> </a></td>
+<td>Trachea</td></tr>
+<tr><td style="white-space:nowrap">22943007<a name="cs-implant-site-snomed-22943007"> </a></td>
+<td>Trunk</td></tr>
+<tr><td style="white-space:nowrap">40983000<a name="cs-implant-site-snomed-40983000"> </a></td>
+<td>Upper arm</td></tr>
+<tr><td style="white-space:nowrap">53120007<a name="cs-implant-site-snomed-53120007"> </a></td>
+<td>Upper limb</td></tr>
+<tr><td style="white-space:nowrap">67734004<a name="cs-implant-site-snomed-67734004"> </a></td>
+<td>Upper trunk</td></tr>
+<tr><td style="white-space:nowrap">431491007<a name="cs-implant-site-snomed-431491007"> </a></td>
+<td>Upper urinary tract</td></tr>
+<tr><td style="white-space:nowrap">87953007<a name="cs-implant-site-snomed-87953007"> </a></td>
+<td>Endo-ureteric</td></tr>
+<tr><td style="white-space:nowrap">13648007<a name="cs-implant-site-snomed-13648007"> </a></td>
+<td>Endo-urethral</td></tr>
+<tr><td style="white-space:nowrap">110639002<a name="cs-implant-site-snomed-110639002"> </a></td>
+<td>Uterus and fallopian tubes</td></tr>
+<tr><td style="white-space:nowrap">110517009<a name="cs-implant-site-snomed-110517009"> </a></td>
+<td>Vertebral column and cranium</td></tr>
+<tr><td style="white-space:nowrap">74670003<a name="cs-implant-site-snomed-74670003"> </a></td>
+<td>Wrist joint</td></tr>
+<tr><td style="white-space:nowrap">13881006<a name="cs-implant-site-snomed-13881006"> </a></td>
+<td>Zygoma</td></tr>
+<tr><td style="white-space:nowrap">7832008<a name="cs-implant-site-snomed-7832008"> </a></td>
+<td>Abdominal aorta</td></tr>
+<tr><td style="white-space:nowrap">23451007<a name="cs-implant-site-snomed-23451007"> </a></td>
+<td>Adrenal gland</td></tr>
+<tr><td style="white-space:nowrap">57034009<a name="cs-implant-site-snomed-57034009"> </a></td>
+<td>Aortic arch</td></tr>
+<tr><td style="white-space:nowrap">12738006<a name="cs-implant-site-snomed-12738006"> </a></td>
+<td>Brain</td></tr>
+<tr><td style="white-space:nowrap">69105007<a name="cs-implant-site-snomed-69105007"> </a></td>
+<td>Carotid Artery</td></tr>
+<tr><td style="white-space:nowrap">113305005<a name="cs-implant-site-snomed-113305005"> </a></td>
+<td>Cerebellum</td></tr>
+<tr><td style="white-space:nowrap">11279006<a name="cs-implant-site-snomed-11279006"> </a></td>
+<td>Circle of Willis</td></tr>
+<tr><td style="white-space:nowrap">41801008<a name="cs-implant-site-snomed-41801008"> </a></td>
+<td>Coronary artery</td></tr>
+<tr><td style="white-space:nowrap">128320002<a name="cs-implant-site-snomed-128320002"> </a></td>
+<td>Cranial venous system</td></tr>
+<tr><td style="white-space:nowrap">299716001<a name="cs-implant-site-snomed-299716001"> </a></td>
+<td>Iliac and/or femoral artery</td></tr>
+<tr><td style="white-space:nowrap">64033007<a name="cs-implant-site-snomed-64033007"> </a></td>
+<td>Endo-renal</td></tr>
+<tr><td style="white-space:nowrap">10200004<a name="cs-implant-site-snomed-10200004"> </a></td>
+<td>Liver</td></tr>
+<tr><td style="white-space:nowrap">111002<a name="cs-implant-site-snomed-111002"> </a></td>
+<td>Parathyroid</td></tr>
+<tr><td style="white-space:nowrap">81040000<a name="cs-implant-site-snomed-81040000"> </a></td>
+<td>Pulmonary artery</td></tr>
+<tr><td style="white-space:nowrap">2841007<a name="cs-implant-site-snomed-2841007"> </a></td>
+<td>Renal artery</td></tr>
+<tr><td style="white-space:nowrap">78961009<a name="cs-implant-site-snomed-78961009"> </a></td>
+<td>Spleen</td></tr>
+<tr><td style="white-space:nowrap">40689003<a name="cs-implant-site-snomed-40689003"> </a></td>
+<td>Testis</td></tr>
+<tr><td style="white-space:nowrap">113262008<a name="cs-implant-site-snomed-113262008"> </a></td>
+<td>Thoracic aorta</td></tr>
+<tr><td style="white-space:nowrap">9875009<a name="cs-implant-site-snomed-9875009"> </a></td>
+<td>Thymus</td></tr>
+<tr><td style="white-space:nowrap">69748006<a name="cs-implant-site-snomed-69748006"> </a></td>
+<td>Thyroid</td></tr>
+<tr><td style="white-space:nowrap">35039007<a name="cs-implant-site-snomed-35039007"> </a></td>
+<td>Uterus</td></tr>
+<tr><td style="white-space:nowrap">110612005<a name="cs-implant-site-snomed-110612005"> </a></td>
+<td>Anus, rectum and sigmoid colon</td></tr>
+<tr><td style="white-space:nowrap">110837003<a name="cs-implant-site-snomed-110837003"> </a></td>
+<td>Bladder and urethra</td></tr>
+<tr><td style="white-space:nowrap">71252005<a name="cs-implant-site-snomed-71252005"> </a></td>
+<td>Cervix</td></tr>
+<tr><td style="white-space:nowrap">84301002<a name="cs-implant-site-snomed-84301002"> </a></td>
+<td>External auditory canal</td></tr>
+<tr><td style="white-space:nowrap">26893007<a name="cs-implant-site-snomed-26893007"> </a></td>
+<td>Inguinal region</td></tr>
+<tr><td style="white-space:nowrap">818987002<a name="cs-implant-site-snomed-818987002"> </a></td>
+<td>Intra-abdominopelvic</td></tr>
+<tr><td style="white-space:nowrap">816989007<a name="cs-implant-site-snomed-816989007"> </a></td>
+<td>Intra-pelvic</td></tr>
+<tr><td style="white-space:nowrap">43799004<a name="cs-implant-site-snomed-43799004"> </a></td>
+<td>Intra-thoracic</td></tr>
+<tr><td style="white-space:nowrap">39352004<a name="cs-implant-site-snomed-39352004"> </a></td>
+<td>Joint</td></tr>
+<tr><td style="white-space:nowrap">91747007<a name="cs-implant-site-snomed-91747007"> </a></td>
+<td>Lumen of blood vessel</td></tr>
+<tr><td style="white-space:nowrap">360955006<a name="cs-implant-site-snomed-360955006"> </a></td>
+<td>Nasopharynx</td></tr>
+<tr><td style="white-space:nowrap">54066008<a name="cs-implant-site-snomed-54066008"> </a></td>
+<td>Pharynx</td></tr>
+<tr><td style="white-space:nowrap">312535008<a name="cs-implant-site-snomed-312535008"> </a></td>
+<td>Pharynx and larynx</td></tr>
+<tr><td style="white-space:nowrap">60184004<a name="cs-implant-site-snomed-60184004"> </a></td>
+<td>Sigmoid colon</td></tr>
+<tr><td style="white-space:nowrap">110726009<a name="cs-implant-site-snomed-110726009"> </a></td>
+<td>Trachea and bronchus</td></tr>
+<tr><td style="white-space:nowrap">128585006<a name="cs-implant-site-snomed-128585006"> </a></td>
+<td>Anomalous pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">128553008<a name="cs-implant-site-snomed-128553008"> </a></td>
+<td>Antecubital vein</td></tr>
+<tr><td style="white-space:nowrap">194996006<a name="cs-implant-site-snomed-194996006"> </a></td>
+<td>Anterior cardiac vein</td></tr>
+<tr><td style="white-space:nowrap">8012006<a name="cs-implant-site-snomed-8012006"> </a></td>
+<td>Anterior communicating artery</td></tr>
+<tr><td style="white-space:nowrap">17388009<a name="cs-implant-site-snomed-17388009"> </a></td>
+<td>Anterior spinal artery</td></tr>
+<tr><td style="white-space:nowrap">68053000<a name="cs-implant-site-snomed-68053000"> </a></td>
+<td>Anterior tibial artery</td></tr>
+<tr><td style="white-space:nowrap">15825003<a name="cs-implant-site-snomed-15825003"> </a></td>
+<td>Aorta</td></tr>
+<tr><td style="white-space:nowrap">128551005<a name="cs-implant-site-snomed-128551005"> </a></td>
+<td>Aortic fistula</td></tr>
+<tr><td style="white-space:nowrap">128564006<a name="cs-implant-site-snomed-128564006"> </a></td>
+<td>Apex of left ventricle</td></tr>
+<tr><td style="white-space:nowrap">128565007<a name="cs-implant-site-snomed-128565007"> </a></td>
+<td>Apex of right ventricle</td></tr>
+<tr><td style="white-space:nowrap">51114001<a name="cs-implant-site-snomed-51114001"> </a></td>
+<td>Endo-arterial</td></tr>
+<tr><td style="white-space:nowrap">54247002<a name="cs-implant-site-snomed-54247002"> </a></td>
+<td>Ascending aorta</td></tr>
+<tr><td style="white-space:nowrap">67937003<a name="cs-implant-site-snomed-67937003"> </a></td>
+<td>Axillary Artery</td></tr>
+<tr><td style="white-space:nowrap">68705008<a name="cs-implant-site-snomed-68705008"> </a></td>
+<td>Axillary vein</td></tr>
+<tr><td style="white-space:nowrap">72107004<a name="cs-implant-site-snomed-72107004"> </a></td>
+<td>Azygos vein</td></tr>
+<tr><td style="white-space:nowrap">128981007<a name="cs-implant-site-snomed-128981007"> </a></td>
+<td>Baffle</td></tr>
+<tr><td style="white-space:nowrap">59011009<a name="cs-implant-site-snomed-59011009"> </a></td>
+<td>Basilar artery</td></tr>
+<tr><td style="white-space:nowrap">91830000<a name="cs-implant-site-snomed-91830000"> </a></td>
+<td>Body conduit</td></tr>
+<tr><td style="white-space:nowrap">128548003<a name="cs-implant-site-snomed-128548003"> </a></td>
+<td>Boyd's perforating vein</td></tr>
+<tr><td style="white-space:nowrap">17137000<a name="cs-implant-site-snomed-17137000"> </a></td>
+<td>Brachial artery</td></tr>
+<tr><td style="white-space:nowrap">20115005<a name="cs-implant-site-snomed-20115005"> </a></td>
+<td>Brachial vein</td></tr>
+<tr><td style="white-space:nowrap">20699002<a name="cs-implant-site-snomed-20699002"> </a></td>
+<td>Cephalic vein</td></tr>
+<tr><td style="white-space:nowrap">88556005<a name="cs-implant-site-snomed-88556005"> </a></td>
+<td>Cerebral artery</td></tr>
+<tr><td style="white-space:nowrap">253276007<a name="cs-implant-site-snomed-253276007"> </a></td>
+<td>Common atrium</td></tr>
+<tr><td style="white-space:nowrap">32062004<a name="cs-implant-site-snomed-32062004"> </a></td>
+<td>Common carotid artery</td></tr>
+<tr><td style="white-space:nowrap">181347005<a name="cs-implant-site-snomed-181347005"> </a></td>
+<td>Common Femoral Artery</td></tr>
+<tr><td style="white-space:nowrap">73634005<a name="cs-implant-site-snomed-73634005"> </a></td>
+<td>Common iliac artery</td></tr>
+<tr><td style="white-space:nowrap">46027005<a name="cs-implant-site-snomed-46027005"> </a></td>
+<td>Common iliac vein</td></tr>
+<tr><td style="white-space:nowrap">45503006<a name="cs-implant-site-snomed-45503006"> </a></td>
+<td>Common ventricle</td></tr>
+<tr><td style="white-space:nowrap">128555001<a name="cs-implant-site-snomed-128555001"> </a></td>
+<td>Congenital coronary artery fistula to left atrium</td></tr>
+<tr><td style="white-space:nowrap">128556000<a name="cs-implant-site-snomed-128556000"> </a></td>
+<td>Congenital coronary artery fistula to left ventricle</td></tr>
+<tr><td style="white-space:nowrap">128557009<a name="cs-implant-site-snomed-128557009"> </a></td>
+<td>Congenital coronary artery fistula to right atrium</td></tr>
+<tr><td style="white-space:nowrap">128558004<a name="cs-implant-site-snomed-128558004"> </a></td>
+<td>Congenital coronary artery fistula to right ventricle</td></tr>
+<tr><td style="white-space:nowrap">111289009<a name="cs-implant-site-snomed-111289009"> </a></td>
+<td>Pulmonary arteriovenous fistula</td></tr>
+<tr><td style="white-space:nowrap">90219004<a name="cs-implant-site-snomed-90219004"> </a></td>
+<td>Coronary sinus</td></tr>
+<tr><td style="white-space:nowrap">32672002<a name="cs-implant-site-snomed-32672002"> </a></td>
+<td>Descending thoracic aorta</td></tr>
+<tr><td style="white-space:nowrap">128554002<a name="cs-implant-site-snomed-128554002"> </a></td>
+<td>Dodd's perforating vein</td></tr>
+<tr><td style="white-space:nowrap">22286001<a name="cs-implant-site-snomed-22286001"> </a></td>
+<td>External carotid artery</td></tr>
+<tr><td style="white-space:nowrap">113269004<a name="cs-implant-site-snomed-113269004"> </a></td>
+<td>External iliac artery</td></tr>
+<tr><td style="white-space:nowrap">63507001<a name="cs-implant-site-snomed-63507001"> </a></td>
+<td>External iliac vein</td></tr>
+<tr><td style="white-space:nowrap">23074001<a name="cs-implant-site-snomed-23074001"> </a></td>
+<td>Facial artery</td></tr>
+<tr><td style="white-space:nowrap">7657000<a name="cs-implant-site-snomed-7657000"> </a></td>
+<td>Femoral artery</td></tr>
+<tr><td style="white-space:nowrap">83419000<a name="cs-implant-site-snomed-83419000"> </a></td>
+<td>Femoral vein</td></tr>
+<tr><td style="white-space:nowrap">110568007<a name="cs-implant-site-snomed-110568007"> </a></td>
+<td>Gastric vein</td></tr>
+<tr><td style="white-space:nowrap">128559007<a name="cs-implant-site-snomed-128559007"> </a></td>
+<td>Genicular artery</td></tr>
+<tr><td style="white-space:nowrap">5928000<a name="cs-implant-site-snomed-5928000"> </a></td>
+<td>Great cardiac vein</td></tr>
+<tr><td style="white-space:nowrap">60734001<a name="cs-implant-site-snomed-60734001"> </a></td>
+<td>Great saphenous vein</td></tr>
+<tr><td style="white-space:nowrap">76015000<a name="cs-implant-site-snomed-76015000"> </a></td>
+<td>Hepatic artery</td></tr>
+<tr><td style="white-space:nowrap">8993003<a name="cs-implant-site-snomed-8993003"> </a></td>
+<td>Hepatic vein</td></tr>
+<tr><td style="white-space:nowrap">128560002<a name="cs-implant-site-snomed-128560002"> </a></td>
+<td>Hunterian perforating vein</td></tr>
+<tr><td style="white-space:nowrap">10293006<a name="cs-implant-site-snomed-10293006"> </a></td>
+<td>Iliac artery</td></tr>
+<tr><td style="white-space:nowrap">244411005<a name="cs-implant-site-snomed-244411005"> </a></td>
+<td>Iliac vein</td></tr>
+<tr><td style="white-space:nowrap">195416006<a name="cs-implant-site-snomed-195416006"> </a></td>
+<td>Inferior cardiac vein</td></tr>
+<tr><td style="white-space:nowrap">51249003<a name="cs-implant-site-snomed-51249003"> </a></td>
+<td>Inferior left pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">33795007<a name="cs-implant-site-snomed-33795007"> </a></td>
+<td>Inferior mesenteric artery</td></tr>
+<tr><td style="white-space:nowrap">113273001<a name="cs-implant-site-snomed-113273001"> </a></td>
+<td>Inferior right pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">64131007<a name="cs-implant-site-snomed-64131007"> </a></td>
+<td>Inferior vena cava</td></tr>
+<tr><td style="white-space:nowrap">12691009<a name="cs-implant-site-snomed-12691009"> </a></td>
+<td>Innominate artery</td></tr>
+<tr><td style="white-space:nowrap">8887007<a name="cs-implant-site-snomed-8887007"> </a></td>
+<td>Innominate vein</td></tr>
+<tr><td style="white-space:nowrap">86117002<a name="cs-implant-site-snomed-86117002"> </a></td>
+<td>Internal carotid artery</td></tr>
+<tr><td style="white-space:nowrap">12123001<a name="cs-implant-site-snomed-12123001"> </a></td>
+<td>Internal jugular vein</td></tr>
+<tr><td style="white-space:nowrap">90024005<a name="cs-implant-site-snomed-90024005"> </a></td>
+<td>Internal iliac artery</td></tr>
+<tr><td style="white-space:nowrap">69327007<a name="cs-implant-site-snomed-69327007"> </a></td>
+<td>Internal mammary artery</td></tr>
+<tr><td style="white-space:nowrap">128563000<a name="cs-implant-site-snomed-128563000"> </a></td>
+<td>Juxtaposed atrial appendage</td></tr>
+<tr><td style="white-space:nowrap">59749000<a name="cs-implant-site-snomed-59749000"> </a></td>
+<td>Lacrimal artery</td></tr>
+<tr><td style="white-space:nowrap">128979005<a name="cs-implant-site-snomed-128979005"> </a></td>
+<td>Lacrimal artery of right eye</td></tr>
+<tr><td style="white-space:nowrap">82471001<a name="cs-implant-site-snomed-82471001"> </a></td>
+<td>Left atrium</td></tr>
+<tr><td style="white-space:nowrap">33626005<a name="cs-implant-site-snomed-33626005"> </a></td>
+<td>Left auricular appendage</td></tr>
+<tr><td style="white-space:nowrap">113270003<a name="cs-implant-site-snomed-113270003"> </a></td>
+<td>Left femoral artery</td></tr>
+<tr><td style="white-space:nowrap">50408007<a name="cs-implant-site-snomed-50408007"> </a></td>
+<td>Left pulmonary artery</td></tr>
+<tr><td style="white-space:nowrap">87878005<a name="cs-implant-site-snomed-87878005"> </a></td>
+<td>Left ventricle</td></tr>
+<tr><td style="white-space:nowrap">70238003<a name="cs-implant-site-snomed-70238003"> </a></td>
+<td>Left ventricle inflow tract</td></tr>
+<tr><td style="white-space:nowrap">13418002<a name="cs-implant-site-snomed-13418002"> </a></td>
+<td>Left ventricle outflow tract</td></tr>
+<tr><td style="white-space:nowrap">113264009<a name="cs-implant-site-snomed-113264009"> </a></td>
+<td>Lingual artery</td></tr>
+<tr><td style="white-space:nowrap">34635009<a name="cs-implant-site-snomed-34635009"> </a></td>
+<td>Lumbar artery</td></tr>
+<tr><td style="white-space:nowrap">86570000<a name="cs-implant-site-snomed-86570000"> </a></td>
+<td>Mesenteric artery</td></tr>
+<tr><td style="white-space:nowrap">128583004<a name="cs-implant-site-snomed-128583004"> </a></td>
+<td>Mesenteric vein</td></tr>
+<tr><td style="white-space:nowrap">31145008<a name="cs-implant-site-snomed-31145008"> </a></td>
+<td>Occipital artery</td></tr>
+<tr><td style="white-space:nowrap">32114007<a name="cs-implant-site-snomed-32114007"> </a></td>
+<td>Occipital vein</td></tr>
+<tr><td style="white-space:nowrap">53549008<a name="cs-implant-site-snomed-53549008"> </a></td>
+<td>Ophthalmic artery</td></tr>
+<tr><td style="white-space:nowrap">83330001<a name="cs-implant-site-snomed-83330001"> </a></td>
+<td>Patent ductus arteriosus</td></tr>
+<tr><td style="white-space:nowrap">8821006<a name="cs-implant-site-snomed-8821006"> </a></td>
+<td>Peroneal artery</td></tr>
+<tr><td style="white-space:nowrap">43899006<a name="cs-implant-site-snomed-43899006"> </a></td>
+<td>Popliteal artery</td></tr>
+<tr><td style="white-space:nowrap">32764006<a name="cs-implant-site-snomed-32764006"> </a></td>
+<td>Portal vein</td></tr>
+<tr><td style="white-space:nowrap">43119007<a name="cs-implant-site-snomed-43119007"> </a></td>
+<td>Posterior communication artery</td></tr>
+<tr><td style="white-space:nowrap">128569001<a name="cs-implant-site-snomed-128569001"> </a></td>
+<td>Posterior medial tributary</td></tr>
+<tr><td style="white-space:nowrap">13363002<a name="cs-implant-site-snomed-13363002"> </a></td>
+<td>Posterior tibial artery</td></tr>
+<tr><td style="white-space:nowrap">14944004<a name="cs-implant-site-snomed-14944004"> </a></td>
+<td>Primitive aorta</td></tr>
+<tr><td style="white-space:nowrap">91707000<a name="cs-implant-site-snomed-91707000"> </a></td>
+<td>Primitive pulmonary artery</td></tr>
+<tr><td style="white-space:nowrap">31677005<a name="cs-implant-site-snomed-31677005"> </a></td>
+<td>Profunda Femoris Artery</td></tr>
+<tr><td style="white-space:nowrap">128584005<a name="cs-implant-site-snomed-128584005"> </a></td>
+<td>Pulmonary artery conduit</td></tr>
+<tr><td style="white-space:nowrap">128586007<a name="cs-implant-site-snomed-128586007"> </a></td>
+<td>Pulmonary chamber of cor triatriatum</td></tr>
+<tr><td style="white-space:nowrap">122972007<a name="cs-implant-site-snomed-122972007"> </a></td>
+<td>Pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">128566008<a name="cs-implant-site-snomed-128566008"> </a></td>
+<td>Pulmonary vein confluence</td></tr>
+<tr><td style="white-space:nowrap">128567004<a name="cs-implant-site-snomed-128567004"> </a></td>
+<td>Pulmonary venous atrium</td></tr>
+<tr><td style="white-space:nowrap">45631007<a name="cs-implant-site-snomed-45631007"> </a></td>
+<td>Radial artery</td></tr>
+<tr><td style="white-space:nowrap">56400007<a name="cs-implant-site-snomed-56400007"> </a></td>
+<td>Renal vein</td></tr>
+<tr><td style="white-space:nowrap">73829009<a name="cs-implant-site-snomed-73829009"> </a></td>
+<td>Right atrium</td></tr>
+<tr><td style="white-space:nowrap">68300000<a name="cs-implant-site-snomed-68300000"> </a></td>
+<td>Right auricular appendage</td></tr>
+<tr><td style="white-space:nowrap">69833005<a name="cs-implant-site-snomed-69833005"> </a></td>
+<td>Right femoral artery</td></tr>
+<tr><td style="white-space:nowrap">78480002<a name="cs-implant-site-snomed-78480002"> </a></td>
+<td>Right pulmonary artery</td></tr>
+<tr><td style="white-space:nowrap">53085002<a name="cs-implant-site-snomed-53085002"> </a></td>
+<td>Right ventricle</td></tr>
+<tr><td style="white-space:nowrap">8017000<a name="cs-implant-site-snomed-8017000"> </a></td>
+<td>Right ventricle inflow</td></tr>
+<tr><td style="white-space:nowrap">44627009<a name="cs-implant-site-snomed-44627009"> </a></td>
+<td>Right ventricle outflow tract</td></tr>
+<tr><td style="white-space:nowrap">128587003<a name="cs-implant-site-snomed-128587003"> </a></td>
+<td>Saphenofemoral junction</td></tr>
+<tr><td style="white-space:nowrap">362072009<a name="cs-implant-site-snomed-362072009"> </a></td>
+<td>Saphenous vein</td></tr>
+<tr><td style="white-space:nowrap">22083002<a name="cs-implant-site-snomed-22083002"> </a></td>
+<td>Splenic artery</td></tr>
+<tr><td style="white-space:nowrap">35819009<a name="cs-implant-site-snomed-35819009"> </a></td>
+<td>Splenic vein</td></tr>
+<tr><td style="white-space:nowrap">36765005<a name="cs-implant-site-snomed-36765005"> </a></td>
+<td>Subclavian artery</td></tr>
+<tr><td style="white-space:nowrap">9454009<a name="cs-implant-site-snomed-9454009"> </a></td>
+<td>Subclavian vein</td></tr>
+<tr><td style="white-space:nowrap">181349008<a name="cs-implant-site-snomed-181349008"> </a></td>
+<td>Superficial Femoral Artery</td></tr>
+<tr><td style="white-space:nowrap">15672000<a name="cs-implant-site-snomed-15672000"> </a></td>
+<td>Superficial temporal artery</td></tr>
+<tr><td style="white-space:nowrap">43863001<a name="cs-implant-site-snomed-43863001"> </a></td>
+<td>Superior left pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">42258001<a name="cs-implant-site-snomed-42258001"> </a></td>
+<td>Superior mesenteric artery</td></tr>
+<tr><td style="white-space:nowrap">8629005<a name="cs-implant-site-snomed-8629005"> </a></td>
+<td>Superior right pulmonary vein</td></tr>
+<tr><td style="white-space:nowrap">72021004<a name="cs-implant-site-snomed-72021004"> </a></td>
+<td>Superior thyroid artery</td></tr>
+<tr><td style="white-space:nowrap">48345005<a name="cs-implant-site-snomed-48345005"> </a></td>
+<td>Superior vena cava</td></tr>
+<tr><td style="white-space:nowrap">128589000<a name="cs-implant-site-snomed-128589000"> </a></td>
+<td>Systemic collateral artery to lung</td></tr>
+<tr><td style="white-space:nowrap">128568009<a name="cs-implant-site-snomed-128568009"> </a></td>
+<td>Systemic venous atrium</td></tr>
+<tr><td style="white-space:nowrap">61959006<a name="cs-implant-site-snomed-61959006"> </a></td>
+<td>Truncus arteriosus communis</td></tr>
+<tr><td style="white-space:nowrap">57850000<a name="cs-implant-site-snomed-57850000"> </a></td>
+<td>Truncus coeliacus</td></tr>
+<tr><td style="white-space:nowrap">44984001<a name="cs-implant-site-snomed-44984001"> </a></td>
+<td>Ulnar artery</td></tr>
+<tr><td style="white-space:nowrap">50536004<a name="cs-implant-site-snomed-50536004"> </a></td>
+<td>Umbilical artery</td></tr>
+<tr><td style="white-space:nowrap">284639000<a name="cs-implant-site-snomed-284639000"> </a></td>
+<td>Umbilical vein</td></tr>
+<tr><td style="white-space:nowrap">29092000<a name="cs-implant-site-snomed-29092000"> </a></td>
+<td>Endo-venous</td></tr>
+<tr><td style="white-space:nowrap">35532006<a name="cs-implant-site-snomed-35532006"> </a></td>
+<td>Vena cava</td></tr>
+<tr><td style="white-space:nowrap">34340008<a name="cs-implant-site-snomed-34340008"> </a></td>
+<td>Venous network</td></tr>
+<tr><td style="white-space:nowrap">85234005<a name="cs-implant-site-snomed-85234005"> </a></td>
+<td>Vertebral artery</td></tr>
+<tr><td style="white-space:nowrap">59652004<a name="cs-implant-site-snomed-59652004"> </a></td>
+<td>Atrium</td></tr>
+<tr><td style="white-space:nowrap">91470000<a name="cs-implant-site-snomed-91470000"> </a></td>
+<td>Axilla</td></tr>
+<tr><td style="white-space:nowrap">77568009<a name="cs-implant-site-snomed-77568009"> </a></td>
+<td>Back</td></tr>
+<tr><td style="white-space:nowrap">34411009<a name="cs-implant-site-snomed-34411009"> </a></td>
+<td>Broad ligament</td></tr>
+<tr><td style="white-space:nowrap">46862004<a name="cs-implant-site-snomed-46862004"> </a></td>
+<td>Gluteal region</td></tr>
+<tr><td style="white-space:nowrap">2334006<a name="cs-implant-site-snomed-2334006"> </a></td>
+<td>Calyx</td></tr>
+<tr><td style="white-space:nowrap">60819002<a name="cs-implant-site-snomed-60819002"> </a></td>
+<td>Cheek</td></tr>
+<tr><td style="white-space:nowrap">28726007<a name="cs-implant-site-snomed-28726007"> </a></td>
+<td>Cornea</td></tr>
+<tr><td style="white-space:nowrap">117590005<a name="cs-implant-site-snomed-117590005"> </a></td>
+<td>Ear</td></tr>
+<tr><td style="white-space:nowrap">53342003<a name="cs-implant-site-snomed-53342003"> </a></td>
+<td>Endo-nasal</td></tr>
+<tr><td style="white-space:nowrap">18962004<a name="cs-implant-site-snomed-18962004"> </a></td>
+<td>Endo-nasopharyngeal</td></tr>
+<tr><td style="white-space:nowrap">76784001<a name="cs-implant-site-snomed-76784001"> </a></td>
+<td>Vagina</td></tr>
+<tr><td style="white-space:nowrap">59820001<a name="cs-implant-site-snomed-59820001"> </a></td>
+<td>Endo-vascular</td></tr>
+<tr><td style="white-space:nowrap">48367006<a name="cs-implant-site-snomed-48367006"> </a></td>
+<td>Endo-vesical</td></tr>
+<tr><td style="white-space:nowrap">27947004<a name="cs-implant-site-snomed-27947004"> </a></td>
+<td>Epigastric region</td></tr>
+<tr><td style="white-space:nowrap">80243003<a name="cs-implant-site-snomed-80243003"> </a></td>
+<td>Eyelid</td></tr>
+<tr><td style="white-space:nowrap">89545001<a name="cs-implant-site-snomed-89545001"> </a></td>
+<td>Face</td></tr>
+<tr><td style="white-space:nowrap">58602004<a name="cs-implant-site-snomed-58602004"> </a></td>
+<td>Flank</td></tr>
+<tr><td style="white-space:nowrap">79361005<a name="cs-implant-site-snomed-79361005"> </a></td>
+<td>Fontanel of skull</td></tr>
+<tr><td style="white-space:nowrap">11708003<a name="cs-implant-site-snomed-11708003"> </a></td>
+<td>Suprapubic region</td></tr>
+<tr><td style="white-space:nowrap">170887008<a name="cs-implant-site-snomed-170887008"> </a></td>
+<td>Submental</td></tr>
+<tr><td style="white-space:nowrap">81502006<a name="cs-implant-site-snomed-81502006"> </a></td>
+<td>Hypopharynx</td></tr>
+<tr><td style="white-space:nowrap">131183008<a name="cs-implant-site-snomed-131183008"> </a></td>
+<td>Intra-articular</td></tr>
+<tr><td style="white-space:nowrap">1101003<a name="cs-implant-site-snomed-1101003"> </a></td>
+<td>Intracranial</td></tr>
+<tr><td style="white-space:nowrap">133945003<a name="cs-implant-site-snomed-133945003"> </a></td>
+<td>Left hypochondriac region</td></tr>
+<tr><td style="white-space:nowrap">85119005<a name="cs-implant-site-snomed-85119005"> </a></td>
+<td>Left inguinal region</td></tr>
+<tr><td style="white-space:nowrap">68505006<a name="cs-implant-site-snomed-68505006"> </a></td>
+<td>Left lower quadrant of abdomen</td></tr>
+<tr><td style="white-space:nowrap">1017210004<a name="cs-implant-site-snomed-1017210004"> </a></td>
+<td>Left lumbar region</td></tr>
+<tr><td style="white-space:nowrap">86367003<a name="cs-implant-site-snomed-86367003"> </a></td>
+<td>Left upper quadrant of abdomen</td></tr>
+<tr><td style="white-space:nowrap">19100000<a name="cs-implant-site-snomed-19100000"> </a></td>
+<td>Lower inner quadrant of breast</td></tr>
+<tr><td style="white-space:nowrap">33564002<a name="cs-implant-site-snomed-33564002"> </a></td>
+<td>Lower outer quadrant of breast</td></tr>
+<tr><td style="white-space:nowrap">52612000<a name="cs-implant-site-snomed-52612000"> </a></td>
+<td>Lumbar region</td></tr>
+<tr><td style="white-space:nowrap">39607008<a name="cs-implant-site-snomed-39607008"> </a></td>
+<td>Lung</td></tr>
+<tr><td style="white-space:nowrap">123851003<a name="cs-implant-site-snomed-123851003"> </a></td>
+<td>Mouth</td></tr>
+<tr><td style="white-space:nowrap">45206002<a name="cs-implant-site-snomed-45206002"> </a></td>
+<td>Nose</td></tr>
+<tr><td style="white-space:nowrap">113346000<a name="cs-implant-site-snomed-113346000"> </a></td>
+<td>Omental bursa</td></tr>
+<tr><td style="white-space:nowrap">27398004<a name="cs-implant-site-snomed-27398004"> </a></td>
+<td>Omentum</td></tr>
+<tr><td style="white-space:nowrap">15497006<a name="cs-implant-site-snomed-15497006"> </a></td>
+<td>Ovary</td></tr>
+<tr><td style="white-space:nowrap">91691001<a name="cs-implant-site-snomed-91691001"> </a></td>
+<td>Parasternal</td></tr>
+<tr><td style="white-space:nowrap">18911002<a name="cs-implant-site-snomed-18911002"> </a></td>
+<td>Penis</td></tr>
+<tr><td style="white-space:nowrap">38864007<a name="cs-implant-site-snomed-38864007"> </a></td>
+<td>Perineum</td></tr>
+<tr><td style="white-space:nowrap">32361000<a name="cs-implant-site-snomed-32361000"> </a></td>
+<td>Popliteal fossa</td></tr>
+<tr><td style="white-space:nowrap">25990002<a name="cs-implant-site-snomed-25990002"> </a></td>
+<td>Renal pelvis</td></tr>
+<tr><td style="white-space:nowrap">82849001<a name="cs-implant-site-snomed-82849001"> </a></td>
+<td>Retroperitoneum</td></tr>
+<tr><td style="white-space:nowrap">133946002<a name="cs-implant-site-snomed-133946002"> </a></td>
+<td>Right hypochondriac region</td></tr>
+<tr><td style="white-space:nowrap">37117007<a name="cs-implant-site-snomed-37117007"> </a></td>
+<td>Right inguinal region</td></tr>
+<tr><td style="white-space:nowrap">48544008<a name="cs-implant-site-snomed-48544008"> </a></td>
+<td>Right lower quadrant of abdomen</td></tr>
+<tr><td style="white-space:nowrap">1017211000<a name="cs-implant-site-snomed-1017211000"> </a></td>
+<td>Right lumbar region</td></tr>
+<tr><td style="white-space:nowrap">50519007<a name="cs-implant-site-snomed-50519007"> </a></td>
+<td>Right upper quadrant of abdomen</td></tr>
+<tr><td style="white-space:nowrap">41695006<a name="cs-implant-site-snomed-41695006"> </a></td>
+<td>Scalp</td></tr>
+<tr><td style="white-space:nowrap">18619003<a name="cs-implant-site-snomed-18619003"> </a></td>
+<td>Sclera</td></tr>
+<tr><td style="white-space:nowrap">20233005<a name="cs-implant-site-snomed-20233005"> </a></td>
+<td>Scrotum</td></tr>
+<tr><td style="white-space:nowrap">2748008<a name="cs-implant-site-snomed-2748008"> </a></td>
+<td>Spinal cord</td></tr>
+<tr><td style="white-space:nowrap">19695001<a name="cs-implant-site-snomed-19695001"> </a></td>
+<td>Subcostal</td></tr>
+<tr><td style="white-space:nowrap">5713008<a name="cs-implant-site-snomed-5713008"> </a></td>
+<td>Submandibular area</td></tr>
+<tr><td style="white-space:nowrap">5076001<a name="cs-implant-site-snomed-5076001"> </a></td>
+<td>Subxiphoid</td></tr>
+<tr><td style="white-space:nowrap">77621008<a name="cs-implant-site-snomed-77621008"> </a></td>
+<td>Supraclavicular region of neck</td></tr>
+<tr><td style="white-space:nowrap">26493002<a name="cs-implant-site-snomed-26493002"> </a></td>
+<td>Suprasternal notch</td></tr>
+<tr><td style="white-space:nowrap">21974007<a name="cs-implant-site-snomed-21974007"> </a></td>
+<td>Tongue</td></tr>
+<tr><td style="white-space:nowrap">90290004<a name="cs-implant-site-snomed-90290004"> </a></td>
+<td>Umbilical region</td></tr>
+<tr><td style="white-space:nowrap">77831004<a name="cs-implant-site-snomed-77831004"> </a></td>
+<td>Upper inner quadrant of breast</td></tr>
+<tr><td style="white-space:nowrap">76365002<a name="cs-implant-site-snomed-76365002"> </a></td>
+<td>Upper outer quadrant of breast</td></tr>
+<tr><td style="white-space:nowrap">312288001<a name="cs-implant-site-snomed-312288001"> </a></td>
+<td>Vascular graft</td></tr>
+<tr><td style="white-space:nowrap">21814001<a name="cs-implant-site-snomed-21814001"> </a></td>
+<td>Ventricle</td></tr>
+<tr><td style="white-space:nowrap">45292006<a name="cs-implant-site-snomed-45292006"> </a></td>
+<td>Vulva</td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

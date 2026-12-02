@@ -1,0 +1,429 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-food-allergen-jp",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-food-allergen-jp</b></p><a name=\"cosmos-h-food-allergen-jp\"> </a><a name=\"hccosmos-h-food-allergen-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>表示区分</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">01<a name=\"cosmos-h-food-allergen-jp-01\"> </a></td><td>卵（鶏卵・全卵等）</td><td>1</td><td>1</td><td>Egg</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">02<a name=\"cosmos-h-food-allergen-jp-02\"> </a></td><td>乳（牛乳・乳製品）</td><td>2</td><td>1</td><td>Milk</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">03<a name=\"cosmos-h-food-allergen-jp-03\"> </a></td><td>小麦</td><td>3</td><td>1</td><td>Wheat</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">04<a name=\"cosmos-h-food-allergen-jp-04\"> </a></td><td>えび</td><td>4</td><td>1</td><td>Shrimp / Prawn</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">05<a name=\"cosmos-h-food-allergen-jp-05\"> </a></td><td>かに</td><td>5</td><td>1</td><td>Crab</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">06<a name=\"cosmos-h-food-allergen-jp-06\"> </a></td><td>落花生（ピーナッツ）</td><td>6</td><td>1</td><td>Peanut</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">07<a name=\"cosmos-h-food-allergen-jp-07\"> </a></td><td>そば</td><td>7</td><td>1</td><td>Buckwheat</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">08<a name=\"cosmos-h-food-allergen-jp-08\"> </a></td><td>くるみ</td><td>8</td><td>1</td><td>Walnut</td><td>特定原材料8品目</td><td>食物アレルギー診療ガイドライン / 食品表示法 特定原材料</td></tr><tr><td style=\"white-space:nowrap\">09<a name=\"cosmos-h-food-allergen-jp-09\"> </a></td><td>大豆</td><td>9</td><td>1</td><td>Soybean</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"cosmos-h-food-allergen-jp-10\"> </a></td><td>ごま</td><td>10</td><td>1</td><td>Sesame</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"cosmos-h-food-allergen-jp-11\"> </a></td><td>さけ・いくら（魚卵・魚類）</td><td>11</td><td>1</td><td>Salmon / Fish roe</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"cosmos-h-food-allergen-jp-12\"> </a></td><td>さば・魚介類</td><td>12</td><td>1</td><td>Mackerel / Seafood</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"cosmos-h-food-allergen-jp-13\"> </a></td><td>牛肉・豚肉・鶏肉</td><td>13</td><td>1</td><td>Meat (Beef/Pork/Chicken)</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"cosmos-h-food-allergen-jp-14\"> </a></td><td>果実類（もも・りんご・キウイ・バナナ等）</td><td>14</td><td>1</td><td>Fruits</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"cosmos-h-food-allergen-jp-15\"> </a></td><td>木の実類（アーモンド・カシューナッツ等）</td><td>15</td><td>1</td><td>Tree nuts</td><td>特定原材料に準ずるもの</td><td>食物アレルギー診療ガイドライン / 食品表示法 推奨表示</td></tr><tr><td style=\"white-space:nowrap\">99<a name=\"cosmos-h-food-allergen-jp-99\"> </a></td><td>その他の食物アレルゲン</td><td>16</td><td>1</td><td>Other food allergen</td><td>その他</td><td>医療情報システム拡張コード</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHFoodAllergenJpCS",
+  "title" : "アレルギー食物（食物アレルギー診療ガイドライン / 食品表示法 / HL7 FHIR AllergyIntolerance）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "食物アレルギー診療ガイドライン・食品表示法アレルゲン区分および HL7 FHIR AllergyIntolerance に準拠した食物アレルギーコードマスタ\n出典（原資料記載）: 食物アレルギー診療ガイドライン / 食品表示法 食品表示基準（特定原材料等） / HL7 FHIR AllergyIntolerance",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 16,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "表示区分",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "01",
+    "display" : "卵（鶏卵・全卵等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Egg"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "02",
+    "display" : "乳（牛乳・乳製品）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Milk"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "03",
+    "display" : "小麦",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Wheat"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "04",
+    "display" : "えび",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Shrimp / Prawn"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "05",
+    "display" : "かに",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Crab"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "06",
+    "display" : "落花生（ピーナッツ）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Peanut"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "07",
+    "display" : "そば",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Buckwheat"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "08",
+    "display" : "くるみ",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Walnut"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料8品目"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 特定原材料"
+    }]
+  },
+  {
+    "code" : "09",
+    "display" : "大豆",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Soybean"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "10",
+    "display" : "ごま",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Sesame"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "11",
+    "display" : "さけ・いくら（魚卵・魚類）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Salmon / Fish roe"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "12",
+    "display" : "さば・魚介類",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Mackerel / Seafood"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "13",
+    "display" : "牛肉・豚肉・鶏肉",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Meat (Beef/Pork/Chicken)"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "14",
+    "display" : "果実類（もも・りんご・キウイ・バナナ等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "14"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Fruits"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "15",
+    "display" : "木の実類（アーモンド・カシューナッツ等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "15"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Tree nuts"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定原材料に準ずるもの"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "食物アレルギー診療ガイドライン / 食品表示法 推奨表示"
+    }]
+  },
+  {
+    "code" : "99",
+    "display" : "その他の食物アレルゲン",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "16"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Other food allergen"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "その他"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "医療情報システム拡張コード"
+    }]
+  }]
+}

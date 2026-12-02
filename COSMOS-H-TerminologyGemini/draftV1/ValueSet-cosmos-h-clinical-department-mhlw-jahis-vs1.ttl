@@ -1,0 +1,140 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-clinical-department-mhlw-jahis-vs1"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet cosmos-h-clinical-department-mhlw-jahis-vs1</b></p><a name=\"cosmos-h-clinical-department-mhlw-jahis-vs1\"> </a><a name=\"hccosmos-h-clinical-department-mhlw-jahis-vs1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html\"><code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-01\">01</a></td><td style=\"color: #cccccc\">内科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-02\">02</a></td><td style=\"color: #cccccc\">精神科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-03\">03</a></td><td style=\"color: #cccccc\">神経内科（脳神経内科）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-04\">04</a></td><td style=\"color: #cccccc\">呼吸器内科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-05\">05</a></td><td style=\"color: #cccccc\">消化器内科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-06\">06</a></td><td style=\"color: #cccccc\">循環器内科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-07\">07</a></td><td style=\"color: #cccccc\">アレルギー科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-08\">08</a></td><td style=\"color: #cccccc\">リウマチ科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-09\">09</a></td><td style=\"color: #cccccc\">小児科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-10\">10</a></td><td style=\"color: #cccccc\">外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-11\">11</a></td><td style=\"color: #cccccc\">整形外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-12\">12</a></td><td style=\"color: #cccccc\">形成外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-13\">13</a></td><td style=\"color: #cccccc\">美容外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-14\">14</a></td><td style=\"color: #cccccc\">脳神経外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-15\">15</a></td><td style=\"color: #cccccc\">呼吸器外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-16\">16</a></td><td style=\"color: #cccccc\">心臓血管外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-17\">17</a></td><td style=\"color: #cccccc\">小児外科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-18\">18</a></td><td style=\"color: #cccccc\">皮膚科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-19\">19</a></td><td style=\"color: #cccccc\">泌尿器科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-20\">20</a></td><td style=\"color: #cccccc\">産婦人科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-21\">21</a></td><td style=\"color: #cccccc\">産科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-22\">22</a></td><td style=\"color: #cccccc\">婦人科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-23\">23</a></td><td style=\"color: #cccccc\">眼科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-24\">24</a></td><td style=\"color: #cccccc\">耳鼻いんこう科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-25\">25</a></td><td style=\"color: #cccccc\">リハビリテーション科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-26\">26</a></td><td style=\"color: #cccccc\">放射線科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-27\">27</a></td><td style=\"color: #cccccc\">麻酔科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-28\">28</a></td><td style=\"color: #cccccc\">病理診断科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-29\">29</a></td><td style=\"color: #cccccc\">臨床検査科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-30\">30</a></td><td style=\"color: #cccccc\">救急科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-31\">31</a></td><td style=\"color: #cccccc\">歯科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-32\">32</a></td><td style=\"color: #cccccc\">矯正歯科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-33\">33</a></td><td style=\"color: #cccccc\">小児歯科</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-clinical-department-mhlw-jahis.html#cosmos-h-clinical-department-mhlw-jahis-34\">34</a></td><td style=\"color: #cccccc\">歯科口腔外科</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHClinicalDepartmentMhlwJahisVS1"] ;
+  fhir:ValueSet.title [ fhir:value "診療科_レセプト電算標準34科サブセット"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "診療科（医療法施行令 標榜診療科 / 厚生労働省レセプト電算 / JAHIS 診療科コード / HL7 FHIR JP Core） の派生コード・マスタ: 診療科_レセプト電算標準34科サブセット"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "01" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "02" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "03" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "04" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "05" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "06" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "07" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "08" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "09" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "10" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "11" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "12" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "13" ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "14" ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "15" ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "16" ]
+       ], [
+         fhir:index 16 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "17" ]
+       ], [
+         fhir:index 17 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "18" ]
+       ], [
+         fhir:index 18 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "19" ]
+       ], [
+         fhir:index 19 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "20" ]
+       ], [
+         fhir:index 20 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "21" ]
+       ], [
+         fhir:index 21 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "22" ]
+       ], [
+         fhir:index 22 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "23" ]
+       ], [
+         fhir:index 23 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "24" ]
+       ], [
+         fhir:index 24 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "25" ]
+       ], [
+         fhir:index 25 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "26" ]
+       ], [
+         fhir:index 26 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "27" ]
+       ], [
+         fhir:index 27 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "28" ]
+       ], [
+         fhir:index 28 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "29" ]
+       ], [
+         fhir:index 29 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "30" ]
+       ], [
+         fhir:index 30 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "31" ]
+       ], [
+         fhir:index 31 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "32" ]
+       ], [
+         fhir:index 32 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "33" ]
+       ], [
+         fhir:index 33 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

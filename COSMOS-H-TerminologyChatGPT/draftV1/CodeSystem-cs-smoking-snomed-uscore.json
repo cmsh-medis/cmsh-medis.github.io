@@ -1,0 +1,57 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-smoking-snomed-uscore",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-smoking-snomed-uscore</b></p><a name=\"cs-smoking-snomed-uscore\"> </a><a name=\"hccs-smoking-snomed-uscore\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">449868002<a name=\"cs-smoking-snomed-uscore-449868002\"> </a></td><td>Current every day smoker</td></tr><tr><td style=\"white-space:nowrap\">428041000124106<a name=\"cs-smoking-snomed-uscore-428041000124106\"> </a></td><td>Current some day smoker</td></tr><tr><td style=\"white-space:nowrap\">8517006<a name=\"cs-smoking-snomed-uscore-8517006\"> </a></td><td>Former smoker</td></tr><tr><td style=\"white-space:nowrap\">266919005<a name=\"cs-smoking-snomed-uscore-266919005\"> </a></td><td>Never smoker</td></tr><tr><td style=\"white-space:nowrap\">77176002<a name=\"cs-smoking-snomed-uscore-77176002\"> </a></td><td>Smoker, current status unknown</td></tr><tr><td style=\"white-space:nowrap\">266927001<a name=\"cs-smoking-snomed-uscore-266927001\"> </a></td><td>Unknown if ever smoked</td></tr><tr><td style=\"white-space:nowrap\">428071000124103<a name=\"cs-smoking-snomed-uscore-428071000124103\"> </a></td><td>Current Heavy tobacco smoker</td></tr><tr><td style=\"white-space:nowrap\">428061000124105<a name=\"cs-smoking-snomed-uscore-428061000124105\"> </a></td><td>Current Light tobacco smoker</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore",
+  "name" : "CosmosHSmokingSnomedUscoreCS",
+  "title" : "喫煙歴：US Core Smoking Status",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。\n\nコード体系URI：http://snomed.info/sct\n\n出典の版・時点：US Core 3.1.1\n\n収載範囲：公開ValueSetの明示列挙コンセプト全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.hl7.org/fhir/us/core/STU3.1.1/ValueSet-us-core-observation-smokingstatus.html\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 8,
+  "concept" : [{
+    "code" : "449868002",
+    "display" : "Current every day smoker"
+  },
+  {
+    "code" : "428041000124106",
+    "display" : "Current some day smoker"
+  },
+  {
+    "code" : "8517006",
+    "display" : "Former smoker"
+  },
+  {
+    "code" : "266919005",
+    "display" : "Never smoker"
+  },
+  {
+    "code" : "77176002",
+    "display" : "Smoker, current status unknown"
+  },
+  {
+    "code" : "266927001",
+    "display" : "Unknown if ever smoked"
+  },
+  {
+    "code" : "428071000124103",
+    "display" : "Current Heavy tobacco smoker"
+  },
+  {
+    "code" : "428061000124105",
+    "display" : "Current Light tobacco smoker"
+  }]
+}

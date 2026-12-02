@@ -1,0 +1,486 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-minor-category-jahis-hl7> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-examination-minor-category-jahis-hl7"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-examination-minor-category-jahis-hl7</b></p><a name=\"cosmos-h-examination-minor-category-jahis-hl7\"> </a><a name=\"hccosmos-h-examination-minor-category-jahis-hl7\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>大区分コード</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-minor-category-jahis-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">LAB_HEM<a name=\"cosmos-h-examination-minor-category-jahis-hl7-LAB_HEM\"> </a></td><td>血液学的検査（血算・凝固線溶）</td><td>1</td><td>1</td><td>LAB</td><td>Hematology / Coagulation</td><td>HL7 V2.5 表0074 (HM)</td></tr><tr><td style=\"white-space:nowrap\">LAB_BIO<a name=\"cosmos-h-examination-minor-category-jahis-hl7-LAB_BIO\"> </a></td><td>生化学的検査（肝機能・腎機能・脂質・糖代謝・電解質）</td><td>2</td><td>1</td><td>LAB</td><td>Clinical Chemistry</td><td>HL7 V2.5 表0074 (CH)</td></tr><tr><td style=\"white-space:nowrap\">LAB_IMM<a name=\"cosmos-h-examination-minor-category-jahis-hl7-LAB_IMM\"> </a></td><td>免疫学的検査（感染症血清・腫瘍マーカー・自己抗体・ホルモン）</td><td>3</td><td>1</td><td>LAB</td><td>Immunology / Serology</td><td>HL7 V2.5 表0074 (IMM)</td></tr><tr><td style=\"white-space:nowrap\">LAB_MIC<a name=\"cosmos-h-examination-minor-category-jahis-hl7-LAB_MIC\"> </a></td><td>微生物学的検査（細菌培養同定・薬剤感受性・PCR）</td><td>4</td><td>1</td><td>LAB</td><td>Microbiology</td><td>HL7 V2.5 表0074 (MB)</td></tr><tr><td style=\"white-space:nowrap\">LAB_URI<a name=\"cosmos-h-examination-minor-category-jahis-hl7-LAB_URI\"> </a></td><td>一般検査（尿・便・髄液・穿刺液）</td><td>5</td><td>1</td><td>LAB</td><td>Urinalysis / General Lab</td><td>HL7 V2.5 表0074 (URN)</td></tr><tr><td style=\"white-space:nowrap\">PHY_ECG<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PHY_ECG\"> </a></td><td>心電図・負荷心電図・ホルター心電図</td><td>6</td><td>1</td><td>PHY</td><td>Electrocardiography (ECG)</td><td>HL7 V2.5 表0074 (EC)</td></tr><tr><td style=\"white-space:nowrap\">PHY_US<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PHY_US\"> </a></td><td>超音波検査（心エコー・腹部エコー・血管エコー）</td><td>7</td><td>1</td><td>PHY</td><td>Ultrasonography</td><td>HL7 V2.5 表0074 (CUS/VUS)</td></tr><tr><td style=\"white-space:nowrap\">PHY_EEG<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PHY_EEG\"> </a></td><td>脳波・神経伝導・筋電図検査</td><td>8</td><td>1</td><td>PHY</td><td>Neurophysiology (EEG/EMG)</td><td>HL7 V2.5 表0074 (EN)</td></tr><tr><td style=\"white-space:nowrap\">PHY_PFT<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PHY_PFT\"> </a></td><td>呼吸機能検査（スパイロメトリー等）</td><td>9</td><td>1</td><td>PHY</td><td>Pulmonary Function Test</td><td>HL7 V2.5 表0074 (PF)</td></tr><tr><td style=\"white-space:nowrap\">RAD_XP<a name=\"cosmos-h-examination-minor-category-jahis-hl7-RAD_XP\"> </a></td><td>一般X線撮影（単純撮影）</td><td>10</td><td>1</td><td>RAD</td><td>Plain Radiography (CR/DX)</td><td>DICOM Modality CR/DX</td></tr><tr><td style=\"white-space:nowrap\">RAD_CT<a name=\"cosmos-h-examination-minor-category-jahis-hl7-RAD_CT\"> </a></td><td>X線CT検査</td><td>11</td><td>1</td><td>RAD</td><td>Computed Tomography (CT)</td><td>DICOM Modality CT</td></tr><tr><td style=\"white-space:nowrap\">RAD_MR<a name=\"cosmos-h-examination-minor-category-jahis-hl7-RAD_MR\"> </a></td><td>MRI検査</td><td>12</td><td>1</td><td>RAD</td><td>Magnetic Resonance Imaging (MR)</td><td>DICOM Modality MR</td></tr><tr><td style=\"white-space:nowrap\">RAD_NM<a name=\"cosmos-h-examination-minor-category-jahis-hl7-RAD_NM\"> </a></td><td>核医学検査（シンチグラフィ・SPECT・PET）</td><td>13</td><td>1</td><td>RAD</td><td>Nuclear Medicine (NM/PT)</td><td>DICOM Modality NM/PT</td></tr><tr><td style=\"white-space:nowrap\">RAD_XA<a name=\"cosmos-h-examination-minor-category-jahis-hl7-RAD_XA\"> </a></td><td>血管造影・IVR検査</td><td>14</td><td>1</td><td>RAD</td><td>Angiography / Interventional Radiology</td><td>DICOM Modality XA</td></tr><tr><td style=\"white-space:nowrap\">END_GI<a name=\"cosmos-h-examination-minor-category-jahis-hl7-END_GI\"> </a></td><td>消化器内視鏡検査（上部・下部・胆膵）</td><td>15</td><td>1</td><td>END</td><td>Gastrointestinal Endoscopy</td><td>JAHIS 内視鏡データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">PAT_HIS<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PAT_HIS\"> </a></td><td>病理組織診断・術中迅速病理</td><td>16</td><td>1</td><td>PAT</td><td>Histopathology</td><td>HL7 V2.5 表0074 (SP)</td></tr><tr><td style=\"white-space:nowrap\">PAT_CYT<a name=\"cosmos-h-examination-minor-category-jahis-hl7-PAT_CYT\"> </a></td><td>細胞診検査</td><td>17</td><td>1</td><td>PAT</td><td>Cytopathology</td><td>HL7 V2.5 表0074 (CP)</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-minor-category-jahis-hl7"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHExaminationMinorCategoryJahisHl7CS"] ;
+  fhir:CodeSystem.title [ fhir:value "検査種別（小区分）（JAHIS 検査データ交換規約 / HL7 V2.5 表0074 / DICOM Modality）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "JAHIS 検査データ交換規約・HL7 V2.5 表0074 および DICOM モダリティ区分に準拠した検査種別（小区分）コードマスタ\n出典（原資料記載）: JAHIS 臨床検査・放射線・生理・内視鏡・病理データ交換規約 / HL7 V2.5 表0074 / DICOM PS3.3"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "17"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "大区分コード" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-g" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB_HEM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "血液学的検査（血算・凝固線溶）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "LAB" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Hematology / Coagulation" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (HM)" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB_BIO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "生化学的検査（肝機能・腎機能・脂質・糖代謝・電解質）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "LAB" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Clinical Chemistry" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (CH)" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB_IMM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "免疫学的検査（感染症血清・腫瘍マーカー・自己抗体・ホルモン）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "LAB" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Immunology / Serology" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (IMM)" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB_MIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "微生物学的検査（細菌培養同定・薬剤感受性・PCR）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "LAB" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Microbiology" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (MB)" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB_URI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "一般検査（尿・便・髄液・穿刺液）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "LAB" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Urinalysis / General Lab" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (URN)" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHY_ECG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "心電図・負荷心電図・ホルター心電図" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PHY" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Electrocardiography (ECG)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (EC)" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHY_US" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "超音波検査（心エコー・腹部エコー・血管エコー）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PHY" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Ultrasonography" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (CUS/VUS)" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHY_EEG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "脳波・神経伝導・筋電図検査" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PHY" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Neurophysiology (EEG/EMG)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (EN)" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHY_PFT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "呼吸機能検査（スパイロメトリー等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PHY" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Pulmonary Function Test" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (PF)" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD_XP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "一般X線撮影（単純撮影）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "RAD" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Plain Radiography (CR/DX)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM Modality CR/DX" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD_CT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X線CT検査" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "RAD" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Computed Tomography (CT)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM Modality CT" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD_MR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MRI検査" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "RAD" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Magnetic Resonance Imaging (MR)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM Modality MR" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD_NM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "核医学検査（シンチグラフィ・SPECT・PET）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "13" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "RAD" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Nuclear Medicine (NM/PT)" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM Modality NM/PT" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD_XA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "血管造影・IVR検査" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "14" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "RAD" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Angiography / Interventional Radiology" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM Modality XA" ]
+     ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "END_GI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "消化器内視鏡検査（上部・下部・胆膵）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "15" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "END" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Gastrointestinal Endoscopy" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JAHIS 内視鏡データ交換規約" ]
+     ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAT_HIS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "病理組織診断・術中迅速病理" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "16" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PAT" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Histopathology" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (SP)" ]
+     ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAT_CYT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "細胞診検査" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "17" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "PAT" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Cytopathology" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-g" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0074 (CP)" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-minor-category-jahis-hl7.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

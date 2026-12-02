@@ -1,0 +1,1284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>国籍：iso3166-part1-3 - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.44"}
+    h3,h4,h5,h6{--heading-prefix:"2.44"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>国籍：iso3166-part1-3</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: 国籍：iso3166-part1-3
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHNationalityIsoAlpha3CS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。</p>
+
+<p>コード体系URI：urn:iso:std:iso:3166-3</p>
+
+<p>出典の版・時点：1.1.1</p>
+
+<p>収載範囲：iso3166-part1-N 3letters code
+content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz
+表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/
+不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview
+ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf</p>
+
+<p>権利表示・利用条件：引用先の公開条件・利用条件を参照。</p>
+
+<p>備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul><li>This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)</li></ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-nationality-iso-alpha3"> </a><a name="hccs-nationality-iso-alpha3"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p>
+<table class="grid" data-fhir="generated"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr>
+<tr><td>source-6</td>
+<td>source-6</td>
+<td>string</td>
+<td>備考</td></tr>
+<tr><td>source-7</td>
+<td>source-7</td>
+<td>string</td>
+<td>原出典の表示名</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-6</b></td><td><b>source-7</b></td></tr>
+<tr><td style="white-space:nowrap">ABW<a name="cs-nationality-iso-alpha3-ABW"> </a></td>
+<td>Aruba</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AFG<a name="cs-nationality-iso-alpha3-AFG"> </a></td>
+<td>Afghanistan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AGO<a name="cs-nationality-iso-alpha3-AGO"> </a></td>
+<td>Angola</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AIA<a name="cs-nationality-iso-alpha3-AIA"> </a></td>
+<td>Anguilla</td>
+<td>JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview</td>
+<td>Anguilla
+* #ALA	Åland Islands</td></tr>
+<tr><td style="white-space:nowrap">ALB<a name="cs-nationality-iso-alpha3-ALB"> </a></td>
+<td>Albania</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AND<a name="cs-nationality-iso-alpha3-AND"> </a></td>
+<td>Andorra</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ARE<a name="cs-nationality-iso-alpha3-ARE"> </a></td>
+<td>United Arab Emirates</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ARG<a name="cs-nationality-iso-alpha3-ARG"> </a></td>
+<td>Argentina</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ARM<a name="cs-nationality-iso-alpha3-ARM"> </a></td>
+<td>Armenia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ASM<a name="cs-nationality-iso-alpha3-ASM"> </a></td>
+<td>American Samoa</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ATA<a name="cs-nationality-iso-alpha3-ATA"> </a></td>
+<td>Antarctica</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ATF<a name="cs-nationality-iso-alpha3-ATF"> </a></td>
+<td>French Southern Territories</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ATG<a name="cs-nationality-iso-alpha3-ATG"> </a></td>
+<td>Antigua and Barbuda</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AUS<a name="cs-nationality-iso-alpha3-AUS"> </a></td>
+<td>Australia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AUT<a name="cs-nationality-iso-alpha3-AUT"> </a></td>
+<td>Austria</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">AZE<a name="cs-nationality-iso-alpha3-AZE"> </a></td>
+<td>Azerbaijan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BDI<a name="cs-nationality-iso-alpha3-BDI"> </a></td>
+<td>Burundi</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BEL<a name="cs-nationality-iso-alpha3-BEL"> </a></td>
+<td>Belgium</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BEN<a name="cs-nationality-iso-alpha3-BEN"> </a></td>
+<td>Benin</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BES<a name="cs-nationality-iso-alpha3-BES"> </a></td>
+<td>Bonaire, Sint Eustatius and Saba</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BFA<a name="cs-nationality-iso-alpha3-BFA"> </a></td>
+<td>Burkina Faso</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BGD<a name="cs-nationality-iso-alpha3-BGD"> </a></td>
+<td>Bangladesh</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BGR<a name="cs-nationality-iso-alpha3-BGR"> </a></td>
+<td>Bulgaria</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BHR<a name="cs-nationality-iso-alpha3-BHR"> </a></td>
+<td>Bahrain</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BHS<a name="cs-nationality-iso-alpha3-BHS"> </a></td>
+<td>Bahamas</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BIH<a name="cs-nationality-iso-alpha3-BIH"> </a></td>
+<td>Bosnia and Herzegovina</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BLM<a name="cs-nationality-iso-alpha3-BLM"> </a></td>
+<td>Saint Barthélemy</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BLR<a name="cs-nationality-iso-alpha3-BLR"> </a></td>
+<td>Belarus</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BLZ<a name="cs-nationality-iso-alpha3-BLZ"> </a></td>
+<td>Belize</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BMU<a name="cs-nationality-iso-alpha3-BMU"> </a></td>
+<td>Bermuda</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BOL<a name="cs-nationality-iso-alpha3-BOL"> </a></td>
+<td>Bolivia, Plurinational State of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BRA<a name="cs-nationality-iso-alpha3-BRA"> </a></td>
+<td>Brazil</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BRB<a name="cs-nationality-iso-alpha3-BRB"> </a></td>
+<td>Barbados</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BRN<a name="cs-nationality-iso-alpha3-BRN"> </a></td>
+<td>Brunei Darussalam</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BTN<a name="cs-nationality-iso-alpha3-BTN"> </a></td>
+<td>Bhutan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BVT<a name="cs-nationality-iso-alpha3-BVT"> </a></td>
+<td>Bouvet Island</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">BWA<a name="cs-nationality-iso-alpha3-BWA"> </a></td>
+<td>Botswana</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CAF<a name="cs-nationality-iso-alpha3-CAF"> </a></td>
+<td>Central African Republic</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CAN<a name="cs-nationality-iso-alpha3-CAN"> </a></td>
+<td>Canada</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CCK<a name="cs-nationality-iso-alpha3-CCK"> </a></td>
+<td>Cocos (Keeling) Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CHE<a name="cs-nationality-iso-alpha3-CHE"> </a></td>
+<td>Switzerland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CHL<a name="cs-nationality-iso-alpha3-CHL"> </a></td>
+<td>Chile</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CHN<a name="cs-nationality-iso-alpha3-CHN"> </a></td>
+<td>China</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CIV<a name="cs-nationality-iso-alpha3-CIV"> </a></td>
+<td>Côte d'Ivoire</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CMR<a name="cs-nationality-iso-alpha3-CMR"> </a></td>
+<td>Cameroon</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">COD<a name="cs-nationality-iso-alpha3-COD"> </a></td>
+<td>Congo, the Democratic Republic of the</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">COG<a name="cs-nationality-iso-alpha3-COG"> </a></td>
+<td>Congo</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">COK<a name="cs-nationality-iso-alpha3-COK"> </a></td>
+<td>Cook Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">COL<a name="cs-nationality-iso-alpha3-COL"> </a></td>
+<td>Colombia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">COM<a name="cs-nationality-iso-alpha3-COM"> </a></td>
+<td>Comoros</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CPV<a name="cs-nationality-iso-alpha3-CPV"> </a></td>
+<td>Cabo Verde</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CRI<a name="cs-nationality-iso-alpha3-CRI"> </a></td>
+<td>Costa Rica</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CUB<a name="cs-nationality-iso-alpha3-CUB"> </a></td>
+<td>Cuba</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CUW<a name="cs-nationality-iso-alpha3-CUW"> </a></td>
+<td>Curaçao</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CXR<a name="cs-nationality-iso-alpha3-CXR"> </a></td>
+<td>Christmas Island</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CYM<a name="cs-nationality-iso-alpha3-CYM"> </a></td>
+<td>Cayman Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CYP<a name="cs-nationality-iso-alpha3-CYP"> </a></td>
+<td>Cyprus</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CZE<a name="cs-nationality-iso-alpha3-CZE"> </a></td>
+<td>Czechia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DEU<a name="cs-nationality-iso-alpha3-DEU"> </a></td>
+<td>Germany</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DJI<a name="cs-nationality-iso-alpha3-DJI"> </a></td>
+<td>Djibouti</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DMA<a name="cs-nationality-iso-alpha3-DMA"> </a></td>
+<td>Dominica</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DNK<a name="cs-nationality-iso-alpha3-DNK"> </a></td>
+<td>Denmark</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DOM<a name="cs-nationality-iso-alpha3-DOM"> </a></td>
+<td>Dominican Republic</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">DZA<a name="cs-nationality-iso-alpha3-DZA"> </a></td>
+<td>Algeria</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ECU<a name="cs-nationality-iso-alpha3-ECU"> </a></td>
+<td>Ecuador</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">EGY<a name="cs-nationality-iso-alpha3-EGY"> </a></td>
+<td>Egypt</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ERI<a name="cs-nationality-iso-alpha3-ERI"> </a></td>
+<td>Eritrea</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ESH<a name="cs-nationality-iso-alpha3-ESH"> </a></td>
+<td>Western Sahara</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ESP<a name="cs-nationality-iso-alpha3-ESP"> </a></td>
+<td>Spain</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">EST<a name="cs-nationality-iso-alpha3-EST"> </a></td>
+<td>Estonia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ETH<a name="cs-nationality-iso-alpha3-ETH"> </a></td>
+<td>Ethiopia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FIN<a name="cs-nationality-iso-alpha3-FIN"> </a></td>
+<td>Finland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FJI<a name="cs-nationality-iso-alpha3-FJI"> </a></td>
+<td>Fiji</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FLK<a name="cs-nationality-iso-alpha3-FLK"> </a></td>
+<td>Falkland Islands (Malvinas)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FRA<a name="cs-nationality-iso-alpha3-FRA"> </a></td>
+<td>France</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FRO<a name="cs-nationality-iso-alpha3-FRO"> </a></td>
+<td>Faroe Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">FSM<a name="cs-nationality-iso-alpha3-FSM"> </a></td>
+<td>Micronesia, Federated States of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GAB<a name="cs-nationality-iso-alpha3-GAB"> </a></td>
+<td>Gabon</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GBR<a name="cs-nationality-iso-alpha3-GBR"> </a></td>
+<td>United Kingdom</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GEO<a name="cs-nationality-iso-alpha3-GEO"> </a></td>
+<td>Georgia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GGY<a name="cs-nationality-iso-alpha3-GGY"> </a></td>
+<td>Guernsey</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GHA<a name="cs-nationality-iso-alpha3-GHA"> </a></td>
+<td>Ghana</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GIB<a name="cs-nationality-iso-alpha3-GIB"> </a></td>
+<td>Gibraltar</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GIN<a name="cs-nationality-iso-alpha3-GIN"> </a></td>
+<td>Guinea</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GLP<a name="cs-nationality-iso-alpha3-GLP"> </a></td>
+<td>Guadeloupe</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GMB<a name="cs-nationality-iso-alpha3-GMB"> </a></td>
+<td>Gambia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GNB<a name="cs-nationality-iso-alpha3-GNB"> </a></td>
+<td>Guinea-Bissau</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GNQ<a name="cs-nationality-iso-alpha3-GNQ"> </a></td>
+<td>Equatorial Guinea</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GRC<a name="cs-nationality-iso-alpha3-GRC"> </a></td>
+<td>Greece</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GRD<a name="cs-nationality-iso-alpha3-GRD"> </a></td>
+<td>Grenada</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GRL<a name="cs-nationality-iso-alpha3-GRL"> </a></td>
+<td>Greenland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GTM<a name="cs-nationality-iso-alpha3-GTM"> </a></td>
+<td>Guatemala</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GUF<a name="cs-nationality-iso-alpha3-GUF"> </a></td>
+<td>French Guiana</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GUM<a name="cs-nationality-iso-alpha3-GUM"> </a></td>
+<td>Guam</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">GUY<a name="cs-nationality-iso-alpha3-GUY"> </a></td>
+<td>Guyana</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HKG<a name="cs-nationality-iso-alpha3-HKG"> </a></td>
+<td>Hong Kong</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HMD<a name="cs-nationality-iso-alpha3-HMD"> </a></td>
+<td>Heard Island and McDonald Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HND<a name="cs-nationality-iso-alpha3-HND"> </a></td>
+<td>Honduras</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HRV<a name="cs-nationality-iso-alpha3-HRV"> </a></td>
+<td>Croatia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HTI<a name="cs-nationality-iso-alpha3-HTI"> </a></td>
+<td>Haiti</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">HUN<a name="cs-nationality-iso-alpha3-HUN"> </a></td>
+<td>Hungary</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IDN<a name="cs-nationality-iso-alpha3-IDN"> </a></td>
+<td>Indonesia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IMN<a name="cs-nationality-iso-alpha3-IMN"> </a></td>
+<td>Isle of Man</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IND<a name="cs-nationality-iso-alpha3-IND"> </a></td>
+<td>India</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IOT<a name="cs-nationality-iso-alpha3-IOT"> </a></td>
+<td>British Indian Ocean Territory</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IRL<a name="cs-nationality-iso-alpha3-IRL"> </a></td>
+<td>Ireland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IRN<a name="cs-nationality-iso-alpha3-IRN"> </a></td>
+<td>Iran, Islamic Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">IRQ<a name="cs-nationality-iso-alpha3-IRQ"> </a></td>
+<td>Iraq</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ISL<a name="cs-nationality-iso-alpha3-ISL"> </a></td>
+<td>Iceland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ISR<a name="cs-nationality-iso-alpha3-ISR"> </a></td>
+<td>Israel</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ITA<a name="cs-nationality-iso-alpha3-ITA"> </a></td>
+<td>Italy</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">JAM<a name="cs-nationality-iso-alpha3-JAM"> </a></td>
+<td>Jamaica</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">JEY<a name="cs-nationality-iso-alpha3-JEY"> </a></td>
+<td>Jersey</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">JOR<a name="cs-nationality-iso-alpha3-JOR"> </a></td>
+<td>Jordan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">JPN<a name="cs-nationality-iso-alpha3-JPN"> </a></td>
+<td>Japan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KAZ<a name="cs-nationality-iso-alpha3-KAZ"> </a></td>
+<td>Kazakhstan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KEN<a name="cs-nationality-iso-alpha3-KEN"> </a></td>
+<td>Kenya</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KGZ<a name="cs-nationality-iso-alpha3-KGZ"> </a></td>
+<td>Kyrgyzstan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KHM<a name="cs-nationality-iso-alpha3-KHM"> </a></td>
+<td>Cambodia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KIR<a name="cs-nationality-iso-alpha3-KIR"> </a></td>
+<td>Kiribati</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KNA<a name="cs-nationality-iso-alpha3-KNA"> </a></td>
+<td>Saint Kitts and Nevis</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KOR<a name="cs-nationality-iso-alpha3-KOR"> </a></td>
+<td>Korea, Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">KWT<a name="cs-nationality-iso-alpha3-KWT"> </a></td>
+<td>Kuwait</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LAO<a name="cs-nationality-iso-alpha3-LAO"> </a></td>
+<td>Lao People's Democratic Republic</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LBN<a name="cs-nationality-iso-alpha3-LBN"> </a></td>
+<td>Lebanon</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LBR<a name="cs-nationality-iso-alpha3-LBR"> </a></td>
+<td>Liberia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LBY<a name="cs-nationality-iso-alpha3-LBY"> </a></td>
+<td>Libya</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LCA<a name="cs-nationality-iso-alpha3-LCA"> </a></td>
+<td>Saint Lucia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LIE<a name="cs-nationality-iso-alpha3-LIE"> </a></td>
+<td>Liechtenstein</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LKA<a name="cs-nationality-iso-alpha3-LKA"> </a></td>
+<td>Sri Lanka</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LSO<a name="cs-nationality-iso-alpha3-LSO"> </a></td>
+<td>Lesotho</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LTU<a name="cs-nationality-iso-alpha3-LTU"> </a></td>
+<td>Lithuania</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LUX<a name="cs-nationality-iso-alpha3-LUX"> </a></td>
+<td>Luxembourg</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">LVA<a name="cs-nationality-iso-alpha3-LVA"> </a></td>
+<td>Latvia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MAC<a name="cs-nationality-iso-alpha3-MAC"> </a></td>
+<td>Macao</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MAF<a name="cs-nationality-iso-alpha3-MAF"> </a></td>
+<td>Saint Martin (French part)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MAR<a name="cs-nationality-iso-alpha3-MAR"> </a></td>
+<td>Morocco</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MCO<a name="cs-nationality-iso-alpha3-MCO"> </a></td>
+<td>Monaco</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MDA<a name="cs-nationality-iso-alpha3-MDA"> </a></td>
+<td>Moldova, Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MDG<a name="cs-nationality-iso-alpha3-MDG"> </a></td>
+<td>Madagascar</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MDV<a name="cs-nationality-iso-alpha3-MDV"> </a></td>
+<td>Maldives</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MEX<a name="cs-nationality-iso-alpha3-MEX"> </a></td>
+<td>Mexico</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MHL<a name="cs-nationality-iso-alpha3-MHL"> </a></td>
+<td>Marshall Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MKD<a name="cs-nationality-iso-alpha3-MKD"> </a></td>
+<td>Macedonia, the former Yugoslav Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MLI<a name="cs-nationality-iso-alpha3-MLI"> </a></td>
+<td>Mali</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MLT<a name="cs-nationality-iso-alpha3-MLT"> </a></td>
+<td>Malta</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MMR<a name="cs-nationality-iso-alpha3-MMR"> </a></td>
+<td>Myanmar</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MNE<a name="cs-nationality-iso-alpha3-MNE"> </a></td>
+<td>Montenegro</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MNG<a name="cs-nationality-iso-alpha3-MNG"> </a></td>
+<td>Mongolia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MNP<a name="cs-nationality-iso-alpha3-MNP"> </a></td>
+<td>Northern Mariana Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MOZ<a name="cs-nationality-iso-alpha3-MOZ"> </a></td>
+<td>Mozambique</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MRT<a name="cs-nationality-iso-alpha3-MRT"> </a></td>
+<td>Mauritania</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MSR<a name="cs-nationality-iso-alpha3-MSR"> </a></td>
+<td>Montserrat</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MTQ<a name="cs-nationality-iso-alpha3-MTQ"> </a></td>
+<td>Martinique</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MUS<a name="cs-nationality-iso-alpha3-MUS"> </a></td>
+<td>Mauritius</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MWI<a name="cs-nationality-iso-alpha3-MWI"> </a></td>
+<td>Malawi</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MYS<a name="cs-nationality-iso-alpha3-MYS"> </a></td>
+<td>Malaysia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">MYT<a name="cs-nationality-iso-alpha3-MYT"> </a></td>
+<td>Mayotte</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NAM<a name="cs-nationality-iso-alpha3-NAM"> </a></td>
+<td>Namibia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NCL<a name="cs-nationality-iso-alpha3-NCL"> </a></td>
+<td>New Caledonia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NER<a name="cs-nationality-iso-alpha3-NER"> </a></td>
+<td>Niger</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NFK<a name="cs-nationality-iso-alpha3-NFK"> </a></td>
+<td>Norfolk Island</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NGA<a name="cs-nationality-iso-alpha3-NGA"> </a></td>
+<td>Nigeria</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NIC<a name="cs-nationality-iso-alpha3-NIC"> </a></td>
+<td>Nicaragua</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NIU<a name="cs-nationality-iso-alpha3-NIU"> </a></td>
+<td>Niue</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NLD<a name="cs-nationality-iso-alpha3-NLD"> </a></td>
+<td>Netherlands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NOR<a name="cs-nationality-iso-alpha3-NOR"> </a></td>
+<td>Norway</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NPL<a name="cs-nationality-iso-alpha3-NPL"> </a></td>
+<td>Nepal</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NRU<a name="cs-nationality-iso-alpha3-NRU"> </a></td>
+<td>Nauru</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">NZL<a name="cs-nationality-iso-alpha3-NZL"> </a></td>
+<td>New Zealand</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">OMN<a name="cs-nationality-iso-alpha3-OMN"> </a></td>
+<td>Oman</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PAK<a name="cs-nationality-iso-alpha3-PAK"> </a></td>
+<td>Pakistan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PAN<a name="cs-nationality-iso-alpha3-PAN"> </a></td>
+<td>Panama</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCN<a name="cs-nationality-iso-alpha3-PCN"> </a></td>
+<td>Pitcairn</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PER<a name="cs-nationality-iso-alpha3-PER"> </a></td>
+<td>Peru</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PHL<a name="cs-nationality-iso-alpha3-PHL"> </a></td>
+<td>Philippines</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PLW<a name="cs-nationality-iso-alpha3-PLW"> </a></td>
+<td>Palau</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PNG<a name="cs-nationality-iso-alpha3-PNG"> </a></td>
+<td>Papua New Guinea</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">POL<a name="cs-nationality-iso-alpha3-POL"> </a></td>
+<td>Poland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PRI<a name="cs-nationality-iso-alpha3-PRI"> </a></td>
+<td>Puerto Rico</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PRK<a name="cs-nationality-iso-alpha3-PRK"> </a></td>
+<td>Korea, Democratic People's Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PRT<a name="cs-nationality-iso-alpha3-PRT"> </a></td>
+<td>Portugal</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PRY<a name="cs-nationality-iso-alpha3-PRY"> </a></td>
+<td>Paraguay</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PSE<a name="cs-nationality-iso-alpha3-PSE"> </a></td>
+<td>Palestine, State of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PYF<a name="cs-nationality-iso-alpha3-PYF"> </a></td>
+<td>French Polynesia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">QAT<a name="cs-nationality-iso-alpha3-QAT"> </a></td>
+<td>Qatar</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">REU<a name="cs-nationality-iso-alpha3-REU"> </a></td>
+<td>Réunion</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ROU<a name="cs-nationality-iso-alpha3-ROU"> </a></td>
+<td>Romania</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">RUS<a name="cs-nationality-iso-alpha3-RUS"> </a></td>
+<td>Russian Federation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">RWA<a name="cs-nationality-iso-alpha3-RWA"> </a></td>
+<td>Rwanda</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SAU<a name="cs-nationality-iso-alpha3-SAU"> </a></td>
+<td>Saudi Arabia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SDN<a name="cs-nationality-iso-alpha3-SDN"> </a></td>
+<td>Sudan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SEN<a name="cs-nationality-iso-alpha3-SEN"> </a></td>
+<td>Senegal</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SGP<a name="cs-nationality-iso-alpha3-SGP"> </a></td>
+<td>Singapore</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SGS<a name="cs-nationality-iso-alpha3-SGS"> </a></td>
+<td>South Georgia and the South Sandwich Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SHN<a name="cs-nationality-iso-alpha3-SHN"> </a></td>
+<td>Saint Helena, Ascension and Tristan da Cunha</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SJM<a name="cs-nationality-iso-alpha3-SJM"> </a></td>
+<td>Svalbard and Jan Mayen</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SLB<a name="cs-nationality-iso-alpha3-SLB"> </a></td>
+<td>Solomon Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SLE<a name="cs-nationality-iso-alpha3-SLE"> </a></td>
+<td>Sierra Leone</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SLV<a name="cs-nationality-iso-alpha3-SLV"> </a></td>
+<td>El Salvador</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SMR<a name="cs-nationality-iso-alpha3-SMR"> </a></td>
+<td>San Marino</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SOM<a name="cs-nationality-iso-alpha3-SOM"> </a></td>
+<td>Somalia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SPM<a name="cs-nationality-iso-alpha3-SPM"> </a></td>
+<td>Saint Pierre and Miquelon</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SRB<a name="cs-nationality-iso-alpha3-SRB"> </a></td>
+<td>Serbia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SSD<a name="cs-nationality-iso-alpha3-SSD"> </a></td>
+<td>South Sudan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">STP<a name="cs-nationality-iso-alpha3-STP"> </a></td>
+<td>Sao Tome and Principe</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SUR<a name="cs-nationality-iso-alpha3-SUR"> </a></td>
+<td>Suriname</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SVK<a name="cs-nationality-iso-alpha3-SVK"> </a></td>
+<td>Slovakia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SVN<a name="cs-nationality-iso-alpha3-SVN"> </a></td>
+<td>Slovenia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SWE<a name="cs-nationality-iso-alpha3-SWE"> </a></td>
+<td>Sweden</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SWZ<a name="cs-nationality-iso-alpha3-SWZ"> </a></td>
+<td>Swaziland</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SXM<a name="cs-nationality-iso-alpha3-SXM"> </a></td>
+<td>Sint Maarten (Dutch part)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SYC<a name="cs-nationality-iso-alpha3-SYC"> </a></td>
+<td>Seychelles</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">SYR<a name="cs-nationality-iso-alpha3-SYR"> </a></td>
+<td>Syrian Arab Republic</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TCA<a name="cs-nationality-iso-alpha3-TCA"> </a></td>
+<td>Turks and Caicos Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TCD<a name="cs-nationality-iso-alpha3-TCD"> </a></td>
+<td>Chad</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TGO<a name="cs-nationality-iso-alpha3-TGO"> </a></td>
+<td>Togo</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">THA<a name="cs-nationality-iso-alpha3-THA"> </a></td>
+<td>Thailand</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TJK<a name="cs-nationality-iso-alpha3-TJK"> </a></td>
+<td>Tajikistan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TKL<a name="cs-nationality-iso-alpha3-TKL"> </a></td>
+<td>Tokelau</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TKM<a name="cs-nationality-iso-alpha3-TKM"> </a></td>
+<td>Turkmenistan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TLS<a name="cs-nationality-iso-alpha3-TLS"> </a></td>
+<td>Timor-Leste</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TON<a name="cs-nationality-iso-alpha3-TON"> </a></td>
+<td>Tonga</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TTO<a name="cs-nationality-iso-alpha3-TTO"> </a></td>
+<td>Trinidad and Tobago</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TUN<a name="cs-nationality-iso-alpha3-TUN"> </a></td>
+<td>Tunisia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TUR<a name="cs-nationality-iso-alpha3-TUR"> </a></td>
+<td>Turkey</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TUV<a name="cs-nationality-iso-alpha3-TUV"> </a></td>
+<td>Tuvalu</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TWN<a name="cs-nationality-iso-alpha3-TWN"> </a></td>
+<td>Taiwan, Province of China</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">TZA<a name="cs-nationality-iso-alpha3-TZA"> </a></td>
+<td>Tanzania, United Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">UGA<a name="cs-nationality-iso-alpha3-UGA"> </a></td>
+<td>Uganda</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">UKR<a name="cs-nationality-iso-alpha3-UKR"> </a></td>
+<td>Ukraine</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">UMI<a name="cs-nationality-iso-alpha3-UMI"> </a></td>
+<td>United States Minor Outlying Islands</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">URY<a name="cs-nationality-iso-alpha3-URY"> </a></td>
+<td>Uruguay</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">USA<a name="cs-nationality-iso-alpha3-USA"> </a></td>
+<td>United States of America</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">UZB<a name="cs-nationality-iso-alpha3-UZB"> </a></td>
+<td>Uzbekistan</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VAT<a name="cs-nationality-iso-alpha3-VAT"> </a></td>
+<td>Holy See</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VCT<a name="cs-nationality-iso-alpha3-VCT"> </a></td>
+<td>Saint Vincent and the Grenadines</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VEN<a name="cs-nationality-iso-alpha3-VEN"> </a></td>
+<td>Venezuela, Bolivarian Republic of</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VGB<a name="cs-nationality-iso-alpha3-VGB"> </a></td>
+<td>Virgin Islands, British</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VIR<a name="cs-nationality-iso-alpha3-VIR"> </a></td>
+<td>Virgin Islands, U.S.</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VNM<a name="cs-nationality-iso-alpha3-VNM"> </a></td>
+<td>Viet Nam</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">VUT<a name="cs-nationality-iso-alpha3-VUT"> </a></td>
+<td>Vanuatu</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">WLF<a name="cs-nationality-iso-alpha3-WLF"> </a></td>
+<td>Wallis and Futuna</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">WSM<a name="cs-nationality-iso-alpha3-WSM"> </a></td>
+<td>Samoa</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">YEM<a name="cs-nationality-iso-alpha3-YEM"> </a></td>
+<td>Yemen</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ZAF<a name="cs-nationality-iso-alpha3-ZAF"> </a></td>
+<td>South Africa</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ZMB<a name="cs-nationality-iso-alpha3-ZMB"> </a></td>
+<td>Zambia</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ZWE<a name="cs-nationality-iso-alpha3-ZWE"> </a></td>
+<td>Zimbabwe</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">ALA<a name="cs-nationality-iso-alpha3-ALA"> </a></td>
+<td>Åland Islands</td>
+<td>JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview</td>
+<td></td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,514 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>インプラント関連名称（抽出案） - XML Representation - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.10"}
+    h3,h4,h5,h6{--heading-prefix:"2.10"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>インプラント関連名称（抽出案）</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div style="counter-reset: section 7" class="col-12">
+<!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li>
+    <a href="ValueSet-vs-implant-type-jmdn-1.html">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+
+<a name="root"> </a>
+
+
+<h2 id="root">: インプラント関連名称（抽出案） - XML Representation</h2>
+
+  <table class="colsd">
+    <tr>
+
+      <td colspan="2">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+    </tr>
+  </table>
+
+
+<p><a href="ValueSet-vs-implant-type-jmdn-1.xml" no-download="true">Raw xml</a> | <a href="ValueSet-vs-implant-type-jmdn-1.xml" download>Download</a></p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">
+&lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet">ValueSet</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#ValueSet.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;vs-implant-type-jmdn-1&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#ValueSet.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;ja&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#ValueSet.text">text</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;extensions&quot;/&gt;
+    &lt;div xml:lang=&quot;ja&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;ja&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: ValueSet vs-implant-type-jmdn-1&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;vs-implant-type-jmdn-1&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcvs-implant-type-jmdn-1&quot;&gt; &lt;/a&gt;&lt;div style=&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%&quot;&gt;&lt;p style=&quot;margin-bottom: 0px&quot;&gt;Language: ja&lt;/p&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;Include these codes as defined in &lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html&quot;&gt;&lt;code&gt;https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn&lt;/code&gt;&lt;/a&gt;&lt;span title=&quot;Version is not explicitly stated, which means it is fixed to the version provided in this specification&quot;&gt; version &amp;#x1F4E6;&lt;/span&gt;&lt;table class=&quot;none&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Definition&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-15874004&quot;&gt;15874004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型脳脊髄液リザーバ&lt;/td&gt;&lt;td&gt;薬液等の注入や脳脊髄液を採取するために、脳脊髄液を貯留する器具をいう。カテーテルを接続して脳室、髄腔にアクセスする。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-32585020&quot;&gt;32585020&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型脳室用カテーテル&lt;/td&gt;&lt;td&gt;通常、植込み型薬液注入ポンプに接続して脳室内に薬液を投与するために永久的に配置するよう設計した半剛性又は剛性の管をいう。本品は単回使用である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35687000&quot;&gt;35687000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;プログラム式植込み型輸液ポンプ&lt;/td&gt;&lt;td&gt;麻薬、短時間作用型麻酔薬、インスリン、抗腫瘍薬等の投与用に植込まれる装置をいう。投与量は薬物濃度又は体外プログラミング装置からの高周波(RF)信号によって制御される。ポンプのカテーテルは、脊柱管の硬膜上腔、髄腔内又は血管内に挿入する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911104&quot;&gt;35911104&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;長期的使用注入用植込みポート&lt;/td&gt;&lt;td&gt;長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製の器具をいう。ハウジング、セルフシールセプタム及びカテーテル接続部から成る。様々な解剖学的位置に植え込むことができる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911204&quot;&gt;35911204&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;ヘパリン使用長期的使用注入用植込みポート&lt;/td&gt;&lt;td&gt;長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製のヘパリン使用器具をいう。ハウジング、セルフシールセプタム、カテーテル接続部及びヘパリン使用カテーテルから成る。様々な解剖学的位置に植え込むことができる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70384000&quot;&gt;70384000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;体内植込み用カテーテル&lt;/td&gt;&lt;td&gt;短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むカテーテルをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70385000&quot;&gt;70385000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;ヘパリン使用体内植込み用カテーテル&lt;/td&gt;&lt;td&gt;短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むヘパリン使用カテーテルをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70386000&quot;&gt;70386000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;ウロキナーゼ使用体内植込み用カテーテル&lt;/td&gt;&lt;td&gt;短期又は長期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、金属製又は非金属製のポートに接続し、患者に植え込むウロキナーゼ使用カテーテルをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-12913000&quot;&gt;12913000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型心臓ペースメーカ&lt;/td&gt;&lt;td&gt;皮下の外科的に作製したポケットに植込むパルスジェネレータと、心臓内または心臓上に留置する電極と接続するペースメーカをいう。植込み型ペーシングシステムは、密封パルスジェネレータから構成される。パルスジェネレータは電池と電気パルス発生回路を内蔵しており、心臓活動を感知する追加の回路を備えたものもある。永久ペースメーカ、ペーサ、植込み型パルスジェネレータともいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70484009&quot;&gt;70484009&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型両心室同期ペースメーカ&lt;/td&gt;&lt;td&gt;左右それぞれの心室を電気的に刺激する機能をもつ心臓再同期治療用の植込み型ペースメーカをいう。パルスジェネレータは、シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路を備えたものもある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35039000&quot;&gt;35039000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;心外膜植込み型ペースメーカリード&lt;/td&gt;&lt;td&gt;非導電材料で絶縁されたリード（先端の電極部分を除く）で心外膜に留置するものをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35223000&quot;&gt;35223000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;心内膜植込み型ペースメーカリード&lt;/td&gt;&lt;td&gt;非導電材料で絶縁されたリード（先端の電極部分を除く）で静脈経由で心腔に留置するものをいう。心内膜壁に接触させて留置し、ペースメーカから心筋へのペーシングパルスを伝達する。さらに、心臓の電気的反応をペースメーカに伝える働きもある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36102000&quot;&gt;36102000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型ペースメーカアダプタ&lt;/td&gt;&lt;td&gt;植込み型除細動器・ペースメーカリードのコネクタを除細動器・ペースメーカに接続するために用いる器具をいう（通常、リードが特定の除細動器・ペースメーカシステムとの接続用に設計されていない場合に用いる）。アダプタ（アクセサリーを含む）は除細動器・ペースメーカシステムに沿って植え込まれる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36241000&quot;&gt;36241000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型除細動器・ペースメーカリード&lt;/td&gt;&lt;td&gt;心臓から植込み機器への信号、及び除細動器・ペースメーカから心臓への治療電流を伝達するため、植込み型除細動器・ペースメーカと心臓とを接続する柔軟な絶縁導体をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-17756000&quot;&gt;17756000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;コラーゲン使用人工骨&lt;/td&gt;&lt;td&gt;外傷、骨粗鬆症又は病的状態により欠損した骨を置換するために体内に挿入又は移植するコラーゲン使用材料をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44041000&quot;&gt;44041000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型迷走神経刺激電極及びリード&lt;/td&gt;&lt;td&gt;電極部分を除き、非導電材料で絶縁されたリードで、神経組織に植え込むものをいう。刺激装置と迷走神経との間に電気接続を確立するために用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44044000&quot;&gt;44044000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型心筋補助用刺激電極及びリード&lt;/td&gt;&lt;td&gt;電極部分を除き、非導電材料で絶縁されたリードで、心臓に取り付けるものをいう。心臓のポンプ機能を補助するため、刺激装置と心筋との間に電気接続を確立するために用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35945000&quot;&gt;35945000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;医薬品投与用植込み型避妊具&lt;/td&gt;&lt;td&gt;ゴム製の小型中空ロッド等の器具をいう。レボノルゲストレルのような避妊ホルモン等の避妊薬を充填し、上腕の皮下に埋め込み避妊薬を定常的に全身に放出することを目的としている。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70514000&quot;&gt;70514000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;除細動機能付植込み型両心室ペーシングパルスジェネレータ&lt;/td&gt;&lt;td&gt;左右それぞれの心室を電気的に刺激する機能をもつ、主目的が心不全治療用の植込み型パルスジェネレータをいう。シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路も備えている。頻拍が検出された場合には必要に応じて適切な除細動パルスを心筋に供給して、心拍数を正常まで低下させ、徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70515000&quot;&gt;70515000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;除細動機能なし植込み型両心室ペーシングパルスジェネレータ&lt;/td&gt;&lt;td&gt;左右それぞれの心室を電気的に刺激する機能をもつ、主目的が心不全治療用の植込み型パルスジェネレータをいう。シールドケースに密封され、電池と電気パルス発生回路を内蔵しており、心臓活動を感知する回路も備えている。徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35852000&quot;&gt;35852000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;自動植込み型除細動器&lt;/td&gt;&lt;td&gt;心電図(ECG)を監視するために体内に植込み、頻拍が検出された場合に、心筋に除細動パルスを供給して心拍数を正常に低下させる機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37265000&quot;&gt;37265000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;デュアルチャンバ自動植込み型除細動器&lt;/td&gt;&lt;td&gt;心電図(ECG)を監視するために体内に植込み、頻拍が検出された場合には、心筋に除細動パルスを供給して心拍数を正常まで低下させ、徐脈が検出された場合にはペースメーカパルスを供給して心拍数を正常まで上昇させる機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34941000&quot;&gt;34941000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型補助人工心臓システム&lt;/td&gt;&lt;td&gt;循環血流量維持のため、左心室または右心室を補助する完全な心室バイパスシステムをいう。本品は体内に植え込まれる。心臓機能の衰弱等のために循環補助が必要な患者に用いる。植込み型人工心臓、体外電源供給装置等から構成される。患者は本品を装着して帰宅することも可能である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35266000&quot;&gt;35266000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型補助人工心臓ポンプ&lt;/td&gt;&lt;td&gt;循環血流量維持のため、左心室または右心室を補助する人工心臓ポンプ型の植込み型装置をいう。通常、心臓移植の待機中に心臓機能の衰弱等のために循環補助が必要な患者に用いる。本品は体外電源供給装置からエネルギーが供給される。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37315000&quot;&gt;37315000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型補助人工心臓用電源供給ユニット&lt;/td&gt;&lt;td&gt;人工心臓ポンプ装置に電源を供給する機器で、適切な循環血流量の維持を補助するため、エネルギー源とともに全身的または局所的に植え込むものをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37856000&quot;&gt;37856000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型歩行用神経筋電気刺激装置&lt;/td&gt;&lt;td&gt;片方または両方の下肢に植え込むことを目的とした電気神経筋歩行刺激装置をいう。本刺激装置は、通常、神経周囲に配置する電極を備えた植込み型受信器と経皮的に植込み型受信器に刺激パルスを送信する体外型送信器から構成される。体外型送信器は通常、靴のヒールにあるスイッチによって作動する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36175000&quot;&gt;36175000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型失禁用神経筋電気刺激装置&lt;/td&gt;&lt;td&gt;尿失禁又は便失禁の治療を目的とした神経筋電気刺激装置をいう。腹部に植え込み、電極を膀胱壁又は骨盤底に設置する。体外型送信器から経皮的に植込み型受信器に刺激パルスが送信される。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70599000&quot;&gt;70599000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型排尿・排便機能制御用スティミュレータ&lt;/td&gt;&lt;td&gt;植込型スティミュレータの1種で、通常、脊髄の円錐型の末端（脊髄円錐）を刺激して排尿又は排便を促す等、尿失禁又は便失禁の治療を目的とした神経筋電気刺激装置をいう。通常、スティミュレータを腹部に植え込み、電極を膀胱壁又は骨盤底に設置する。特定の神経根対を刺激することによって男性の勃起を促すことができるものもある。完全に脊髄が変性し、随意反射又はカテーテルによる排尿又は排便が困難な下半身不随患者にも用いられる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70600000&quot;&gt;70600000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型疼痛緩和用スティミュレータ&lt;/td&gt;&lt;td&gt;植込型スティミュレータの1種で、疼痛緩和（除痛）のため、脳・脊髄の一部又は全部を刺激するシステムをいう。植込型リード・電極を含む。植込型リード・電極は硬膜外腔、又は頭蓋内に設置し、植込型スティミュレータ（独自のエネルギー源を有し、外部装置に固有依存がない）に接続する。薬物療法が望ましくないか、又は無効である場合の、急性又は慢性の難治性疼痛の治療に用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70615000&quot;&gt;70615000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型骨電気刺激癒合推進装置&lt;/td&gt;&lt;td&gt;骨の形成（骨形成）を電気的に刺激する装置をいう。難治性骨折（骨折した骨の末端が結合していない状態）での骨移植の代替療法及び脊椎固定術の補助療法として用いられる。本品は、骨折又は固定部位周辺に弱い電流を流すか、又は電磁場（随伴する誘導電圧効果）を発生させる。骨形成刺激装置ともいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-38474000&quot;&gt;38474000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型末梢神経無痛法用電気刺激装置&lt;/td&gt;&lt;td&gt;刺激装置の1種で、末梢神経周囲に配置した電極から刺激を供給するものをいう。通常、受動電子回路（エネルギーが体外から誘導結合される）に接続された植込み型リード・電極システム又は全身植え込み型の自己完結刺激装置（独自のエネルギー源を有し、外部装置に固有依存がない）のいずれかである。薬物療法が望ましくないか、又は無効である場合の重度慢性難治性疼痛の治療に用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006004&quot;&gt;34006004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;吸収性歯科用骨再建インプラント材&lt;/td&gt;&lt;td&gt;顎骨内の欠損部を満たしたり(充填)、顎骨の築盛(補強)のための歯科治療に用いる吸収性の生体材料をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-37278000&quot;&gt;37278000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型血液透析用カテーテル&lt;/td&gt;&lt;td&gt;血液透析の体外循環用に設計された短期間又は長期間埋め込み可能な柔軟なチューブをいう。血液の抜き取り及び注入に使用する。血液は透析装置の体外血液循環回路を循環し、ループ閉鎖後に体内に戻る。通常、末梢血管系が適当でない場合、又は原疾患として心血管疾患を有する場合など動静脈瘻が適用されない場合に通常の透析治療のために植え込むものである。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34071000&quot;&gt;34071000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;非プログラム式植込み型輸液ポンプ&lt;/td&gt;&lt;td&gt;麻薬・難治性疼痛治療薬のボーラス投与用に植込まれる非プログラム式の装置をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-35911003&quot;&gt;35911003&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;短期的使用注入用植込みポート&lt;/td&gt;&lt;td&gt;短期的使用を目的として、脈管系又は他の解剖学的領域に液体又は薬剤を送達するために、患者に植え込む金属製又は非金属製の器具をいう。ハウジング、セルフシールセプタム及びカテーテル接続部から成る。様々な解剖学的位置に植え込むことができる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70426000&quot;&gt;70426000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型縫合糸固定用具&lt;/td&gt;&lt;td&gt;縫合糸の張力をより広範に分布させることで、創傷の治癒を補助することを目的とする固定ブリッジ、外科ボタン又は糸支え等の植込み型器具をいう。縫合糸の張力の分布は、縫合糸で皮膚や組織が切れるのを防止するのに役立つ。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70442000&quot;&gt;70442000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;外眼眼窩インプラント&lt;/td&gt;&lt;td&gt;外傷等により網膜剥離を起こした眼球を圧迫するために使用する合成材料製器具をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-16038000&quot;&gt;16038000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型ペースメーカバッグ&lt;/td&gt;&lt;td&gt;ペースメーカの固定に用いる植込み型器具をいう。本品は、ペースメーカの安定な植込み環境を得ることを目的としている。通常、ポリマーメッシュ製である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-33704000&quot;&gt;33704000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工骨頭&lt;/td&gt;&lt;td&gt;大腿骨骨頭・頸部を置換する人工関節をいう。近位股関節骨折又は関節炎等の症例に使用する。一体型のものと、トラニオン付ステムと骨頭から構成されるものがある。骨頭(球)コンポーネント自体は、単体又は外殻やインナーライナー等からなる。金属、カーボン、ポリマー又はセラミック製等のものがある。セメント固定式のもの又はセメントレスのものがある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-17751000&quot;&gt;17751000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工骨インプラント&lt;/td&gt;&lt;td&gt;外傷、骨粗鬆症等の病的状態により欠損した骨を置換するために体内に挿入又は移植する骨基質の合成材料製器具をいう。粉体、液状及びペースト状等のものを含む。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-16082000&quot;&gt;16082000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工骨キャップ&lt;/td&gt;&lt;td&gt;若年切断患者の骨過成長を抑制するために上腕骨又は脛骨などの骨の切断端を覆うために用いる植込み型器具をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-38158000&quot;&gt;38158000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工関節セット&lt;/td&gt;&lt;td&gt;特定の患者のために特別に製造した人工関節器具をいう。寸法、設計又は材料が通常のものとは異なる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44040000&quot;&gt;44040000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型神経刺激電極及びリード&lt;/td&gt;&lt;td&gt;電極部分を除き、非導電材料で絶縁されたリードで、神経組織に植え込むものをいう。刺激装置と組織との間に電気接続を確立するために用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44045000&quot;&gt;44045000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型失禁用刺激電極及びリード&lt;/td&gt;&lt;td&gt;括約筋に植え込む非導電材料で絶縁されたリードをいう。電極部分は絶縁されない。刺激装置と括約筋との間に電気接続を確立するために用いる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-18074000&quot;&gt;18074000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型眼瞼ウェイト&lt;/td&gt;&lt;td&gt;上眼瞼の機能回復のため、瞼に錘りを負わせたり、又は瞼を圧迫する眼科用機器をいう。上眼瞼内に植え込むことを目的としている。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-31934000&quot;&gt;31934000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;中耳用植込みモールド&lt;/td&gt;&lt;td&gt;鼓膜修復時に埋め込んで中耳腔を再建することを目的としたモールドとしての役割を果たす器具をいう。中耳に空気を十分に満たした腔を維持し、中耳腔粘膜の再生を促進することができる。ポリアミド、ポリテトラフルオロエチレン、シリコーンエラストマー又はポリエチレン製である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-31994000&quot;&gt;31994000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;機械式・水圧式植込み失禁器具&lt;/td&gt;&lt;td&gt;尿道を閉塞するために連続的又は間欠的に圧力を加えることにより尿失禁を治療するために用いる埋め込み型器具をいう。完全植込み器具は静圧力パッドからなるものもあれば、腹部に埋め込んだ放射線不透過性液の容器及び皮膚表面下に埋め込み、チューブにより調節式圧力パッド又は尿道を囲むカフに接続した手動ポンプ及びバルブを備えたシステムからなるものもある。放射線不透過性液を必要に応じて容器から送り込み、パッド又はカフを膨張させて尿道を圧迫する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-40808000&quot;&gt;40808000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型病変識別マーカ&lt;/td&gt;&lt;td&gt;フィルム又はデジタル画像上で確認することができる識別マークを作成するために体内に一時的又は永久的に植え込むことを目的としたワイヤ、針、クリップ又はビーズ状の器具をいう。腫瘍、病変などの関心領域の位置決定及び描出に用いる。磁気共鳴画像診断法(MRI)、X線又は核医学など、使用する撮像システムと互換性のある材料から作られる。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70512000&quot;&gt;70512000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;非中心循環系塞栓形成インプラントキット&lt;/td&gt;&lt;td&gt;非中心循環系の動脈又は血管に永続的又は一時的な塞栓を形成する（血流を停止させる）塞栓形成インプラントを植え込むために組み合わせて用いる器具及び用品を集めたものをいう。通常、塞栓形成インプラント、挿入器、専用注射筒からなり、手術に必要な他の用品が含まれる場合もある。本品は単回使用である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36078000&quot;&gt;36078000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;侵襲式植込み型除細動器システムアナライザ&lt;/td&gt;&lt;td&gt;植込み時に自動植込み型除細動器の性能を評価又は監視するために用いる機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70586000&quot;&gt;70586000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み能動型機器用プログラマ&lt;/td&gt;&lt;td&gt;植込み型のプログラム可能な能動機器本体にあらかじめ設定された範囲で、医師により、又は医師の指導の下で選択された1つ以上の電気作動特性を能動機器本体に非侵襲的に伝達し、変更するのに用いる装置をいう（ただし、治療装置全体を制御するものではなく、一定の範囲の機能についてのみ設定の変更ができるものに限る。）。能動機器に保存されたパラメータを読み出すことができ、患者のステートメントに関する情報が得られる場合もある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006009&quot;&gt;34006009&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用骨再建インプラント材&lt;/td&gt;&lt;td&gt;歯科治療で顎骨内の欠損部の充填や顎骨の築盛(補強)のために用いる吸収性又は非吸収性の生体材料をいう。ただし「非吸収性歯科用骨再建インプラント材」及び「吸収性歯科用骨再建インプラント材」を除く。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-34006003&quot;&gt;34006003&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;非吸収性歯科用骨再建インプラント材&lt;/td&gt;&lt;td&gt;顎骨内の欠損部を満たしたり(充填)、顎骨の築盛(補強)のための歯科治療に用いる非吸収性の生体材料をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42347000&quot;&gt;42347000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用骨内インプラント材&lt;/td&gt;&lt;td&gt;部分的又は全体的に顎骨内に埋植する歯科用インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42348000&quot;&gt;42348000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用インプラントフィクスチャ&lt;/td&gt;&lt;td&gt;外科的に骨内に埋植する歯科用インプラントの一部をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42349000&quot;&gt;42349000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用粘膜下埋植型インプラント材&lt;/td&gt;&lt;td&gt;歯肉又は粘膜に完全に覆われる歯科用インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42350000&quot;&gt;42350000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用粘膜内インプラント材&lt;/td&gt;&lt;td&gt;口腔の軟組織に埋植する歯科用インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42352000&quot;&gt;42352000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用骨膜下インプラント材&lt;/td&gt;&lt;td&gt;骨膜と骨表面との間に埋植する歯科用インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42353000&quot;&gt;42353000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用経根管及び経歯根インプラント材&lt;/td&gt;&lt;td&gt;歯根管又は歯根を経由して骨に挿入するために用いるロッド型インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-42354000&quot;&gt;42354000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用経歯肉インプラント材&lt;/td&gt;&lt;td&gt;歯科補綴物の脱離を防止するために、粘膜を経由して口腔内へ伸びる支台構造をもった歯科用インプラントをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70909000&quot;&gt;70909000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用インプラントシステム&lt;/td&gt;&lt;td&gt;歯科用インプラント、歯科用インプラントアバットメント、インプラント埋植手術用器材及び上部構造の作製に用いる技工用器具から成るシステムをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70910000&quot;&gt;70910000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用インプラントアバットメント&lt;/td&gt;&lt;td&gt;歯科用インプラントフィクスチャに固定して上部構造体の支台となるもの又は歯肉が治癒するまで暫間的に使用するものをいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71030000&quot;&gt;71030000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型心電用データレコーダ&lt;/td&gt;&lt;td&gt;皮下に植え込み、心臓の活動や機能に関係する生体現象を測定・記録する装置をいう。電池及び心臓の活動や機能に関係する生体現象を感知する回路を内蔵し、信号は装置内部に保存される。一般にプログラミングや保存されたデータの表示には、非侵襲的なプログラマ等を使用する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-44900003&quot;&gt;44900003&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型ペースメーカ用植込みアクセサリ&lt;/td&gt;&lt;td&gt;植込み型除細動器・ペースメーカシステムの植込み手技に使用するアクセサリをいう。アクセサリは、リード固定のために用いるスリーブ、使用しないコネクタポートを塞ぐために用いるプラグ、使用しないリードコネクタを絶縁処理するために用いるキャップその他の植込み型除細動器・ペースメーカシステムとともに植込まれる非能動型の機器をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71052003&quot;&gt;71052003&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み能動型機器管理用プログラム&lt;/td&gt;&lt;td&gt;植込み型のプログラム可能な能動機器本体にあらかじめ設定された範囲で、医師により、又は医師の指導の下で選択された1つ以上の電気作動特性を能動機器本体に非侵襲的に伝達し、変更するのに用いるプログラムをいう（ただし、治療装置全体を制御するものではなく、一定の範囲の機能についてのみ設定の変更ができるものに限る。）。また、能動機器に保存されたパラメータを読み出し、外部装置へ伝送し、患者のステートメントに関する情報が得られる場合もある。当該プログラムを記録した記録媒体を含む場合もある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-60789004&quot;&gt;60789004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型リードレス心臓ペースメーカ&lt;/td&gt;&lt;td&gt;カテーテルにより経皮的に心臓内に留置される電極一体型のペースメーカをいう。シールドケースに密閉され、電池、電気パルス発生回路、電極等を内蔵しており、心臓活動を感知する回路も備えている。デリバリーシステムを含む場合もある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71062004&quot;&gt;71062004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み医療機器用吸収性スペーサ&lt;/td&gt;&lt;td&gt;体内に一時的又は永久的に留置される機械器具と組み合わせて使用する吸収性器具をいう。機械器具を目的の間隔で配置するためのスペーサとして使用されるほか、視認性を向上させること等を意図して使用されることもある。別に名称を定めたものを除く。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-58882003&quot;&gt;58882003&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型前立腺組織牽引システム&lt;/td&gt;&lt;td&gt;尿道の開存性を維持するため、前立腺組織を牽引するインプラントを経尿道的に留置するシステムをいう。縫合糸及び金属等からなるインプラントと、それを送達するためのデリバリーデバイス等から構成される。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-45061004&quot;&gt;45061004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;吸収性植込み型縫合糸固定用具&lt;/td&gt;&lt;td&gt;縫合糸の張力をより広範に分布させることで、創傷の治癒を補助することを目的とする固定ブリッジ、外科ボタン又は糸支え等の吸収性植込み型器具をいう。縫合糸の張力の分布は、縫合糸で皮膚や組織が切れるのを防止するのに役立つ。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71146004&quot;&gt;71146004&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み型横隔神経電気刺激装置&lt;/td&gt;&lt;td&gt;刺激装置の1種で、横隔膜をリズミカルに収縮させて呼吸を誘発するため、患者の横隔神経に電気刺激を供給するものをいう。前胸壁に植込むパルスジェネレータ及び横隔神経近傍の血管内に留置するリード等から構成される。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-43978000&quot;&gt;43978000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;塞栓形成インプラント挿入器&lt;/td&gt;&lt;td&gt;塞栓コイル等の塞栓形成インプラントを適切なカテーテル内に進めるために用いる長く細い手術器具をいう。このカテーテルを動脈又は静脈の標的部位に外科的に配置すると、塞栓形成インプラントが送り出し（植え込み）可能な状態となる。本品はプッシャとしても知られており、インプラントを送り出す前に抜去する。本品は単回使用である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70401000&quot;&gt;70401000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込みポート用医薬品注入器具&lt;/td&gt;&lt;td&gt;植込みポートへの医薬品の注入に用いる注射針、チューブ等から成る器具をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70483009&quot;&gt;70483009&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工弁ローテータ&lt;/td&gt;&lt;td&gt;心臓弁置換術で用いる外科用器具をいう。人工弁の流路の向きを変更するために使用する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-43989000&quot;&gt;43989000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;植込み用注射筒&lt;/td&gt;&lt;td&gt;塞栓形成インプラント等の他の器具を体内に植え込むためのネジ山つきのプランジャ及び圧力ゲージを備えた中空の容器をいう。本品は誘導管（適切なカテーテル等）を用いて外科的に標的部位に配置したのちに、植込み型器具を準備（パージング）し、送り出すための圧力を正確にコントロールする。プランジャにはさらにコントロールするためのロック機構があり、本品には軟性の高圧延長チューブが装備されている。圧力ゲージによりパージング、器具の配置及び器具の分離（送り出し）の設定が容易にできる。本品は単回使用である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70819000&quot;&gt;70819000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科インプラント用上部構造材&lt;/td&gt;&lt;td&gt;埋植後の歯科用インプラントから口腔内へ露出したアバットメントに固定するために用いる歯科補綴物及び固定器具をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70965002&quot;&gt;70965002&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;電動式歯科用インプラント手術器具&lt;/td&gt;&lt;td&gt;能動型機器に接続して、歯科用インプラントの外科手術に用いる器具をいう。単回使用のものもある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-71043002&quot;&gt;71043002&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科インプラント用治療計画支援プログラム&lt;/td&gt;&lt;td&gt;歯科インプラント治療において、画像診断装置等から得られた情報を基に、歯科インプラント治療計画の作成を支援する医療機器プログラム。当該プログラムを記録した記録媒体を含む場合もある。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-58988002&quot;&gt;58988002&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工関節置換術用荷重センサユニット&lt;/td&gt;&lt;td&gt;人工関節置換術において術者の補助具として使用する。通常、センサとコンピュータシステム等から構成され、術中にセンサを手術部位に直接設置し、動きの程度に比例した荷重及び動態等の位置情報を表示する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70482000&quot;&gt;70482000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工弁テスタ&lt;/td&gt;&lt;td&gt;心臓弁置換術時に手動で用いる外科用器具をいう。人工弁の弁葉の可動性を確認するために使用する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70483000&quot;&gt;70483000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工弁ホルダ及びハンドル&lt;/td&gt;&lt;td&gt;心臓弁置換術時に手動で用いる外科用器具をいう。人工弁の保持又は人工弁の方向を変更するために使用する。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70722000&quot;&gt;70722000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科インプラント補綴用器具&lt;/td&gt;&lt;td&gt;歯科インプラント用の補綴物の設計、製作、装着・固定などの目的に用いる器具をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70757000&quot;&gt;70757000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科インプラント技工用器材&lt;/td&gt;&lt;td&gt;歯科用インプラントの上部構造を作製するために用いる歯科技工用の器具・材料をいう。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-36135000&quot;&gt;36135000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;人工関節用トライアル&lt;/td&gt;&lt;td&gt;人工関節のコンポーネントのコピーをいい、患者が必要とする永久人工関節の適切なサイズを決定するため又は植込み部位が適切な寸法に切断されていることを確認するために用いる（なお、その他の整形外科手術で用いるトライアルも含む）。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-70965001&quot;&gt;70965001&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;歯科用インプラント手術器具&lt;/td&gt;&lt;td&gt;歯科用インプラントの外科手術に用いる器具をいう。手動式で、非侵襲的に使用する器具も含む。本品は再使用可能である。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;CodeSystem-cs-implant-type-jmdn.html#cs-implant-type-jmdn-12696000&quot;&gt;12696000&lt;/a&gt;&lt;/td&gt;&lt;td style=&quot;color: #cccccc&quot;&gt;整形外科インプラント抜去器&lt;/td&gt;&lt;td&gt;人工股関節、髄内釘等の整形外科インプラントの除去に用いる手術器具をいう。本品は再使用可能である。&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;<a name="end-xhtml"></a>
+  &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#ValueSet.text">text</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.url">url</a>
+       <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;CosmosHImplantTypeJmdnVS1&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;インプラント関連名称（抽出案）&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;draft&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.experimental">experimental</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-02T15:35:00+09:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.description">description</a>
+               <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi
+https://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip
+本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.jurisdiction">jurisdiction</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:iso:std:iso:3166&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;JP&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.jurisdiction">jurisdiction</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose">compose</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include">include</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.system">system</a>
+              <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;15874004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;32585020&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35687000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35911104&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35911204&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70384000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70385000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70386000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;12913000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70484009&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35039000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35223000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;36102000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;36241000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;17756000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;44041000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;44044000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35945000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70514000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70515000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35852000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;37265000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34941000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35266000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;37315000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;37856000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;36175000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70599000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70600000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70615000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;38474000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34006004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;37278000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34071000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;35911003&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70426000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70442000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;16038000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;33704000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;17751000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;16082000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;38158000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;44040000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;44045000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;18074000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;31934000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;31994000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;40808000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70512000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;36078000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70586000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34006009&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;34006003&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42347000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42348000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42349000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42350000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42352000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42353000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;42354000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70909000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70910000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;71030000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;44900003&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;71052003&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;60789004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;71062004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;58882003&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;45061004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;71146004&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;43978000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70401000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70483009&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;43989000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70819000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70965002&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;71043002&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;58988002&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70482000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70483000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70722000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70757000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;36135000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;70965001&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;12696000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include.concept">concept</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose.include">include</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.compose">compose</a>&gt;
+&lt;/<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet">ValueSet</a>&gt;</code></pre>
+
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

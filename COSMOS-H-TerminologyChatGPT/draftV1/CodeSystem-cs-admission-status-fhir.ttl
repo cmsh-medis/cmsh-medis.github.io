@@ -1,0 +1,87 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-admission-status-fhir"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-admission-status-fhir</b></p><a name=\"cs-admission-status-fhir\"> </a><a name=\"hccs-admission-status-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">planned<a name=\"cs-admission-status-fhir-planned\"> </a></td><td>Planned</td><td>The Encounter has not yet started.</td></tr><tr><td style=\"white-space:nowrap\">arrived<a name=\"cs-admission-status-fhir-arrived\"> </a></td><td>Arrived</td><td>The Patient is present for the encounter, however is not currently meeting with a practitioner.</td></tr><tr><td style=\"white-space:nowrap\">triaged<a name=\"cs-admission-status-fhir-triaged\"> </a></td><td>Triaged</td><td>The patient has been assessed for the priority of their treatment based on the severity of their condition.</td></tr><tr><td style=\"white-space:nowrap\">in-progress<a name=\"cs-admission-status-fhir-in-progress\"> </a></td><td>In Progress</td><td>The Encounter has begun and the patient is present / the practitioner and the patient are meeting.</td></tr><tr><td style=\"white-space:nowrap\">onleave<a name=\"cs-admission-status-fhir-onleave\"> </a></td><td>On Leave</td><td>The Encounter has begun, but the patient is temporarily on leave.</td></tr><tr><td style=\"white-space:nowrap\">finished<a name=\"cs-admission-status-fhir-finished\"> </a></td><td>Finished</td><td>The Encounter has ended.</td></tr><tr><td style=\"white-space:nowrap\">cancelled<a name=\"cs-admission-status-fhir-cancelled\"> </a></td><td>Cancelled</td><td>The Encounter has ended before it has begun.</td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cs-admission-status-fhir-entered-in-error\"> </a></td><td>Entered in Error</td><td>This instance should not have been part of this patient's medical record.</td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"cs-admission-status-fhir-unknown\"> </a></td><td>Unknown</td><td>The encounter status is unknown. Note that \"unknown\" is a value of last resort and every attempt should be made to provide a meaningful value other than \"unknown\".</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAdmissionStatusFhirCS"] ;
+  fhir:CodeSystem.title [ fhir:value "入院・病床移動・外泊・退院ステータス：EncounterStatus"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。\n\nコード体系URI：http://hl7.org/fhir/encounter-status\n\n出典の版・時点：4.0.1\n\n収載範囲：Current state of the encounter.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "9"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "planned" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Planned" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Encounter has not yet started." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "arrived" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Arrived" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Patient is present for the encounter, however is not currently meeting with a practitioner." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "triaged" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Triaged" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been assessed for the priority of their treatment based on the severity of their condition." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "in-progress" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "In Progress" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Encounter has begun and the patient is present / the practitioner and the patient are meeting." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "onleave" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "On Leave" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Encounter has begun, but the patient is temporarily on leave." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "finished" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Finished" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Encounter has ended." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "cancelled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancelled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The Encounter has ended before it has begun." ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "entered-in-error" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entered in Error" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "This instance should not have been part of this patient's medical record." ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "unknown" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unknown" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The encounter status is unknown. Note that \"unknown\" is a value of last resort and every attempt should be made to provide a meaningful value other than \"unknown\"." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

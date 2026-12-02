@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>使用言語：urn:ietf:bcp:47 Lanuage CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.31"}
+    h3,h4,h5,h6{--heading-prefix:"2.31"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>使用言語：urn:ietf:bcp:47 Lanuage CodeSystem</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHLanguageBcp47CS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。</p>
+
+<p>コード体系URI：urn:ietf:bcp:47</p>
+
+<p>出典の版・時点：2.0.1</p>
+
+<p>収載範囲：urn:ietf:bcp:47 Lanuage CodeSystem
+content=complete。再帰的に全階層を展開。</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz
+表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/</p>
+
+<p>権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会</p>
+
+<p>備考情報：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul><li>This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)</li></ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-language-bcp47"> </a><a name="hccs-language-bcp47"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">ar<a name="cs-language-bcp47-ar"> </a></td>
+<td>Arabic</td></tr>
+<tr><td style="white-space:nowrap">bn<a name="cs-language-bcp47-bn"> </a></td>
+<td>Bengali</td></tr>
+<tr><td style="white-space:nowrap">cs<a name="cs-language-bcp47-cs"> </a></td>
+<td>Czech</td></tr>
+<tr><td style="white-space:nowrap">da<a name="cs-language-bcp47-da"> </a></td>
+<td>Danish</td></tr>
+<tr><td style="white-space:nowrap">de<a name="cs-language-bcp47-de"> </a></td>
+<td>German</td></tr>
+<tr><td style="white-space:nowrap">de-AT<a name="cs-language-bcp47-de-AT"> </a></td>
+<td>German (Austria)</td></tr>
+<tr><td style="white-space:nowrap">de-CH<a name="cs-language-bcp47-de-CH"> </a></td>
+<td>German (Switzerland)</td></tr>
+<tr><td style="white-space:nowrap">de-DE<a name="cs-language-bcp47-de-DE"> </a></td>
+<td>German (Germany)</td></tr>
+<tr><td style="white-space:nowrap">el<a name="cs-language-bcp47-el"> </a></td>
+<td>Greek</td></tr>
+<tr><td style="white-space:nowrap">en<a name="cs-language-bcp47-en"> </a></td>
+<td>English</td></tr>
+<tr><td style="white-space:nowrap">en-AU<a name="cs-language-bcp47-en-AU"> </a></td>
+<td>English (Australia)</td></tr>
+<tr><td style="white-space:nowrap">en-CA<a name="cs-language-bcp47-en-CA"> </a></td>
+<td>English (Canada)</td></tr>
+<tr><td style="white-space:nowrap">en-GB<a name="cs-language-bcp47-en-GB"> </a></td>
+<td>English (Great Britain)</td></tr>
+<tr><td style="white-space:nowrap">en-IN<a name="cs-language-bcp47-en-IN"> </a></td>
+<td>English (India)</td></tr>
+<tr><td style="white-space:nowrap">en-NZ<a name="cs-language-bcp47-en-NZ"> </a></td>
+<td>English (New Zeland)</td></tr>
+<tr><td style="white-space:nowrap">en-SG<a name="cs-language-bcp47-en-SG"> </a></td>
+<td>English (Singapore)</td></tr>
+<tr><td style="white-space:nowrap">en-US<a name="cs-language-bcp47-en-US"> </a></td>
+<td>English (United States)</td></tr>
+<tr><td style="white-space:nowrap">es<a name="cs-language-bcp47-es"> </a></td>
+<td>Spanish</td></tr>
+<tr><td style="white-space:nowrap">es-AR<a name="cs-language-bcp47-es-AR"> </a></td>
+<td>Spanish (Argentina)</td></tr>
+<tr><td style="white-space:nowrap">es-ES<a name="cs-language-bcp47-es-ES"> </a></td>
+<td>Spanish (Spain)</td></tr>
+<tr><td style="white-space:nowrap">es-UY<a name="cs-language-bcp47-es-UY"> </a></td>
+<td>Spanish (Uruguay)</td></tr>
+<tr><td style="white-space:nowrap">fi<a name="cs-language-bcp47-fi"> </a></td>
+<td>Finnish</td></tr>
+<tr><td style="white-space:nowrap">fr<a name="cs-language-bcp47-fr"> </a></td>
+<td>French</td></tr>
+<tr><td style="white-space:nowrap">fr-BE<a name="cs-language-bcp47-fr-BE"> </a></td>
+<td>French (Belgium)</td></tr>
+<tr><td style="white-space:nowrap">fr-CH<a name="cs-language-bcp47-fr-CH"> </a></td>
+<td>French (Switzerland)</td></tr>
+<tr><td style="white-space:nowrap">fr-FR<a name="cs-language-bcp47-fr-FR"> </a></td>
+<td>French (France)</td></tr>
+<tr><td style="white-space:nowrap">fy<a name="cs-language-bcp47-fy"> </a></td>
+<td>Frysian</td></tr>
+<tr><td style="white-space:nowrap">fy-NL<a name="cs-language-bcp47-fy-NL"> </a></td>
+<td>Frysian (Netherlands)</td></tr>
+<tr><td style="white-space:nowrap">hi<a name="cs-language-bcp47-hi"> </a></td>
+<td>Hindi</td></tr>
+<tr><td style="white-space:nowrap">hr<a name="cs-language-bcp47-hr"> </a></td>
+<td>Croatian</td></tr>
+<tr><td style="white-space:nowrap">it<a name="cs-language-bcp47-it"> </a></td>
+<td>Italian</td></tr>
+<tr><td style="white-space:nowrap">it-CH<a name="cs-language-bcp47-it-CH"> </a></td>
+<td>Italian (Switzerland)</td></tr>
+<tr><td style="white-space:nowrap">it-IT<a name="cs-language-bcp47-it-IT"> </a></td>
+<td>Italian (Italy)</td></tr>
+<tr><td style="white-space:nowrap">ja<a name="cs-language-bcp47-ja"> </a></td>
+<td>Japanese</td></tr>
+<tr><td style="white-space:nowrap">ja-JP<a name="cs-language-bcp47-ja-JP"> </a></td>
+<td>Japanese(Japan)</td></tr>
+<tr><td style="white-space:nowrap">ko<a name="cs-language-bcp47-ko"> </a></td>
+<td>Korean</td></tr>
+<tr><td style="white-space:nowrap">nl<a name="cs-language-bcp47-nl"> </a></td>
+<td>Dutch</td></tr>
+<tr><td style="white-space:nowrap">nl-BE<a name="cs-language-bcp47-nl-BE"> </a></td>
+<td>Dutch (Belgium)</td></tr>
+<tr><td style="white-space:nowrap">nl-NL<a name="cs-language-bcp47-nl-NL"> </a></td>
+<td>Dutch (Netherlands)</td></tr>
+<tr><td style="white-space:nowrap">no<a name="cs-language-bcp47-no"> </a></td>
+<td>Norwegian</td></tr>
+<tr><td style="white-space:nowrap">no-NO<a name="cs-language-bcp47-no-NO"> </a></td>
+<td>Norwegian (Norway)</td></tr>
+<tr><td style="white-space:nowrap">pa<a name="cs-language-bcp47-pa"> </a></td>
+<td>Punjabi</td></tr>
+<tr><td style="white-space:nowrap">pl<a name="cs-language-bcp47-pl"> </a></td>
+<td>Polish</td></tr>
+<tr><td style="white-space:nowrap">pt<a name="cs-language-bcp47-pt"> </a></td>
+<td>Portuguese</td></tr>
+<tr><td style="white-space:nowrap">pt-BR<a name="cs-language-bcp47-pt-BR"> </a></td>
+<td>Portuguese (Brazil)</td></tr>
+<tr><td style="white-space:nowrap">ru<a name="cs-language-bcp47-ru"> </a></td>
+<td>Russian</td></tr>
+<tr><td style="white-space:nowrap">ru-RU<a name="cs-language-bcp47-ru-RU"> </a></td>
+<td>Russian (Russia)</td></tr>
+<tr><td style="white-space:nowrap">sr<a name="cs-language-bcp47-sr"> </a></td>
+<td>Serbian</td></tr>
+<tr><td style="white-space:nowrap">sr-RS<a name="cs-language-bcp47-sr-RS"> </a></td>
+<td>Serbian (Serbia)</td></tr>
+<tr><td style="white-space:nowrap">sv<a name="cs-language-bcp47-sv"> </a></td>
+<td>Swedish</td></tr>
+<tr><td style="white-space:nowrap">sv-SE<a name="cs-language-bcp47-sv-SE"> </a></td>
+<td>Swedish (Sweden)</td></tr>
+<tr><td style="white-space:nowrap">te<a name="cs-language-bcp47-te"> </a></td>
+<td>Telegu</td></tr>
+<tr><td style="white-space:nowrap">zh<a name="cs-language-bcp47-zh"> </a></td>
+<td>Chinese</td></tr>
+<tr><td style="white-space:nowrap">zh-CN<a name="cs-language-bcp47-zh-CN"> </a></td>
+<td>Chinese (China)</td></tr>
+<tr><td style="white-space:nowrap">zh-HK<a name="cs-language-bcp47-zh-HK"> </a></td>
+<td>Chinese (Hong Kong)</td></tr>
+<tr><td style="white-space:nowrap">zh-SG<a name="cs-language-bcp47-zh-SG"> </a></td>
+<td>Chinese (Singapore)</td></tr>
+<tr><td style="white-space:nowrap">zh-TW<a name="cs-language-bcp47-zh-TW"> </a></td>
+<td>Chinese (Taiwan)</td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

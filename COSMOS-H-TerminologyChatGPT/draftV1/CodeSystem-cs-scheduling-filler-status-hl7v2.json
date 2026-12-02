@@ -1,0 +1,73 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-scheduling-filler-status-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-scheduling-filler-status-hl7v2</b></p><a name=\"cs-scheduling-filler-status-hl7v2\"> </a><a name=\"hccs-scheduling-filler-status-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">Blocked<a name=\"cs-scheduling-filler-status-hl7v2-Blocked\"> </a></td><td>Blocked</td></tr><tr><td style=\"white-space:nowrap\">Booked<a name=\"cs-scheduling-filler-status-hl7v2-Booked\"> </a></td><td>Booked</td></tr><tr><td style=\"white-space:nowrap\">Cancelled<a name=\"cs-scheduling-filler-status-hl7v2-Cancelled\"> </a></td><td>Cancelled</td></tr><tr><td style=\"white-space:nowrap\">Complete<a name=\"cs-scheduling-filler-status-hl7v2-Complete\"> </a></td><td>Complete</td></tr><tr><td style=\"white-space:nowrap\">DC<a name=\"cs-scheduling-filler-status-hl7v2-DC\"> </a></td><td>Discontinued</td></tr><tr><td style=\"white-space:nowrap\">Deleted<a name=\"cs-scheduling-filler-status-hl7v2-Deleted\"> </a></td><td>Deleted</td></tr><tr><td style=\"white-space:nowrap\">Discontinued<a name=\"cs-scheduling-filler-status-hl7v2-Discontinued\"> </a></td><td>Discontinued</td></tr><tr><td style=\"white-space:nowrap\">Noshow<a name=\"cs-scheduling-filler-status-hl7v2-Noshow\"> </a></td><td>Noshow</td></tr><tr><td style=\"white-space:nowrap\">Overbook<a name=\"cs-scheduling-filler-status-hl7v2-Overbook\"> </a></td><td>Overbook</td></tr><tr><td style=\"white-space:nowrap\">Pending<a name=\"cs-scheduling-filler-status-hl7v2-Pending\"> </a></td><td>Pending</td></tr><tr><td style=\"white-space:nowrap\">Started<a name=\"cs-scheduling-filler-status-hl7v2-Started\"> </a></td><td>Started</td></tr><tr><td style=\"white-space:nowrap\">Waitlist<a name=\"cs-scheduling-filler-status-hl7v2-Waitlist\"> </a></td><td>Waitlist</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2",
+  "name" : "CosmosHSchedulingFillerStatusHl7v2CS",
+  "title" : "スケジューリング・事前準備状態：v2 Filler Status Codes",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0278\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0278 ( Filler Status Codes)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0278/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 12,
+  "concept" : [{
+    "code" : "Blocked",
+    "display" : "Blocked"
+  },
+  {
+    "code" : "Booked",
+    "display" : "Booked"
+  },
+  {
+    "code" : "Cancelled",
+    "display" : "Cancelled"
+  },
+  {
+    "code" : "Complete",
+    "display" : "Complete"
+  },
+  {
+    "code" : "DC",
+    "display" : "Discontinued"
+  },
+  {
+    "code" : "Deleted",
+    "display" : "Deleted"
+  },
+  {
+    "code" : "Discontinued",
+    "display" : "Discontinued"
+  },
+  {
+    "code" : "Noshow",
+    "display" : "Noshow"
+  },
+  {
+    "code" : "Overbook",
+    "display" : "Overbook"
+  },
+  {
+    "code" : "Pending",
+    "display" : "Pending"
+  },
+  {
+    "code" : "Started",
+    "display" : "Started"
+  },
+  {
+    "code" : "Waitlist",
+    "display" : "Waitlist"
+  }]
+}

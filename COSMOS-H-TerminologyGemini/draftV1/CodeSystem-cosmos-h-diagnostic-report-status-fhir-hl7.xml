@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-diagnostic-report-status-fhir-hl7"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-diagnostic-report-status-fhir-hl7</b></p><a name="cosmos-h-diagnostic-report-status-fhir-hl7"> </a><a name="hccosmos-h-diagnostic-report-status-fhir-hl7"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>HL7 V2.5対応コード</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">registered<a name="cosmos-h-diagnostic-report-status-fhir-hl7-registered"> </a></td><td>登録済（結果未入力）</td><td>1</td><td>1</td><td>Registered</td><td>O</td><td>HL7 FHIR DiagnosticReportStatus (registered) / HL7 V2.5 表0123 (O)</td></tr><tr><td style="white-space:nowrap">partial<a name="cosmos-h-diagnostic-report-status-fhir-hl7-partial"> </a></td><td>一部報告済（分画・一部項目確定）</td><td>2</td><td>1</td><td>Partial</td><td>I</td><td>HL7 FHIR DiagnosticReportStatus (partial) / HL7 V2.5 表0123 (I)</td></tr><tr><td style="white-space:nowrap">preliminary<a name="cosmos-h-diagnostic-report-status-fhir-hl7-preliminary"> </a></td><td>仮報告・速報（未承認）</td><td>3</td><td>1</td><td>Preliminary</td><td>P</td><td>HL7 FHIR DiagnosticReportStatus (preliminary) / HL7 V2.5 表0123 (P)</td></tr><tr><td style="white-space:nowrap">final<a name="cosmos-h-diagnostic-report-status-fhir-hl7-final"> </a></td><td>最終報告（確定・承認済）</td><td>4</td><td>1</td><td>Final</td><td>F</td><td>HL7 FHIR DiagnosticReportStatus (final) / HL7 V2.5 表0123 (F)</td></tr><tr><td style="white-space:nowrap">amended<a name="cosmos-h-diagnostic-report-status-fhir-hl7-amended"> </a></td><td>修正報告（確定後内容修正）</td><td>5</td><td>1</td><td>Amended</td><td>C</td><td>HL7 FHIR DiagnosticReportStatus (amended) / HL7 V2.5 表0123 (C)</td></tr><tr><td style="white-space:nowrap">corrected<a name="cosmos-h-diagnostic-report-status-fhir-hl7-corrected"> </a></td><td>訂正報告（誤記・測定値訂正）</td><td>6</td><td>1</td><td>Corrected</td><td>C</td><td>HL7 FHIR DiagnosticReportStatus (corrected) / HL7 V2.5 表0123 (C)</td></tr><tr><td style="white-space:nowrap">appended<a name="cosmos-h-diagnostic-report-status-fhir-hl7-appended"> </a></td><td>追記報告（追加所見付与）</td><td>7</td><td>1</td><td>Appended</td><td>A</td><td>HL7 FHIR DiagnosticReportStatus (appended) / HL7 V2.5 表0123 (A)</td></tr><tr><td style="white-space:nowrap">cancelled<a name="cosmos-h-diagnostic-report-status-fhir-hl7-cancelled"> </a></td><td>報告取消（検査中止等）</td><td>8</td><td>1</td><td>Cancelled</td><td>X</td><td>HL7 FHIR DiagnosticReportStatus (cancelled) / HL7 V2.5 表0123 (X)</td></tr><tr><td style="white-space:nowrap">entered-in-error<a name="cosmos-h-diagnostic-report-status-fhir-hl7-entered-in-error"> </a></td><td>誤報告取消</td><td>9</td><td>1</td><td>Entered in Error</td><td>X</td><td>HL7 FHIR DiagnosticReportStatus (entered-in-error)</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHDiagnosticReportStatusFhirHl7CS"/>
+  <title value="検査報告状態（HL7 FHIR DiagnosticReportStatus / HL7 V2.5 表0123 Result Status / JAHIS）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="HL7 FHIR R4 DiagnosticReportStatus および HL7 V2.5 表0123（OBR-25 結果状態）・JAHIS 検査データ交換規約に準拠した検査報告状態コードマスタ&#xA;出典（原資料記載）: HL7 FHIR R4 ValueSet DiagnosticReportStatus / HL7 V2.5 表0123 (Result Status) / JAHIS 臨床検査データ交換規約"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="9"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="HL7 V2.5対応コード"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="registered"/>
+    <display value="登録済（結果未入力）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Registered"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="O"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (registered) / HL7 V2.5 表0123 (O)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="partial"/>
+    <display value="一部報告済（分画・一部項目確定）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Partial"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="I"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (partial) / HL7 V2.5 表0123 (I)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="preliminary"/>
+    <display value="仮報告・速報（未承認）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Preliminary"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="P"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (preliminary) / HL7 V2.5 表0123 (P)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="final"/>
+    <display value="最終報告（確定・承認済）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Final"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="F"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (final) / HL7 V2.5 表0123 (F)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="amended"/>
+    <display value="修正報告（確定後内容修正）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Amended"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="C"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (amended) / HL7 V2.5 表0123 (C)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="corrected"/>
+    <display value="訂正報告（誤記・測定値訂正）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Corrected"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="C"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (corrected) / HL7 V2.5 表0123 (C)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="appended"/>
+    <display value="追記報告（追加所見付与）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Appended"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="A"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (appended) / HL7 V2.5 表0123 (A)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="cancelled"/>
+    <display value="報告取消（検査中止等）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Cancelled"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="X"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (cancelled) / HL7 V2.5 表0123 (X)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="entered-in-error"/>
+    <display value="誤報告取消"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Entered in Error"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="X"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 FHIR DiagnosticReportStatus (entered-in-error)"/>
+    </property>
+  </concept>
+</CodeSystem>

@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-prescription-dosage-instruction-jahis"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-prescription-dosage-instruction-jahis</b></p><a name="cosmos-h-prescription-dosage-instruction-jahis"> </a><a name="hccosmos-h-prescription-dosage-instruction-jahis"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>大分類（内服/頓用/外用）</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">1011000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1011000000000000"> </a></td><td>1日1回朝食後</td><td>1</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ（16桁コード）</td></tr><tr><td style="white-space:nowrap">1012000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1012000000000000"> </a></td><td>1日1回昼食後</td><td>2</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1013000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1013000000000000"> </a></td><td>1日1回夕食後</td><td>3</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1014000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1014000000000000"> </a></td><td>1日1回就寝前</td><td>4</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1015000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1015000000000000"> </a></td><td>1日1回起床時</td><td>5</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ（ビスホスホネート等）</td></tr><tr><td style="white-space:nowrap">1021000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1021000000000000"> </a></td><td>1日2回朝夕食後</td><td>6</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1022000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1022000000000000"> </a></td><td>1日2回朝昼食後</td><td>7</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1031000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1031000000000000"> </a></td><td>1日3回毎食後</td><td>8</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1032000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1032000000000000"> </a></td><td>1日3回毎食前</td><td>9</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">1033000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1033000000000000"> </a></td><td>1日3回毎食直前</td><td>10</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ（α-GI・グリニド系等）</td></tr><tr><td style="white-space:nowrap">1034000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1034000000000000"> </a></td><td>1日3回毎食間</td><td>11</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ（漢方薬等）</td></tr><tr><td style="white-space:nowrap">1041000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-1041000000000000"> </a></td><td>1日4回朝昼夕食後及び就寝前</td><td>12</td><td>1</td><td>内服</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">2010000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-2010000000000000"> </a></td><td>頓用（症状時服用）</td><td>13</td><td>1</td><td>頓用</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">3011000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-3011000000000000"> </a></td><td>1日1回塗布・貼付</td><td>14</td><td>1</td><td>外用</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">3021000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-3021000000000000"> </a></td><td>1日2回塗布・点眼・吸入</td><td>15</td><td>1</td><td>外用</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr><tr><td style="white-space:nowrap">3031000000000000<a name="cosmos-h-prescription-dosage-instruction-jahis-3031000000000000"> </a></td><td>1日3回点眼・吸入・うがい</td><td>16</td><td>1</td><td>外用</td><td>JAHIS 処方データ交換規約 標準用法マスタ</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHPrescriptionDosageInstructionJahisCS"/>
+  <title value="処方用法（JAHIS 処方データ交換規約 標準用法マスタ / 厚生労働省 標準用法コード・電子処方箋）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="JAHIS 処方データ交換規約（標準用法16桁コード）および厚生労働省 電子処方箋用法マスタに準拠した処方用法コードマスタ（※全用法はJAHIS標準用法マスタCSVと連携して運用）&#xA;出典（原資料記載）: JAHIS 処方データ交換規約（標準用法マスタ） / 厚生労働省 電子処方箋管理サービス 用法マスタ"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="16"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="大分類（内服/頓用/外用）"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="1011000000000000"/>
+    <display value="1日1回朝食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ（16桁コード）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1012000000000000"/>
+    <display value="1日1回昼食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1013000000000000"/>
+    <display value="1日1回夕食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1014000000000000"/>
+    <display value="1日1回就寝前"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1015000000000000"/>
+    <display value="1日1回起床時"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ（ビスホスホネート等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1021000000000000"/>
+    <display value="1日2回朝夕食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1022000000000000"/>
+    <display value="1日2回朝昼食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1031000000000000"/>
+    <display value="1日3回毎食後"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1032000000000000"/>
+    <display value="1日3回毎食前"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1033000000000000"/>
+    <display value="1日3回毎食直前"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ（α-GI・グリニド系等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1034000000000000"/>
+    <display value="1日3回毎食間"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ（漢方薬等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1041000000000000"/>
+    <display value="1日4回朝昼夕食後及び就寝前"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="内服"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2010000000000000"/>
+    <display value="頓用（症状時服用）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="頓用"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3011000000000000"/>
+    <display value="1日1回塗布・貼付"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="外用"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3021000000000000"/>
+    <display value="1日2回塗布・点眼・吸入"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="外用"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3031000000000000"/>
+    <display value="1日3回点眼・吸入・うがい"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="外用"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 処方データ交換規約 標準用法マスタ"/>
+    </property>
+  </concept>
+</CodeSystem>

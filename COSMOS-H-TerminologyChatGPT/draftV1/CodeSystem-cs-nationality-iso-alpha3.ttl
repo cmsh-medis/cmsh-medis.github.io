@@ -1,0 +1,1063 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-nationality-iso-alpha3"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-nationality-iso-alpha3</b></p><a name=\"cs-nationality-iso-alpha3\"> </a><a name=\"hccs-nationality-iso-alpha3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-6</td><td>source-6</td><td>string</td><td>備考</td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>原出典の表示名</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-6</b></td><td><b>source-7</b></td></tr><tr><td style=\"white-space:nowrap\">ABW<a name=\"cs-nationality-iso-alpha3-ABW\"> </a></td><td>Aruba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AFG<a name=\"cs-nationality-iso-alpha3-AFG\"> </a></td><td>Afghanistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AGO<a name=\"cs-nationality-iso-alpha3-AGO\"> </a></td><td>Angola</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AIA<a name=\"cs-nationality-iso-alpha3-AIA\"> </a></td><td>Anguilla</td><td>JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview</td><td>Anguilla\n* #ALA	Åland Islands</td></tr><tr><td style=\"white-space:nowrap\">ALB<a name=\"cs-nationality-iso-alpha3-ALB\"> </a></td><td>Albania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AND<a name=\"cs-nationality-iso-alpha3-AND\"> </a></td><td>Andorra</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARE<a name=\"cs-nationality-iso-alpha3-ARE\"> </a></td><td>United Arab Emirates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARG<a name=\"cs-nationality-iso-alpha3-ARG\"> </a></td><td>Argentina</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ARM<a name=\"cs-nationality-iso-alpha3-ARM\"> </a></td><td>Armenia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ASM<a name=\"cs-nationality-iso-alpha3-ASM\"> </a></td><td>American Samoa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATA<a name=\"cs-nationality-iso-alpha3-ATA\"> </a></td><td>Antarctica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATF<a name=\"cs-nationality-iso-alpha3-ATF\"> </a></td><td>French Southern Territories</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ATG<a name=\"cs-nationality-iso-alpha3-ATG\"> </a></td><td>Antigua and Barbuda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AUS<a name=\"cs-nationality-iso-alpha3-AUS\"> </a></td><td>Australia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AUT<a name=\"cs-nationality-iso-alpha3-AUT\"> </a></td><td>Austria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">AZE<a name=\"cs-nationality-iso-alpha3-AZE\"> </a></td><td>Azerbaijan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BDI<a name=\"cs-nationality-iso-alpha3-BDI\"> </a></td><td>Burundi</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BEL<a name=\"cs-nationality-iso-alpha3-BEL\"> </a></td><td>Belgium</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BEN<a name=\"cs-nationality-iso-alpha3-BEN\"> </a></td><td>Benin</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BES<a name=\"cs-nationality-iso-alpha3-BES\"> </a></td><td>Bonaire, Sint Eustatius and Saba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BFA<a name=\"cs-nationality-iso-alpha3-BFA\"> </a></td><td>Burkina Faso</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BGD<a name=\"cs-nationality-iso-alpha3-BGD\"> </a></td><td>Bangladesh</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BGR<a name=\"cs-nationality-iso-alpha3-BGR\"> </a></td><td>Bulgaria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BHR<a name=\"cs-nationality-iso-alpha3-BHR\"> </a></td><td>Bahrain</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BHS<a name=\"cs-nationality-iso-alpha3-BHS\"> </a></td><td>Bahamas</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BIH<a name=\"cs-nationality-iso-alpha3-BIH\"> </a></td><td>Bosnia and Herzegovina</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLM<a name=\"cs-nationality-iso-alpha3-BLM\"> </a></td><td>Saint Barthélemy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLR<a name=\"cs-nationality-iso-alpha3-BLR\"> </a></td><td>Belarus</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLZ<a name=\"cs-nationality-iso-alpha3-BLZ\"> </a></td><td>Belize</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BMU<a name=\"cs-nationality-iso-alpha3-BMU\"> </a></td><td>Bermuda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BOL<a name=\"cs-nationality-iso-alpha3-BOL\"> </a></td><td>Bolivia, Plurinational State of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRA<a name=\"cs-nationality-iso-alpha3-BRA\"> </a></td><td>Brazil</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRB<a name=\"cs-nationality-iso-alpha3-BRB\"> </a></td><td>Barbados</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BRN<a name=\"cs-nationality-iso-alpha3-BRN\"> </a></td><td>Brunei Darussalam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BTN<a name=\"cs-nationality-iso-alpha3-BTN\"> </a></td><td>Bhutan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BVT<a name=\"cs-nationality-iso-alpha3-BVT\"> </a></td><td>Bouvet Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BWA<a name=\"cs-nationality-iso-alpha3-BWA\"> </a></td><td>Botswana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CAF<a name=\"cs-nationality-iso-alpha3-CAF\"> </a></td><td>Central African Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CAN<a name=\"cs-nationality-iso-alpha3-CAN\"> </a></td><td>Canada</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CCK<a name=\"cs-nationality-iso-alpha3-CCK\"> </a></td><td>Cocos (Keeling) Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHE<a name=\"cs-nationality-iso-alpha3-CHE\"> </a></td><td>Switzerland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHL<a name=\"cs-nationality-iso-alpha3-CHL\"> </a></td><td>Chile</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CHN<a name=\"cs-nationality-iso-alpha3-CHN\"> </a></td><td>China</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CIV<a name=\"cs-nationality-iso-alpha3-CIV\"> </a></td><td>Côte d'Ivoire</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CMR<a name=\"cs-nationality-iso-alpha3-CMR\"> </a></td><td>Cameroon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COD<a name=\"cs-nationality-iso-alpha3-COD\"> </a></td><td>Congo, the Democratic Republic of the</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COG<a name=\"cs-nationality-iso-alpha3-COG\"> </a></td><td>Congo</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COK<a name=\"cs-nationality-iso-alpha3-COK\"> </a></td><td>Cook Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COL<a name=\"cs-nationality-iso-alpha3-COL\"> </a></td><td>Colombia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">COM<a name=\"cs-nationality-iso-alpha3-COM\"> </a></td><td>Comoros</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CPV<a name=\"cs-nationality-iso-alpha3-CPV\"> </a></td><td>Cabo Verde</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CRI<a name=\"cs-nationality-iso-alpha3-CRI\"> </a></td><td>Costa Rica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUB<a name=\"cs-nationality-iso-alpha3-CUB\"> </a></td><td>Cuba</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUW<a name=\"cs-nationality-iso-alpha3-CUW\"> </a></td><td>Curaçao</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CXR<a name=\"cs-nationality-iso-alpha3-CXR\"> </a></td><td>Christmas Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CYM<a name=\"cs-nationality-iso-alpha3-CYM\"> </a></td><td>Cayman Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CYP<a name=\"cs-nationality-iso-alpha3-CYP\"> </a></td><td>Cyprus</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CZE<a name=\"cs-nationality-iso-alpha3-CZE\"> </a></td><td>Czechia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DEU<a name=\"cs-nationality-iso-alpha3-DEU\"> </a></td><td>Germany</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DJI<a name=\"cs-nationality-iso-alpha3-DJI\"> </a></td><td>Djibouti</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DMA<a name=\"cs-nationality-iso-alpha3-DMA\"> </a></td><td>Dominica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DNK<a name=\"cs-nationality-iso-alpha3-DNK\"> </a></td><td>Denmark</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DOM<a name=\"cs-nationality-iso-alpha3-DOM\"> </a></td><td>Dominican Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">DZA<a name=\"cs-nationality-iso-alpha3-DZA\"> </a></td><td>Algeria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ECU<a name=\"cs-nationality-iso-alpha3-ECU\"> </a></td><td>Ecuador</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EGY<a name=\"cs-nationality-iso-alpha3-EGY\"> </a></td><td>Egypt</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ERI<a name=\"cs-nationality-iso-alpha3-ERI\"> </a></td><td>Eritrea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ESH<a name=\"cs-nationality-iso-alpha3-ESH\"> </a></td><td>Western Sahara</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ESP<a name=\"cs-nationality-iso-alpha3-ESP\"> </a></td><td>Spain</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EST<a name=\"cs-nationality-iso-alpha3-EST\"> </a></td><td>Estonia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ETH<a name=\"cs-nationality-iso-alpha3-ETH\"> </a></td><td>Ethiopia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FIN<a name=\"cs-nationality-iso-alpha3-FIN\"> </a></td><td>Finland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FJI<a name=\"cs-nationality-iso-alpha3-FJI\"> </a></td><td>Fiji</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FLK<a name=\"cs-nationality-iso-alpha3-FLK\"> </a></td><td>Falkland Islands (Malvinas)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FRA<a name=\"cs-nationality-iso-alpha3-FRA\"> </a></td><td>France</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FRO<a name=\"cs-nationality-iso-alpha3-FRO\"> </a></td><td>Faroe Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">FSM<a name=\"cs-nationality-iso-alpha3-FSM\"> </a></td><td>Micronesia, Federated States of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GAB<a name=\"cs-nationality-iso-alpha3-GAB\"> </a></td><td>Gabon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GBR<a name=\"cs-nationality-iso-alpha3-GBR\"> </a></td><td>United Kingdom</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GEO<a name=\"cs-nationality-iso-alpha3-GEO\"> </a></td><td>Georgia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GGY<a name=\"cs-nationality-iso-alpha3-GGY\"> </a></td><td>Guernsey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GHA<a name=\"cs-nationality-iso-alpha3-GHA\"> </a></td><td>Ghana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GIB<a name=\"cs-nationality-iso-alpha3-GIB\"> </a></td><td>Gibraltar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GIN<a name=\"cs-nationality-iso-alpha3-GIN\"> </a></td><td>Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GLP<a name=\"cs-nationality-iso-alpha3-GLP\"> </a></td><td>Guadeloupe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GMB<a name=\"cs-nationality-iso-alpha3-GMB\"> </a></td><td>Gambia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GNB<a name=\"cs-nationality-iso-alpha3-GNB\"> </a></td><td>Guinea-Bissau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GNQ<a name=\"cs-nationality-iso-alpha3-GNQ\"> </a></td><td>Equatorial Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRC<a name=\"cs-nationality-iso-alpha3-GRC\"> </a></td><td>Greece</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRD<a name=\"cs-nationality-iso-alpha3-GRD\"> </a></td><td>Grenada</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GRL<a name=\"cs-nationality-iso-alpha3-GRL\"> </a></td><td>Greenland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GTM<a name=\"cs-nationality-iso-alpha3-GTM\"> </a></td><td>Guatemala</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUF<a name=\"cs-nationality-iso-alpha3-GUF\"> </a></td><td>French Guiana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUM<a name=\"cs-nationality-iso-alpha3-GUM\"> </a></td><td>Guam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GUY<a name=\"cs-nationality-iso-alpha3-GUY\"> </a></td><td>Guyana</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HKG<a name=\"cs-nationality-iso-alpha3-HKG\"> </a></td><td>Hong Kong</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HMD<a name=\"cs-nationality-iso-alpha3-HMD\"> </a></td><td>Heard Island and McDonald Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HND<a name=\"cs-nationality-iso-alpha3-HND\"> </a></td><td>Honduras</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HRV<a name=\"cs-nationality-iso-alpha3-HRV\"> </a></td><td>Croatia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HTI<a name=\"cs-nationality-iso-alpha3-HTI\"> </a></td><td>Haiti</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HUN<a name=\"cs-nationality-iso-alpha3-HUN\"> </a></td><td>Hungary</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IDN<a name=\"cs-nationality-iso-alpha3-IDN\"> </a></td><td>Indonesia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IMN<a name=\"cs-nationality-iso-alpha3-IMN\"> </a></td><td>Isle of Man</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IND<a name=\"cs-nationality-iso-alpha3-IND\"> </a></td><td>India</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IOT<a name=\"cs-nationality-iso-alpha3-IOT\"> </a></td><td>British Indian Ocean Territory</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRL<a name=\"cs-nationality-iso-alpha3-IRL\"> </a></td><td>Ireland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRN<a name=\"cs-nationality-iso-alpha3-IRN\"> </a></td><td>Iran, Islamic Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IRQ<a name=\"cs-nationality-iso-alpha3-IRQ\"> </a></td><td>Iraq</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ISL<a name=\"cs-nationality-iso-alpha3-ISL\"> </a></td><td>Iceland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ISR<a name=\"cs-nationality-iso-alpha3-ISR\"> </a></td><td>Israel</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ITA<a name=\"cs-nationality-iso-alpha3-ITA\"> </a></td><td>Italy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JAM<a name=\"cs-nationality-iso-alpha3-JAM\"> </a></td><td>Jamaica</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JEY<a name=\"cs-nationality-iso-alpha3-JEY\"> </a></td><td>Jersey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JOR<a name=\"cs-nationality-iso-alpha3-JOR\"> </a></td><td>Jordan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">JPN<a name=\"cs-nationality-iso-alpha3-JPN\"> </a></td><td>Japan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KAZ<a name=\"cs-nationality-iso-alpha3-KAZ\"> </a></td><td>Kazakhstan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KEN<a name=\"cs-nationality-iso-alpha3-KEN\"> </a></td><td>Kenya</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KGZ<a name=\"cs-nationality-iso-alpha3-KGZ\"> </a></td><td>Kyrgyzstan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KHM<a name=\"cs-nationality-iso-alpha3-KHM\"> </a></td><td>Cambodia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KIR<a name=\"cs-nationality-iso-alpha3-KIR\"> </a></td><td>Kiribati</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KNA<a name=\"cs-nationality-iso-alpha3-KNA\"> </a></td><td>Saint Kitts and Nevis</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KOR<a name=\"cs-nationality-iso-alpha3-KOR\"> </a></td><td>Korea, Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">KWT<a name=\"cs-nationality-iso-alpha3-KWT\"> </a></td><td>Kuwait</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LAO<a name=\"cs-nationality-iso-alpha3-LAO\"> </a></td><td>Lao People's Democratic Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBN<a name=\"cs-nationality-iso-alpha3-LBN\"> </a></td><td>Lebanon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBR<a name=\"cs-nationality-iso-alpha3-LBR\"> </a></td><td>Liberia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LBY<a name=\"cs-nationality-iso-alpha3-LBY\"> </a></td><td>Libya</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LCA<a name=\"cs-nationality-iso-alpha3-LCA\"> </a></td><td>Saint Lucia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LIE<a name=\"cs-nationality-iso-alpha3-LIE\"> </a></td><td>Liechtenstein</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LKA<a name=\"cs-nationality-iso-alpha3-LKA\"> </a></td><td>Sri Lanka</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LSO<a name=\"cs-nationality-iso-alpha3-LSO\"> </a></td><td>Lesotho</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LTU<a name=\"cs-nationality-iso-alpha3-LTU\"> </a></td><td>Lithuania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LUX<a name=\"cs-nationality-iso-alpha3-LUX\"> </a></td><td>Luxembourg</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LVA<a name=\"cs-nationality-iso-alpha3-LVA\"> </a></td><td>Latvia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAC<a name=\"cs-nationality-iso-alpha3-MAC\"> </a></td><td>Macao</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAF<a name=\"cs-nationality-iso-alpha3-MAF\"> </a></td><td>Saint Martin (French part)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MAR<a name=\"cs-nationality-iso-alpha3-MAR\"> </a></td><td>Morocco</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MCO<a name=\"cs-nationality-iso-alpha3-MCO\"> </a></td><td>Monaco</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDA<a name=\"cs-nationality-iso-alpha3-MDA\"> </a></td><td>Moldova, Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDG<a name=\"cs-nationality-iso-alpha3-MDG\"> </a></td><td>Madagascar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MDV<a name=\"cs-nationality-iso-alpha3-MDV\"> </a></td><td>Maldives</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MEX<a name=\"cs-nationality-iso-alpha3-MEX\"> </a></td><td>Mexico</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MHL<a name=\"cs-nationality-iso-alpha3-MHL\"> </a></td><td>Marshall Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MKD<a name=\"cs-nationality-iso-alpha3-MKD\"> </a></td><td>Macedonia, the former Yugoslav Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MLI<a name=\"cs-nationality-iso-alpha3-MLI\"> </a></td><td>Mali</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MLT<a name=\"cs-nationality-iso-alpha3-MLT\"> </a></td><td>Malta</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MMR<a name=\"cs-nationality-iso-alpha3-MMR\"> </a></td><td>Myanmar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNE<a name=\"cs-nationality-iso-alpha3-MNE\"> </a></td><td>Montenegro</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNG<a name=\"cs-nationality-iso-alpha3-MNG\"> </a></td><td>Mongolia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MNP<a name=\"cs-nationality-iso-alpha3-MNP\"> </a></td><td>Northern Mariana Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MOZ<a name=\"cs-nationality-iso-alpha3-MOZ\"> </a></td><td>Mozambique</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MRT<a name=\"cs-nationality-iso-alpha3-MRT\"> </a></td><td>Mauritania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MSR<a name=\"cs-nationality-iso-alpha3-MSR\"> </a></td><td>Montserrat</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MTQ<a name=\"cs-nationality-iso-alpha3-MTQ\"> </a></td><td>Martinique</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MUS<a name=\"cs-nationality-iso-alpha3-MUS\"> </a></td><td>Mauritius</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MWI<a name=\"cs-nationality-iso-alpha3-MWI\"> </a></td><td>Malawi</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYS<a name=\"cs-nationality-iso-alpha3-MYS\"> </a></td><td>Malaysia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYT<a name=\"cs-nationality-iso-alpha3-MYT\"> </a></td><td>Mayotte</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NAM<a name=\"cs-nationality-iso-alpha3-NAM\"> </a></td><td>Namibia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NCL<a name=\"cs-nationality-iso-alpha3-NCL\"> </a></td><td>New Caledonia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NER<a name=\"cs-nationality-iso-alpha3-NER\"> </a></td><td>Niger</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NFK<a name=\"cs-nationality-iso-alpha3-NFK\"> </a></td><td>Norfolk Island</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NGA<a name=\"cs-nationality-iso-alpha3-NGA\"> </a></td><td>Nigeria</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NIC<a name=\"cs-nationality-iso-alpha3-NIC\"> </a></td><td>Nicaragua</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NIU<a name=\"cs-nationality-iso-alpha3-NIU\"> </a></td><td>Niue</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NLD<a name=\"cs-nationality-iso-alpha3-NLD\"> </a></td><td>Netherlands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NOR<a name=\"cs-nationality-iso-alpha3-NOR\"> </a></td><td>Norway</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NPL<a name=\"cs-nationality-iso-alpha3-NPL\"> </a></td><td>Nepal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NRU<a name=\"cs-nationality-iso-alpha3-NRU\"> </a></td><td>Nauru</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NZL<a name=\"cs-nationality-iso-alpha3-NZL\"> </a></td><td>New Zealand</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OMN<a name=\"cs-nationality-iso-alpha3-OMN\"> </a></td><td>Oman</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAK<a name=\"cs-nationality-iso-alpha3-PAK\"> </a></td><td>Pakistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAN<a name=\"cs-nationality-iso-alpha3-PAN\"> </a></td><td>Panama</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCN<a name=\"cs-nationality-iso-alpha3-PCN\"> </a></td><td>Pitcairn</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PER<a name=\"cs-nationality-iso-alpha3-PER\"> </a></td><td>Peru</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHL<a name=\"cs-nationality-iso-alpha3-PHL\"> </a></td><td>Philippines</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PLW<a name=\"cs-nationality-iso-alpha3-PLW\"> </a></td><td>Palau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PNG<a name=\"cs-nationality-iso-alpha3-PNG\"> </a></td><td>Papua New Guinea</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">POL<a name=\"cs-nationality-iso-alpha3-POL\"> </a></td><td>Poland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRI<a name=\"cs-nationality-iso-alpha3-PRI\"> </a></td><td>Puerto Rico</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRK<a name=\"cs-nationality-iso-alpha3-PRK\"> </a></td><td>Korea, Democratic People's Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRT<a name=\"cs-nationality-iso-alpha3-PRT\"> </a></td><td>Portugal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PRY<a name=\"cs-nationality-iso-alpha3-PRY\"> </a></td><td>Paraguay</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PSE<a name=\"cs-nationality-iso-alpha3-PSE\"> </a></td><td>Palestine, State of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PYF<a name=\"cs-nationality-iso-alpha3-PYF\"> </a></td><td>French Polynesia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">QAT<a name=\"cs-nationality-iso-alpha3-QAT\"> </a></td><td>Qatar</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">REU<a name=\"cs-nationality-iso-alpha3-REU\"> </a></td><td>Réunion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ROU<a name=\"cs-nationality-iso-alpha3-ROU\"> </a></td><td>Romania</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RUS<a name=\"cs-nationality-iso-alpha3-RUS\"> </a></td><td>Russian Federation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RWA<a name=\"cs-nationality-iso-alpha3-RWA\"> </a></td><td>Rwanda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SAU<a name=\"cs-nationality-iso-alpha3-SAU\"> </a></td><td>Saudi Arabia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SDN<a name=\"cs-nationality-iso-alpha3-SDN\"> </a></td><td>Sudan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SEN<a name=\"cs-nationality-iso-alpha3-SEN\"> </a></td><td>Senegal</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SGP<a name=\"cs-nationality-iso-alpha3-SGP\"> </a></td><td>Singapore</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SGS<a name=\"cs-nationality-iso-alpha3-SGS\"> </a></td><td>South Georgia and the South Sandwich Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SHN<a name=\"cs-nationality-iso-alpha3-SHN\"> </a></td><td>Saint Helena, Ascension and Tristan da Cunha</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SJM<a name=\"cs-nationality-iso-alpha3-SJM\"> </a></td><td>Svalbard and Jan Mayen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLB<a name=\"cs-nationality-iso-alpha3-SLB\"> </a></td><td>Solomon Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLE<a name=\"cs-nationality-iso-alpha3-SLE\"> </a></td><td>Sierra Leone</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SLV<a name=\"cs-nationality-iso-alpha3-SLV\"> </a></td><td>El Salvador</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SMR<a name=\"cs-nationality-iso-alpha3-SMR\"> </a></td><td>San Marino</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SOM<a name=\"cs-nationality-iso-alpha3-SOM\"> </a></td><td>Somalia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SPM<a name=\"cs-nationality-iso-alpha3-SPM\"> </a></td><td>Saint Pierre and Miquelon</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SRB<a name=\"cs-nationality-iso-alpha3-SRB\"> </a></td><td>Serbia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SSD<a name=\"cs-nationality-iso-alpha3-SSD\"> </a></td><td>South Sudan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">STP<a name=\"cs-nationality-iso-alpha3-STP\"> </a></td><td>Sao Tome and Principe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SUR<a name=\"cs-nationality-iso-alpha3-SUR\"> </a></td><td>Suriname</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SVK<a name=\"cs-nationality-iso-alpha3-SVK\"> </a></td><td>Slovakia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SVN<a name=\"cs-nationality-iso-alpha3-SVN\"> </a></td><td>Slovenia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SWE<a name=\"cs-nationality-iso-alpha3-SWE\"> </a></td><td>Sweden</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SWZ<a name=\"cs-nationality-iso-alpha3-SWZ\"> </a></td><td>Swaziland</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SXM<a name=\"cs-nationality-iso-alpha3-SXM\"> </a></td><td>Sint Maarten (Dutch part)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SYC<a name=\"cs-nationality-iso-alpha3-SYC\"> </a></td><td>Seychelles</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SYR<a name=\"cs-nationality-iso-alpha3-SYR\"> </a></td><td>Syrian Arab Republic</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TCA<a name=\"cs-nationality-iso-alpha3-TCA\"> </a></td><td>Turks and Caicos Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TCD<a name=\"cs-nationality-iso-alpha3-TCD\"> </a></td><td>Chad</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TGO<a name=\"cs-nationality-iso-alpha3-TGO\"> </a></td><td>Togo</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">THA<a name=\"cs-nationality-iso-alpha3-THA\"> </a></td><td>Thailand</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TJK<a name=\"cs-nationality-iso-alpha3-TJK\"> </a></td><td>Tajikistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TKL<a name=\"cs-nationality-iso-alpha3-TKL\"> </a></td><td>Tokelau</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TKM<a name=\"cs-nationality-iso-alpha3-TKM\"> </a></td><td>Turkmenistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TLS<a name=\"cs-nationality-iso-alpha3-TLS\"> </a></td><td>Timor-Leste</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TON<a name=\"cs-nationality-iso-alpha3-TON\"> </a></td><td>Tonga</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TTO<a name=\"cs-nationality-iso-alpha3-TTO\"> </a></td><td>Trinidad and Tobago</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUN<a name=\"cs-nationality-iso-alpha3-TUN\"> </a></td><td>Tunisia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUR<a name=\"cs-nationality-iso-alpha3-TUR\"> </a></td><td>Turkey</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TUV<a name=\"cs-nationality-iso-alpha3-TUV\"> </a></td><td>Tuvalu</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TWN<a name=\"cs-nationality-iso-alpha3-TWN\"> </a></td><td>Taiwan, Province of China</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TZA<a name=\"cs-nationality-iso-alpha3-TZA\"> </a></td><td>Tanzania, United Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UGA<a name=\"cs-nationality-iso-alpha3-UGA\"> </a></td><td>Uganda</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UKR<a name=\"cs-nationality-iso-alpha3-UKR\"> </a></td><td>Ukraine</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UMI<a name=\"cs-nationality-iso-alpha3-UMI\"> </a></td><td>United States Minor Outlying Islands</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">URY<a name=\"cs-nationality-iso-alpha3-URY\"> </a></td><td>Uruguay</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">USA<a name=\"cs-nationality-iso-alpha3-USA\"> </a></td><td>United States of America</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">UZB<a name=\"cs-nationality-iso-alpha3-UZB\"> </a></td><td>Uzbekistan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VAT<a name=\"cs-nationality-iso-alpha3-VAT\"> </a></td><td>Holy See</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VCT<a name=\"cs-nationality-iso-alpha3-VCT\"> </a></td><td>Saint Vincent and the Grenadines</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VEN<a name=\"cs-nationality-iso-alpha3-VEN\"> </a></td><td>Venezuela, Bolivarian Republic of</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VGB<a name=\"cs-nationality-iso-alpha3-VGB\"> </a></td><td>Virgin Islands, British</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VIR<a name=\"cs-nationality-iso-alpha3-VIR\"> </a></td><td>Virgin Islands, U.S.</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VNM<a name=\"cs-nationality-iso-alpha3-VNM\"> </a></td><td>Viet Nam</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VUT<a name=\"cs-nationality-iso-alpha3-VUT\"> </a></td><td>Vanuatu</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">WLF<a name=\"cs-nationality-iso-alpha3-WLF\"> </a></td><td>Wallis and Futuna</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">WSM<a name=\"cs-nationality-iso-alpha3-WSM\"> </a></td><td>Samoa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">YEM<a name=\"cs-nationality-iso-alpha3-YEM\"> </a></td><td>Yemen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZAF<a name=\"cs-nationality-iso-alpha3-ZAF\"> </a></td><td>South Africa</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZMB<a name=\"cs-nationality-iso-alpha3-ZMB\"> </a></td><td>Zambia</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ZWE<a name=\"cs-nationality-iso-alpha3-ZWE\"> </a></td><td>Zimbabwe</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ALA<a name=\"cs-nationality-iso-alpha3-ALA\"> </a></td><td>Åland Islands</td><td>JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview</td><td/></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHNationalityIsoAlpha3CS"] ;
+  fhir:CodeSystem.title [ fhir:value "国籍：iso3166-part1-3"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。\n\nコード体系URI：urn:iso:std:iso:3166-3\n\n出典の版・時点：1.1.1\n\n収載範囲：iso3166-part1-N 3letters code\ncontent=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview\nISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "249"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-6" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "原出典の表示名" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ABW" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aruba" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AFG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Afghanistan" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AGO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Angola" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AIA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anguilla" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-6" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Anguilla\n* #ALA	Åland Islands" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ALB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Albania" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AND" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Andorra" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ARE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "United Arab Emirates" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ARG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Argentina" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ARM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Armenia" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ASM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "American Samoa" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Antarctica" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "French Southern Territories" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Antigua and Barbuda" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Australia" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AUT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Austria" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AZE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Azerbaijan" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BDI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burundi" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BEL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Belgium" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Benin" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BES" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bonaire, Sint Eustatius and Saba" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BFA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burkina Faso" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BGD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bangladesh" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BGR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bulgaria" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BHR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bahrain" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BHS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bahamas" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BIH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bosnia and Herzegovina" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BLM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Barthélemy" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BLR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Belarus" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BLZ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Belize" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BMU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bermuda" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BOL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bolivia, Plurinational State of" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BRA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brazil" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BRB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Barbados" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BRN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brunei Darussalam" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BTN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bhutan" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BVT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bouvet Island" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BWA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Botswana" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CAF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Central African Republic" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CAN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Canada" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CCK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cocos (Keeling) Islands" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CHE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Switzerland" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CHL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chile" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CHN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "China" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CIV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Côte d'Ivoire" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cameroon" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "COD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congo, the Democratic Republic of the" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "COG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congo" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "COK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cook Islands" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "COL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Colombia" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "COM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Comoros" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CPV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cabo Verde" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CRI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Costa Rica" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CUB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cuba" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CUW" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Curaçao" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CXR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Christmas Island" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CYM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cayman Islands" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CYP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cyprus" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CZE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Czechia" ]
+  ], [
+     fhir:index 58 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DEU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Germany" ]
+  ], [
+     fhir:index 59 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DJI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Djibouti" ]
+  ], [
+     fhir:index 60 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DMA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dominica" ]
+  ], [
+     fhir:index 61 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DNK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Denmark" ]
+  ], [
+     fhir:index 62 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DOM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dominican Republic" ]
+  ], [
+     fhir:index 63 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DZA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Algeria" ]
+  ], [
+     fhir:index 64 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ECU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ecuador" ]
+  ], [
+     fhir:index 65 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EGY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Egypt" ]
+  ], [
+     fhir:index 66 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ERI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eritrea" ]
+  ], [
+     fhir:index 67 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Western Sahara" ]
+  ], [
+     fhir:index 68 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ESP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spain" ]
+  ], [
+     fhir:index 69 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Estonia" ]
+  ], [
+     fhir:index 70 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ETH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ethiopia" ]
+  ], [
+     fhir:index 71 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FIN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Finland" ]
+  ], [
+     fhir:index 72 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FJI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fiji" ]
+  ], [
+     fhir:index 73 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FLK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Falkland Islands (Malvinas)" ]
+  ], [
+     fhir:index 74 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FRA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "France" ]
+  ], [
+     fhir:index 75 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FRO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Faroe Islands" ]
+  ], [
+     fhir:index 76 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FSM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Micronesia, Federated States of" ]
+  ], [
+     fhir:index 77 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GAB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gabon" ]
+  ], [
+     fhir:index 78 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GBR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "United Kingdom" ]
+  ], [
+     fhir:index 79 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GEO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Georgia" ]
+  ], [
+     fhir:index 80 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GGY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guernsey" ]
+  ], [
+     fhir:index 81 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GHA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ghana" ]
+  ], [
+     fhir:index 82 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GIB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gibraltar" ]
+  ], [
+     fhir:index 83 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GIN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guinea" ]
+  ], [
+     fhir:index 84 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GLP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guadeloupe" ]
+  ], [
+     fhir:index 85 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GMB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gambia" ]
+  ], [
+     fhir:index 86 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GNB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guinea-Bissau" ]
+  ], [
+     fhir:index 87 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GNQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Equatorial Guinea" ]
+  ], [
+     fhir:index 88 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Greece" ]
+  ], [
+     fhir:index 89 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grenada" ]
+  ], [
+     fhir:index 90 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Greenland" ]
+  ], [
+     fhir:index 91 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GTM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guatemala" ]
+  ], [
+     fhir:index 92 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GUF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "French Guiana" ]
+  ], [
+     fhir:index 93 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GUM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guam" ]
+  ], [
+     fhir:index 94 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GUY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guyana" ]
+  ], [
+     fhir:index 95 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HKG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hong Kong" ]
+  ], [
+     fhir:index 96 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HMD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Heard Island and McDonald Islands" ]
+  ], [
+     fhir:index 97 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HND" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Honduras" ]
+  ], [
+     fhir:index 98 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HRV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Croatia" ]
+  ], [
+     fhir:index 99 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HTI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haiti" ]
+  ], [
+     fhir:index 100 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HUN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hungary" ]
+  ], [
+     fhir:index 101 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IDN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Indonesia" ]
+  ], [
+     fhir:index 102 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IMN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Isle of Man" ]
+  ], [
+     fhir:index 103 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IND" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "India" ]
+  ], [
+     fhir:index 104 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IOT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "British Indian Ocean Territory" ]
+  ], [
+     fhir:index 105 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IRL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ireland" ]
+  ], [
+     fhir:index 106 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IRN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iran, Islamic Republic of" ]
+  ], [
+     fhir:index 107 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IRQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iraq" ]
+  ], [
+     fhir:index 108 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ISL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iceland" ]
+  ], [
+     fhir:index 109 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ISR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Israel" ]
+  ], [
+     fhir:index 110 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ITA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Italy" ]
+  ], [
+     fhir:index 111 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jamaica" ]
+  ], [
+     fhir:index 112 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JEY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jersey" ]
+  ], [
+     fhir:index 113 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JOR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jordan" ]
+  ], [
+     fhir:index 114 ;
+     fhir:CodeSystem.concept.code [ fhir:value "JPN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Japan" ]
+  ], [
+     fhir:index 115 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KAZ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kazakhstan" ]
+  ], [
+     fhir:index 116 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kenya" ]
+  ], [
+     fhir:index 117 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KGZ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kyrgyzstan" ]
+  ], [
+     fhir:index 118 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KHM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cambodia" ]
+  ], [
+     fhir:index 119 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KIR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kiribati" ]
+  ], [
+     fhir:index 120 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KNA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Kitts and Nevis" ]
+  ], [
+     fhir:index 121 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KOR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Korea, Republic of" ]
+  ], [
+     fhir:index 122 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KWT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kuwait" ]
+  ], [
+     fhir:index 123 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lao People's Democratic Republic" ]
+  ], [
+     fhir:index 124 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LBN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lebanon" ]
+  ], [
+     fhir:index 125 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LBR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Liberia" ]
+  ], [
+     fhir:index 126 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LBY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Libya" ]
+  ], [
+     fhir:index 127 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LCA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Lucia" ]
+  ], [
+     fhir:index 128 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LIE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Liechtenstein" ]
+  ], [
+     fhir:index 129 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LKA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sri Lanka" ]
+  ], [
+     fhir:index 130 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LSO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lesotho" ]
+  ], [
+     fhir:index 131 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LTU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lithuania" ]
+  ], [
+     fhir:index 132 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LUX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Luxembourg" ]
+  ], [
+     fhir:index 133 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LVA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Latvia" ]
+  ], [
+     fhir:index 134 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MAC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Macao" ]
+  ], [
+     fhir:index 135 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MAF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Martin (French part)" ]
+  ], [
+     fhir:index 136 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MAR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Morocco" ]
+  ], [
+     fhir:index 137 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MCO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Monaco" ]
+  ], [
+     fhir:index 138 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MDA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moldova, Republic of" ]
+  ], [
+     fhir:index 139 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MDG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Madagascar" ]
+  ], [
+     fhir:index 140 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MDV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Maldives" ]
+  ], [
+     fhir:index 141 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MEX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mexico" ]
+  ], [
+     fhir:index 142 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MHL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Marshall Islands" ]
+  ], [
+     fhir:index 143 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MKD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Macedonia, the former Yugoslav Republic of" ]
+  ], [
+     fhir:index 144 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MLI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mali" ]
+  ], [
+     fhir:index 145 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MLT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malta" ]
+  ], [
+     fhir:index 146 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Myanmar" ]
+  ], [
+     fhir:index 147 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MNE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Montenegro" ]
+  ], [
+     fhir:index 148 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MNG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mongolia" ]
+  ], [
+     fhir:index 149 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MNP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Northern Mariana Islands" ]
+  ], [
+     fhir:index 150 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MOZ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mozambique" ]
+  ], [
+     fhir:index 151 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MRT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mauritania" ]
+  ], [
+     fhir:index 152 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MSR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Montserrat" ]
+  ], [
+     fhir:index 153 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MTQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Martinique" ]
+  ], [
+     fhir:index 154 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mauritius" ]
+  ], [
+     fhir:index 155 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MWI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malawi" ]
+  ], [
+     fhir:index 156 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MYS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malaysia" ]
+  ], [
+     fhir:index 157 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MYT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mayotte" ]
+  ], [
+     fhir:index 158 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namibia" ]
+  ], [
+     fhir:index 159 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "New Caledonia" ]
+  ], [
+     fhir:index 160 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Niger" ]
+  ], [
+     fhir:index 161 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NFK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Norfolk Island" ]
+  ], [
+     fhir:index 162 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NGA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nigeria" ]
+  ], [
+     fhir:index 163 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nicaragua" ]
+  ], [
+     fhir:index 164 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NIU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Niue" ]
+  ], [
+     fhir:index 165 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NLD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Netherlands" ]
+  ], [
+     fhir:index 166 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NOR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Norway" ]
+  ], [
+     fhir:index 167 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nepal" ]
+  ], [
+     fhir:index 168 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NRU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nauru" ]
+  ], [
+     fhir:index 169 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NZL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "New Zealand" ]
+  ], [
+     fhir:index 170 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OMN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oman" ]
+  ], [
+     fhir:index 171 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pakistan" ]
+  ], [
+     fhir:index 172 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Panama" ]
+  ], [
+     fhir:index 173 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pitcairn" ]
+  ], [
+     fhir:index 174 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peru" ]
+  ], [
+     fhir:index 175 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Philippines" ]
+  ], [
+     fhir:index 176 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PLW" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Palau" ]
+  ], [
+     fhir:index 177 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PNG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Papua New Guinea" ]
+  ], [
+     fhir:index 178 ;
+     fhir:CodeSystem.concept.code [ fhir:value "POL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Poland" ]
+  ], [
+     fhir:index 179 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PRI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Puerto Rico" ]
+  ], [
+     fhir:index 180 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PRK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Korea, Democratic People's Republic of" ]
+  ], [
+     fhir:index 181 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PRT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Portugal" ]
+  ], [
+     fhir:index 182 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PRY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Paraguay" ]
+  ], [
+     fhir:index 183 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PSE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Palestine, State of" ]
+  ], [
+     fhir:index 184 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PYF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "French Polynesia" ]
+  ], [
+     fhir:index 185 ;
+     fhir:CodeSystem.concept.code [ fhir:value "QAT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Qatar" ]
+  ], [
+     fhir:index 186 ;
+     fhir:CodeSystem.concept.code [ fhir:value "REU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Réunion" ]
+  ], [
+     fhir:index 187 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ROU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Romania" ]
+  ], [
+     fhir:index 188 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Russian Federation" ]
+  ], [
+     fhir:index 189 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RWA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rwanda" ]
+  ], [
+     fhir:index 190 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SAU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saudi Arabia" ]
+  ], [
+     fhir:index 191 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SDN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sudan" ]
+  ], [
+     fhir:index 192 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Senegal" ]
+  ], [
+     fhir:index 193 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SGP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Singapore" ]
+  ], [
+     fhir:index 194 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SGS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "South Georgia and the South Sandwich Islands" ]
+  ], [
+     fhir:index 195 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SHN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Helena, Ascension and Tristan da Cunha" ]
+  ], [
+     fhir:index 196 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SJM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Svalbard and Jan Mayen" ]
+  ], [
+     fhir:index 197 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SLB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Solomon Islands" ]
+  ], [
+     fhir:index 198 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SLE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sierra Leone" ]
+  ], [
+     fhir:index 199 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SLV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "El Salvador" ]
+  ], [
+     fhir:index 200 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "San Marino" ]
+  ], [
+     fhir:index 201 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SOM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Somalia" ]
+  ], [
+     fhir:index 202 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SPM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Pierre and Miquelon" ]
+  ], [
+     fhir:index 203 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SRB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serbia" ]
+  ], [
+     fhir:index 204 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SSD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "South Sudan" ]
+  ], [
+     fhir:index 205 ;
+     fhir:CodeSystem.concept.code [ fhir:value "STP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sao Tome and Principe" ]
+  ], [
+     fhir:index 206 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SUR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Suriname" ]
+  ], [
+     fhir:index 207 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SVK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Slovakia" ]
+  ], [
+     fhir:index 208 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SVN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Slovenia" ]
+  ], [
+     fhir:index 209 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SWE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sweden" ]
+  ], [
+     fhir:index 210 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SWZ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Swaziland" ]
+  ], [
+     fhir:index 211 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SXM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sint Maarten (Dutch part)" ]
+  ], [
+     fhir:index 212 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SYC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Seychelles" ]
+  ], [
+     fhir:index 213 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SYR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Syrian Arab Republic" ]
+  ], [
+     fhir:index 214 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TCA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Turks and Caicos Islands" ]
+  ], [
+     fhir:index 215 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TCD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chad" ]
+  ], [
+     fhir:index 216 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TGO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Togo" ]
+  ], [
+     fhir:index 217 ;
+     fhir:CodeSystem.concept.code [ fhir:value "THA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thailand" ]
+  ], [
+     fhir:index 218 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TJK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tajikistan" ]
+  ], [
+     fhir:index 219 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TKL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tokelau" ]
+  ], [
+     fhir:index 220 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TKM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Turkmenistan" ]
+  ], [
+     fhir:index 221 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TLS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Timor-Leste" ]
+  ], [
+     fhir:index 222 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TON" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tonga" ]
+  ], [
+     fhir:index 223 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TTO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trinidad and Tobago" ]
+  ], [
+     fhir:index 224 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TUN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tunisia" ]
+  ], [
+     fhir:index 225 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TUR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Turkey" ]
+  ], [
+     fhir:index 226 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TUV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tuvalu" ]
+  ], [
+     fhir:index 227 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TWN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Taiwan, Province of China" ]
+  ], [
+     fhir:index 228 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TZA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tanzania, United Republic of" ]
+  ], [
+     fhir:index 229 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UGA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Uganda" ]
+  ], [
+     fhir:index 230 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UKR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ukraine" ]
+  ], [
+     fhir:index 231 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UMI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "United States Minor Outlying Islands" ]
+  ], [
+     fhir:index 232 ;
+     fhir:CodeSystem.concept.code [ fhir:value "URY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Uruguay" ]
+  ], [
+     fhir:index 233 ;
+     fhir:CodeSystem.concept.code [ fhir:value "USA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "United States of America" ]
+  ], [
+     fhir:index 234 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UZB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Uzbekistan" ]
+  ], [
+     fhir:index 235 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VAT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Holy See" ]
+  ], [
+     fhir:index 236 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VCT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saint Vincent and the Grenadines" ]
+  ], [
+     fhir:index 237 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Venezuela, Bolivarian Republic of" ]
+  ], [
+     fhir:index 238 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VGB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Virgin Islands, British" ]
+  ], [
+     fhir:index 239 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VIR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Virgin Islands, U.S." ]
+  ], [
+     fhir:index 240 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VNM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Viet Nam" ]
+  ], [
+     fhir:index 241 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VUT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vanuatu" ]
+  ], [
+     fhir:index 242 ;
+     fhir:CodeSystem.concept.code [ fhir:value "WLF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wallis and Futuna" ]
+  ], [
+     fhir:index 243 ;
+     fhir:CodeSystem.concept.code [ fhir:value "WSM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Samoa" ]
+  ], [
+     fhir:index 244 ;
+     fhir:CodeSystem.concept.code [ fhir:value "YEM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yemen" ]
+  ], [
+     fhir:index 245 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ZAF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "South Africa" ]
+  ], [
+     fhir:index 246 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ZMB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Zambia" ]
+  ], [
+     fhir:index 247 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ZWE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Zimbabwe" ]
+  ], [
+     fhir:index 248 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ALA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Åland Islands" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-6" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

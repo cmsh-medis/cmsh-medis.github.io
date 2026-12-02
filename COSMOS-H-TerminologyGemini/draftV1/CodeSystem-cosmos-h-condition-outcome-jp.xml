@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-condition-outcome-jp"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-condition-outcome-jp</b></p><a name="cosmos-h-condition-outcome-jp"> </a><a name="hccosmos-h-condition-outcome-jp"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-condition-outcome-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">1<a name="cosmos-h-condition-outcome-jp-1"> </a></td><td>治癒</td><td>1</td><td>1</td><td>Cured</td><td>HL7 FHIR Condition clinicalStatus (resolved) / 病名転帰</td></tr><tr><td style="white-space:nowrap">2<a name="cosmos-h-condition-outcome-jp-2"> </a></td><td>軽快</td><td>2</td><td>1</td><td>Improved</td><td>病名転帰（症状軽快）</td></tr><tr><td style="white-space:nowrap">3<a name="cosmos-h-condition-outcome-jp-3"> </a></td><td>不変・継続中（治療中）</td><td>3</td><td>1</td><td>Active / Unchanged</td><td>HL7 FHIR Condition clinicalStatus (active / relapse)</td></tr><tr><td style="white-space:nowrap">4<a name="cosmos-h-condition-outcome-jp-4"> </a></td><td>悪化・増悪</td><td>4</td><td>1</td><td>Worsened</td><td>病名転帰（悪化）</td></tr><tr><td style="white-space:nowrap">5<a name="cosmos-h-condition-outcome-jp-5"> </a></td><td>死亡</td><td>5</td><td>1</td><td>Died</td><td>病名関連死亡</td></tr><tr><td style="white-space:nowrap">6<a name="cosmos-h-condition-outcome-jp-6"> </a></td><td>中止・転医</td><td>6</td><td>1</td><td>Discontinued / Transferred</td><td>治療中止・転医</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-condition-outcome-jp"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHConditionOutcomeJpCS"/>
+  <title value="病名転帰（厚生労働省 電子カルテ・病名管理 / HL7 FHIR Condition）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="電子カルテ傷病名管理および HL7 FHIR Condition clinicalStatus に準拠した病名転帰コードマスタ&#xA;出典（原資料記載）: HL7 FHIR R4 Condition Clinical Status (http://hl7.org/fhir/condition-clinical) / JAHIS 病名情報データ交換規約"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="6"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="1"/>
+    <display value="治癒"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Cured"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 FHIR Condition clinicalStatus (resolved) / 病名転帰"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="軽快"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Improved"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="病名転帰（症状軽快）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="不変・継続中（治療中）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Active / Unchanged"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 FHIR Condition clinicalStatus (active / relapse)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="悪化・増悪"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Worsened"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="病名転帰（悪化）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="死亡"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Died"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="病名関連死亡"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="6"/>
+    <display value="中止・転医"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Discontinued / Transferred"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="治療中止・転医"/>
+    </property>
+  </concept>
+</CodeSystem>

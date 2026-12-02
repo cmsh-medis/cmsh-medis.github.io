@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-order-status-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-order-status-hl7v2</b></p><a name="cs-order-status-hl7v2"> </a><a name="hccs-order-status-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">A<a name="cs-order-status-hl7v2-A"> </a></td><td>Some, but not all, results available</td></tr><tr><td style="white-space:nowrap">CA<a name="cs-order-status-hl7v2-CA"> </a></td><td>Order was canceled</td></tr><tr><td style="white-space:nowrap">CM<a name="cs-order-status-hl7v2-CM"> </a></td><td>Order is completed</td></tr><tr><td style="white-space:nowrap">DC<a name="cs-order-status-hl7v2-DC"> </a></td><td>Order was discontinued</td></tr><tr><td style="white-space:nowrap">ER<a name="cs-order-status-hl7v2-ER"> </a></td><td>Error, order not found</td></tr><tr><td style="white-space:nowrap">HD<a name="cs-order-status-hl7v2-HD"> </a></td><td>Order is on hold</td></tr><tr><td style="white-space:nowrap">IP<a name="cs-order-status-hl7v2-IP"> </a></td><td>In process, unspecified</td></tr><tr><td style="white-space:nowrap">RP<a name="cs-order-status-hl7v2-RP"> </a></td><td>Order has been replaced</td></tr><tr><td style="white-space:nowrap">SC<a name="cs-order-status-hl7v2-SC"> </a></td><td>In process, scheduled</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-hl7v2"/>
+  <name value="CosmosHOrderStatusHl7v2CS"/>
+  <title value="オーダステータス：v2 ORDER STATUS"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：v2 ORDER STATUS&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0038&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0038 ( ORDER STATUS)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0038/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="9"/>
+  <concept>
+    <code value="A"/>
+    <display value="Some, but not all, results available"/>
+  </concept>
+  <concept>
+    <code value="CA"/>
+    <display value="Order was canceled"/>
+  </concept>
+  <concept>
+    <code value="CM"/>
+    <display value="Order is completed"/>
+  </concept>
+  <concept>
+    <code value="DC"/>
+    <display value="Order was discontinued"/>
+  </concept>
+  <concept>
+    <code value="ER"/>
+    <display value="Error, order not found"/>
+  </concept>
+  <concept>
+    <code value="HD"/>
+    <display value="Order is on hold"/>
+  </concept>
+  <concept>
+    <code value="IP"/>
+    <display value="In process, unspecified"/>
+  </concept>
+  <concept>
+    <code value="RP"/>
+    <display value="Order has been replaced"/>
+  </concept>
+  <concept>
+    <code value="SC"/>
+    <display value="In process, scheduled"/>
+  </concept>
+</CodeSystem>

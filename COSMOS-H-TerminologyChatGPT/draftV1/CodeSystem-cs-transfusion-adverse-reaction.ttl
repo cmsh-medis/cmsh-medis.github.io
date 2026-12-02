@@ -1,0 +1,118 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-transfusion-adverse-reaction"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-transfusion-adverse-reaction</b></p><a name=\"cs-transfusion-adverse-reaction\"> </a><a name=\"hccs-transfusion-adverse-reaction\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">ABOINC<a name=\"cs-transfusion-adverse-reaction-ABOINC\"> </a></td><td>ABO Incompatible Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">ACUTHEHTR<a name=\"cs-transfusion-adverse-reaction-ACUTHEHTR\"> </a></td><td>Acute Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">ALLERGIC1<a name=\"cs-transfusion-adverse-reaction-ALLERGIC1\"> </a></td><td>Allergic Reaction - First</td></tr><tr><td style=\"white-space:nowrap\">ALLERGIC2<a name=\"cs-transfusion-adverse-reaction-ALLERGIC2\"> </a></td><td>Allergic Reaction - Recurrent</td></tr><tr><td style=\"white-space:nowrap\">ALLERGICR<a name=\"cs-transfusion-adverse-reaction-ALLERGICR\"> </a></td><td>Allergic Reaction - Repeating</td></tr><tr><td style=\"white-space:nowrap\">ANAPHYLAC<a name=\"cs-transfusion-adverse-reaction-ANAPHYLAC\"> </a></td><td>Anaphylactic Reaction</td></tr><tr><td style=\"white-space:nowrap\">BACTCONTAM<a name=\"cs-transfusion-adverse-reaction-BACTCONTAM\"> </a></td><td>Reaction to Bacterial Contamination</td></tr><tr><td style=\"white-space:nowrap\">DELAYEDHTR<a name=\"cs-transfusion-adverse-reaction-DELAYEDHTR\"> </a></td><td>Delayed Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">DELAYEDSTR<a name=\"cs-transfusion-adverse-reaction-DELAYEDSTR\"> </a></td><td>Delayed Serological Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">GVHD<a name=\"cs-transfusion-adverse-reaction-GVHD\"> </a></td><td>Graft vs Host Disease - Transfusion - Associated</td></tr><tr><td style=\"white-space:nowrap\">HYPOTENS<a name=\"cs-transfusion-adverse-reaction-HYPOTENS\"> </a></td><td>Non-hemolytic Hypotensive Reaction</td></tr><tr><td style=\"white-space:nowrap\">NONHTR1<a name=\"cs-transfusion-adverse-reaction-NONHTR1\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - First</td></tr><tr><td style=\"white-space:nowrap\">NONHTR2<a name=\"cs-transfusion-adverse-reaction-NONHTR2\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - Recurrent</td></tr><tr><td style=\"white-space:nowrap\">NONHTRREC<a name=\"cs-transfusion-adverse-reaction-NONHTRREC\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - Repeating</td></tr><tr><td style=\"white-space:nowrap\">NONIMMUNE<a name=\"cs-transfusion-adverse-reaction-NONIMMUNE\"> </a></td><td>Non-Immune Hemolysis</td></tr><tr><td style=\"white-space:nowrap\">NONSPEC<a name=\"cs-transfusion-adverse-reaction-NONSPEC\"> </a></td><td>Non-Specific, Non-Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">NORXN<a name=\"cs-transfusion-adverse-reaction-NORXN\"> </a></td><td>No Evidence of Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">PTP<a name=\"cs-transfusion-adverse-reaction-PTP\"> </a></td><td>Posttransfusion Purpura</td></tr><tr><td style=\"white-space:nowrap\">VOLOVER<a name=\"cs-transfusion-adverse-reaction-VOLOVER\"> </a></td><td>Symptoms most likely due to volume overload</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTransfusionAdverseReactionCS"] ;
+  fhir:CodeSystem.title [ fhir:value "輸血副作用：v2 Transfusion Adverse Reaction"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：v2 Transfusion Adverse Reaction\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0514\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0514 ( Transfusion Adverse Reaction)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0514/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "19"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ABOINC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ABO Incompatible Transfusion Reaction" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ACUTHEHTR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acute Hemolytic Transfusion Reaction" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ALLERGIC1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Allergic Reaction - First" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ALLERGIC2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Allergic Reaction - Recurrent" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ALLERGICR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Allergic Reaction - Repeating" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ANAPHYLAC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anaphylactic Reaction" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BACTCONTAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Reaction to Bacterial Contamination" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DELAYEDHTR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Delayed Hemolytic Transfusion Reaction" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DELAYEDSTR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Delayed Serological Transfusion Reaction" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GVHD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Graft vs Host Disease - Transfusion - Associated" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HYPOTENS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-hemolytic Hypotensive Reaction" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NONHTR1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-Hemolytic Fever Chill Transfusion Reaction - First" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NONHTR2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-Hemolytic Fever Chill Transfusion Reaction - Recurrent" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NONHTRREC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-Hemolytic Fever Chill Transfusion Reaction - Repeating" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NONIMMUNE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-Immune Hemolysis" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NONSPEC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Non-Specific, Non-Hemolytic Transfusion Reaction" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NORXN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No Evidence of Transfusion Reaction" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PTP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Posttransfusion Purpura" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VOLOVER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Symptoms most likely due to volume overload" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

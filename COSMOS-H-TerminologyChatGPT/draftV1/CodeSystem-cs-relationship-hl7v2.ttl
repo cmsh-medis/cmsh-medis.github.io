@@ -1,0 +1,170 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-relationship-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-relationship-hl7v2</b></p><a name=\"cs-relationship-hl7v2\"> </a><a name=\"hccs-relationship-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">ASC<a name=\"cs-relationship-hl7v2-ASC\"> </a></td><td>Associate</td></tr><tr><td style=\"white-space:nowrap\">BRO<a name=\"cs-relationship-hl7v2-BRO\"> </a></td><td>Brother</td></tr><tr><td style=\"white-space:nowrap\">CGV<a name=\"cs-relationship-hl7v2-CGV\"> </a></td><td>Care giver</td></tr><tr><td style=\"white-space:nowrap\">CHD<a name=\"cs-relationship-hl7v2-CHD\"> </a></td><td>Child</td></tr><tr><td style=\"white-space:nowrap\">DEP<a name=\"cs-relationship-hl7v2-DEP\"> </a></td><td>Handicapped dependent</td></tr><tr><td style=\"white-space:nowrap\">DOM<a name=\"cs-relationship-hl7v2-DOM\"> </a></td><td>Life partner</td></tr><tr><td style=\"white-space:nowrap\">EMC<a name=\"cs-relationship-hl7v2-EMC\"> </a></td><td>Emergency contact</td></tr><tr><td style=\"white-space:nowrap\">EME<a name=\"cs-relationship-hl7v2-EME\"> </a></td><td>Employee</td></tr><tr><td style=\"white-space:nowrap\">EMR<a name=\"cs-relationship-hl7v2-EMR\"> </a></td><td>Employer</td></tr><tr><td style=\"white-space:nowrap\">EXF<a name=\"cs-relationship-hl7v2-EXF\"> </a></td><td>Extended family</td></tr><tr><td style=\"white-space:nowrap\">FCH<a name=\"cs-relationship-hl7v2-FCH\"> </a></td><td>Foster child</td></tr><tr><td style=\"white-space:nowrap\">FND<a name=\"cs-relationship-hl7v2-FND\"> </a></td><td>Friend</td></tr><tr><td style=\"white-space:nowrap\">FTH<a name=\"cs-relationship-hl7v2-FTH\"> </a></td><td>Father</td></tr><tr><td style=\"white-space:nowrap\">GCH<a name=\"cs-relationship-hl7v2-GCH\"> </a></td><td>Grandchild</td></tr><tr><td style=\"white-space:nowrap\">GRD<a name=\"cs-relationship-hl7v2-GRD\"> </a></td><td>Guardian</td></tr><tr><td style=\"white-space:nowrap\">GRP<a name=\"cs-relationship-hl7v2-GRP\"> </a></td><td>Grandparent</td></tr><tr><td style=\"white-space:nowrap\">MGR<a name=\"cs-relationship-hl7v2-MGR\"> </a></td><td>Manager</td></tr><tr><td style=\"white-space:nowrap\">MTH<a name=\"cs-relationship-hl7v2-MTH\"> </a></td><td>Mother</td></tr><tr><td style=\"white-space:nowrap\">NCH<a name=\"cs-relationship-hl7v2-NCH\"> </a></td><td>Natural child</td></tr><tr><td style=\"white-space:nowrap\">NON<a name=\"cs-relationship-hl7v2-NON\"> </a></td><td>None</td></tr><tr><td style=\"white-space:nowrap\">OAD<a name=\"cs-relationship-hl7v2-OAD\"> </a></td><td>Other adult</td></tr><tr><td style=\"white-space:nowrap\">OTH<a name=\"cs-relationship-hl7v2-OTH\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">OWN<a name=\"cs-relationship-hl7v2-OWN\"> </a></td><td>Owner</td></tr><tr><td style=\"white-space:nowrap\">PAR<a name=\"cs-relationship-hl7v2-PAR\"> </a></td><td>Parent</td></tr><tr><td style=\"white-space:nowrap\">SCH<a name=\"cs-relationship-hl7v2-SCH\"> </a></td><td>Stepchild</td></tr><tr><td style=\"white-space:nowrap\">SEL<a name=\"cs-relationship-hl7v2-SEL\"> </a></td><td>Self</td></tr><tr><td style=\"white-space:nowrap\">SIB<a name=\"cs-relationship-hl7v2-SIB\"> </a></td><td>Sibling</td></tr><tr><td style=\"white-space:nowrap\">SIS<a name=\"cs-relationship-hl7v2-SIS\"> </a></td><td>Sister</td></tr><tr><td style=\"white-space:nowrap\">SPO<a name=\"cs-relationship-hl7v2-SPO\"> </a></td><td>Spouse</td></tr><tr><td style=\"white-space:nowrap\">TRA<a name=\"cs-relationship-hl7v2-TRA\"> </a></td><td>Trainer</td></tr><tr><td style=\"white-space:nowrap\">UNK<a name=\"cs-relationship-hl7v2-UNK\"> </a></td><td>Unknown</td></tr><tr><td style=\"white-space:nowrap\">WRD<a name=\"cs-relationship-hl7v2-WRD\"> </a></td><td>Ward of court</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHRelationshipHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "本人との続柄：v2 Relationship"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：v2 Relationship\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0063\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0063 ( Relationship)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0063/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "32"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ASC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Associate" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BRO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brother" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CGV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Care giver" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CHD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Child" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DEP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Handicapped dependent" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DOM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Life partner" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EMC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Emergency contact" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EME" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Employee" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Employer" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EXF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Extended family" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FCH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Foster child" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FND" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Friend" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Father" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GCH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grandchild" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Guardian" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GRP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Grandparent" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MGR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Manager" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mother" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NCH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Natural child" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NON" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "None" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OAD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other adult" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OWN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Owner" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parent" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SCH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Stepchild" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SEL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Self" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SIB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sibling" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SIS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sister" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SPO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spouse" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TRA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trainer" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "UNK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unknown" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "WRD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ward of court" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

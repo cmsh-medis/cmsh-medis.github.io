@@ -1,0 +1,391 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-modality-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-modality-hl7v2</b></p><a name=\"cs-modality-hl7v2\"> </a><a name=\"hccs-modality-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style=\"white-space:nowrap\">AS<a name=\"cs-modality-hl7v2-AS\"> </a></td><td>Angioscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">BS<a name=\"cs-modality-hl7v2-BS\"> </a></td><td>Biomagnetic imaging</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">CD<a name=\"cs-modality-hl7v2-CD\"> </a></td><td>Color flow Doppler</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-modality-hl7v2-CP\"> </a></td><td>Colposcopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">CR<a name=\"cs-modality-hl7v2-CR\"> </a></td><td>Computed radiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">CS<a name=\"cs-modality-hl7v2-CS\"> </a></td><td>Cystoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cs-modality-hl7v2-CT\"> </a></td><td>Computed tomography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">DD<a name=\"cs-modality-hl7v2-DD\"> </a></td><td>Duplex Doppler</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">DG<a name=\"cs-modality-hl7v2-DG\"> </a></td><td>Diapanography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">DM<a name=\"cs-modality-hl7v2-DM\"> </a></td><td>Digital microscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">EC<a name=\"cs-modality-hl7v2-EC\"> </a></td><td>Echocardiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">ES<a name=\"cs-modality-hl7v2-ES\"> </a></td><td>Endoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">FA<a name=\"cs-modality-hl7v2-FA\"> </a></td><td>Fluorescein angiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">FS<a name=\"cs-modality-hl7v2-FS\"> </a></td><td>Fundoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">LP<a name=\"cs-modality-hl7v2-LP\"> </a></td><td>Laparoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">LS<a name=\"cs-modality-hl7v2-LS\"> </a></td><td>Laser surface scan</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">MA<a name=\"cs-modality-hl7v2-MA\"> </a></td><td>Magnetic resonance angiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">MS<a name=\"cs-modality-hl7v2-MS\"> </a></td><td>Magnetic resonance spectroscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cs-modality-hl7v2-NM\"> </a></td><td>Nuclear Medicine (radioisotope study)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cs-modality-hl7v2-OT\"> </a></td><td>Other</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cs-modality-hl7v2-PT\"> </a></td><td>Positron emission tomography (PET)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">RF<a name=\"cs-modality-hl7v2-RF\"> </a></td><td>Radio fluoroscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">ST<a name=\"cs-modality-hl7v2-ST\"> </a></td><td>Single photon emission computed tomography (SPECT)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">TG<a name=\"cs-modality-hl7v2-TG\"> </a></td><td>Thermography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">US<a name=\"cs-modality-hl7v2-US\"> </a></td><td>Ultrasound</td><td>deprecated</td><td>2015-09</td></tr><tr><td style=\"white-space:nowrap\">XA<a name=\"cs-modality-hl7v2-XA\"> </a></td><td>X-ray Angiography</td><td>deprecated</td><td>2015-09</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHModalityHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "モダリティ区分：v2 Modality"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：v2 Modality\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0259\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0259 ( Modality)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0259/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "26"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:status" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-8" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:deprecationDate" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Angioscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Biomagnetic imaging" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Color flow Doppler" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Colposcopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Computed radiography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cystoscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Computed tomography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Duplex Doppler" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Diapanography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Digital microscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Echocardiography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ES" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endoscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fluorescein angiography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fundoscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Laparoscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Laser surface scan" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Magnetic resonance angiography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Magnetic resonance spectroscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuclear Medicine (radioisotope study)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Positron emission tomography (PET)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radio fluoroscopy" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Single photon emission computed tomography (SPECT)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thermography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "US" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ultrasound" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X-ray Angiography" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-09" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

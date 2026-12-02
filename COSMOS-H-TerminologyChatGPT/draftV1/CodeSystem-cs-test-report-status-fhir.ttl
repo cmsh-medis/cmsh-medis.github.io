@@ -1,0 +1,111 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-test-report-status-fhir"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-test-report-status-fhir</b></p><a name=\"cs-test-report-status-fhir\"> </a><a name=\"hccs-test-report-status-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>子概念あり</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir</code> defines the following codes in a Grouped By hierarchy:</p><table class=\"codes\"><tr><td><b>Lvl</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>source-7</b></td></tr><tr><td>1</td><td style=\"white-space:nowrap\">registered<a name=\"cs-test-report-status-fhir-registered\"> </a></td><td>Registered</td><td>The existence of the report is registered, but there is nothing yet available.</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">partial<a name=\"cs-test-report-status-fhir-partial\"> </a></td><td>Partial</td><td>This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified.</td><td>true</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  preliminary<a name=\"cs-test-report-status-fhir-preliminary\"> </a></td><td>Preliminary</td><td>Verified early results are available, but not all  results are final.</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">final<a name=\"cs-test-report-status-fhir-final\"> </a></td><td>Final</td><td>The report is complete and verified by an authorized person.</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">amended<a name=\"cs-test-report-status-fhir-amended\"> </a></td><td>Amended</td><td>Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued.</td><td>true</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  corrected<a name=\"cs-test-report-status-fhir-corrected\"> </a></td><td>Corrected</td><td>Subsequent to being final, the report has been modified  to correct an error in the report or referenced results.</td><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  appended<a name=\"cs-test-report-status-fhir-appended\"> </a></td><td>Appended</td><td>Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged.</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">cancelled<a name=\"cs-test-report-status-fhir-cancelled\"> </a></td><td>Cancelled</td><td>The report is unavailable because the measurement was not started or not completed (also sometimes called \"aborted\").</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">entered-in-error<a name=\"cs-test-report-status-fhir-entered-in-error\"> </a></td><td>Entered in Error</td><td>The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be \"cancelled\" rather than \"entered-in-error\".).</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">unknown<a name=\"cs-test-report-status-fhir-unknown\"> </a></td><td>Unknown</td><td>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</td><td/></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTestReportStatusFhirCS"] ;
+  fhir:CodeSystem.title [ fhir:value "検査報告状態：DiagnosticReportStatus"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：DiagnosticReportStatus\n\nコード体系URI：http://hl7.org/fhir/diagnostic-report-status\n\n出典の版・時点：4.0.1\n\n収載範囲：The status of the diagnostic report.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-diagnostic-report-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.hierarchyMeaning [ fhir:value "grouped-by"] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "10"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "子概念あり" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "registered" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Registered" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The existence of the report is registered, but there is nothing yet available." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "partial" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Partial" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "preliminary" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Preliminary" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Verified early results are available, but not all  results are final." ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "final" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Final" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The report is complete and verified by an authorized person." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "amended" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Amended" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "corrected" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Corrected" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Subsequent to being final, the report has been modified  to correct an error in the report or referenced results." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "appended" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Appended" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged." ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "cancelled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancelled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The report is unavailable because the measurement was not started or not completed (also sometimes called \"aborted\")." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "entered-in-error" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entered in Error" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be \"cancelled\" rather than \"entered-in-error\".)." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "unknown" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unknown" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

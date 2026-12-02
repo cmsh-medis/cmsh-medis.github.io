@@ -1,0 +1,120 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-allergy-severity-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-allergy-severity-fhir</b></p><a name=\"cosmos-h-allergy-severity-fhir\"> </a><a name=\"hccosmos-h-allergy-severity-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>臨床的目安</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-allergy-severity-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">mild<a name=\"cosmos-h-allergy-severity-fhir-mild\"> </a></td><td>軽度（Mild）</td><td>1</td><td>1</td><td>局所の蕁麻疹・軽度発赤・軽度掻痒など全身症状を伴わない反応</td><td>HL7 FHIR allergy-intolerance-criticality / CTCAE Grade 1相当</td></tr><tr><td style=\"white-space:nowrap\">moderate<a name=\"cosmos-h-allergy-severity-fhir-moderate\"> </a></td><td>中等度（Moderate）</td><td>2</td><td>1</td><td>広範な皮疹・中等度の呼吸器/消化器症状等、医療介入を要する反応</td><td>臨床評価拡張 / CTCAE Grade 2相当</td></tr><tr><td style=\"white-space:nowrap\">severe<a name=\"cosmos-h-allergy-severity-fhir-severe\"> </a></td><td>重度（Severe / Life-threatening）</td><td>3</td><td>1</td><td>アナフィラキシーショック・喉頭浮腫・呼吸困難等、生命を脅かす重篤な反応</td><td>HL7 FHIR high criticality / CTCAE Grade 3-4相当</td></tr><tr><td style=\"white-space:nowrap\">unable-to-assess<a name=\"cosmos-h-allergy-severity-fhir-unable-to-assess\"> </a></td><td>評価不能（Unable to Assess）</td><td>4</td><td>1</td><td>既往歴はあるが重症度を評価する情報が不十分</td><td>HL7 FHIR unable-to-assess 準拠</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-allergy-severity-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAllergySeverityFhirCS",
+  "title" : "アレルギーの重症度（HL7 FHIR AllergyIntolerance Criticality / CTCAE）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 FHIR AllergyIntolerance reaction.severity / criticality および有害事象共通用語規準（CTCAE）に準拠したアレルギー重症度マスタ\n出典（原資料記載）: HL7 FHIR R4 AllergyIntolerance (http://hl7.org/fhir/reaction-event-severity / criticality) / NCI CTCAE",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 4,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "臨床的目安",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "mild",
+    "display" : "軽度（Mild）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "局所の蕁麻疹・軽度発赤・軽度掻痒など全身症状を伴わない反応"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR allergy-intolerance-criticality / CTCAE Grade 1相当"
+    }]
+  },
+  {
+    "code" : "moderate",
+    "display" : "中等度（Moderate）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "広範な皮疹・中等度の呼吸器/消化器症状等、医療介入を要する反応"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "臨床評価拡張 / CTCAE Grade 2相当"
+    }]
+  },
+  {
+    "code" : "severe",
+    "display" : "重度（Severe / Life-threatening）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "アナフィラキシーショック・喉頭浮腫・呼吸困難等、生命を脅かす重篤な反応"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR high criticality / CTCAE Grade 3-4相当"
+    }]
+  },
+  {
+    "code" : "unable-to-assess",
+    "display" : "評価不能（Unable to Assess）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "既往歴はあるが重症度を評価する情報が不十分"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR unable-to-assess 準拠"
+    }]
+  }]
+}

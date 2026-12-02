@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-medication-dose-unit-jahis-ucum"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-medication-dose-unit-jahis-ucum</b></p><a name="cosmos-h-medication-dose-unit-jahis-ucum"> </a><a name="hccosmos-h-medication-dose-unit-jahis-ucum"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>UCUMコード</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-dose-unit-jahis-ucum</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">TAB<a name="cosmos-h-medication-dose-unit-jahis-ucum-TAB"> </a></td><td>錠</td><td>1</td><td>1</td><td>Tablet</td><td>{tbl}</td><td>JAHIS 処方データ交換規約 単位コード / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">CAP<a name="cosmos-h-medication-dose-unit-jahis-ucum-CAP"> </a></td><td>カプセル</td><td>2</td><td>1</td><td>Capsule</td><td>{cap}</td><td>JAHIS 処方データ交換規約 単位コード / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">PKG<a name="cosmos-h-medication-dose-unit-jahis-ucum-PKG"> </a></td><td>包</td><td>3</td><td>1</td><td>Packet / Sachet</td><td>{pkg}</td><td>JAHIS 処方データ交換規約 単位コード（散剤・顆粒分包）</td></tr><tr><td style="white-space:nowrap">G<a name="cosmos-h-medication-dose-unit-jahis-ucum-G"> </a></td><td>g（グラム）</td><td>4</td><td>1</td><td>Gram</td><td>g</td><td>UCUM: g / JAHIS 処方データ交換規約</td></tr><tr><td style="white-space:nowrap">MG<a name="cosmos-h-medication-dose-unit-jahis-ucum-MG"> </a></td><td>mg（ミリグラム）</td><td>5</td><td>1</td><td>Milligram</td><td>mg</td><td>UCUM: mg / JAHIS 処方・注射データ交換規約</td></tr><tr><td style="white-space:nowrap">UG<a name="cosmos-h-medication-dose-unit-jahis-ucum-UG"> </a></td><td>μg（マイクログラム）</td><td>6</td><td>1</td><td>Microgram</td><td>ug</td><td>UCUM: ug / JAHIS 処方・注射データ交換規約</td></tr><tr><td style="white-space:nowrap">ML<a name="cosmos-h-medication-dose-unit-jahis-ucum-ML"> </a></td><td>mL（ミリリットル）</td><td>7</td><td>1</td><td>Milliliter</td><td>mL</td><td>UCUM: mL / JAHIS 処方・注射データ交換規約</td></tr><tr><td style="white-space:nowrap">L<a name="cosmos-h-medication-dose-unit-jahis-ucum-L"> </a></td><td>L（リットル）</td><td>8</td><td>1</td><td>Liter</td><td>L</td><td>UCUM: L / JAHIS 注射データ交換規約</td></tr><tr><td style="white-space:nowrap">AMP<a name="cosmos-h-medication-dose-unit-jahis-ucum-AMP"> </a></td><td>アンプル（管）</td><td>9</td><td>1</td><td>Ampoule</td><td>{ampoule}</td><td>JAHIS 注射データ交換規約 / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">VIAL<a name="cosmos-h-medication-dose-unit-jahis-ucum-VIAL"> </a></td><td>バイアル（瓶）</td><td>10</td><td>1</td><td>Vial</td><td>{vial}</td><td>JAHIS 注射データ交換規約 / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">SYR<a name="cosmos-h-medication-dose-unit-jahis-ucum-SYR"> </a></td><td>シリンジ（筒）</td><td>11</td><td>1</td><td>Prefilled Syringe</td><td>{syringe}</td><td>JAHIS 注射データ交換規約 / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">BAG<a name="cosmos-h-medication-dose-unit-jahis-ucum-BAG"> </a></td><td>バッグ（袋）</td><td>12</td><td>1</td><td>Bag</td><td>{bag}</td><td>JAHIS 注射データ交換規約 / レセプト電算 単位コード</td></tr><tr><td style="white-space:nowrap">SHEET<a name="cosmos-h-medication-dose-unit-jahis-ucum-SHEET"> </a></td><td>枚</td><td>13</td><td>1</td><td>Sheet / Patch</td><td>{sheet}</td><td>JAHIS 処方データ交換規約（貼付剤）</td></tr><tr><td style="white-space:nowrap">BOTTLE<a name="cosmos-h-medication-dose-unit-jahis-ucum-BOTTLE"> </a></td><td>本</td><td>14</td><td>1</td><td>Bottle / Tube / Pen</td><td>{bottle}</td><td>JAHIS 処方データ交換規約（点眼・軟膏・インスリンペン等）</td></tr><tr><td style="white-space:nowrap">DROP<a name="cosmos-h-medication-dose-unit-jahis-ucum-DROP"> </a></td><td>滴</td><td>15</td><td>1</td><td>Drop</td><td>[drp]</td><td>UCUM: [drp] / JAHIS 処方データ交換規約（点眼・内用液滴数）</td></tr><tr><td style="white-space:nowrap">PUFF<a name="cosmos-h-medication-dose-unit-jahis-ucum-PUFF"> </a></td><td>吸入（回・噴霧）</td><td>16</td><td>1</td><td>Puff / Actuation</td><td>{puff}</td><td>JAHIS 処方データ交換規約（吸入剤・点鼻噴霧）</td></tr><tr><td style="white-space:nowrap">IU<a name="cosmos-h-medication-dose-unit-jahis-ucum-IU"> </a></td><td>国際単位（単位・IU）</td><td>17</td><td>1</td><td>International Unit</td><td>[IU]</td><td>UCUM: [IU] / インスリン・ヘパリン・エリスロポエチン等</td></tr><tr><td style="white-space:nowrap">MEQ<a name="cosmos-h-medication-dose-unit-jahis-ucum-MEQ"> </a></td><td>mEq（ミリ当量）</td><td>18</td><td>1</td><td>Milliequivalent</td><td>meq</td><td>UCUM: meq / 電解質補正製剤等</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-dose-unit-jahis-ucum"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHMedicationDoseUnitJahisUcumCS"/>
+  <title value="用量単位（JAHIS 処方・注射データ交換規約 / 厚生労働省 レセプト電算単位コード / UCUM / HL7 FHIR）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="JAHIS 処方・注射データ交換規約、厚生労働省レセプト電算単位コードおよび UCUM に準拠した用量単位コードマスタ&#xA;出典（原資料記載）: JAHIS 処方データ交換規約 / JAHIS 注射データ交換規約 / 厚生労働省 レセプト電算処理システム 単位コード / UCUM"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="18"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="UCUMコード"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="TAB"/>
+    <display value="錠"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Tablet"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{tbl}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約 単位コード / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CAP"/>
+    <display value="カプセル"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Capsule"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{cap}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約 単位コード / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PKG"/>
+    <display value="包"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Packet / Sachet"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{pkg}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約 単位コード（散剤・顆粒分包）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="G"/>
+    <display value="g（グラム）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Gram"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="g"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: g / JAHIS 処方データ交換規約"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MG"/>
+    <display value="mg（ミリグラム）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Milligram"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="mg"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: mg / JAHIS 処方・注射データ交換規約"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="UG"/>
+    <display value="μg（マイクログラム）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Microgram"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="ug"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: ug / JAHIS 処方・注射データ交換規約"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ML"/>
+    <display value="mL（ミリリットル）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Milliliter"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="mL"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: mL / JAHIS 処方・注射データ交換規約"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="L"/>
+    <display value="L（リットル）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Liter"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="L"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: L / JAHIS 注射データ交換規約"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="AMP"/>
+    <display value="アンプル（管）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Ampoule"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{ampoule}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 注射データ交換規約 / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="VIAL"/>
+    <display value="バイアル（瓶）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Vial"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{vial}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 注射データ交換規約 / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SYR"/>
+    <display value="シリンジ（筒）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Prefilled Syringe"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{syringe}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 注射データ交換規約 / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="BAG"/>
+    <display value="バッグ（袋）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Bag"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{bag}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 注射データ交換規約 / レセプト電算 単位コード"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SHEET"/>
+    <display value="枚"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Sheet / Patch"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{sheet}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約（貼付剤）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="BOTTLE"/>
+    <display value="本"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Bottle / Tube / Pen"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{bottle}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約（点眼・軟膏・インスリンペン等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DROP"/>
+    <display value="滴"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Drop"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="[drp]"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: [drp] / JAHIS 処方データ交換規約（点眼・内用液滴数）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PUFF"/>
+    <display value="吸入（回・噴霧）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Puff / Actuation"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="{puff}"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="JAHIS 処方データ交換規約（吸入剤・点鼻噴霧）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IU"/>
+    <display value="国際単位（単位・IU）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="International Unit"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="[IU]"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: [IU] / インスリン・ヘパリン・エリスロポエチン等"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MEQ"/>
+    <display value="mEq（ミリ当量）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="18"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Milliequivalent"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="meq"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="UCUM: meq / 電解質補正製剤等"/>
+    </property>
+  </concept>
+</CodeSystem>

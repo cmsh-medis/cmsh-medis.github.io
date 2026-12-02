@@ -1,0 +1,141 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-rhd-blood-type-jahis-hl7",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-rhd-blood-type-jahis-hl7</b></p><a name=\"cosmos-h-rhd-blood-type-jahis-hl7\"> </a><a name=\"hccosmos-h-rhd-blood-type-jahis-hl7\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>略号</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-rhd-blood-type-jahis-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">+<a name=\"cosmos-h-rhd-blood-type-jahis-hl7-.43\"> </a></td><td>RhD陽性（Rh+）</td><td>1</td><td>1</td><td>Rh(D) Positive</td><td>Pos</td><td>JAHIS 臨床検査データ交換規約 / 輸血管理</td></tr><tr><td style=\"white-space:nowrap\">-<a name=\"cosmos-h-rhd-blood-type-jahis-hl7--\"> </a></td><td>RhD陰性（Rh-）</td><td>2</td><td>1</td><td>Rh(D) Negative</td><td>Neg</td><td>JAHIS 臨床検査データ交換規約 / 輸血管理（希少血液確認用）</td></tr><tr><td style=\"white-space:nowrap\">weak_D<a name=\"cosmos-h-rhd-blood-type-jahis-hl7-weak_D\"> </a></td><td>弱発現D（Weak D / Partial D）</td><td>3</td><td>1</td><td>Weak D / Partial D</td><td>WeakD</td><td>精密検査・輸血適合性評価用</td></tr><tr><td style=\"white-space:nowrap\">U<a name=\"cosmos-h-rhd-blood-type-jahis-hl7-U\"> </a></td><td>未検査・不明</td><td>4</td><td>1</td><td>Unknown</td><td>Unknown</td><td>未検査または判定保留</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-rhd-blood-type-jahis-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHRhdBloodTypeJahisHl7CS",
+  "title" : "RhD血液型（JAHIS 臨床検査データ交換規約 / HL7 V2.5 / ISBT 128）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "JAHIS 臨床検査データ交換規約および輸血管理に準拠したRhD血液型コードマスタ\n出典（原資料記載）: JAHIS 臨床検査データ交換規約 / ISBT 128",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 4,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "略号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "+",
+    "display" : "RhD陽性（Rh+）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Rh(D) Positive"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Pos"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "JAHIS 臨床検査データ交換規約 / 輸血管理"
+    }]
+  },
+  {
+    "code" : "-",
+    "display" : "RhD陰性（Rh-）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Rh(D) Negative"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Neg"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "JAHIS 臨床検査データ交換規約 / 輸血管理（希少血液確認用）"
+    }]
+  },
+  {
+    "code" : "weak_D",
+    "display" : "弱発現D（Weak D / Partial D）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Weak D / Partial D"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "WeakD"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "精密検査・輸血適合性評価用"
+    }]
+  },
+  {
+    "code" : "U",
+    "display" : "未検査・不明",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "未検査または判定保留"
+    }]
+  }]
+}

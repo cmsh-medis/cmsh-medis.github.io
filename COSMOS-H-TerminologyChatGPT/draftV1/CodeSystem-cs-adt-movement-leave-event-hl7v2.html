@@ -1,0 +1,1759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.37"}
+    h3,h4,h5,h6{--heading-prefix:"2.37"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: 入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHAdtMovementLeaveEventHl7v2CS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。</p>
+
+<p>コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003</p>
+
+<p>出典の版・時点：2.9</p>
+
+<p>収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)
+content=complete。再帰的に全階層を展開。</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html
+配布元: https://hl7.org/fhir/R4/definitions.json.zip</p>
+
+<p>権利表示・利用条件：引用先の公開条件・利用条件を参照。</p>
+
+<p>備考情報：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul>
+ <li><a href="ValueSet-vs-adt-movement-leave-event-hl7v2-1.html">入退院・病床移動・外泊のイベント</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-adt-movement-leave-event-hl7v2"> </a><a name="hccs-adt-movement-leave-event-hl7v2"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p>
+<table class="grid" data-fhir="generated"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr>
+<tr><td>source-7</td>
+<td>source-7</td>
+<td>string</td>
+<td>属性:status</td></tr>
+<tr><td>source-8</td>
+<td>source-8</td>
+<td>string</td>
+<td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr>
+<tr><td style="white-space:nowrap">A01<a name="cs-adt-movement-leave-event-hl7v2-A01"> </a></td>
+<td>ADT/ACK - Admit/visit notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A02<a name="cs-adt-movement-leave-event-hl7v2-A02"> </a></td>
+<td>ADT/ACK - Transfer a patient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A03<a name="cs-adt-movement-leave-event-hl7v2-A03"> </a></td>
+<td>ADT/ACK -  Discharge/end visit</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A04<a name="cs-adt-movement-leave-event-hl7v2-A04"> </a></td>
+<td>ADT/ACK -  Register a patient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A05<a name="cs-adt-movement-leave-event-hl7v2-A05"> </a></td>
+<td>ADT/ACK -  Pre-admit a patient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A06<a name="cs-adt-movement-leave-event-hl7v2-A06"> </a></td>
+<td>ADT/ACK -  Change an outpatient to an inpatient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A07<a name="cs-adt-movement-leave-event-hl7v2-A07"> </a></td>
+<td>ADT/ACK -  Change an inpatient to an outpatient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A08<a name="cs-adt-movement-leave-event-hl7v2-A08"> </a></td>
+<td>ADT/ACK -  Update patient information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A09<a name="cs-adt-movement-leave-event-hl7v2-A09"> </a></td>
+<td>ADT/ACK -  Patient departing - tracking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A10<a name="cs-adt-movement-leave-event-hl7v2-A10"> </a></td>
+<td>ADT/ACK -  Patient arriving - tracking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A11<a name="cs-adt-movement-leave-event-hl7v2-A11"> </a></td>
+<td>ADT/ACK -  Cancel admit/visit notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A12<a name="cs-adt-movement-leave-event-hl7v2-A12"> </a></td>
+<td>ADT/ACK -  Cancel transfer</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A13<a name="cs-adt-movement-leave-event-hl7v2-A13"> </a></td>
+<td>ADT/ACK -  Cancel discharge/end visit</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A14<a name="cs-adt-movement-leave-event-hl7v2-A14"> </a></td>
+<td>ADT/ACK -  Pending admit</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A15<a name="cs-adt-movement-leave-event-hl7v2-A15"> </a></td>
+<td>ADT/ACK -  Pending transfer</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A16<a name="cs-adt-movement-leave-event-hl7v2-A16"> </a></td>
+<td>ADT/ACK -  Pending discharge</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A17<a name="cs-adt-movement-leave-event-hl7v2-A17"> </a></td>
+<td>ADT/ACK -  Swap patients</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A18<a name="cs-adt-movement-leave-event-hl7v2-A18"> </a></td>
+<td>ADT/ACK -  Merge patient information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A19<a name="cs-adt-movement-leave-event-hl7v2-A19"> </a></td>
+<td>QRY/ADR -  Patient query</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A20<a name="cs-adt-movement-leave-event-hl7v2-A20"> </a></td>
+<td>ADT/ACK -  Bed status update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A21<a name="cs-adt-movement-leave-event-hl7v2-A21"> </a></td>
+<td>ADT/ACK -  Patient goes on a "leave of absence"</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A22<a name="cs-adt-movement-leave-event-hl7v2-A22"> </a></td>
+<td>ADT/ACK -  Patient returns from a "leave of absence"</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A23<a name="cs-adt-movement-leave-event-hl7v2-A23"> </a></td>
+<td>ADT/ACK -  Delete a patient record</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A24<a name="cs-adt-movement-leave-event-hl7v2-A24"> </a></td>
+<td>ADT/ACK -  Link patient information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A25<a name="cs-adt-movement-leave-event-hl7v2-A25"> </a></td>
+<td>ADT/ACK -  Cancel pending discharge</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A26<a name="cs-adt-movement-leave-event-hl7v2-A26"> </a></td>
+<td>ADT/ACK -  Cancel pending transfer</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A27<a name="cs-adt-movement-leave-event-hl7v2-A27"> </a></td>
+<td>ADT/ACK -  Cancel pending admit</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A28<a name="cs-adt-movement-leave-event-hl7v2-A28"> </a></td>
+<td>ADT/ACK -  Add person information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A29<a name="cs-adt-movement-leave-event-hl7v2-A29"> </a></td>
+<td>ADT/ACK -  Delete person information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A30<a name="cs-adt-movement-leave-event-hl7v2-A30"> </a></td>
+<td>ADT/ACK -  Merge person information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A31<a name="cs-adt-movement-leave-event-hl7v2-A31"> </a></td>
+<td>ADT/ACK -  Update person information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A32<a name="cs-adt-movement-leave-event-hl7v2-A32"> </a></td>
+<td>ADT/ACK -  Cancel patient arriving - tracking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A33<a name="cs-adt-movement-leave-event-hl7v2-A33"> </a></td>
+<td>ADT/ACK -  Cancel patient departing - tracking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A34<a name="cs-adt-movement-leave-event-hl7v2-A34"> </a></td>
+<td>ADT/ACK -  Merge patient information - patient ID only</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A35<a name="cs-adt-movement-leave-event-hl7v2-A35"> </a></td>
+<td>ADT/ACK -  Merge patient information - account number only</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A36<a name="cs-adt-movement-leave-event-hl7v2-A36"> </a></td>
+<td>ADT/ACK -  Merge patient information - patient ID and account number</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A37<a name="cs-adt-movement-leave-event-hl7v2-A37"> </a></td>
+<td>ADT/ACK -  Unlink patient information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A38<a name="cs-adt-movement-leave-event-hl7v2-A38"> </a></td>
+<td>ADT/ACK - Cancel pre-admit</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A39<a name="cs-adt-movement-leave-event-hl7v2-A39"> </a></td>
+<td>ADT/ACK - Merge person - patient ID</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A40<a name="cs-adt-movement-leave-event-hl7v2-A40"> </a></td>
+<td>ADT/ACK - Merge patient - patient identifier list</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A41<a name="cs-adt-movement-leave-event-hl7v2-A41"> </a></td>
+<td>ADT/ACK - Merge account - patient account number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A42<a name="cs-adt-movement-leave-event-hl7v2-A42"> </a></td>
+<td>ADT/ACK - Merge visit - visit number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A43<a name="cs-adt-movement-leave-event-hl7v2-A43"> </a></td>
+<td>ADT/ACK - Move patient information - patient identifier list</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A44<a name="cs-adt-movement-leave-event-hl7v2-A44"> </a></td>
+<td>ADT/ACK - Move account information - patient account number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A45<a name="cs-adt-movement-leave-event-hl7v2-A45"> </a></td>
+<td>ADT/ACK - Move visit information - visit number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A46<a name="cs-adt-movement-leave-event-hl7v2-A46"> </a></td>
+<td>ADT/ACK - Change patient ID</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A47<a name="cs-adt-movement-leave-event-hl7v2-A47"> </a></td>
+<td>ADT/ACK - Change patient identifier list</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A48<a name="cs-adt-movement-leave-event-hl7v2-A48"> </a></td>
+<td>ADT/ACK - Change alternate patient ID</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">A49<a name="cs-adt-movement-leave-event-hl7v2-A49"> </a></td>
+<td>ADT/ACK - Change patient account number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A50<a name="cs-adt-movement-leave-event-hl7v2-A50"> </a></td>
+<td>ADT/ACK - Change visit number</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A51<a name="cs-adt-movement-leave-event-hl7v2-A51"> </a></td>
+<td>ADT/ACK - Change alternate visit ID</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A52<a name="cs-adt-movement-leave-event-hl7v2-A52"> </a></td>
+<td>ADT/ACK - Cancel leave of absence for a patient</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A53<a name="cs-adt-movement-leave-event-hl7v2-A53"> </a></td>
+<td>ADT/ACK - Cancel patient returns from a leave of absence</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A54<a name="cs-adt-movement-leave-event-hl7v2-A54"> </a></td>
+<td>ADT/ACK - Change attending doctor</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A55<a name="cs-adt-movement-leave-event-hl7v2-A55"> </a></td>
+<td>ADT/ACK - Cancel change attending doctor</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A60<a name="cs-adt-movement-leave-event-hl7v2-A60"> </a></td>
+<td>ADT/ACK - Update allergy information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A61<a name="cs-adt-movement-leave-event-hl7v2-A61"> </a></td>
+<td>ADT/ACK - Change consulting doctor</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">A62<a name="cs-adt-movement-leave-event-hl7v2-A62"> </a></td>
+<td>ADT/ACK - Cancel change consulting doctor</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B01<a name="cs-adt-movement-leave-event-hl7v2-B01"> </a></td>
+<td>PMU/ACK - Add personnel record</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B02<a name="cs-adt-movement-leave-event-hl7v2-B02"> </a></td>
+<td>PMU/ACK - Update personnel record</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B03<a name="cs-adt-movement-leave-event-hl7v2-B03"> </a></td>
+<td>PMU/ACK - Delete personnel re cord</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B04<a name="cs-adt-movement-leave-event-hl7v2-B04"> </a></td>
+<td>PMU/ACK - Active practicing person</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B05<a name="cs-adt-movement-leave-event-hl7v2-B05"> </a></td>
+<td>PMU/ACK - Deactivate practicing person</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B06<a name="cs-adt-movement-leave-event-hl7v2-B06"> </a></td>
+<td>PMU/ACK - Terminate practicing person</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B07<a name="cs-adt-movement-leave-event-hl7v2-B07"> </a></td>
+<td>PMU/ACK - Grant Certificate/Permission</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">B08<a name="cs-adt-movement-leave-event-hl7v2-B08"> </a></td>
+<td>PMU/ACK - Revoke Certificate/Permission</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C01<a name="cs-adt-movement-leave-event-hl7v2-C01"> </a></td>
+<td>CRM - Register a patient on a clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C02<a name="cs-adt-movement-leave-event-hl7v2-C02"> </a></td>
+<td>CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C03<a name="cs-adt-movement-leave-event-hl7v2-C03"> </a></td>
+<td>CRM - Correct/update registration information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C04<a name="cs-adt-movement-leave-event-hl7v2-C04"> </a></td>
+<td>CRM - Patient has gone off a clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C05<a name="cs-adt-movement-leave-event-hl7v2-C05"> </a></td>
+<td>CRM - Patient enters phase of clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C06<a name="cs-adt-movement-leave-event-hl7v2-C06"> </a></td>
+<td>CRM - Cancel patient entering a phase (clerical mistake)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C07<a name="cs-adt-movement-leave-event-hl7v2-C07"> </a></td>
+<td>CRM - Correct/update phase information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C08<a name="cs-adt-movement-leave-event-hl7v2-C08"> </a></td>
+<td>CRM - Patient has gone off phase of clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C09<a name="cs-adt-movement-leave-event-hl7v2-C09"> </a></td>
+<td>CSU - Automated time intervals for reporting, like monthly</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C10<a name="cs-adt-movement-leave-event-hl7v2-C10"> </a></td>
+<td>CSU - Patient completes the clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C11<a name="cs-adt-movement-leave-event-hl7v2-C11"> </a></td>
+<td>CSU - Patient completes a phase of the clinical trial</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">C12<a name="cs-adt-movement-leave-event-hl7v2-C12"> </a></td>
+<td>CSU - Update/correction of patient order/result information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">CNQ<a name="cs-adt-movement-leave-event-hl7v2-CNQ"> </a></td>
+<td>Cancel Query</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E01<a name="cs-adt-movement-leave-event-hl7v2-E01"> </a></td>
+<td>Submit HealthCare Services Invoice</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E02<a name="cs-adt-movement-leave-event-hl7v2-E02"> </a></td>
+<td>Cancel HealthCare Services Invoice</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E03<a name="cs-adt-movement-leave-event-hl7v2-E03"> </a></td>
+<td>HealthCare Services Invoice Status</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E04<a name="cs-adt-movement-leave-event-hl7v2-E04"> </a></td>
+<td>Re-Assess HealthCare Services Invoice Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E10<a name="cs-adt-movement-leave-event-hl7v2-E10"> </a></td>
+<td>Edit/Adjudication Results</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E12<a name="cs-adt-movement-leave-event-hl7v2-E12"> </a></td>
+<td>Request Additional Information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E13<a name="cs-adt-movement-leave-event-hl7v2-E13"> </a></td>
+<td>Additional Information Response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E15<a name="cs-adt-movement-leave-event-hl7v2-E15"> </a></td>
+<td>Payment/Remittance Advice</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E20<a name="cs-adt-movement-leave-event-hl7v2-E20"> </a></td>
+<td>Submit Authorization Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E21<a name="cs-adt-movement-leave-event-hl7v2-E21"> </a></td>
+<td>Cancel Authorization Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E22<a name="cs-adt-movement-leave-event-hl7v2-E22"> </a></td>
+<td>Authorization Request Status</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E24<a name="cs-adt-movement-leave-event-hl7v2-E24"> </a></td>
+<td>Authorization Response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E30<a name="cs-adt-movement-leave-event-hl7v2-E30"> </a></td>
+<td>Submit Health Document related to Authorization Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">E31<a name="cs-adt-movement-leave-event-hl7v2-E31"> </a></td>
+<td>Cancel Health Document related to Authorization Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I01<a name="cs-adt-movement-leave-event-hl7v2-I01"> </a></td>
+<td>RQI/RPI - Request for insurance information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I02<a name="cs-adt-movement-leave-event-hl7v2-I02"> </a></td>
+<td>RQI/RPL - Request/receipt of patient selection display list</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I03<a name="cs-adt-movement-leave-event-hl7v2-I03"> </a></td>
+<td>RQI/RPR - Request/receipt of patient selection list</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I04<a name="cs-adt-movement-leave-event-hl7v2-I04"> </a></td>
+<td>RQD/RPI - Request for patient demographic data</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I05<a name="cs-adt-movement-leave-event-hl7v2-I05"> </a></td>
+<td>RQC/RCI - Request for patient clinical information</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">I06<a name="cs-adt-movement-leave-event-hl7v2-I06"> </a></td>
+<td>RQC/RCL - Request/receipt of clinical data listing</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">I07<a name="cs-adt-movement-leave-event-hl7v2-I07"> </a></td>
+<td>PIN/ACK - Unsolicited insurance information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I08<a name="cs-adt-movement-leave-event-hl7v2-I08"> </a></td>
+<td>RQA/RPA - Request for treatment authorization information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I09<a name="cs-adt-movement-leave-event-hl7v2-I09"> </a></td>
+<td>RQA/RPA - Request for modification to an authorization</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I10<a name="cs-adt-movement-leave-event-hl7v2-I10"> </a></td>
+<td>RQA/RPA - Request for resubmission of an authorization</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I11<a name="cs-adt-movement-leave-event-hl7v2-I11"> </a></td>
+<td>RQA/RPA - Request for cancellation of an authorization</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I12<a name="cs-adt-movement-leave-event-hl7v2-I12"> </a></td>
+<td>REF/RRI - Patient referral</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I13<a name="cs-adt-movement-leave-event-hl7v2-I13"> </a></td>
+<td>REF/RRI - Modify patient referral</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I14<a name="cs-adt-movement-leave-event-hl7v2-I14"> </a></td>
+<td>REF/RRI - Cancel patient referral</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I15<a name="cs-adt-movement-leave-event-hl7v2-I15"> </a></td>
+<td>REF/RRI - Request patient referral status</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I16<a name="cs-adt-movement-leave-event-hl7v2-I16"> </a></td>
+<td>Collaborative Care Referral</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I17<a name="cs-adt-movement-leave-event-hl7v2-I17"> </a></td>
+<td>Modify Collaborative Care Referral</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">I18<a name="cs-adt-movement-leave-event-hl7v2-I18"> </a></td>
+<td>Cancel Collaborative Care Referral</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">I19<a name="cs-adt-movement-leave-event-hl7v2-I19"> </a></td>
+<td>Collaborative Care Query/Collaborative Care Query Update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I20<a name="cs-adt-movement-leave-event-hl7v2-I20"> </a></td>
+<td>Asynchronous Collaborative Care Update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I21<a name="cs-adt-movement-leave-event-hl7v2-I21"> </a></td>
+<td>Collaborative Care Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">I22<a name="cs-adt-movement-leave-event-hl7v2-I22"> </a></td>
+<td>Collaborative Care Fetch / Collaborative Care Information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">J01<a name="cs-adt-movement-leave-event-hl7v2-J01"> </a></td>
+<td>QCN/ACK - Cancel query/acknowledge message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">J02<a name="cs-adt-movement-leave-event-hl7v2-J02"> </a></td>
+<td>QSX/ACK - Cancel subscription/acknowledge message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K11<a name="cs-adt-movement-leave-event-hl7v2-K11"> </a></td>
+<td>RSP - Segment pattern response in response to QBP^Q11</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K13<a name="cs-adt-movement-leave-event-hl7v2-K13"> </a></td>
+<td>RTB - Tabular response in response to QBP^Q13</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K15<a name="cs-adt-movement-leave-event-hl7v2-K15"> </a></td>
+<td>RDY - Display response in response to QBP^Q15</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K21<a name="cs-adt-movement-leave-event-hl7v2-K21"> </a></td>
+<td>RSP - Get person demographics response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K22<a name="cs-adt-movement-leave-event-hl7v2-K22"> </a></td>
+<td>RSP - Find candidates response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K23<a name="cs-adt-movement-leave-event-hl7v2-K23"> </a></td>
+<td>RSP - Get corresponding identifiers response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K24<a name="cs-adt-movement-leave-event-hl7v2-K24"> </a></td>
+<td>RSP - Allocate identifiers response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K25<a name="cs-adt-movement-leave-event-hl7v2-K25"> </a></td>
+<td>RSP - Personnel Information by Segment Response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K31<a name="cs-adt-movement-leave-event-hl7v2-K31"> </a></td>
+<td>RSP -Dispense History Response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K32<a name="cs-adt-movement-leave-event-hl7v2-K32"> </a></td>
+<td>Find Candidates including Visit Information Response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K33<a name="cs-adt-movement-leave-event-hl7v2-K33"> </a></td>
+<td>Get Donor Record Candidates Response Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">K34<a name="cs-adt-movement-leave-event-hl7v2-K34"> </a></td>
+<td>Segment Pattern Response Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M01<a name="cs-adt-movement-leave-event-hl7v2-M01"> </a></td>
+<td>MFN/MFK - Master file not otherwise specified</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">M02<a name="cs-adt-movement-leave-event-hl7v2-M02"> </a></td>
+<td>MFN/MFK - Master file - staff practitioner</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M03<a name="cs-adt-movement-leave-event-hl7v2-M03"> </a></td>
+<td>MFN/MFK - Master file - test/observation</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">M04<a name="cs-adt-movement-leave-event-hl7v2-M04"> </a></td>
+<td>MFN/MFK - Master files charge description</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M05<a name="cs-adt-movement-leave-event-hl7v2-M05"> </a></td>
+<td>MFN/MFK - Patient location master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M06<a name="cs-adt-movement-leave-event-hl7v2-M06"> </a></td>
+<td>MFN/MFK - Clinical study with phases and schedules master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M07<a name="cs-adt-movement-leave-event-hl7v2-M07"> </a></td>
+<td>MFN/MFK - Clinical study without phases but with schedules master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M08<a name="cs-adt-movement-leave-event-hl7v2-M08"> </a></td>
+<td>MFN/MFK - Test/observation (numeric) master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M09<a name="cs-adt-movement-leave-event-hl7v2-M09"> </a></td>
+<td>MFN/MFK - Test/observation (categorical) master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M10<a name="cs-adt-movement-leave-event-hl7v2-M10"> </a></td>
+<td>MFN/MFK - Test /observation batteries master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M11<a name="cs-adt-movement-leave-event-hl7v2-M11"> </a></td>
+<td>MFN/MFK - Test/calculated observations master file</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M12<a name="cs-adt-movement-leave-event-hl7v2-M12"> </a></td>
+<td>MFN/MFK - Master file notification message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M13<a name="cs-adt-movement-leave-event-hl7v2-M13"> </a></td>
+<td>MFN/MFK - Master file notification - general</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M14<a name="cs-adt-movement-leave-event-hl7v2-M14"> </a></td>
+<td>MFN/MFK - Master file notification - site defined</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M15<a name="cs-adt-movement-leave-event-hl7v2-M15"> </a></td>
+<td>MFN/MFK - Inventory item master file notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M16<a name="cs-adt-movement-leave-event-hl7v2-M16"> </a></td>
+<td>MFN/MFK - Master File Notification Inventory Item Enhanced</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M17<a name="cs-adt-movement-leave-event-hl7v2-M17"> </a></td>
+<td>DRG Master File Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">M18<a name="cs-adt-movement-leave-event-hl7v2-M18"> </a></td>
+<td>MFN/MFK - Master file notification - Test/Observation (Payer)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">N01<a name="cs-adt-movement-leave-event-hl7v2-N01"> </a></td>
+<td>NMQ/NMR - Application management query message</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">N02<a name="cs-adt-movement-leave-event-hl7v2-N02"> </a></td>
+<td>NMD/ACK - Application management data message (unsolicited)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O01<a name="cs-adt-movement-leave-event-hl7v2-O01"> </a></td>
+<td>ORM - Order message (also RDE, RDS, RGV, RAS)</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">O02<a name="cs-adt-movement-leave-event-hl7v2-O02"> </a></td>
+<td>ORR - Order response (also RRE, RRD, RRG, RRA)</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">O03<a name="cs-adt-movement-leave-event-hl7v2-O03"> </a></td>
+<td>OMD - Diet order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O04<a name="cs-adt-movement-leave-event-hl7v2-O04"> </a></td>
+<td>ORD - Diet order acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O05<a name="cs-adt-movement-leave-event-hl7v2-O05"> </a></td>
+<td>OMS - Stock requisition order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O06<a name="cs-adt-movement-leave-event-hl7v2-O06"> </a></td>
+<td>ORS - Stock requisition acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O07<a name="cs-adt-movement-leave-event-hl7v2-O07"> </a></td>
+<td>OMN - Non-stock requisition order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O08<a name="cs-adt-movement-leave-event-hl7v2-O08"> </a></td>
+<td>ORN - Non-stock requisition acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O09<a name="cs-adt-movement-leave-event-hl7v2-O09"> </a></td>
+<td>OMP - Pharmacy/treatment order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O10<a name="cs-adt-movement-leave-event-hl7v2-O10"> </a></td>
+<td>ORP - Pharmacy/treatment order acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O11<a name="cs-adt-movement-leave-event-hl7v2-O11"> </a></td>
+<td>RDE - Pharmacy/treatment encoded order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O12<a name="cs-adt-movement-leave-event-hl7v2-O12"> </a></td>
+<td>RRE - Pharmacy/treatment encoded order acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O13<a name="cs-adt-movement-leave-event-hl7v2-O13"> </a></td>
+<td>RDS - Pharmacy/treatment dispense</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O14<a name="cs-adt-movement-leave-event-hl7v2-O14"> </a></td>
+<td>RRD - Pharmacy/treatment dispense acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O15<a name="cs-adt-movement-leave-event-hl7v2-O15"> </a></td>
+<td>RGV - Pharmacy/treatment give</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O16<a name="cs-adt-movement-leave-event-hl7v2-O16"> </a></td>
+<td>RRG - Pharmacy/treatment give acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O17<a name="cs-adt-movement-leave-event-hl7v2-O17"> </a></td>
+<td>RAS - Pharmacy/treatment administration</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O18<a name="cs-adt-movement-leave-event-hl7v2-O18"> </a></td>
+<td>RRA - Pharmacy/treatment administration acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O19<a name="cs-adt-movement-leave-event-hl7v2-O19"> </a></td>
+<td>OMG - General clinical order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O20<a name="cs-adt-movement-leave-event-hl7v2-O20"> </a></td>
+<td>ORG/ORL - General clinical order response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O21<a name="cs-adt-movement-leave-event-hl7v2-O21"> </a></td>
+<td>OML - Laboratory order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O22<a name="cs-adt-movement-leave-event-hl7v2-O22"> </a></td>
+<td>ORL - General laboratory order response message to any OML</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O23<a name="cs-adt-movement-leave-event-hl7v2-O23"> </a></td>
+<td>OMI - Imaging order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O24<a name="cs-adt-movement-leave-event-hl7v2-O24"> </a></td>
+<td>ORI - Imaging order response message to any OMI</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O25<a name="cs-adt-movement-leave-event-hl7v2-O25"> </a></td>
+<td>RDE - Pharmacy/treatment refill authorization request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O26<a name="cs-adt-movement-leave-event-hl7v2-O26"> </a></td>
+<td>RRE - Pharmacy/Treatment Refill Authorization Acknowledgement</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O27<a name="cs-adt-movement-leave-event-hl7v2-O27"> </a></td>
+<td>OMB - Blood product order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O28<a name="cs-adt-movement-leave-event-hl7v2-O28"> </a></td>
+<td>ORB - Blood product order acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O29<a name="cs-adt-movement-leave-event-hl7v2-O29"> </a></td>
+<td>BPS - Blood product dispense status</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O30<a name="cs-adt-movement-leave-event-hl7v2-O30"> </a></td>
+<td>BRP - Blood product dispense status acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O31<a name="cs-adt-movement-leave-event-hl7v2-O31"> </a></td>
+<td>BTS - Blood product transfusion/disposition</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O32<a name="cs-adt-movement-leave-event-hl7v2-O32"> </a></td>
+<td>BRT - Blood product transfusion/disposition acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O33<a name="cs-adt-movement-leave-event-hl7v2-O33"> </a></td>
+<td>OML - Laboratory order for multiple orders related to a single specimen</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O34<a name="cs-adt-movement-leave-event-hl7v2-O34"> </a></td>
+<td>ORL - Laboratory order response message to a multiple order related to single specimen OML</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O35<a name="cs-adt-movement-leave-event-hl7v2-O35"> </a></td>
+<td>OML - Laboratory order for multiple orders related to a single container of a specimen</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O36<a name="cs-adt-movement-leave-event-hl7v2-O36"> </a></td>
+<td>ORL - Laboratory order response message to a single container of a specimen OML</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O37<a name="cs-adt-movement-leave-event-hl7v2-O37"> </a></td>
+<td>OPL - Population/Location-Based Laboratory Order Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O38<a name="cs-adt-movement-leave-event-hl7v2-O38"> </a></td>
+<td>OPR - Population/Location-Based Laboratory Order Acknowledgment Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O39<a name="cs-adt-movement-leave-event-hl7v2-O39"> </a></td>
+<td>Specimen shipment centric laboratory order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O40<a name="cs-adt-movement-leave-event-hl7v2-O40"> </a></td>
+<td>Specimen Shipment Centric Laboratory Order Acknowledgment Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O41<a name="cs-adt-movement-leave-event-hl7v2-O41"> </a></td>
+<td>DBC - Create Donor Record Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O42<a name="cs-adt-movement-leave-event-hl7v2-O42"> </a></td>
+<td>DBU - Update Donor Record Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O43<a name="cs-adt-movement-leave-event-hl7v2-O43"> </a></td>
+<td>General Order Message with Document Payload Acknowledgement Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O44<a name="cs-adt-movement-leave-event-hl7v2-O44"> </a></td>
+<td>Donor Registration - Minimal Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O45<a name="cs-adt-movement-leave-event-hl7v2-O45"> </a></td>
+<td>Donor Eligibility Observations Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O46<a name="cs-adt-movement-leave-event-hl7v2-O46"> </a></td>
+<td>Donor Eligiblity Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O47<a name="cs-adt-movement-leave-event-hl7v2-O47"> </a></td>
+<td>Donor Request to Collect Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O48<a name="cs-adt-movement-leave-event-hl7v2-O48"> </a></td>
+<td>Donation Procedure Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O49<a name="cs-adt-movement-leave-event-hl7v2-O49"> </a></td>
+<td>Pharmacy/Treatment Dispense Request Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O50<a name="cs-adt-movement-leave-event-hl7v2-O50"> </a></td>
+<td>Pharmacy/Treatment Encoded Order Acknowledgment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O51<a name="cs-adt-movement-leave-event-hl7v2-O51"> </a></td>
+<td>OSU – Order Status Update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O52<a name="cs-adt-movement-leave-event-hl7v2-O52"> </a></td>
+<td>OSU – Order Status Update Acknowledgement</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O53<a name="cs-adt-movement-leave-event-hl7v2-O53"> </a></td>
+<td>ORL - General Laboratory Order Acknowledgment Message (Patient Optional)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O54<a name="cs-adt-movement-leave-event-hl7v2-O54"> </a></td>
+<td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O55<a name="cs-adt-movement-leave-event-hl7v2-O55"> </a></td>
+<td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O56<a name="cs-adt-movement-leave-event-hl7v2-O56"> </a></td>
+<td>ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O57<a name="cs-adt-movement-leave-event-hl7v2-O57"> </a></td>
+<td>OMQ- General Order Message with Document Payload</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O58<a name="cs-adt-movement-leave-event-hl7v2-O58"> </a></td>
+<td>ORX - General Order Message with Document Payload Acknowledgement Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">O59<a name="cs-adt-movement-leave-event-hl7v2-O59"> </a></td>
+<td>OML - Laboratory order for additional work up</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P01<a name="cs-adt-movement-leave-event-hl7v2-P01"> </a></td>
+<td>BAR/ACK - Add patient accounts</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P02<a name="cs-adt-movement-leave-event-hl7v2-P02"> </a></td>
+<td>BAR/ACK - Purge patient accounts</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P03<a name="cs-adt-movement-leave-event-hl7v2-P03"> </a></td>
+<td>DFT/ACK - Post detail financial transaction</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P04<a name="cs-adt-movement-leave-event-hl7v2-P04"> </a></td>
+<td>QRY/DSP - Generate bill and A/R statements</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">P05<a name="cs-adt-movement-leave-event-hl7v2-P05"> </a></td>
+<td>BAR/ACK - Update account</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P06<a name="cs-adt-movement-leave-event-hl7v2-P06"> </a></td>
+<td>BAR/ACK - End account</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P07<a name="cs-adt-movement-leave-event-hl7v2-P07"> </a></td>
+<td>PEX - Unsolicited initial individual product experience report</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P08<a name="cs-adt-movement-leave-event-hl7v2-P08"> </a></td>
+<td>PEX - Unsolicited update individual product experience report</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P09<a name="cs-adt-movement-leave-event-hl7v2-P09"> </a></td>
+<td>SUR - Summary product experience report</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">P10<a name="cs-adt-movement-leave-event-hl7v2-P10"> </a></td>
+<td>BAR/ACK -Transmit Ambulatory Payment  Classification(APC)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P11<a name="cs-adt-movement-leave-event-hl7v2-P11"> </a></td>
+<td>DFT/ACK - Post Detail Financial Transactions - New</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">P12<a name="cs-adt-movement-leave-event-hl7v2-P12"> </a></td>
+<td>BAR/ACK - Update Diagnosis/Procedure</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC1<a name="cs-adt-movement-leave-event-hl7v2-PC1"> </a></td>
+<td>PPR - PC/ problem add</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC2<a name="cs-adt-movement-leave-event-hl7v2-PC2"> </a></td>
+<td>PPR - PC/ problem update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC3<a name="cs-adt-movement-leave-event-hl7v2-PC3"> </a></td>
+<td>PPR - PC/ problem delete</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC4<a name="cs-adt-movement-leave-event-hl7v2-PC4"> </a></td>
+<td>QRY - PC/ problem query</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PC5<a name="cs-adt-movement-leave-event-hl7v2-PC5"> </a></td>
+<td>PRR - PC/ problem response</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PC6<a name="cs-adt-movement-leave-event-hl7v2-PC6"> </a></td>
+<td>PGL - PC/ goal add</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC7<a name="cs-adt-movement-leave-event-hl7v2-PC7"> </a></td>
+<td>PGL - PC/ goal update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC8<a name="cs-adt-movement-leave-event-hl7v2-PC8"> </a></td>
+<td>PGL - PC/ goal delete</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PC9<a name="cs-adt-movement-leave-event-hl7v2-PC9"> </a></td>
+<td>QRY - PC/ goal query</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PCA<a name="cs-adt-movement-leave-event-hl7v2-PCA"> </a></td>
+<td>PPV - PC/ goal response</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PCB<a name="cs-adt-movement-leave-event-hl7v2-PCB"> </a></td>
+<td>PPP - PC/ pathway (problem-oriented) add</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCC<a name="cs-adt-movement-leave-event-hl7v2-PCC"> </a></td>
+<td>PPP - PC/ pathway (problem-oriented) update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCD<a name="cs-adt-movement-leave-event-hl7v2-PCD"> </a></td>
+<td>PPP - PC/ pathway (problem-oriented) delete</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCE<a name="cs-adt-movement-leave-event-hl7v2-PCE"> </a></td>
+<td>QRY - PC/ pathway (problem-oriented) query</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PCF<a name="cs-adt-movement-leave-event-hl7v2-PCF"> </a></td>
+<td>PTR - PC/ pathway (problem-oriented) query response</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PCG<a name="cs-adt-movement-leave-event-hl7v2-PCG"> </a></td>
+<td>PPG - PC/ pathway (goal-oriented) add</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCH<a name="cs-adt-movement-leave-event-hl7v2-PCH"> </a></td>
+<td>PPG - PC/ pathway (goal-oriented) update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCJ<a name="cs-adt-movement-leave-event-hl7v2-PCJ"> </a></td>
+<td>PPG - PC/ pathway (goal-oriented) delete</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">PCK<a name="cs-adt-movement-leave-event-hl7v2-PCK"> </a></td>
+<td>QRY - PC/ pathway (goal-oriented) query</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">PCL<a name="cs-adt-movement-leave-event-hl7v2-PCL"> </a></td>
+<td>PPT - PC/ pathway (goal-oriented) query response</td>
+<td>deprecated</td>
+<td>2014-02</td></tr>
+<tr><td style="white-space:nowrap">Q01<a name="cs-adt-movement-leave-event-hl7v2-Q01"> </a></td>
+<td>QRY/DSR - Query sent for immediate response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q02<a name="cs-adt-movement-leave-event-hl7v2-Q02"> </a></td>
+<td>QRY/QCK - Query sent for deferred response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q03<a name="cs-adt-movement-leave-event-hl7v2-Q03"> </a></td>
+<td>DSR/ACK - Deferred response to a query</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q04<a name="cs-adt-movement-leave-event-hl7v2-Q04"> </a></td>
+<td>EQQ - Embedded query language query</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">Q05<a name="cs-adt-movement-leave-event-hl7v2-Q05"> </a></td>
+<td>UDM/ACK - Unsolicited display update message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q06<a name="cs-adt-movement-leave-event-hl7v2-Q06"> </a></td>
+<td>OSQ/OSR - Query for order status</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q07<a name="cs-adt-movement-leave-event-hl7v2-Q07"> </a></td>
+<td>VQQ - Virtual table query</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">Q08<a name="cs-adt-movement-leave-event-hl7v2-Q08"> </a></td>
+<td>SPQ - Stored procedure request</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">Q09<a name="cs-adt-movement-leave-event-hl7v2-Q09"> </a></td>
+<td>RQQ - event replay query</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">Q11<a name="cs-adt-movement-leave-event-hl7v2-Q11"> </a></td>
+<td>QBP - Query by parameter requesting an RSP segment pattern response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q13<a name="cs-adt-movement-leave-event-hl7v2-Q13"> </a></td>
+<td>QBP - Query by parameter requesting an  RTB - tabular response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q15<a name="cs-adt-movement-leave-event-hl7v2-Q15"> </a></td>
+<td>QBP - Query by parameter requesting an RDY display response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q16<a name="cs-adt-movement-leave-event-hl7v2-Q16"> </a></td>
+<td>QSB - Create subscription</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q17<a name="cs-adt-movement-leave-event-hl7v2-Q17"> </a></td>
+<td>QVR - Query for previous events</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q21<a name="cs-adt-movement-leave-event-hl7v2-Q21"> </a></td>
+<td>QBP - Get person demographics</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q22<a name="cs-adt-movement-leave-event-hl7v2-Q22"> </a></td>
+<td>QBP - Find candidates</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q23<a name="cs-adt-movement-leave-event-hl7v2-Q23"> </a></td>
+<td>QBP - Get corresponding identifiers</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q24<a name="cs-adt-movement-leave-event-hl7v2-Q24"> </a></td>
+<td>QBP - Allocate identifiers</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q25<a name="cs-adt-movement-leave-event-hl7v2-Q25"> </a></td>
+<td>QBP - Personnel Information by Segment Query</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q26<a name="cs-adt-movement-leave-event-hl7v2-Q26"> </a></td>
+<td>ROR - Pharmacy/treatment order response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q27<a name="cs-adt-movement-leave-event-hl7v2-Q27"> </a></td>
+<td>RAR - Pharmacy/treatment administration information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q28<a name="cs-adt-movement-leave-event-hl7v2-Q28"> </a></td>
+<td>RDR - Pharmacy/treatment dispense information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q29<a name="cs-adt-movement-leave-event-hl7v2-Q29"> </a></td>
+<td>RER - Pharmacy/treatment encoded order information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q30<a name="cs-adt-movement-leave-event-hl7v2-Q30"> </a></td>
+<td>RGR - Pharmacy/treatment dose information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">Q31<a name="cs-adt-movement-leave-event-hl7v2-Q31"> </a></td>
+<td>QBP Query Dispense history</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q32<a name="cs-adt-movement-leave-event-hl7v2-Q32"> </a></td>
+<td>Find Candidates including Visit Information</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q33<a name="cs-adt-movement-leave-event-hl7v2-Q33"> </a></td>
+<td>QBP - Get Donor Record Candidates</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Q34<a name="cs-adt-movement-leave-event-hl7v2-Q34"> </a></td>
+<td>QBP - Get Donor Record</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R01<a name="cs-adt-movement-leave-event-hl7v2-R01"> </a></td>
+<td>ORU/ACK - Unsolicited transmission of an observation message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R02<a name="cs-adt-movement-leave-event-hl7v2-R02"> </a></td>
+<td>QRY - Query for results of observation</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">R03<a name="cs-adt-movement-leave-event-hl7v2-R03"> </a></td>
+<td>QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">R04<a name="cs-adt-movement-leave-event-hl7v2-R04"> </a></td>
+<td>ORF - Response to query; transmission of requested observation</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">R05<a name="cs-adt-movement-leave-event-hl7v2-R05"> </a></td>
+<td>QRY/DSR - query for display results (See Q01)</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">R06<a name="cs-adt-movement-leave-event-hl7v2-R06"> </a></td>
+<td>UDM - unsolicited update/display results (See Q05)</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">R07<a name="cs-adt-movement-leave-event-hl7v2-R07"> </a></td>
+<td>EDR - Enhanced Display Response</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">R08<a name="cs-adt-movement-leave-event-hl7v2-R08"> </a></td>
+<td>TBR - Tabular Data Response</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">R09<a name="cs-adt-movement-leave-event-hl7v2-R09"> </a></td>
+<td>ERP - Event Replay Response</td>
+<td>deprecated</td>
+<td>2007-04</td></tr>
+<tr><td style="white-space:nowrap">R0R<a name="cs-adt-movement-leave-event-hl7v2-R0R"> </a></td>
+<td>R0R - Pharmacy prescription order query response</td>
+<td>deprecated</td>
+<td>1999-05</td></tr>
+<tr><td style="white-space:nowrap">R21<a name="cs-adt-movement-leave-event-hl7v2-R21"> </a></td>
+<td>OUL - Unsolicited laboratory observation</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">R22<a name="cs-adt-movement-leave-event-hl7v2-R22"> </a></td>
+<td>OUL - Unsolicited Specimen Oriented Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R23<a name="cs-adt-movement-leave-event-hl7v2-R23"> </a></td>
+<td>OUL - Unsolicited Specimen Container Oriented Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R24<a name="cs-adt-movement-leave-event-hl7v2-R24"> </a></td>
+<td>OUL - Unsolicited Order Oriented Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R25<a name="cs-adt-movement-leave-event-hl7v2-R25"> </a></td>
+<td>OPU - Unsolicited Population/Location-Based Laboratory Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R26<a name="cs-adt-movement-leave-event-hl7v2-R26"> </a></td>
+<td>OSM - Unsolicited Specimen Shipment Manifest Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R30<a name="cs-adt-movement-leave-event-hl7v2-R30"> </a></td>
+<td>ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R31<a name="cs-adt-movement-leave-event-hl7v2-R31"> </a></td>
+<td>ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R32<a name="cs-adt-movement-leave-event-hl7v2-R32"> </a></td>
+<td>ORU - Unsolicited Pre-Ordered Point-Of-Care Observation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R33<a name="cs-adt-movement-leave-event-hl7v2-R33"> </a></td>
+<td>ORA - Observation Report Acknowledgement</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R40<a name="cs-adt-movement-leave-event-hl7v2-R40"> </a></td>
+<td>ORU - Unsolicited Report Alarm</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R41<a name="cs-adt-movement-leave-event-hl7v2-R41"> </a></td>
+<td>Observation Report Alert Acknowledgement</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R42<a name="cs-adt-movement-leave-event-hl7v2-R42"> </a></td>
+<td>ORU – Unsolicited Device Event Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">R43<a name="cs-adt-movement-leave-event-hl7v2-R43"> </a></td>
+<td>ORU – Unsolicited Patient-Device Association Observation Message</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">RAR<a name="cs-adt-movement-leave-event-hl7v2-RAR"> </a></td>
+<td>RAR - Pharmacy administration information query response</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">RDR<a name="cs-adt-movement-leave-event-hl7v2-RDR"> </a></td>
+<td>RDR - Pharmacy dispense information query response</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">RER<a name="cs-adt-movement-leave-event-hl7v2-RER"> </a></td>
+<td>RER - Pharmacy encoded order information query response</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">RGR<a name="cs-adt-movement-leave-event-hl7v2-RGR"> </a></td>
+<td>RGR - Pharmacy dose information query response</td>
+<td>deprecated</td>
+<td>2000-11</td></tr>
+<tr><td style="white-space:nowrap">ROR<a name="cs-adt-movement-leave-event-hl7v2-ROR"> </a></td>
+<td>ROR - Pharmacy prescription order query response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">S01<a name="cs-adt-movement-leave-event-hl7v2-S01"> </a></td>
+<td>SRM/SRR - Request new appointment booking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S02<a name="cs-adt-movement-leave-event-hl7v2-S02"> </a></td>
+<td>SRM/SRR - Request appointment rescheduling</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S03<a name="cs-adt-movement-leave-event-hl7v2-S03"> </a></td>
+<td>SRM/SRR - Request appointment modification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S04<a name="cs-adt-movement-leave-event-hl7v2-S04"> </a></td>
+<td>SRM/SRR - Request appointment cancellation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S05<a name="cs-adt-movement-leave-event-hl7v2-S05"> </a></td>
+<td>SRM/SRR - Request appointment discontinuation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S06<a name="cs-adt-movement-leave-event-hl7v2-S06"> </a></td>
+<td>SRM/SRR - Request appointment deletion</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S07<a name="cs-adt-movement-leave-event-hl7v2-S07"> </a></td>
+<td>SRM/SRR - Request addition of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S08<a name="cs-adt-movement-leave-event-hl7v2-S08"> </a></td>
+<td>SRM/SRR - Request modification of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S09<a name="cs-adt-movement-leave-event-hl7v2-S09"> </a></td>
+<td>SRM/SRR - Request cancellation of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S10<a name="cs-adt-movement-leave-event-hl7v2-S10"> </a></td>
+<td>SRM/SRR - Request discontinuation of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S11<a name="cs-adt-movement-leave-event-hl7v2-S11"> </a></td>
+<td>SRM/SRR - Request deletion of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S12<a name="cs-adt-movement-leave-event-hl7v2-S12"> </a></td>
+<td>SIU/ACK - Notification of new appointment booking</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S13<a name="cs-adt-movement-leave-event-hl7v2-S13"> </a></td>
+<td>SIU/ACK - Notification of appointment rescheduling</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S14<a name="cs-adt-movement-leave-event-hl7v2-S14"> </a></td>
+<td>SIU/ACK - Notification of appointment modification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S15<a name="cs-adt-movement-leave-event-hl7v2-S15"> </a></td>
+<td>SIU/ACK - Notification of appointment cancellation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S16<a name="cs-adt-movement-leave-event-hl7v2-S16"> </a></td>
+<td>SIU/ACK - Notification of appointment discontinuation</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S17<a name="cs-adt-movement-leave-event-hl7v2-S17"> </a></td>
+<td>SIU/ACK - Notification of appointment deletion</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S18<a name="cs-adt-movement-leave-event-hl7v2-S18"> </a></td>
+<td>SIU/ACK - Notification of addition of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S19<a name="cs-adt-movement-leave-event-hl7v2-S19"> </a></td>
+<td>SIU/ACK - Notification of modification of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S20<a name="cs-adt-movement-leave-event-hl7v2-S20"> </a></td>
+<td>SIU/ACK - Notification of cancellation of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S21<a name="cs-adt-movement-leave-event-hl7v2-S21"> </a></td>
+<td>SIU/ACK - Notification of discontinuation of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S22<a name="cs-adt-movement-leave-event-hl7v2-S22"> </a></td>
+<td>SIU/ACK - Notification of deletion of service/resource on appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S23<a name="cs-adt-movement-leave-event-hl7v2-S23"> </a></td>
+<td>SIU/ACK - Notification of blocked schedule time slot(s)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S24<a name="cs-adt-movement-leave-event-hl7v2-S24"> </a></td>
+<td>SIU/ACK - Notification of opened ("unblocked") schedule time slot(s)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S25<a name="cs-adt-movement-leave-event-hl7v2-S25"> </a></td>
+<td>SQM/SQR - Schedule query message and response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">S26<a name="cs-adt-movement-leave-event-hl7v2-S26"> </a></td>
+<td>SIU/ACK Notification that patient did not show up for schedule appointment</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S27<a name="cs-adt-movement-leave-event-hl7v2-S27"> </a></td>
+<td>SIU/ACK - Broadcast Notification of Scheduled Appointments</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S28<a name="cs-adt-movement-leave-event-hl7v2-S28"> </a></td>
+<td>SLR/SLS - Request new sterilization lot</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S29<a name="cs-adt-movement-leave-event-hl7v2-S29"> </a></td>
+<td>SLR/SLS - Request Sterilization lot deletion</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S30<a name="cs-adt-movement-leave-event-hl7v2-S30"> </a></td>
+<td>STI/STS - Request item</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S31<a name="cs-adt-movement-leave-event-hl7v2-S31"> </a></td>
+<td>SDR/SDS - Request anti-microbial device data</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S32<a name="cs-adt-movement-leave-event-hl7v2-S32"> </a></td>
+<td>SMD/SMS - Request anti-microbial device cycle data</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S33<a name="cs-adt-movement-leave-event-hl7v2-S33"> </a></td>
+<td>STC/ACK - Notification of sterilization configuration</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S34<a name="cs-adt-movement-leave-event-hl7v2-S34"> </a></td>
+<td>SLN/ACK - Notification of sterilization lot</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S35<a name="cs-adt-movement-leave-event-hl7v2-S35"> </a></td>
+<td>SLN/ACK - Notification of sterilization lot deletion</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S36<a name="cs-adt-movement-leave-event-hl7v2-S36"> </a></td>
+<td>SDN/ACK - Notification of anti-microbial device data</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">S37<a name="cs-adt-movement-leave-event-hl7v2-S37"> </a></td>
+<td>SCN/ACK - Notification of anti-microbial device cycle data</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T01<a name="cs-adt-movement-leave-event-hl7v2-T01"> </a></td>
+<td>MDM/ACK - Original document notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T02<a name="cs-adt-movement-leave-event-hl7v2-T02"> </a></td>
+<td>MDM/ACK - Original document notification and content</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T03<a name="cs-adt-movement-leave-event-hl7v2-T03"> </a></td>
+<td>MDM/ACK - Document status change notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T04<a name="cs-adt-movement-leave-event-hl7v2-T04"> </a></td>
+<td>MDM/ACK - Document status change notification and content</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T05<a name="cs-adt-movement-leave-event-hl7v2-T05"> </a></td>
+<td>MDM/ACK - Document addendum notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T06<a name="cs-adt-movement-leave-event-hl7v2-T06"> </a></td>
+<td>MDM/ACK - Document addendum notification and content</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T07<a name="cs-adt-movement-leave-event-hl7v2-T07"> </a></td>
+<td>MDM/ACK - Document edit notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T08<a name="cs-adt-movement-leave-event-hl7v2-T08"> </a></td>
+<td>MDM/ACK - Document edit notification and content</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T09<a name="cs-adt-movement-leave-event-hl7v2-T09"> </a></td>
+<td>MDM/ACK - Document replacement notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T10<a name="cs-adt-movement-leave-event-hl7v2-T10"> </a></td>
+<td>MDM/ACK - Document replacement notification and content</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T11<a name="cs-adt-movement-leave-event-hl7v2-T11"> </a></td>
+<td>MDM/ACK - Document cancel notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">T12<a name="cs-adt-movement-leave-event-hl7v2-T12"> </a></td>
+<td>QRY/DOC - Document query</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">U01<a name="cs-adt-movement-leave-event-hl7v2-U01"> </a></td>
+<td>ESU/ACK - Automated equipment status update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U02<a name="cs-adt-movement-leave-event-hl7v2-U02"> </a></td>
+<td>ESR/ACK - Automated equipment status request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U03<a name="cs-adt-movement-leave-event-hl7v2-U03"> </a></td>
+<td>SSU/ACK - Specimen status update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U04<a name="cs-adt-movement-leave-event-hl7v2-U04"> </a></td>
+<td>SSR/ACK - specimen status request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U05<a name="cs-adt-movement-leave-event-hl7v2-U05"> </a></td>
+<td>INU/ACK  - Automated equipment inventory update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U06<a name="cs-adt-movement-leave-event-hl7v2-U06"> </a></td>
+<td>INR/ACK - Automated equipment inventory request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U07<a name="cs-adt-movement-leave-event-hl7v2-U07"> </a></td>
+<td>EAC/ACK - Automated equipment command</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U08<a name="cs-adt-movement-leave-event-hl7v2-U08"> </a></td>
+<td>EAR/ACK - Automated equipment response</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U09<a name="cs-adt-movement-leave-event-hl7v2-U09"> </a></td>
+<td>EAN/ACK - Automated equipment notification</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U10<a name="cs-adt-movement-leave-event-hl7v2-U10"> </a></td>
+<td>TCU/ACK - Automated equipment test code settings update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U11<a name="cs-adt-movement-leave-event-hl7v2-U11"> </a></td>
+<td>TCR/ACK - Automated equipment test code settings request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U12<a name="cs-adt-movement-leave-event-hl7v2-U12"> </a></td>
+<td>LSU/ACK - Automated equipment log/service update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U13<a name="cs-adt-movement-leave-event-hl7v2-U13"> </a></td>
+<td>LSR/ACK - Automated equipment log/service request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">U14<a name="cs-adt-movement-leave-event-hl7v2-U14"> </a></td>
+<td>INR/ACK – Automated Equipment Inventory Request</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">V01<a name="cs-adt-movement-leave-event-hl7v2-V01"> </a></td>
+<td>VXQ - Query for vaccination record</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">V02<a name="cs-adt-movement-leave-event-hl7v2-V02"> </a></td>
+<td>VXX - Response to vaccination query returning multiple PID matches</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">V03<a name="cs-adt-movement-leave-event-hl7v2-V03"> </a></td>
+<td>VXR - Vaccination record response</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">V04<a name="cs-adt-movement-leave-event-hl7v2-V04"> </a></td>
+<td>VXU - Unsolicited vaccination record update</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">Varies<a name="cs-adt-movement-leave-event-hl7v2-Varies"> </a></td>
+<td>MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)</td>
+<td></td>
+<td></td></tr>
+<tr><td style="white-space:nowrap">W01<a name="cs-adt-movement-leave-event-hl7v2-W01"> </a></td>
+<td>ORU - Waveform result, unsolicited transmission of requested information</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">W02<a name="cs-adt-movement-leave-event-hl7v2-W02"> </a></td>
+<td>QRF - Waveform result, response to query</td>
+<td>deprecated</td>
+<td>2011-01</td></tr>
+<tr><td style="white-space:nowrap">X01<a name="cs-adt-movement-leave-event-hl7v2-X01"> </a></td>
+<td>PEX - Product experience</td>
+<td>deprecated</td>
+<td>1997-03</td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

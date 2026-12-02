@@ -1,0 +1,180 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-discharge-destination-dpc-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-discharge-destination-dpc-fhir</b></p><a name=\"cosmos-h-discharge-destination-dpc-fhir\"> </a><a name=\"hccosmos-h-discharge-destination-dpc-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-destination-dpc-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-discharge-destination-dpc-fhir-1\"> </a></td><td>家庭への退院（自宅・親族宅等）</td><td>1</td><td>1</td><td>Home</td><td>厚生労働省 DPC様式1 退院先（1:家庭への退院）</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-discharge-destination-dpc-fhir-2\"> </a></td><td>他の病院・診療所への転院</td><td>2</td><td>1</td><td>Other Hospital / Clinic</td><td>厚生労働省 DPC様式1 退院先（2:他の病院・診療所への転院）</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cosmos-h-discharge-destination-dpc-fhir-3\"> </a></td><td>介護老人保健施設（老健）への入所</td><td>3</td><td>1</td><td>Geriatric Health Services Facility</td><td>厚生労働省 DPC様式1 退院先（3:介護老人保健施設への入所）</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"cosmos-h-discharge-destination-dpc-fhir-4\"> </a></td><td>介護老人福祉施設（特別養護老人ホーム）への入所</td><td>4</td><td>1</td><td>Special Nursing Home for the Elderly</td><td>厚生労働省 DPC様式1 退院先（4:介護老人福祉施設への入所）</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"cosmos-h-discharge-destination-dpc-fhir-5\"> </a></td><td>介護医療院・社会福祉施設・有料老人ホーム等への入所</td><td>5</td><td>1</td><td>Integrated Facility for Medical and Long-term Care / Welfare Facility</td><td>厚生労働省 DPC様式1 退院先（5:社会福祉施設・有料老人ホーム等への入所）</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"cosmos-h-discharge-destination-dpc-fhir-6\"> </a></td><td>院内死亡・その他</td><td>6</td><td>1</td><td>In-hospital Death / Other</td><td>厚生労働省 DPC様式1 退院先（6:終了（死亡等）・9:その他）</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"cosmos-h-discharge-destination-dpc-fhir-9\"> </a></td><td>その他</td><td>7</td><td>1</td><td>Other</td><td>厚生労働省 DPC様式1 退院先（9:その他）</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-destination-dpc-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHDischargeDestinationDpcFhirCS",
+  "title" : "退院先区分（厚生労働省 DPC導入の影響評価に係る調査 様式1 / HL7 FHIR DischargeDisposition）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省 DPCデータ提出様式1（退院先）および HL7 FHIR DischargeDisposition に準拠した退院先区分コードマスタ\n出典（原資料記載）: 厚生労働省 DPC導入の影響評価に係る調査 様式1（退院先） / HL7 FHIR R4 ValueSet DischargeDisposition",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 7,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "1",
+    "display" : "家庭への退院（自宅・親族宅等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Home"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（1:家庭への退院）"
+    }]
+  },
+  {
+    "code" : "2",
+    "display" : "他の病院・診療所への転院",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Other Hospital / Clinic"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（2:他の病院・診療所への転院）"
+    }]
+  },
+  {
+    "code" : "3",
+    "display" : "介護老人保健施設（老健）への入所",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Geriatric Health Services Facility"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（3:介護老人保健施設への入所）"
+    }]
+  },
+  {
+    "code" : "4",
+    "display" : "介護老人福祉施設（特別養護老人ホーム）への入所",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Special Nursing Home for the Elderly"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（4:介護老人福祉施設への入所）"
+    }]
+  },
+  {
+    "code" : "5",
+    "display" : "介護医療院・社会福祉施設・有料老人ホーム等への入所",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Integrated Facility for Medical and Long-term Care / Welfare Facility"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（5:社会福祉施設・有料老人ホーム等への入所）"
+    }]
+  },
+  {
+    "code" : "6",
+    "display" : "院内死亡・その他",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "In-hospital Death / Other"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（6:終了（死亡等）・9:その他）"
+    }]
+  },
+  {
+    "code" : "9",
+    "display" : "その他",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Other"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "厚生労働省 DPC様式1 退院先（9:その他）"
+    }]
+  }]
+}

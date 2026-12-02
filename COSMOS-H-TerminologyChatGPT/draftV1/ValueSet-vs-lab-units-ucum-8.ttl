@@ -1,0 +1,81 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "vs-lab-units-ucum-8"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-lab-units-ucum-8</b></p><a name=\"vs-lab-units-ucum-8\"> </a><a name=\"hcvs-lab-units-ucum-8\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-lab-units-ucum.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.37\">%</a></td><td style=\"color: #cccccc\">%</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.47min\">/min</a></td><td style=\"color: #cccccc\">/min</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.91degF.93\">[degF]</a></td><td style=\"color: #cccccc\">[degF]</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.91in_i.93\">[in_i]</a></td><td style=\"color: #cccccc\">[in_i]</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-.91lb_av.93\">[lb_av]</a></td><td style=\"color: #cccccc\">[lb_av]</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-Cel\">Cel</a></td><td style=\"color: #cccccc\">Cel</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-cm\">cm</a></td><td style=\"color: #cccccc\">cm</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-g\">g</a></td><td style=\"color: #cccccc\">g</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-kg\">kg</a></td><td style=\"color: #cccccc\">kg</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-kg.47m2\">kg/m2</a></td><td style=\"color: #cccccc\">kg/m2</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-m2\">m2</a></td><td style=\"color: #cccccc\">m2</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-mm.91Hg.93\">mm[Hg]</a></td><td style=\"color: #cccccc\">mm[Hg]</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHLabUnitsUcumVS8"] ;
+  fhir:ValueSet.title [ fhir:value "Vital Signs Units"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "https://hl7.org/fhir/R4/valueset-ucum-vitals-common.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "%" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "/min" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "[degF]" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "[in_i]" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "[lb_av]" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "Cel" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "cm" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "g" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "kg" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "kg/m2" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "m2" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "mm[Hg]" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

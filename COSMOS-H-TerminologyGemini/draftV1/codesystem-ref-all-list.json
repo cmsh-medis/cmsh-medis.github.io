@@ -1,0 +1,420 @@
+{
+  "codeSystems" : [{
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-abo-blood-type-jahis-hl7",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAboBloodTypeJahisHl7CS",
+    "title" : "ABO血液型（JAHIS 臨床検査データ交換規約 / HL7 V2.5 / ISBT 128）",
+    "description" : "JAHIS 臨床検査データ交換規約および HL7 V2.5・輸血管理に準拠したABO血液型コードマスタ\n出典（原資料記載）: JAHIS 臨床検査データ交換規約 / HL7 V2.5 / ISBT 128",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1.html" : "ABO血液型_確定4型サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHActiveAntimicrobialAgentAtcCS",
+    "title" : "使用中抗菌剤（WHO ATC分類 J01・J02 / 厚生労働省 JANIS・抗菌薬適正使用支援 AST / HOT基準番号）",
+    "description" : "WHO ATC薬効分類（J01抗菌薬・J02抗真菌薬）および細菌検査依頼時の使用中抗菌剤情報・AST監視に準拠したコードマスタ\n出典（原資料記載）: WHO ATC Classification (J01/J02) / 厚生労働省 JANIS / JAHIS 細菌検査データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1.html" : "使用中抗菌剤_届出制特定抗菌薬サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administrative-gender-hl7fhir",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAdministrativeGenderHl7fhirCS",
+    "title" : "性別（FHIR AdministrativeGender）",
+    "description" : "HL7 FHIR AdministrativeGender に準拠した性別コードマスタ\n出典（原資料記載）: HL7 FHIR R4 AdministrativeGender (http://hl7.org/fhir/administrative-gender)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1.html" : "レセプト電算処理システム 男女区分"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAdtEventCategoryHl7Ssmix2CS",
+    "title" : "入退院区分（HL7 V2.5 表0003 ADT Event Type / SS-MIX2 標準化ストレージ規約）",
+    "description" : "HL7 V2.5 表0003（ADTイベント種別）および厚生労働省標準規格 SS-MIX2 に準拠した入退院区分コードマスタ\n出典（原資料記載）: HL7 V2.5 表0003 (Event Type) / 厚生労働省標準規格 SS-MIX2 標準化ストレージ構成の説明と構築ガイドライン",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1.html" : "入退院区分_基本入退院移動4区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAlcoholUseStatusMhlwCS",
+    "title" : "飲酒（厚生労働省 特定健康診査標準質問票）",
+    "description" : "厚生労働省 特定健康診査・特定保健指導 標準的な質問票（飲酒頻度）準拠した飲酒状況コードマスタ\n出典（原資料記載）: 厚生労働省 特定健康診査・特定保健指導 標準的な質問票",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1.html" : "飲酒_入院問診簡易区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-ambulance-transport-status-dpc",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAmbulanceTransportStatusDpcCS",
+    "title" : "救急搬送有無（厚生労働省 DPC導入の影響評価に係る調査 様式1 / HL7 V2.5 表0430）",
+    "description" : "厚生労働省 DPCデータ提出様式1（救急車による搬送の有無）および HL7 V2.5 表0430 に準拠した救急搬送有無コードマスタ\n出典（原資料記載）: 厚生労働省 DPC導入の影響評価に係る調査 様式1（救急車による搬送の有無） / HL7 V2.5 表0430 (Mode of Arrival)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1.html" : "救急搬送有無_DPC様式1二値区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-status-fhir",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHAppointmentStatusFhirCS",
+    "title" : "予約ステータス（HL7 FHIR AppointmentStatus / HL7 V2.5 表0278）",
+    "description" : "HL7 FHIR R4 AppointmentStatus および HL7 V2.5 表0278 に準拠した予約ステータスコードマスタ\n出典（原資料記載）: HL7 FHIR R4 ValueSet AppointmentStatus (http://hl7.org/fhir/appointmentstatus) / HL7 V2.5 表0278",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-appointment-status-fhir-vs1.html" : "予約ステータス_外来運用主要6区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHClinicalDepartmentMhlwJahisCS",
+    "title" : "診療科（医療法施行令 標榜診療科 / 厚生労働省レセプト電算 / JAHIS 診療科コード / HL7 FHIR JP Core）",
+    "description" : "医療法施行令 第3条の2（標榜診療科）および厚生労働省レセプト電算処理システム・JAHIS標準診療科コードに準拠した診療科マスタ\n出典（原資料記載）: 医療法施行令 第3条の2 / 厚生労働省 レセプト電算処理システム 診療科コード / JAHIS 診療科コード / HL7 FHIR JP Core",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1.html" : "診療科_レセプト電算標準34科サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-modifier-medis-mhlw",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHDiagnosisModifierMedisMhlwCS",
+    "title" : "修飾語（MEDIS-DC 標準病名マスター修飾語 / 厚生労働省 レセプト電算修飾語マスター / FHIR JP Core）",
+    "description" : "厚生労働省標準規格 MEDIS-DC ICD10対応標準病名マスター（修飾語交換用コード）およびレセプト電算処理システム修飾語マスターに準拠した修飾語コードマスタ（※約2,500件の全件はMEDIS修飾語マスターCSVと連携）\n出典（原資料記載）: 厚生労働省標準規格 MEDIS-DC ICD10対応標準病名マスター（修飾語）/ 厚生労働省 レセプト電算処理システム 修飾語マスター / HL7 FHIR JP Core Condition",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1.html" : "修飾語_左右部位修飾サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-past-history-medis-icd10",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHDiagnosisPastHistoryMedisIcd10CS",
+    "title" : "病名（既往歴）（MEDIS-DC ICD10対応標準病名マスター / WHO ICD-10 / FHIR JP Core Condition）",
+    "description" : "厚生労働省標準規格 MEDIS-DC ICD10対応標準病名マスター（病名管理番号・ICD-10コード）および FHIR JP Core Condition に準拠した病名（既往歴）コードマスタ（※約2.5万件の全件マスタはMEDIS標準病名マスターCSVと連携して運用）\n出典（原資料記載）: 厚生労働省標準規格 MEDIS-DC ICD10対応標準病名マスター (https://www2.medis.or.jp/stdcd/byomei/) / WHO ICD-10 / HL7 FHIR JP Core Condition",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1.html" : "病名_既往歴_主要生活習慣病問診サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHDiagnosticReportStatusFhirHl7CS",
+    "title" : "検査報告状態（HL7 FHIR DiagnosticReportStatus / HL7 V2.5 表0123 Result Status / JAHIS）",
+    "description" : "HL7 FHIR R4 DiagnosticReportStatus および HL7 V2.5 表0123（OBR-25 結果状態）・JAHIS 検査データ交換規約に準拠した検査報告状態コードマスタ\n出典（原資料記載）: HL7 FHIR R4 ValueSet DiagnosticReportStatus / HL7 V2.5 表0123 (Result Status) / JAHIS 臨床検査データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1.html" : "検査報告状態_臨床参照主要4区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-outcome-dpc",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHDischargeOutcomeDpcCS",
+    "title" : "退院時転帰（退院理由）（厚生労働省 DPC導入の影響評価に係る調査 様式1 / HL7 V2.5 表0112）",
+    "description" : "厚生労働省 DPCデータ提出様式1の退院時転帰に準拠したコードマスタ\n出典（原資料記載）: 厚生労働省 DPC導入の影響評価に係る調査 様式1（退院時転帰） / HL7 V2.5 表0112 (Discharge Disposition)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-discharge-outcome-dpc-vs1.html" : "退院時転帰_生存退院サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHDosageFormAbbreviationJahisCS",
+    "title" : "剤形略号（JAHIS 処方・注射データ交換規約 / 日本薬局方 製剤総則 / 厚生労働省 YJコード剤形区分）",
+    "description" : "JAHIS 処方・注射データ交換規約および日本薬局方製剤総則・YJコード剤形区分に準拠した剤形略号コードマスタ\n出典（原資料記載）: JAHIS 処方データ交換規約 / JAHIS 注射データ交換規約 / 日本薬局方 製剤総則 / 厚生労働省 薬価基準収載医薬品コード",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1.html" : "剤形略号_内用薬剤形サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHFirstOrRevisitCategoryMhlwCS",
+    "title" : "初再診区分（厚生労働省 診療報酬点数表 基本診療料 / JAHIS 外来データ交換規約）",
+    "description" : "厚生労働省 診療報酬点数表（初診料・再診料・外来診療料）および JAHIS に準拠した初再診区分コードマスタ\n出典（原資料記載）: 厚生労働省 診療報酬点数表 第1章 第1部 初・再診料 / JAHIS 外来オーダデータ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1.html" : "初再診区分_基本2区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHFoodAllergenJpCS",
+    "title" : "アレルギー食物（食物アレルギー診療ガイドライン / 食品表示法 / HL7 FHIR AllergyIntolerance）",
+    "description" : "食物アレルギー診療ガイドライン・食品表示法アレルゲン区分および HL7 FHIR AllergyIntolerance に準拠した食物アレルギーコードマスタ\n出典（原資料記載）: 食物アレルギー診療ガイドライン / 食品表示法 食品表示基準（特定原材料等） / HL7 FHIR AllergyIntolerance",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-food-allergen-jp-vs1.html" : "アレルギー食物_特定原材料8品目サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-gender-iso",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHGenderIsoCS",
+    "title" : "性別（ISO5218/ 厚生労働省標準・レセプト電算）",
+    "description" : "JIS X 0303（ISO/IEC 5218）および厚生労働省標準（SS-MIX2・レセプト電算処理システム）に準拠した数値コード体系の性別マスタ\n出典（原資料記載）: ISO/IEC 5218 / 厚生労働省 レセプト電算処理システム 男女区分",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-gender-iso-vs1.html" : "レセプト電算処理システム 男女区分"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHHealthcareLicenseJpCS",
+    "title" : "医療資格・免許（厚生労働省 医療従事者資格 / HL7 FHIR JP Core Practitioner）",
+    "description" : "日本の医療関係資格法および HL7 FHIR JP Core Practitioner 資格情報に準拠した医療資格・免許コードマスタ\n出典（原資料記載）: 厚生労働省 医療従事者免許制度 / HL7 FHIR JP Core Practitioner (qualification.code)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-healthcare-license-jp-vs1.html" : "医療資格_免許_処方権・指示関連資格サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHImagingModalityDicomJahisCS",
+    "title" : "モダリティ区分（DICOM PS3.3 Modality / JAHIS 放射線データ交換規約 / HL7 FHIR ImagingStudy）",
+    "description" : "DICOM PS3.3 属性 (0008,0060) Modality および JAHIS 放射線データ交換規約・HL7 FHIR ImagingStudy.modality に準拠したモダリティ区分コードマスタ\n出典（原資料記載）: DICOM PS3.3 C.7.3.1.1.1 Modality / JAHIS 放射線データ交換規約 / HL7 FHIR R4 ValueSet AcquisitionModality",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1.html" : "モダリティ区分_放射線部門主要画像モダリティサブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-implantable-medical-device-fhir-udi",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHImplantableMedicalDeviceFhirUdiCS",
+    "title" : "インプラント（HL7 FHIR Device・DeviceUseStatement / UDI / 厚生労働省 医療機器クラスIV・III植込み機器）",
+    "description" : "体内植込み型医療機器（ペースメーカー・人工関節・ステント・人工弁等）の安全管理（MRI検査前確認・手術歴管理）および HL7 FHIR Device に準拠したインプラントコードマスタ\n出典（原資料記載）: HL7 FHIR R4 Device・DeviceUseStatement / FDA・IMDRF UDI / 日本医学放射線学会 MRI安全管理指針",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1.html" : "インプラント_MRI検査前要確認体内金属能動機器サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-infectious-disease-test-jlac",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHInfectiousDiseaseTestJlacCS",
+    "title" : "感染症検査項目（JLAC10・JLAC11 臨床検査項目分類コード / JAHIS 臨床検査データ交換規約 / LOINC）",
+    "description" : "日本臨床検査医学会 JLAC10/JLAC11 および JAHIS 臨床検査データ交換規約に準拠した感染症検査項目コードマスタ\n出典（原資料記載）: 日本臨床検査医学会 JLAC10・JLAC11 / JAHIS 臨床検査データ交換規約 / LOINC",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-infectious-disease-test-jlac-vs1.html" : "感染症検査項目_術前入院時基本感染症スクリーニングサブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHInpatientOutpatientClassHl7CS",
+    "title" : "入外区分（HL7 V2.5 表0004 Patient Class / 厚生労働省レセプト電算 / JAHIS）",
+    "description" : "HL7 V2.5 表0004（Patient Class）および厚生労働省レセプト電算・JAHISオーダ規約に準拠した入外区分コードマスタ\n出典（原資料記載）: HL7 V2.5 表0004 (Patient Class) / 厚生労働省 レセプト電算処理システム 入外区分 / JAHIS データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1.html" : "入外区分_基本2区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-insurance-category-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHInsuranceCategoryJpCS",
+    "title" : "保険種別（厚生労働省 診療報酬請求書記載要領・保険者番号法別番号 / HL7 FHIR Coverage）",
+    "description" : "日本の医療保険制度（社保・国保・後期高齢者・公費・労災・自賠責・自費）および HL7 FHIR Coverage に準拠した保険種別コードマスタ\n出典（原資料記載）: 厚生労働省 診療報酬請求書等の記載要領（法別番号表） / HL7 FHIR R4 Coverage / HL7 V2.5 表0072",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-insurance-category-jp-vs1.html" : "保険種別_公的医療保険3区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHLabAbnormalFlagHl7FhirCS",
+    "title" : "検体検査結果異常値マーク（HL7 V2.5 表0078 Abnormal Flags / HL7 FHIR ObservationInterpretation / JAHIS）",
+    "description" : "HL7 V2.5 表0078（OBX-8 異常値フラグ）および HL7 FHIR ObservationInterpretation・JAHIS 臨床検査データ交換規約に準拠した異常値マークコードマスタ\n出典（原資料記載）: HL7 V2.5 表0078 (Abnormal Flags) / HL7 FHIR R4 ValueSet ObservationInterpretation / JAHIS 臨床検査データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1.html" : "検体検査結果異常値マーク_基準値高低5区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHLanguageBcp47CS",
+    "title" : "使用言語（BCP 47 / ISO 639-1 / HL7 FHIR）",
+    "description" : "IETF BCP 47（ISO 639-1）および HL7 FHIR R4 CommonLanguages に準拠した使用言語コードマスタ\n出典（原資料記載）: IETF BCP 47 (urn:ietf:bcp:47) / ISO 639-1 / JIS X 0412 / HL7 FHIR ValueSet CommonLanguages",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-language-bcp47-vs1.html" : "使用言語_医療通訳対応主要言語"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-long-term-care-level-mhlw",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHLongTermCareLevelMhlwCS",
+    "title" : "要介護度（厚生労働省 介護給付費明細書・介護保険標準コード）",
+    "description" : "厚生労働省 介護給付費明細書および介護保険事務処理システム標準コード（要介護状態区分コード）に準拠した要介護度マスタ\n出典（原資料記載）: 厚生労働省 介護給付費明細書 記載要領（要介護状態区分コード）/ 介護保険標準インターフェース仕様",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-long-term-care-level-mhlw-vs1.html" : "要介護度_認定済7区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medical-institution-type-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHMedicalInstitutionTypeJpCS",
+    "title" : "医療機関（医療法 施設区分 / 厚生労働省 医療施設動態調査 / HL7 FHIR JP Core Location・Organization）",
+    "description" : "医療法上の施設区分および厚生労働省 医療施設動態調査・FHIR JP Core に準拠した医療機関コードマスタ\n出典（原資料記載）: 医療法 / 厚生労働省 医療施設動態調査 / HL7 FHIR JP Core",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-medical-institution-type-jp-vs1.html" : "医療機関_病院区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-mental-disability-grade-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHMentalDisabilityGradeJpCS",
+    "title" : "精神障害者障害等級（精神保健福祉法施行令 / 厚生労働省）",
+    "description" : "精神保健及び精神障害者福祉に関する法律施行令 第6条第3項（精神障害者保健福祉手帳障害等級）に準拠した精神障害者障害等級コードマスタ\n出典（原資料記載）: 精神保健及び精神障害者福祉に関する法律施行令 第6条第3項 / 厚生労働省 精神障害者保健福祉手帳制度",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-mental-disability-grade-jp-vs1.html" : "精神障害者障害等級_手帳交付対象1から3級サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHNarcoticPoisonCategoryJpCS",
+    "title" : "麻毒区分（医薬品医療機器等法・麻薬及び向精神薬取締法・覚醒剤取締法 / JAHIS 処方データ交換規約）",
+    "description" : "薬機法および麻薬及び向精神薬取締法・覚醒剤取締法に基づく規制医薬品（麻薬・毒薬・劇薬・向精神薬・覚せい剤原料等）コードマスタ\n出典（原資料記載）: 医薬品医療機器等法 / 麻薬及び向精神薬取締法 / 覚醒剤取締法 / JAHIS 処方・注射データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-narcotic-poison-category-jp-vs1.html" : "麻毒区分_処方箋記載特別規制薬サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHNationalityIso31661CS",
+    "title" : "国籍（ISO 3166-1 / JIS X 0304 / HL7 FHIR）",
+    "description" : "ISO 3166-1（JIS X 0304）および HL7 FHIR R4 Country ValueSet に準拠した国籍コードマスタ\n出典（原資料記載）: ISO 3166-1 alpha-3 / JIS X 0304（国名コード）/ HL7 FHIR ValueSet Country (urn:iso:std:iso:3166)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-nationality-iso3166-1-vs1.html" : "国籍_外国人患者受付主要国サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-control-code-hl7-jahis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHOrderControlCodeHl7JahisCS",
+    "title" : "オーダ処理区分（HL7 V2.5 表0119 Order Control Codes / JAHIS オーダデータ交換規約 / SS-MIX2）",
+    "description" : "HL7 V2.5 表0119（ORC-1 オーダ制御コード）および JAHIS オーダデータ交換規約・SS-MIX2 に準拠したオーダ処理区分コードマスタ\n出典（原資料記載）: HL7 V2.5 表0119 (Order Control Codes) / JAHIS 各種オーダデータ交換規約 / SS-MIX2",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1.html" : "オーダ処理区分_依頼側基本4区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHOrderPriorityHl7FhirCS",
+    "title" : "オーダ優先度（HL7 V2.5 表0027 Priority / HL7 FHIR RequestPriority / JAHIS）",
+    "description" : "HL7 V2.5 表0027（TQ-6 優先度）および HL7 FHIR RequestPriority に準拠したオーダ優先度コードマスタ\n出典（原資料記載）: HL7 V2.5 表0027 (Priority) / HL7 FHIR R4 ValueSet RequestPriority / JAHIS 検査オーダデータ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-order-priority-hl7-fhir-vs1.html" : "オーダ優先度_通常至急2区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPatientRelationshipHl7CS",
+    "title" : "本人との続柄（HL7 V2.5 表0063 / HL7 FHIR Patient Contact Relationship）",
+    "description" : "HL7 V2.5 表0063（Relationship）および HL7 FHIR R4 Patient Contact Relationship に準拠した続柄コードマスタ\n出典（原資料記載）: HL7 V2.5 表0063 (Relationship) / HL7 FHIR R4 ValueSet Patient Contact Relationship (http://hl7.org/fhir/ValueSet/patient-contactrelationship)",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-patient-relationship-hl7-vs1.html" : "頻用本人家族区分ヒンヨウ ホンイン ニン カゾク クブン"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-pharmacy-type-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPharmacyTypeJpCS",
+    "title" : "薬局（健康保険法・医薬品医療機器等法 / 厚生労働省 電子処方箋・薬局機能情報提供制度 / FHIR JP Core）",
+    "description" : "健康保険法・薬機法および厚生労働省 電子処方箋・薬局機能情報提供制度に準拠した薬局種別コードマスタ\n出典（原資料記載）: 健康保険法 第63条 / 医薬品医療機器等法 / 厚生労働省 電子処方箋管理サービス / HL7 FHIR JP Core Organization",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-pharmacy-type-jp-vs1.html" : "薬局_院外処方箋受取可能薬局サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-physical-disability-grade-jp",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPhysicalDisabilityGradeJpCS",
+    "title" : "身体障害者障害等級（身体障害者福祉法施行規則 / 厚生労働省）",
+    "description" : "身体障害者福祉法施行規則 別表第5号（身体障害者障害程度等級表）に準拠した身体障害者障害等級コードマスタ\n出典（原資料記載）: 身体障害者福祉法施行規則 別表第5号（身体障害者障害程度等級表） / 厚生労働省 福祉行政報告例",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-physical-disability-grade-jp-vs1.html" : "身体障害者障害等級_手帳交付対象1から6級サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPrefectureJisX0401CS",
+    "title" : "都道府県（JIS X 0401 / 厚生労働省レセプト電算 / FHIR JP Core）",
+    "description" : "JIS X 0401（都道府県コード）および厚生労働省レセプト電算処理システム・FHIR JP Core に準拠した都道府県コードマスタ\n出典（原資料記載）: JIS X 0401（都道府県コード）/ 厚生労働省 レセプト電算処理システム 都道府県コード / HL7 FHIR JP Core",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-prefecture-jis-x0401-vs1.html" : "都道府県_関東ブロックサブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-category-jahis-fhir",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPrescriptionCategoryJahisFhirCS",
+    "title" : "処方区分（JAHIS 処方データ交換規約 / 厚生労働省 電子処方箋 / HL7 FHIR MedicationRequest）",
+    "description" : "JAHIS 処方データ交換規約および電子処方箋・HL7 FHIR MedicationRequest.category に準拠した処方区分コードマスタ\n出典（原資料記載）: JAHIS 処方データ交換規約 / 厚生労働省 電子処方箋管理サービス / HL7 FHIR R4 MedicationRequest",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1.html" : "処方区分_外来院内院外2区分サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHPrescriptionDosageInstructionJahisCS",
+    "title" : "処方用法（JAHIS 処方データ交換規約 標準用法マスタ / 厚生労働省 標準用法コード・電子処方箋）",
+    "description" : "JAHIS 処方データ交換規約（標準用法16桁コード）および厚生労働省 電子処方箋用法マスタに準拠した処方用法コードマスタ（※全用法はJAHIS標準用法マスタCSVと連携して運用）\n出典（原資料記載）: JAHIS 処方データ交換規約（標準用法マスタ） / 厚生労働省 電子処方箋管理サービス 用法マスタ",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1.html" : "処方用法_内服定期基本用法サブセット"
+  },
+  {
+    "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CosmosHTargetMicroorganismJanisCS",
+    "title" : "目的菌種（厚生労働省 JANIS 院内感染対策サーベイランス 菌名コード / SNOMED CT / JAHIS）",
+    "description" : "厚生労働省 院内感染対策サーベイランス事業（JANIS）菌名コードおよび感染症診療・AST（抗菌薬適正使用支援）に準拠した目的菌種コードマスタ\n出典（原資料記載）: 厚生労働省 院内感染対策サーベイランス事業 (JANIS) 検査部門菌名コード / SNOMED CT / JAHIS 細菌検査データ交換規約",
+    "uses" : {
+    },
+    "ValueSet-cosmos-h-target-microorganism-janis-vs1.html" : "目的菌種_主要薬剤耐性菌AST監視サブセット"
+  }]
+}

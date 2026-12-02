@@ -1,0 +1,58 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-abo-loinc"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-abo-loinc</b></p><a name=\"cs-abo-loinc\"> </a><a name=\"hccs-abo-loinc\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">LA19710-5<a name=\"cs-abo-loinc-LA19710-5\"> </a></td><td>Group A</td></tr><tr><td style=\"white-space:nowrap\">LA19709-7<a name=\"cs-abo-loinc-LA19709-7\"> </a></td><td>Group B</td></tr><tr><td style=\"white-space:nowrap\">LA19708-9<a name=\"cs-abo-loinc-LA19708-9\"> </a></td><td>Group O</td></tr><tr><td style=\"white-space:nowrap\">LA28449-9<a name=\"cs-abo-loinc-LA28449-9\"> </a></td><td>Group AB</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAboLoincCS"] ;
+  fhir:CodeSystem.title [ fhir:value "ABO血液型：ABO血液型（LOINC LL2419-1）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。\n\nコード体系URI：http://loinc.org\n\n出典の版・時点：LOINC 2.81\n\n収載範囲：回答リストLL2419-1全4値\n\n引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL2419-1/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "4"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LA19710-5" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Group A" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LA19709-7" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Group B" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LA19708-9" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Group O" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LA28449-9" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Group AB" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

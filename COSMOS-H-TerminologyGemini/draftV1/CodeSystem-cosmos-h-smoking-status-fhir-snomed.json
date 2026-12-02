@@ -1,0 +1,311 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-smoking-status-fhir-snomed",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-smoking-status-fhir-snomed</b></p><a name=\"cosmos-h-smoking-status-fhir-snomed\"> </a><a name=\"hccosmos-h-smoking-status-fhir-snomed\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>詳細表示名</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>HL7 FHIR US Core / IPS Smoking Status</td></tr><tr><td>column-h</td><td>column-h</td><td>string</td><td>備考</td></tr><tr><td>original-code</td><td>original-code</td><td>string</td><td>元コード（未採番文字列）</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td><td><b>column-h</b></td><td><b>original-code</b></td></tr><tr><td style=\"white-space:nowrap\">draft-01<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-01\"> </a></td><td>毎日喫煙</td><td>1</td><td>1</td><td>毎日喫煙（現在の喫煙者）</td><td>Current every day smoker</td><td>449868002</td><td>SNOMED CT / HL7 FHIR Smoking Status（特定健診 1:はい に該当）</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-02<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-02\"> </a></td><td>時々喫煙</td><td>2</td><td>1</td><td>時々喫煙（現在の喫煙者）</td><td>Current some day smoker</td><td>428041000124106</td><td>SNOMED CT / HL7 FHIR Smoking Status（特定健診 1:はい に該当）</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-03<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-03\"> </a></td><td>過去喫煙</td><td>3</td><td>1</td><td>過去喫煙（禁煙済み）</td><td>Former smoker</td><td>8517006</td><td>SNOMED CT / HL7 FHIR Smoking Status（特定健診 2:いいえ に該当）</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-04<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-04\"> </a></td><td>非喫煙</td><td>4</td><td>1</td><td>非喫煙（生涯非喫煙）</td><td>Never smoker</td><td>266919005</td><td>SNOMED CT / HL7 FHIR Smoking Status（特定健診 2:いいえ に該当）</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-05<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-05\"> </a></td><td>喫煙者</td><td>5</td><td>1</td><td>喫煙者（頻度詳細不明）</td><td>Smoker, current status unknown</td><td>77176002</td><td>SNOMED CT / HL7 FHIR Smoking Status</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-06<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-06\"> </a></td><td>喫煙歴不明</td><td>6</td><td>1</td><td>喫煙歴不明</td><td>Unknown if ever smoked</td><td>266927001</td><td>SNOMED CT / HL7 FHIR Smoking Status</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-07<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-07\"> </a></td><td>ヘビースモーカー</td><td>7</td><td>1</td><td>ヘビースモーカー（1日10本以上等）</td><td>Heavy tobacco smoker</td><td>428071000124103</td><td>SNOMED CT / HL7 FHIR Smoking Status 拡張</td><td>CMSーHコード生成セイセイ </td></tr><tr><td style=\"white-space:nowrap\">draft-08<a name=\"cosmos-h-smoking-status-fhir-snomed-draft-08\"> </a></td><td>ライトスモーカー</td><td>8</td><td>1</td><td>ライトスモーカー（1日10本未満等）</td><td>Light tobacco smoker</td><td>428061000124105</td><td>SNOMED CT / HL7 FHIR Smoking Status 拡張</td><td>CMSーHコード生成セイセイ </td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed",
+  "version" : "0.1.0",
+  "name" : "CosmosHSmokingStatusFhirSnomedCS",
+  "title" : "喫煙歴_CMSH",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "喫煙歴キツエンレキ \n暫定コードを使用。正式採番未確定。",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 8,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "詳細表示名",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "HL7 FHIR US Core / IPS Smoking Status",
+    "type" : "string"
+  },
+  {
+    "code" : "column-h",
+    "description" : "備考",
+    "type" : "string"
+  },
+  {
+    "code" : "original-code",
+    "description" : "元コード（未採番文字列）",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "draft-01",
+    "display" : "毎日喫煙",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "毎日喫煙（現在の喫煙者）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Current every day smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "449868002"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status（特定健診 1:はい に該当）"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-02",
+    "display" : "時々喫煙",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "時々喫煙（現在の喫煙者）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Current some day smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "428041000124106"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status（特定健診 1:はい に該当）"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-03",
+    "display" : "過去喫煙",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "過去喫煙（禁煙済み）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Former smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "8517006"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status（特定健診 2:いいえ に該当）"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-04",
+    "display" : "非喫煙",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "非喫煙（生涯非喫煙）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Never smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "266919005"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status（特定健診 2:いいえ に該当）"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-05",
+    "display" : "喫煙者",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "喫煙者（頻度詳細不明）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Smoker, current status unknown"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "77176002"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-06",
+    "display" : "喫煙歴不明",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "喫煙歴不明"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Unknown if ever smoked"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "266927001"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-07",
+    "display" : "ヘビースモーカー",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ヘビースモーカー（1日10本以上等）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Heavy tobacco smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "428071000124103"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status 拡張"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  },
+  {
+    "code" : "draft-08",
+    "display" : "ライトスモーカー",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ライトスモーカー（1日10本未満等）"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Light tobacco smoker"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "428061000124105"
+    },
+    {
+      "code" : "column-h",
+      "valueString" : "SNOMED CT / HL7 FHIR Smoking Status 拡張"
+    },
+    {
+      "code" : "original-code",
+      "valueString" : "CMSーHコード生成セイセイ "
+    }]
+  }]
+}

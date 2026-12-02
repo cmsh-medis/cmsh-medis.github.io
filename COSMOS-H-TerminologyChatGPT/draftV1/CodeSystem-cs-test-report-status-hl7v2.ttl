@@ -1,0 +1,94 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-test-report-status-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-test-report-status-hl7v2</b></p><a name=\"cs-test-report-status-hl7v2\"> </a><a name=\"hccs-test-report-status-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"cs-test-report-status-hl7v2-A\"> </a></td><td>Some, but not all, results available</td></tr><tr><td style=\"white-space:nowrap\">C<a name=\"cs-test-report-status-hl7v2-C\"> </a></td><td>Corrected, final</td></tr><tr><td style=\"white-space:nowrap\">F<a name=\"cs-test-report-status-hl7v2-F\"> </a></td><td>Final results</td></tr><tr><td style=\"white-space:nowrap\">I<a name=\"cs-test-report-status-hl7v2-I\"> </a></td><td>No results available; specimen received, procedure incomplete</td></tr><tr><td style=\"white-space:nowrap\">M<a name=\"cs-test-report-status-hl7v2-M\"> </a></td><td>Corrected, not final</td></tr><tr><td style=\"white-space:nowrap\">N<a name=\"cs-test-report-status-hl7v2-N\"> </a></td><td>Procedure completed, results pending</td></tr><tr><td style=\"white-space:nowrap\">O<a name=\"cs-test-report-status-hl7v2-O\"> </a></td><td>Order received; specimen not yet received</td></tr><tr><td style=\"white-space:nowrap\">P<a name=\"cs-test-report-status-hl7v2-P\"> </a></td><td>Preliminary</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"cs-test-report-status-hl7v2-R\"> </a></td><td>Results stored; not yet verified</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"cs-test-report-status-hl7v2-S\"> </a></td><td>No results available; procedure scheduled, but not done</td></tr><tr><td style=\"white-space:nowrap\">X<a name=\"cs-test-report-status-hl7v2-X\"> </a></td><td>No results available; Order canceled</td></tr><tr><td style=\"white-space:nowrap\">Y<a name=\"cs-test-report-status-hl7v2-Y\"> </a></td><td>No order on record for this test</td></tr><tr><td style=\"white-space:nowrap\">Z<a name=\"cs-test-report-status-hl7v2-Z\"> </a></td><td>No record of this patient</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTestReportStatusHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "検査報告状態：v2 RESULT STATUS - OBR"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：v2 RESULT STATUS - OBR\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0123\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0123 ( RESULT STATUS - OBR)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0123/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "13"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Some, but not all, results available" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Corrected, final" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "F" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Final results" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No results available; specimen received, procedure incomplete" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Corrected, not final" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Procedure completed, results pending" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Order received; specimen not yet received" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Preliminary" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Results stored; not yet verified" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No results available; procedure scheduled, but not done" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "X" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No results available; Order canceled" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Y" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No order on record for this test" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Z" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No record of this patient" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

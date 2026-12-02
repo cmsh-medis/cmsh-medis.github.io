@@ -1,0 +1,2019 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-admission-discharge-event-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-admission-discharge-event-hl7v2</b></p><a name="cs-admission-discharge-event-hl7v2"> </a><a name="hccs-admission-discharge-event-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style="white-space:nowrap">A01<a name="cs-admission-discharge-event-hl7v2-A01"> </a></td><td>ADT/ACK - Admit/visit notification</td><td/><td/></tr><tr><td style="white-space:nowrap">A02<a name="cs-admission-discharge-event-hl7v2-A02"> </a></td><td>ADT/ACK - Transfer a patient</td><td/><td/></tr><tr><td style="white-space:nowrap">A03<a name="cs-admission-discharge-event-hl7v2-A03"> </a></td><td>ADT/ACK -  Discharge/end visit</td><td/><td/></tr><tr><td style="white-space:nowrap">A04<a name="cs-admission-discharge-event-hl7v2-A04"> </a></td><td>ADT/ACK -  Register a patient</td><td/><td/></tr><tr><td style="white-space:nowrap">A05<a name="cs-admission-discharge-event-hl7v2-A05"> </a></td><td>ADT/ACK -  Pre-admit a patient</td><td/><td/></tr><tr><td style="white-space:nowrap">A06<a name="cs-admission-discharge-event-hl7v2-A06"> </a></td><td>ADT/ACK -  Change an outpatient to an inpatient</td><td/><td/></tr><tr><td style="white-space:nowrap">A07<a name="cs-admission-discharge-event-hl7v2-A07"> </a></td><td>ADT/ACK -  Change an inpatient to an outpatient</td><td/><td/></tr><tr><td style="white-space:nowrap">A08<a name="cs-admission-discharge-event-hl7v2-A08"> </a></td><td>ADT/ACK -  Update patient information</td><td/><td/></tr><tr><td style="white-space:nowrap">A09<a name="cs-admission-discharge-event-hl7v2-A09"> </a></td><td>ADT/ACK -  Patient departing - tracking</td><td/><td/></tr><tr><td style="white-space:nowrap">A10<a name="cs-admission-discharge-event-hl7v2-A10"> </a></td><td>ADT/ACK -  Patient arriving - tracking</td><td/><td/></tr><tr><td style="white-space:nowrap">A11<a name="cs-admission-discharge-event-hl7v2-A11"> </a></td><td>ADT/ACK -  Cancel admit/visit notification</td><td/><td/></tr><tr><td style="white-space:nowrap">A12<a name="cs-admission-discharge-event-hl7v2-A12"> </a></td><td>ADT/ACK -  Cancel transfer</td><td/><td/></tr><tr><td style="white-space:nowrap">A13<a name="cs-admission-discharge-event-hl7v2-A13"> </a></td><td>ADT/ACK -  Cancel discharge/end visit</td><td/><td/></tr><tr><td style="white-space:nowrap">A14<a name="cs-admission-discharge-event-hl7v2-A14"> </a></td><td>ADT/ACK -  Pending admit</td><td/><td/></tr><tr><td style="white-space:nowrap">A15<a name="cs-admission-discharge-event-hl7v2-A15"> </a></td><td>ADT/ACK -  Pending transfer</td><td/><td/></tr><tr><td style="white-space:nowrap">A16<a name="cs-admission-discharge-event-hl7v2-A16"> </a></td><td>ADT/ACK -  Pending discharge</td><td/><td/></tr><tr><td style="white-space:nowrap">A17<a name="cs-admission-discharge-event-hl7v2-A17"> </a></td><td>ADT/ACK -  Swap patients</td><td/><td/></tr><tr><td style="white-space:nowrap">A18<a name="cs-admission-discharge-event-hl7v2-A18"> </a></td><td>ADT/ACK -  Merge patient information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A19<a name="cs-admission-discharge-event-hl7v2-A19"> </a></td><td>QRY/ADR -  Patient query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A20<a name="cs-admission-discharge-event-hl7v2-A20"> </a></td><td>ADT/ACK -  Bed status update</td><td/><td/></tr><tr><td style="white-space:nowrap">A21<a name="cs-admission-discharge-event-hl7v2-A21"> </a></td><td>ADT/ACK -  Patient goes on a &quot;leave of absence&quot;</td><td/><td/></tr><tr><td style="white-space:nowrap">A22<a name="cs-admission-discharge-event-hl7v2-A22"> </a></td><td>ADT/ACK -  Patient returns from a &quot;leave of absence&quot;</td><td/><td/></tr><tr><td style="white-space:nowrap">A23<a name="cs-admission-discharge-event-hl7v2-A23"> </a></td><td>ADT/ACK -  Delete a patient record</td><td/><td/></tr><tr><td style="white-space:nowrap">A24<a name="cs-admission-discharge-event-hl7v2-A24"> </a></td><td>ADT/ACK -  Link patient information</td><td/><td/></tr><tr><td style="white-space:nowrap">A25<a name="cs-admission-discharge-event-hl7v2-A25"> </a></td><td>ADT/ACK -  Cancel pending discharge</td><td/><td/></tr><tr><td style="white-space:nowrap">A26<a name="cs-admission-discharge-event-hl7v2-A26"> </a></td><td>ADT/ACK -  Cancel pending transfer</td><td/><td/></tr><tr><td style="white-space:nowrap">A27<a name="cs-admission-discharge-event-hl7v2-A27"> </a></td><td>ADT/ACK -  Cancel pending admit</td><td/><td/></tr><tr><td style="white-space:nowrap">A28<a name="cs-admission-discharge-event-hl7v2-A28"> </a></td><td>ADT/ACK -  Add person information</td><td/><td/></tr><tr><td style="white-space:nowrap">A29<a name="cs-admission-discharge-event-hl7v2-A29"> </a></td><td>ADT/ACK -  Delete person information</td><td/><td/></tr><tr><td style="white-space:nowrap">A30<a name="cs-admission-discharge-event-hl7v2-A30"> </a></td><td>ADT/ACK -  Merge person information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A31<a name="cs-admission-discharge-event-hl7v2-A31"> </a></td><td>ADT/ACK -  Update person information</td><td/><td/></tr><tr><td style="white-space:nowrap">A32<a name="cs-admission-discharge-event-hl7v2-A32"> </a></td><td>ADT/ACK -  Cancel patient arriving - tracking</td><td/><td/></tr><tr><td style="white-space:nowrap">A33<a name="cs-admission-discharge-event-hl7v2-A33"> </a></td><td>ADT/ACK -  Cancel patient departing - tracking</td><td/><td/></tr><tr><td style="white-space:nowrap">A34<a name="cs-admission-discharge-event-hl7v2-A34"> </a></td><td>ADT/ACK -  Merge patient information - patient ID only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A35<a name="cs-admission-discharge-event-hl7v2-A35"> </a></td><td>ADT/ACK -  Merge patient information - account number only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A36<a name="cs-admission-discharge-event-hl7v2-A36"> </a></td><td>ADT/ACK -  Merge patient information - patient ID and account number</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A37<a name="cs-admission-discharge-event-hl7v2-A37"> </a></td><td>ADT/ACK -  Unlink patient information</td><td/><td/></tr><tr><td style="white-space:nowrap">A38<a name="cs-admission-discharge-event-hl7v2-A38"> </a></td><td>ADT/ACK - Cancel pre-admit</td><td/><td/></tr><tr><td style="white-space:nowrap">A39<a name="cs-admission-discharge-event-hl7v2-A39"> </a></td><td>ADT/ACK - Merge person - patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A40<a name="cs-admission-discharge-event-hl7v2-A40"> </a></td><td>ADT/ACK - Merge patient - patient identifier list</td><td/><td/></tr><tr><td style="white-space:nowrap">A41<a name="cs-admission-discharge-event-hl7v2-A41"> </a></td><td>ADT/ACK - Merge account - patient account number</td><td/><td/></tr><tr><td style="white-space:nowrap">A42<a name="cs-admission-discharge-event-hl7v2-A42"> </a></td><td>ADT/ACK - Merge visit - visit number</td><td/><td/></tr><tr><td style="white-space:nowrap">A43<a name="cs-admission-discharge-event-hl7v2-A43"> </a></td><td>ADT/ACK - Move patient information - patient identifier list</td><td/><td/></tr><tr><td style="white-space:nowrap">A44<a name="cs-admission-discharge-event-hl7v2-A44"> </a></td><td>ADT/ACK - Move account information - patient account number</td><td/><td/></tr><tr><td style="white-space:nowrap">A45<a name="cs-admission-discharge-event-hl7v2-A45"> </a></td><td>ADT/ACK - Move visit information - visit number</td><td/><td/></tr><tr><td style="white-space:nowrap">A46<a name="cs-admission-discharge-event-hl7v2-A46"> </a></td><td>ADT/ACK - Change patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A47<a name="cs-admission-discharge-event-hl7v2-A47"> </a></td><td>ADT/ACK - Change patient identifier list</td><td/><td/></tr><tr><td style="white-space:nowrap">A48<a name="cs-admission-discharge-event-hl7v2-A48"> </a></td><td>ADT/ACK - Change alternate patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">A49<a name="cs-admission-discharge-event-hl7v2-A49"> </a></td><td>ADT/ACK - Change patient account number</td><td/><td/></tr><tr><td style="white-space:nowrap">A50<a name="cs-admission-discharge-event-hl7v2-A50"> </a></td><td>ADT/ACK - Change visit number</td><td/><td/></tr><tr><td style="white-space:nowrap">A51<a name="cs-admission-discharge-event-hl7v2-A51"> </a></td><td>ADT/ACK - Change alternate visit ID</td><td/><td/></tr><tr><td style="white-space:nowrap">A52<a name="cs-admission-discharge-event-hl7v2-A52"> </a></td><td>ADT/ACK - Cancel leave of absence for a patient</td><td/><td/></tr><tr><td style="white-space:nowrap">A53<a name="cs-admission-discharge-event-hl7v2-A53"> </a></td><td>ADT/ACK - Cancel patient returns from a leave of absence</td><td/><td/></tr><tr><td style="white-space:nowrap">A54<a name="cs-admission-discharge-event-hl7v2-A54"> </a></td><td>ADT/ACK - Change attending doctor</td><td/><td/></tr><tr><td style="white-space:nowrap">A55<a name="cs-admission-discharge-event-hl7v2-A55"> </a></td><td>ADT/ACK - Cancel change attending doctor</td><td/><td/></tr><tr><td style="white-space:nowrap">A60<a name="cs-admission-discharge-event-hl7v2-A60"> </a></td><td>ADT/ACK - Update allergy information</td><td/><td/></tr><tr><td style="white-space:nowrap">A61<a name="cs-admission-discharge-event-hl7v2-A61"> </a></td><td>ADT/ACK - Change consulting doctor</td><td/><td/></tr><tr><td style="white-space:nowrap">A62<a name="cs-admission-discharge-event-hl7v2-A62"> </a></td><td>ADT/ACK - Cancel change consulting doctor</td><td/><td/></tr><tr><td style="white-space:nowrap">B01<a name="cs-admission-discharge-event-hl7v2-B01"> </a></td><td>PMU/ACK - Add personnel record</td><td/><td/></tr><tr><td style="white-space:nowrap">B02<a name="cs-admission-discharge-event-hl7v2-B02"> </a></td><td>PMU/ACK - Update personnel record</td><td/><td/></tr><tr><td style="white-space:nowrap">B03<a name="cs-admission-discharge-event-hl7v2-B03"> </a></td><td>PMU/ACK - Delete personnel re cord</td><td/><td/></tr><tr><td style="white-space:nowrap">B04<a name="cs-admission-discharge-event-hl7v2-B04"> </a></td><td>PMU/ACK - Active practicing person</td><td/><td/></tr><tr><td style="white-space:nowrap">B05<a name="cs-admission-discharge-event-hl7v2-B05"> </a></td><td>PMU/ACK - Deactivate practicing person</td><td/><td/></tr><tr><td style="white-space:nowrap">B06<a name="cs-admission-discharge-event-hl7v2-B06"> </a></td><td>PMU/ACK - Terminate practicing person</td><td/><td/></tr><tr><td style="white-space:nowrap">B07<a name="cs-admission-discharge-event-hl7v2-B07"> </a></td><td>PMU/ACK - Grant Certificate/Permission</td><td/><td/></tr><tr><td style="white-space:nowrap">B08<a name="cs-admission-discharge-event-hl7v2-B08"> </a></td><td>PMU/ACK - Revoke Certificate/Permission</td><td/><td/></tr><tr><td style="white-space:nowrap">C01<a name="cs-admission-discharge-event-hl7v2-C01"> </a></td><td>CRM - Register a patient on a clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C02<a name="cs-admission-discharge-event-hl7v2-C02"> </a></td><td>CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)</td><td/><td/></tr><tr><td style="white-space:nowrap">C03<a name="cs-admission-discharge-event-hl7v2-C03"> </a></td><td>CRM - Correct/update registration information</td><td/><td/></tr><tr><td style="white-space:nowrap">C04<a name="cs-admission-discharge-event-hl7v2-C04"> </a></td><td>CRM - Patient has gone off a clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C05<a name="cs-admission-discharge-event-hl7v2-C05"> </a></td><td>CRM - Patient enters phase of clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C06<a name="cs-admission-discharge-event-hl7v2-C06"> </a></td><td>CRM - Cancel patient entering a phase (clerical mistake)</td><td/><td/></tr><tr><td style="white-space:nowrap">C07<a name="cs-admission-discharge-event-hl7v2-C07"> </a></td><td>CRM - Correct/update phase information</td><td/><td/></tr><tr><td style="white-space:nowrap">C08<a name="cs-admission-discharge-event-hl7v2-C08"> </a></td><td>CRM - Patient has gone off phase of clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C09<a name="cs-admission-discharge-event-hl7v2-C09"> </a></td><td>CSU - Automated time intervals for reporting, like monthly</td><td/><td/></tr><tr><td style="white-space:nowrap">C10<a name="cs-admission-discharge-event-hl7v2-C10"> </a></td><td>CSU - Patient completes the clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C11<a name="cs-admission-discharge-event-hl7v2-C11"> </a></td><td>CSU - Patient completes a phase of the clinical trial</td><td/><td/></tr><tr><td style="white-space:nowrap">C12<a name="cs-admission-discharge-event-hl7v2-C12"> </a></td><td>CSU - Update/correction of patient order/result information</td><td/><td/></tr><tr><td style="white-space:nowrap">CNQ<a name="cs-admission-discharge-event-hl7v2-CNQ"> </a></td><td>Cancel Query</td><td/><td/></tr><tr><td style="white-space:nowrap">E01<a name="cs-admission-discharge-event-hl7v2-E01"> </a></td><td>Submit HealthCare Services Invoice</td><td/><td/></tr><tr><td style="white-space:nowrap">E02<a name="cs-admission-discharge-event-hl7v2-E02"> </a></td><td>Cancel HealthCare Services Invoice</td><td/><td/></tr><tr><td style="white-space:nowrap">E03<a name="cs-admission-discharge-event-hl7v2-E03"> </a></td><td>HealthCare Services Invoice Status</td><td/><td/></tr><tr><td style="white-space:nowrap">E04<a name="cs-admission-discharge-event-hl7v2-E04"> </a></td><td>Re-Assess HealthCare Services Invoice Request</td><td/><td/></tr><tr><td style="white-space:nowrap">E10<a name="cs-admission-discharge-event-hl7v2-E10"> </a></td><td>Edit/Adjudication Results</td><td/><td/></tr><tr><td style="white-space:nowrap">E12<a name="cs-admission-discharge-event-hl7v2-E12"> </a></td><td>Request Additional Information</td><td/><td/></tr><tr><td style="white-space:nowrap">E13<a name="cs-admission-discharge-event-hl7v2-E13"> </a></td><td>Additional Information Response</td><td/><td/></tr><tr><td style="white-space:nowrap">E15<a name="cs-admission-discharge-event-hl7v2-E15"> </a></td><td>Payment/Remittance Advice</td><td/><td/></tr><tr><td style="white-space:nowrap">E20<a name="cs-admission-discharge-event-hl7v2-E20"> </a></td><td>Submit Authorization Request</td><td/><td/></tr><tr><td style="white-space:nowrap">E21<a name="cs-admission-discharge-event-hl7v2-E21"> </a></td><td>Cancel Authorization Request</td><td/><td/></tr><tr><td style="white-space:nowrap">E22<a name="cs-admission-discharge-event-hl7v2-E22"> </a></td><td>Authorization Request Status</td><td/><td/></tr><tr><td style="white-space:nowrap">E24<a name="cs-admission-discharge-event-hl7v2-E24"> </a></td><td>Authorization Response</td><td/><td/></tr><tr><td style="white-space:nowrap">E30<a name="cs-admission-discharge-event-hl7v2-E30"> </a></td><td>Submit Health Document related to Authorization Request</td><td/><td/></tr><tr><td style="white-space:nowrap">E31<a name="cs-admission-discharge-event-hl7v2-E31"> </a></td><td>Cancel Health Document related to Authorization Request</td><td/><td/></tr><tr><td style="white-space:nowrap">I01<a name="cs-admission-discharge-event-hl7v2-I01"> </a></td><td>RQI/RPI - Request for insurance information</td><td/><td/></tr><tr><td style="white-space:nowrap">I02<a name="cs-admission-discharge-event-hl7v2-I02"> </a></td><td>RQI/RPL - Request/receipt of patient selection display list</td><td/><td/></tr><tr><td style="white-space:nowrap">I03<a name="cs-admission-discharge-event-hl7v2-I03"> </a></td><td>RQI/RPR - Request/receipt of patient selection list</td><td/><td/></tr><tr><td style="white-space:nowrap">I04<a name="cs-admission-discharge-event-hl7v2-I04"> </a></td><td>RQD/RPI - Request for patient demographic data</td><td/><td/></tr><tr><td style="white-space:nowrap">I05<a name="cs-admission-discharge-event-hl7v2-I05"> </a></td><td>RQC/RCI - Request for patient clinical information</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">I06<a name="cs-admission-discharge-event-hl7v2-I06"> </a></td><td>RQC/RCL - Request/receipt of clinical data listing</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">I07<a name="cs-admission-discharge-event-hl7v2-I07"> </a></td><td>PIN/ACK - Unsolicited insurance information</td><td/><td/></tr><tr><td style="white-space:nowrap">I08<a name="cs-admission-discharge-event-hl7v2-I08"> </a></td><td>RQA/RPA - Request for treatment authorization information</td><td/><td/></tr><tr><td style="white-space:nowrap">I09<a name="cs-admission-discharge-event-hl7v2-I09"> </a></td><td>RQA/RPA - Request for modification to an authorization</td><td/><td/></tr><tr><td style="white-space:nowrap">I10<a name="cs-admission-discharge-event-hl7v2-I10"> </a></td><td>RQA/RPA - Request for resubmission of an authorization</td><td/><td/></tr><tr><td style="white-space:nowrap">I11<a name="cs-admission-discharge-event-hl7v2-I11"> </a></td><td>RQA/RPA - Request for cancellation of an authorization</td><td/><td/></tr><tr><td style="white-space:nowrap">I12<a name="cs-admission-discharge-event-hl7v2-I12"> </a></td><td>REF/RRI - Patient referral</td><td/><td/></tr><tr><td style="white-space:nowrap">I13<a name="cs-admission-discharge-event-hl7v2-I13"> </a></td><td>REF/RRI - Modify patient referral</td><td/><td/></tr><tr><td style="white-space:nowrap">I14<a name="cs-admission-discharge-event-hl7v2-I14"> </a></td><td>REF/RRI - Cancel patient referral</td><td/><td/></tr><tr><td style="white-space:nowrap">I15<a name="cs-admission-discharge-event-hl7v2-I15"> </a></td><td>REF/RRI - Request patient referral status</td><td/><td/></tr><tr><td style="white-space:nowrap">I16<a name="cs-admission-discharge-event-hl7v2-I16"> </a></td><td>Collaborative Care Referral</td><td/><td/></tr><tr><td style="white-space:nowrap">I17<a name="cs-admission-discharge-event-hl7v2-I17"> </a></td><td>Modify Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">I18<a name="cs-admission-discharge-event-hl7v2-I18"> </a></td><td>Cancel Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">I19<a name="cs-admission-discharge-event-hl7v2-I19"> </a></td><td>Collaborative Care Query/Collaborative Care Query Update</td><td/><td/></tr><tr><td style="white-space:nowrap">I20<a name="cs-admission-discharge-event-hl7v2-I20"> </a></td><td>Asynchronous Collaborative Care Update</td><td/><td/></tr><tr><td style="white-space:nowrap">I21<a name="cs-admission-discharge-event-hl7v2-I21"> </a></td><td>Collaborative Care Message</td><td/><td/></tr><tr><td style="white-space:nowrap">I22<a name="cs-admission-discharge-event-hl7v2-I22"> </a></td><td>Collaborative Care Fetch / Collaborative Care Information</td><td/><td/></tr><tr><td style="white-space:nowrap">J01<a name="cs-admission-discharge-event-hl7v2-J01"> </a></td><td>QCN/ACK - Cancel query/acknowledge message</td><td/><td/></tr><tr><td style="white-space:nowrap">J02<a name="cs-admission-discharge-event-hl7v2-J02"> </a></td><td>QSX/ACK - Cancel subscription/acknowledge message</td><td/><td/></tr><tr><td style="white-space:nowrap">K11<a name="cs-admission-discharge-event-hl7v2-K11"> </a></td><td>RSP - Segment pattern response in response to QBP^Q11</td><td/><td/></tr><tr><td style="white-space:nowrap">K13<a name="cs-admission-discharge-event-hl7v2-K13"> </a></td><td>RTB - Tabular response in response to QBP^Q13</td><td/><td/></tr><tr><td style="white-space:nowrap">K15<a name="cs-admission-discharge-event-hl7v2-K15"> </a></td><td>RDY - Display response in response to QBP^Q15</td><td/><td/></tr><tr><td style="white-space:nowrap">K21<a name="cs-admission-discharge-event-hl7v2-K21"> </a></td><td>RSP - Get person demographics response</td><td/><td/></tr><tr><td style="white-space:nowrap">K22<a name="cs-admission-discharge-event-hl7v2-K22"> </a></td><td>RSP - Find candidates response</td><td/><td/></tr><tr><td style="white-space:nowrap">K23<a name="cs-admission-discharge-event-hl7v2-K23"> </a></td><td>RSP - Get corresponding identifiers response</td><td/><td/></tr><tr><td style="white-space:nowrap">K24<a name="cs-admission-discharge-event-hl7v2-K24"> </a></td><td>RSP - Allocate identifiers response</td><td/><td/></tr><tr><td style="white-space:nowrap">K25<a name="cs-admission-discharge-event-hl7v2-K25"> </a></td><td>RSP - Personnel Information by Segment Response</td><td/><td/></tr><tr><td style="white-space:nowrap">K31<a name="cs-admission-discharge-event-hl7v2-K31"> </a></td><td>RSP -Dispense History Response</td><td/><td/></tr><tr><td style="white-space:nowrap">K32<a name="cs-admission-discharge-event-hl7v2-K32"> </a></td><td>Find Candidates including Visit Information Response</td><td/><td/></tr><tr><td style="white-space:nowrap">K33<a name="cs-admission-discharge-event-hl7v2-K33"> </a></td><td>Get Donor Record Candidates Response Message</td><td/><td/></tr><tr><td style="white-space:nowrap">K34<a name="cs-admission-discharge-event-hl7v2-K34"> </a></td><td>Segment Pattern Response Message</td><td/><td/></tr><tr><td style="white-space:nowrap">M01<a name="cs-admission-discharge-event-hl7v2-M01"> </a></td><td>MFN/MFK - Master file not otherwise specified</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">M02<a name="cs-admission-discharge-event-hl7v2-M02"> </a></td><td>MFN/MFK - Master file - staff practitioner</td><td/><td/></tr><tr><td style="white-space:nowrap">M03<a name="cs-admission-discharge-event-hl7v2-M03"> </a></td><td>MFN/MFK - Master file - test/observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">M04<a name="cs-admission-discharge-event-hl7v2-M04"> </a></td><td>MFN/MFK - Master files charge description</td><td/><td/></tr><tr><td style="white-space:nowrap">M05<a name="cs-admission-discharge-event-hl7v2-M05"> </a></td><td>MFN/MFK - Patient location master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M06<a name="cs-admission-discharge-event-hl7v2-M06"> </a></td><td>MFN/MFK - Clinical study with phases and schedules master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M07<a name="cs-admission-discharge-event-hl7v2-M07"> </a></td><td>MFN/MFK - Clinical study without phases but with schedules master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M08<a name="cs-admission-discharge-event-hl7v2-M08"> </a></td><td>MFN/MFK - Test/observation (numeric) master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M09<a name="cs-admission-discharge-event-hl7v2-M09"> </a></td><td>MFN/MFK - Test/observation (categorical) master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M10<a name="cs-admission-discharge-event-hl7v2-M10"> </a></td><td>MFN/MFK - Test /observation batteries master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M11<a name="cs-admission-discharge-event-hl7v2-M11"> </a></td><td>MFN/MFK - Test/calculated observations master file</td><td/><td/></tr><tr><td style="white-space:nowrap">M12<a name="cs-admission-discharge-event-hl7v2-M12"> </a></td><td>MFN/MFK - Master file notification message</td><td/><td/></tr><tr><td style="white-space:nowrap">M13<a name="cs-admission-discharge-event-hl7v2-M13"> </a></td><td>MFN/MFK - Master file notification - general</td><td/><td/></tr><tr><td style="white-space:nowrap">M14<a name="cs-admission-discharge-event-hl7v2-M14"> </a></td><td>MFN/MFK - Master file notification - site defined</td><td/><td/></tr><tr><td style="white-space:nowrap">M15<a name="cs-admission-discharge-event-hl7v2-M15"> </a></td><td>MFN/MFK - Inventory item master file notification</td><td/><td/></tr><tr><td style="white-space:nowrap">M16<a name="cs-admission-discharge-event-hl7v2-M16"> </a></td><td>MFN/MFK - Master File Notification Inventory Item Enhanced</td><td/><td/></tr><tr><td style="white-space:nowrap">M17<a name="cs-admission-discharge-event-hl7v2-M17"> </a></td><td>DRG Master File Message</td><td/><td/></tr><tr><td style="white-space:nowrap">M18<a name="cs-admission-discharge-event-hl7v2-M18"> </a></td><td>MFN/MFK - Master file notification - Test/Observation (Payer)</td><td/><td/></tr><tr><td style="white-space:nowrap">N01<a name="cs-admission-discharge-event-hl7v2-N01"> </a></td><td>NMQ/NMR - Application management query message</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">N02<a name="cs-admission-discharge-event-hl7v2-N02"> </a></td><td>NMD/ACK - Application management data message (unsolicited)</td><td/><td/></tr><tr><td style="white-space:nowrap">O01<a name="cs-admission-discharge-event-hl7v2-O01"> </a></td><td>ORM - Order message (also RDE, RDS, RGV, RAS)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">O02<a name="cs-admission-discharge-event-hl7v2-O02"> </a></td><td>ORR - Order response (also RRE, RRD, RRG, RRA)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">O03<a name="cs-admission-discharge-event-hl7v2-O03"> </a></td><td>OMD - Diet order</td><td/><td/></tr><tr><td style="white-space:nowrap">O04<a name="cs-admission-discharge-event-hl7v2-O04"> </a></td><td>ORD - Diet order acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O05<a name="cs-admission-discharge-event-hl7v2-O05"> </a></td><td>OMS - Stock requisition order</td><td/><td/></tr><tr><td style="white-space:nowrap">O06<a name="cs-admission-discharge-event-hl7v2-O06"> </a></td><td>ORS - Stock requisition acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O07<a name="cs-admission-discharge-event-hl7v2-O07"> </a></td><td>OMN - Non-stock requisition order</td><td/><td/></tr><tr><td style="white-space:nowrap">O08<a name="cs-admission-discharge-event-hl7v2-O08"> </a></td><td>ORN - Non-stock requisition acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O09<a name="cs-admission-discharge-event-hl7v2-O09"> </a></td><td>OMP - Pharmacy/treatment order</td><td/><td/></tr><tr><td style="white-space:nowrap">O10<a name="cs-admission-discharge-event-hl7v2-O10"> </a></td><td>ORP - Pharmacy/treatment order acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O11<a name="cs-admission-discharge-event-hl7v2-O11"> </a></td><td>RDE - Pharmacy/treatment encoded order</td><td/><td/></tr><tr><td style="white-space:nowrap">O12<a name="cs-admission-discharge-event-hl7v2-O12"> </a></td><td>RRE - Pharmacy/treatment encoded order acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O13<a name="cs-admission-discharge-event-hl7v2-O13"> </a></td><td>RDS - Pharmacy/treatment dispense</td><td/><td/></tr><tr><td style="white-space:nowrap">O14<a name="cs-admission-discharge-event-hl7v2-O14"> </a></td><td>RRD - Pharmacy/treatment dispense acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O15<a name="cs-admission-discharge-event-hl7v2-O15"> </a></td><td>RGV - Pharmacy/treatment give</td><td/><td/></tr><tr><td style="white-space:nowrap">O16<a name="cs-admission-discharge-event-hl7v2-O16"> </a></td><td>RRG - Pharmacy/treatment give acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O17<a name="cs-admission-discharge-event-hl7v2-O17"> </a></td><td>RAS - Pharmacy/treatment administration</td><td/><td/></tr><tr><td style="white-space:nowrap">O18<a name="cs-admission-discharge-event-hl7v2-O18"> </a></td><td>RRA - Pharmacy/treatment administration acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O19<a name="cs-admission-discharge-event-hl7v2-O19"> </a></td><td>OMG - General clinical order</td><td/><td/></tr><tr><td style="white-space:nowrap">O20<a name="cs-admission-discharge-event-hl7v2-O20"> </a></td><td>ORG/ORL - General clinical order response</td><td/><td/></tr><tr><td style="white-space:nowrap">O21<a name="cs-admission-discharge-event-hl7v2-O21"> </a></td><td>OML - Laboratory order</td><td/><td/></tr><tr><td style="white-space:nowrap">O22<a name="cs-admission-discharge-event-hl7v2-O22"> </a></td><td>ORL - General laboratory order response message to any OML</td><td/><td/></tr><tr><td style="white-space:nowrap">O23<a name="cs-admission-discharge-event-hl7v2-O23"> </a></td><td>OMI - Imaging order</td><td/><td/></tr><tr><td style="white-space:nowrap">O24<a name="cs-admission-discharge-event-hl7v2-O24"> </a></td><td>ORI - Imaging order response message to any OMI</td><td/><td/></tr><tr><td style="white-space:nowrap">O25<a name="cs-admission-discharge-event-hl7v2-O25"> </a></td><td>RDE - Pharmacy/treatment refill authorization request</td><td/><td/></tr><tr><td style="white-space:nowrap">O26<a name="cs-admission-discharge-event-hl7v2-O26"> </a></td><td>RRE - Pharmacy/Treatment Refill Authorization Acknowledgement</td><td/><td/></tr><tr><td style="white-space:nowrap">O27<a name="cs-admission-discharge-event-hl7v2-O27"> </a></td><td>OMB - Blood product order</td><td/><td/></tr><tr><td style="white-space:nowrap">O28<a name="cs-admission-discharge-event-hl7v2-O28"> </a></td><td>ORB - Blood product order acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O29<a name="cs-admission-discharge-event-hl7v2-O29"> </a></td><td>BPS - Blood product dispense status</td><td/><td/></tr><tr><td style="white-space:nowrap">O30<a name="cs-admission-discharge-event-hl7v2-O30"> </a></td><td>BRP - Blood product dispense status acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O31<a name="cs-admission-discharge-event-hl7v2-O31"> </a></td><td>BTS - Blood product transfusion/disposition</td><td/><td/></tr><tr><td style="white-space:nowrap">O32<a name="cs-admission-discharge-event-hl7v2-O32"> </a></td><td>BRT - Blood product transfusion/disposition acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O33<a name="cs-admission-discharge-event-hl7v2-O33"> </a></td><td>OML - Laboratory order for multiple orders related to a single specimen</td><td/><td/></tr><tr><td style="white-space:nowrap">O34<a name="cs-admission-discharge-event-hl7v2-O34"> </a></td><td>ORL - Laboratory order response message to a multiple order related to single specimen OML</td><td/><td/></tr><tr><td style="white-space:nowrap">O35<a name="cs-admission-discharge-event-hl7v2-O35"> </a></td><td>OML - Laboratory order for multiple orders related to a single container of a specimen</td><td/><td/></tr><tr><td style="white-space:nowrap">O36<a name="cs-admission-discharge-event-hl7v2-O36"> </a></td><td>ORL - Laboratory order response message to a single container of a specimen OML</td><td/><td/></tr><tr><td style="white-space:nowrap">O37<a name="cs-admission-discharge-event-hl7v2-O37"> </a></td><td>OPL - Population/Location-Based Laboratory Order Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O38<a name="cs-admission-discharge-event-hl7v2-O38"> </a></td><td>OPR - Population/Location-Based Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O39<a name="cs-admission-discharge-event-hl7v2-O39"> </a></td><td>Specimen shipment centric laboratory order</td><td/><td/></tr><tr><td style="white-space:nowrap">O40<a name="cs-admission-discharge-event-hl7v2-O40"> </a></td><td>Specimen Shipment Centric Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O41<a name="cs-admission-discharge-event-hl7v2-O41"> </a></td><td>DBC - Create Donor Record Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O42<a name="cs-admission-discharge-event-hl7v2-O42"> </a></td><td>DBU - Update Donor Record Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O43<a name="cs-admission-discharge-event-hl7v2-O43"> </a></td><td>General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O44<a name="cs-admission-discharge-event-hl7v2-O44"> </a></td><td>Donor Registration - Minimal Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O45<a name="cs-admission-discharge-event-hl7v2-O45"> </a></td><td>Donor Eligibility Observations Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O46<a name="cs-admission-discharge-event-hl7v2-O46"> </a></td><td>Donor Eligiblity Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O47<a name="cs-admission-discharge-event-hl7v2-O47"> </a></td><td>Donor Request to Collect Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O48<a name="cs-admission-discharge-event-hl7v2-O48"> </a></td><td>Donation Procedure Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O49<a name="cs-admission-discharge-event-hl7v2-O49"> </a></td><td>Pharmacy/Treatment Dispense Request Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O50<a name="cs-admission-discharge-event-hl7v2-O50"> </a></td><td>Pharmacy/Treatment Encoded Order Acknowledgment</td><td/><td/></tr><tr><td style="white-space:nowrap">O51<a name="cs-admission-discharge-event-hl7v2-O51"> </a></td><td>OSU – Order Status Update</td><td/><td/></tr><tr><td style="white-space:nowrap">O52<a name="cs-admission-discharge-event-hl7v2-O52"> </a></td><td>OSU – Order Status Update Acknowledgement</td><td/><td/></tr><tr><td style="white-space:nowrap">O53<a name="cs-admission-discharge-event-hl7v2-O53"> </a></td><td>ORL - General Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style="white-space:nowrap">O54<a name="cs-admission-discharge-event-hl7v2-O54"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)</td><td/><td/></tr><tr><td style="white-space:nowrap">O55<a name="cs-admission-discharge-event-hl7v2-O55"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)</td><td/><td/></tr><tr><td style="white-space:nowrap">O56<a name="cs-admission-discharge-event-hl7v2-O56"> </a></td><td>ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style="white-space:nowrap">O57<a name="cs-admission-discharge-event-hl7v2-O57"> </a></td><td>OMQ- General Order Message with Document Payload</td><td/><td/></tr><tr><td style="white-space:nowrap">O58<a name="cs-admission-discharge-event-hl7v2-O58"> </a></td><td>ORX - General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style="white-space:nowrap">O59<a name="cs-admission-discharge-event-hl7v2-O59"> </a></td><td>OML - Laboratory order for additional work up</td><td/><td/></tr><tr><td style="white-space:nowrap">P01<a name="cs-admission-discharge-event-hl7v2-P01"> </a></td><td>BAR/ACK - Add patient accounts</td><td/><td/></tr><tr><td style="white-space:nowrap">P02<a name="cs-admission-discharge-event-hl7v2-P02"> </a></td><td>BAR/ACK - Purge patient accounts</td><td/><td/></tr><tr><td style="white-space:nowrap">P03<a name="cs-admission-discharge-event-hl7v2-P03"> </a></td><td>DFT/ACK - Post detail financial transaction</td><td/><td/></tr><tr><td style="white-space:nowrap">P04<a name="cs-admission-discharge-event-hl7v2-P04"> </a></td><td>QRY/DSP - Generate bill and A/R statements</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">P05<a name="cs-admission-discharge-event-hl7v2-P05"> </a></td><td>BAR/ACK - Update account</td><td/><td/></tr><tr><td style="white-space:nowrap">P06<a name="cs-admission-discharge-event-hl7v2-P06"> </a></td><td>BAR/ACK - End account</td><td/><td/></tr><tr><td style="white-space:nowrap">P07<a name="cs-admission-discharge-event-hl7v2-P07"> </a></td><td>PEX - Unsolicited initial individual product experience report</td><td/><td/></tr><tr><td style="white-space:nowrap">P08<a name="cs-admission-discharge-event-hl7v2-P08"> </a></td><td>PEX - Unsolicited update individual product experience report</td><td/><td/></tr><tr><td style="white-space:nowrap">P09<a name="cs-admission-discharge-event-hl7v2-P09"> </a></td><td>SUR - Summary product experience report</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">P10<a name="cs-admission-discharge-event-hl7v2-P10"> </a></td><td>BAR/ACK -Transmit Ambulatory Payment  Classification(APC)</td><td/><td/></tr><tr><td style="white-space:nowrap">P11<a name="cs-admission-discharge-event-hl7v2-P11"> </a></td><td>DFT/ACK - Post Detail Financial Transactions - New</td><td/><td/></tr><tr><td style="white-space:nowrap">P12<a name="cs-admission-discharge-event-hl7v2-P12"> </a></td><td>BAR/ACK - Update Diagnosis/Procedure</td><td/><td/></tr><tr><td style="white-space:nowrap">PC1<a name="cs-admission-discharge-event-hl7v2-PC1"> </a></td><td>PPR - PC/ problem add</td><td/><td/></tr><tr><td style="white-space:nowrap">PC2<a name="cs-admission-discharge-event-hl7v2-PC2"> </a></td><td>PPR - PC/ problem update</td><td/><td/></tr><tr><td style="white-space:nowrap">PC3<a name="cs-admission-discharge-event-hl7v2-PC3"> </a></td><td>PPR - PC/ problem delete</td><td/><td/></tr><tr><td style="white-space:nowrap">PC4<a name="cs-admission-discharge-event-hl7v2-PC4"> </a></td><td>QRY - PC/ problem query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PC5<a name="cs-admission-discharge-event-hl7v2-PC5"> </a></td><td>PRR - PC/ problem response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PC6<a name="cs-admission-discharge-event-hl7v2-PC6"> </a></td><td>PGL - PC/ goal add</td><td/><td/></tr><tr><td style="white-space:nowrap">PC7<a name="cs-admission-discharge-event-hl7v2-PC7"> </a></td><td>PGL - PC/ goal update</td><td/><td/></tr><tr><td style="white-space:nowrap">PC8<a name="cs-admission-discharge-event-hl7v2-PC8"> </a></td><td>PGL - PC/ goal delete</td><td/><td/></tr><tr><td style="white-space:nowrap">PC9<a name="cs-admission-discharge-event-hl7v2-PC9"> </a></td><td>QRY - PC/ goal query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PCA<a name="cs-admission-discharge-event-hl7v2-PCA"> </a></td><td>PPV - PC/ goal response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PCB<a name="cs-admission-discharge-event-hl7v2-PCB"> </a></td><td>PPP - PC/ pathway (problem-oriented) add</td><td/><td/></tr><tr><td style="white-space:nowrap">PCC<a name="cs-admission-discharge-event-hl7v2-PCC"> </a></td><td>PPP - PC/ pathway (problem-oriented) update</td><td/><td/></tr><tr><td style="white-space:nowrap">PCD<a name="cs-admission-discharge-event-hl7v2-PCD"> </a></td><td>PPP - PC/ pathway (problem-oriented) delete</td><td/><td/></tr><tr><td style="white-space:nowrap">PCE<a name="cs-admission-discharge-event-hl7v2-PCE"> </a></td><td>QRY - PC/ pathway (problem-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PCF<a name="cs-admission-discharge-event-hl7v2-PCF"> </a></td><td>PTR - PC/ pathway (problem-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PCG<a name="cs-admission-discharge-event-hl7v2-PCG"> </a></td><td>PPG - PC/ pathway (goal-oriented) add</td><td/><td/></tr><tr><td style="white-space:nowrap">PCH<a name="cs-admission-discharge-event-hl7v2-PCH"> </a></td><td>PPG - PC/ pathway (goal-oriented) update</td><td/><td/></tr><tr><td style="white-space:nowrap">PCJ<a name="cs-admission-discharge-event-hl7v2-PCJ"> </a></td><td>PPG - PC/ pathway (goal-oriented) delete</td><td/><td/></tr><tr><td style="white-space:nowrap">PCK<a name="cs-admission-discharge-event-hl7v2-PCK"> </a></td><td>QRY - PC/ pathway (goal-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">PCL<a name="cs-admission-discharge-event-hl7v2-PCL"> </a></td><td>PPT - PC/ pathway (goal-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style="white-space:nowrap">Q01<a name="cs-admission-discharge-event-hl7v2-Q01"> </a></td><td>QRY/DSR - Query sent for immediate response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q02<a name="cs-admission-discharge-event-hl7v2-Q02"> </a></td><td>QRY/QCK - Query sent for deferred response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q03<a name="cs-admission-discharge-event-hl7v2-Q03"> </a></td><td>DSR/ACK - Deferred response to a query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q04<a name="cs-admission-discharge-event-hl7v2-Q04"> </a></td><td>EQQ - Embedded query language query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">Q05<a name="cs-admission-discharge-event-hl7v2-Q05"> </a></td><td>UDM/ACK - Unsolicited display update message</td><td/><td/></tr><tr><td style="white-space:nowrap">Q06<a name="cs-admission-discharge-event-hl7v2-Q06"> </a></td><td>OSQ/OSR - Query for order status</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q07<a name="cs-admission-discharge-event-hl7v2-Q07"> </a></td><td>VQQ - Virtual table query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">Q08<a name="cs-admission-discharge-event-hl7v2-Q08"> </a></td><td>SPQ - Stored procedure request</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">Q09<a name="cs-admission-discharge-event-hl7v2-Q09"> </a></td><td>RQQ - event replay query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">Q11<a name="cs-admission-discharge-event-hl7v2-Q11"> </a></td><td>QBP - Query by parameter requesting an RSP segment pattern response</td><td/><td/></tr><tr><td style="white-space:nowrap">Q13<a name="cs-admission-discharge-event-hl7v2-Q13"> </a></td><td>QBP - Query by parameter requesting an  RTB - tabular response</td><td/><td/></tr><tr><td style="white-space:nowrap">Q15<a name="cs-admission-discharge-event-hl7v2-Q15"> </a></td><td>QBP - Query by parameter requesting an RDY display response</td><td/><td/></tr><tr><td style="white-space:nowrap">Q16<a name="cs-admission-discharge-event-hl7v2-Q16"> </a></td><td>QSB - Create subscription</td><td/><td/></tr><tr><td style="white-space:nowrap">Q17<a name="cs-admission-discharge-event-hl7v2-Q17"> </a></td><td>QVR - Query for previous events</td><td/><td/></tr><tr><td style="white-space:nowrap">Q21<a name="cs-admission-discharge-event-hl7v2-Q21"> </a></td><td>QBP - Get person demographics</td><td/><td/></tr><tr><td style="white-space:nowrap">Q22<a name="cs-admission-discharge-event-hl7v2-Q22"> </a></td><td>QBP - Find candidates</td><td/><td/></tr><tr><td style="white-space:nowrap">Q23<a name="cs-admission-discharge-event-hl7v2-Q23"> </a></td><td>QBP - Get corresponding identifiers</td><td/><td/></tr><tr><td style="white-space:nowrap">Q24<a name="cs-admission-discharge-event-hl7v2-Q24"> </a></td><td>QBP - Allocate identifiers</td><td/><td/></tr><tr><td style="white-space:nowrap">Q25<a name="cs-admission-discharge-event-hl7v2-Q25"> </a></td><td>QBP - Personnel Information by Segment Query</td><td/><td/></tr><tr><td style="white-space:nowrap">Q26<a name="cs-admission-discharge-event-hl7v2-Q26"> </a></td><td>ROR - Pharmacy/treatment order response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q27<a name="cs-admission-discharge-event-hl7v2-Q27"> </a></td><td>RAR - Pharmacy/treatment administration information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q28<a name="cs-admission-discharge-event-hl7v2-Q28"> </a></td><td>RDR - Pharmacy/treatment dispense information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q29<a name="cs-admission-discharge-event-hl7v2-Q29"> </a></td><td>RER - Pharmacy/treatment encoded order information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q30<a name="cs-admission-discharge-event-hl7v2-Q30"> </a></td><td>RGR - Pharmacy/treatment dose information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">Q31<a name="cs-admission-discharge-event-hl7v2-Q31"> </a></td><td>QBP Query Dispense history</td><td/><td/></tr><tr><td style="white-space:nowrap">Q32<a name="cs-admission-discharge-event-hl7v2-Q32"> </a></td><td>Find Candidates including Visit Information</td><td/><td/></tr><tr><td style="white-space:nowrap">Q33<a name="cs-admission-discharge-event-hl7v2-Q33"> </a></td><td>QBP - Get Donor Record Candidates</td><td/><td/></tr><tr><td style="white-space:nowrap">Q34<a name="cs-admission-discharge-event-hl7v2-Q34"> </a></td><td>QBP - Get Donor Record</td><td/><td/></tr><tr><td style="white-space:nowrap">R01<a name="cs-admission-discharge-event-hl7v2-R01"> </a></td><td>ORU/ACK - Unsolicited transmission of an observation message</td><td/><td/></tr><tr><td style="white-space:nowrap">R02<a name="cs-admission-discharge-event-hl7v2-R02"> </a></td><td>QRY - Query for results of observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">R03<a name="cs-admission-discharge-event-hl7v2-R03"> </a></td><td>QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">R04<a name="cs-admission-discharge-event-hl7v2-R04"> </a></td><td>ORF - Response to query; transmission of requested observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">R05<a name="cs-admission-discharge-event-hl7v2-R05"> </a></td><td>QRY/DSR - query for display results (See Q01)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">R06<a name="cs-admission-discharge-event-hl7v2-R06"> </a></td><td>UDM - unsolicited update/display results (See Q05)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">R07<a name="cs-admission-discharge-event-hl7v2-R07"> </a></td><td>EDR - Enhanced Display Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">R08<a name="cs-admission-discharge-event-hl7v2-R08"> </a></td><td>TBR - Tabular Data Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">R09<a name="cs-admission-discharge-event-hl7v2-R09"> </a></td><td>ERP - Event Replay Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style="white-space:nowrap">R0R<a name="cs-admission-discharge-event-hl7v2-R0R"> </a></td><td>R0R - Pharmacy prescription order query response</td><td>deprecated</td><td>1999-05</td></tr><tr><td style="white-space:nowrap">R21<a name="cs-admission-discharge-event-hl7v2-R21"> </a></td><td>OUL - Unsolicited laboratory observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">R22<a name="cs-admission-discharge-event-hl7v2-R22"> </a></td><td>OUL - Unsolicited Specimen Oriented Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R23<a name="cs-admission-discharge-event-hl7v2-R23"> </a></td><td>OUL - Unsolicited Specimen Container Oriented Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R24<a name="cs-admission-discharge-event-hl7v2-R24"> </a></td><td>OUL - Unsolicited Order Oriented Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R25<a name="cs-admission-discharge-event-hl7v2-R25"> </a></td><td>OPU - Unsolicited Population/Location-Based Laboratory Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R26<a name="cs-admission-discharge-event-hl7v2-R26"> </a></td><td>OSM - Unsolicited Specimen Shipment Manifest Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R30<a name="cs-admission-discharge-event-hl7v2-R30"> </a></td><td>ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order</td><td/><td/></tr><tr><td style="white-space:nowrap">R31<a name="cs-admission-discharge-event-hl7v2-R31"> </a></td><td>ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order</td><td/><td/></tr><tr><td style="white-space:nowrap">R32<a name="cs-admission-discharge-event-hl7v2-R32"> </a></td><td>ORU - Unsolicited Pre-Ordered Point-Of-Care Observation</td><td/><td/></tr><tr><td style="white-space:nowrap">R33<a name="cs-admission-discharge-event-hl7v2-R33"> </a></td><td>ORA - Observation Report Acknowledgement</td><td/><td/></tr><tr><td style="white-space:nowrap">R40<a name="cs-admission-discharge-event-hl7v2-R40"> </a></td><td>ORU - Unsolicited Report Alarm</td><td/><td/></tr><tr><td style="white-space:nowrap">R41<a name="cs-admission-discharge-event-hl7v2-R41"> </a></td><td>Observation Report Alert Acknowledgement</td><td/><td/></tr><tr><td style="white-space:nowrap">R42<a name="cs-admission-discharge-event-hl7v2-R42"> </a></td><td>ORU – Unsolicited Device Event Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">R43<a name="cs-admission-discharge-event-hl7v2-R43"> </a></td><td>ORU – Unsolicited Patient-Device Association Observation Message</td><td/><td/></tr><tr><td style="white-space:nowrap">RAR<a name="cs-admission-discharge-event-hl7v2-RAR"> </a></td><td>RAR - Pharmacy administration information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">RDR<a name="cs-admission-discharge-event-hl7v2-RDR"> </a></td><td>RDR - Pharmacy dispense information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">RER<a name="cs-admission-discharge-event-hl7v2-RER"> </a></td><td>RER - Pharmacy encoded order information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">RGR<a name="cs-admission-discharge-event-hl7v2-RGR"> </a></td><td>RGR - Pharmacy dose information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style="white-space:nowrap">ROR<a name="cs-admission-discharge-event-hl7v2-ROR"> </a></td><td>ROR - Pharmacy prescription order query response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">S01<a name="cs-admission-discharge-event-hl7v2-S01"> </a></td><td>SRM/SRR - Request new appointment booking</td><td/><td/></tr><tr><td style="white-space:nowrap">S02<a name="cs-admission-discharge-event-hl7v2-S02"> </a></td><td>SRM/SRR - Request appointment rescheduling</td><td/><td/></tr><tr><td style="white-space:nowrap">S03<a name="cs-admission-discharge-event-hl7v2-S03"> </a></td><td>SRM/SRR - Request appointment modification</td><td/><td/></tr><tr><td style="white-space:nowrap">S04<a name="cs-admission-discharge-event-hl7v2-S04"> </a></td><td>SRM/SRR - Request appointment cancellation</td><td/><td/></tr><tr><td style="white-space:nowrap">S05<a name="cs-admission-discharge-event-hl7v2-S05"> </a></td><td>SRM/SRR - Request appointment discontinuation</td><td/><td/></tr><tr><td style="white-space:nowrap">S06<a name="cs-admission-discharge-event-hl7v2-S06"> </a></td><td>SRM/SRR - Request appointment deletion</td><td/><td/></tr><tr><td style="white-space:nowrap">S07<a name="cs-admission-discharge-event-hl7v2-S07"> </a></td><td>SRM/SRR - Request addition of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S08<a name="cs-admission-discharge-event-hl7v2-S08"> </a></td><td>SRM/SRR - Request modification of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S09<a name="cs-admission-discharge-event-hl7v2-S09"> </a></td><td>SRM/SRR - Request cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S10<a name="cs-admission-discharge-event-hl7v2-S10"> </a></td><td>SRM/SRR - Request discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S11<a name="cs-admission-discharge-event-hl7v2-S11"> </a></td><td>SRM/SRR - Request deletion of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S12<a name="cs-admission-discharge-event-hl7v2-S12"> </a></td><td>SIU/ACK - Notification of new appointment booking</td><td/><td/></tr><tr><td style="white-space:nowrap">S13<a name="cs-admission-discharge-event-hl7v2-S13"> </a></td><td>SIU/ACK - Notification of appointment rescheduling</td><td/><td/></tr><tr><td style="white-space:nowrap">S14<a name="cs-admission-discharge-event-hl7v2-S14"> </a></td><td>SIU/ACK - Notification of appointment modification</td><td/><td/></tr><tr><td style="white-space:nowrap">S15<a name="cs-admission-discharge-event-hl7v2-S15"> </a></td><td>SIU/ACK - Notification of appointment cancellation</td><td/><td/></tr><tr><td style="white-space:nowrap">S16<a name="cs-admission-discharge-event-hl7v2-S16"> </a></td><td>SIU/ACK - Notification of appointment discontinuation</td><td/><td/></tr><tr><td style="white-space:nowrap">S17<a name="cs-admission-discharge-event-hl7v2-S17"> </a></td><td>SIU/ACK - Notification of appointment deletion</td><td/><td/></tr><tr><td style="white-space:nowrap">S18<a name="cs-admission-discharge-event-hl7v2-S18"> </a></td><td>SIU/ACK - Notification of addition of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S19<a name="cs-admission-discharge-event-hl7v2-S19"> </a></td><td>SIU/ACK - Notification of modification of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S20<a name="cs-admission-discharge-event-hl7v2-S20"> </a></td><td>SIU/ACK - Notification of cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S21<a name="cs-admission-discharge-event-hl7v2-S21"> </a></td><td>SIU/ACK - Notification of discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S22<a name="cs-admission-discharge-event-hl7v2-S22"> </a></td><td>SIU/ACK - Notification of deletion of service/resource on appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S23<a name="cs-admission-discharge-event-hl7v2-S23"> </a></td><td>SIU/ACK - Notification of blocked schedule time slot(s)</td><td/><td/></tr><tr><td style="white-space:nowrap">S24<a name="cs-admission-discharge-event-hl7v2-S24"> </a></td><td>SIU/ACK - Notification of opened (&quot;unblocked&quot;) schedule time slot(s)</td><td/><td/></tr><tr><td style="white-space:nowrap">S25<a name="cs-admission-discharge-event-hl7v2-S25"> </a></td><td>SQM/SQR - Schedule query message and response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">S26<a name="cs-admission-discharge-event-hl7v2-S26"> </a></td><td>SIU/ACK Notification that patient did not show up for schedule appointment</td><td/><td/></tr><tr><td style="white-space:nowrap">S27<a name="cs-admission-discharge-event-hl7v2-S27"> </a></td><td>SIU/ACK - Broadcast Notification of Scheduled Appointments</td><td/><td/></tr><tr><td style="white-space:nowrap">S28<a name="cs-admission-discharge-event-hl7v2-S28"> </a></td><td>SLR/SLS - Request new sterilization lot</td><td/><td/></tr><tr><td style="white-space:nowrap">S29<a name="cs-admission-discharge-event-hl7v2-S29"> </a></td><td>SLR/SLS - Request Sterilization lot deletion</td><td/><td/></tr><tr><td style="white-space:nowrap">S30<a name="cs-admission-discharge-event-hl7v2-S30"> </a></td><td>STI/STS - Request item</td><td/><td/></tr><tr><td style="white-space:nowrap">S31<a name="cs-admission-discharge-event-hl7v2-S31"> </a></td><td>SDR/SDS - Request anti-microbial device data</td><td/><td/></tr><tr><td style="white-space:nowrap">S32<a name="cs-admission-discharge-event-hl7v2-S32"> </a></td><td>SMD/SMS - Request anti-microbial device cycle data</td><td/><td/></tr><tr><td style="white-space:nowrap">S33<a name="cs-admission-discharge-event-hl7v2-S33"> </a></td><td>STC/ACK - Notification of sterilization configuration</td><td/><td/></tr><tr><td style="white-space:nowrap">S34<a name="cs-admission-discharge-event-hl7v2-S34"> </a></td><td>SLN/ACK - Notification of sterilization lot</td><td/><td/></tr><tr><td style="white-space:nowrap">S35<a name="cs-admission-discharge-event-hl7v2-S35"> </a></td><td>SLN/ACK - Notification of sterilization lot deletion</td><td/><td/></tr><tr><td style="white-space:nowrap">S36<a name="cs-admission-discharge-event-hl7v2-S36"> </a></td><td>SDN/ACK - Notification of anti-microbial device data</td><td/><td/></tr><tr><td style="white-space:nowrap">S37<a name="cs-admission-discharge-event-hl7v2-S37"> </a></td><td>SCN/ACK - Notification of anti-microbial device cycle data</td><td/><td/></tr><tr><td style="white-space:nowrap">T01<a name="cs-admission-discharge-event-hl7v2-T01"> </a></td><td>MDM/ACK - Original document notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T02<a name="cs-admission-discharge-event-hl7v2-T02"> </a></td><td>MDM/ACK - Original document notification and content</td><td/><td/></tr><tr><td style="white-space:nowrap">T03<a name="cs-admission-discharge-event-hl7v2-T03"> </a></td><td>MDM/ACK - Document status change notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T04<a name="cs-admission-discharge-event-hl7v2-T04"> </a></td><td>MDM/ACK - Document status change notification and content</td><td/><td/></tr><tr><td style="white-space:nowrap">T05<a name="cs-admission-discharge-event-hl7v2-T05"> </a></td><td>MDM/ACK - Document addendum notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T06<a name="cs-admission-discharge-event-hl7v2-T06"> </a></td><td>MDM/ACK - Document addendum notification and content</td><td/><td/></tr><tr><td style="white-space:nowrap">T07<a name="cs-admission-discharge-event-hl7v2-T07"> </a></td><td>MDM/ACK - Document edit notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T08<a name="cs-admission-discharge-event-hl7v2-T08"> </a></td><td>MDM/ACK - Document edit notification and content</td><td/><td/></tr><tr><td style="white-space:nowrap">T09<a name="cs-admission-discharge-event-hl7v2-T09"> </a></td><td>MDM/ACK - Document replacement notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T10<a name="cs-admission-discharge-event-hl7v2-T10"> </a></td><td>MDM/ACK - Document replacement notification and content</td><td/><td/></tr><tr><td style="white-space:nowrap">T11<a name="cs-admission-discharge-event-hl7v2-T11"> </a></td><td>MDM/ACK - Document cancel notification</td><td/><td/></tr><tr><td style="white-space:nowrap">T12<a name="cs-admission-discharge-event-hl7v2-T12"> </a></td><td>QRY/DOC - Document query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">U01<a name="cs-admission-discharge-event-hl7v2-U01"> </a></td><td>ESU/ACK - Automated equipment status update</td><td/><td/></tr><tr><td style="white-space:nowrap">U02<a name="cs-admission-discharge-event-hl7v2-U02"> </a></td><td>ESR/ACK - Automated equipment status request</td><td/><td/></tr><tr><td style="white-space:nowrap">U03<a name="cs-admission-discharge-event-hl7v2-U03"> </a></td><td>SSU/ACK - Specimen status update</td><td/><td/></tr><tr><td style="white-space:nowrap">U04<a name="cs-admission-discharge-event-hl7v2-U04"> </a></td><td>SSR/ACK - specimen status request</td><td/><td/></tr><tr><td style="white-space:nowrap">U05<a name="cs-admission-discharge-event-hl7v2-U05"> </a></td><td>INU/ACK  - Automated equipment inventory update</td><td/><td/></tr><tr><td style="white-space:nowrap">U06<a name="cs-admission-discharge-event-hl7v2-U06"> </a></td><td>INR/ACK - Automated equipment inventory request</td><td/><td/></tr><tr><td style="white-space:nowrap">U07<a name="cs-admission-discharge-event-hl7v2-U07"> </a></td><td>EAC/ACK - Automated equipment command</td><td/><td/></tr><tr><td style="white-space:nowrap">U08<a name="cs-admission-discharge-event-hl7v2-U08"> </a></td><td>EAR/ACK - Automated equipment response</td><td/><td/></tr><tr><td style="white-space:nowrap">U09<a name="cs-admission-discharge-event-hl7v2-U09"> </a></td><td>EAN/ACK - Automated equipment notification</td><td/><td/></tr><tr><td style="white-space:nowrap">U10<a name="cs-admission-discharge-event-hl7v2-U10"> </a></td><td>TCU/ACK - Automated equipment test code settings update</td><td/><td/></tr><tr><td style="white-space:nowrap">U11<a name="cs-admission-discharge-event-hl7v2-U11"> </a></td><td>TCR/ACK - Automated equipment test code settings request</td><td/><td/></tr><tr><td style="white-space:nowrap">U12<a name="cs-admission-discharge-event-hl7v2-U12"> </a></td><td>LSU/ACK - Automated equipment log/service update</td><td/><td/></tr><tr><td style="white-space:nowrap">U13<a name="cs-admission-discharge-event-hl7v2-U13"> </a></td><td>LSR/ACK - Automated equipment log/service request</td><td/><td/></tr><tr><td style="white-space:nowrap">U14<a name="cs-admission-discharge-event-hl7v2-U14"> </a></td><td>INR/ACK – Automated Equipment Inventory Request</td><td/><td/></tr><tr><td style="white-space:nowrap">V01<a name="cs-admission-discharge-event-hl7v2-V01"> </a></td><td>VXQ - Query for vaccination record</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">V02<a name="cs-admission-discharge-event-hl7v2-V02"> </a></td><td>VXX - Response to vaccination query returning multiple PID matches</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">V03<a name="cs-admission-discharge-event-hl7v2-V03"> </a></td><td>VXR - Vaccination record response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">V04<a name="cs-admission-discharge-event-hl7v2-V04"> </a></td><td>VXU - Unsolicited vaccination record update</td><td/><td/></tr><tr><td style="white-space:nowrap">Varies<a name="cs-admission-discharge-event-hl7v2-Varies"> </a></td><td>MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)</td><td/><td/></tr><tr><td style="white-space:nowrap">W01<a name="cs-admission-discharge-event-hl7v2-W01"> </a></td><td>ORU - Waveform result, unsolicited transmission of requested information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">W02<a name="cs-admission-discharge-event-hl7v2-W02"> </a></td><td>QRF - Waveform result, response to query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style="white-space:nowrap">X01<a name="cs-admission-discharge-event-hl7v2-X01"> </a></td><td>PEX - Product experience</td><td>deprecated</td><td>1997-03</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2"/>
+  <name value="CosmosHAdmissionDischargeEventHl7v2CS"/>
+  <title value="入退院区分：v2 EVENT TYPE CODE"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="368"/>
+  <property>
+    <code value="source-7"/>
+    <description value="属性:status"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-8"/>
+    <description value="属性:deprecationDate"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="A01"/>
+    <display value="ADT/ACK - Admit/visit notification"/>
+  </concept>
+  <concept>
+    <code value="A02"/>
+    <display value="ADT/ACK - Transfer a patient"/>
+  </concept>
+  <concept>
+    <code value="A03"/>
+    <display value="ADT/ACK -  Discharge/end visit"/>
+  </concept>
+  <concept>
+    <code value="A04"/>
+    <display value="ADT/ACK -  Register a patient"/>
+  </concept>
+  <concept>
+    <code value="A05"/>
+    <display value="ADT/ACK -  Pre-admit a patient"/>
+  </concept>
+  <concept>
+    <code value="A06"/>
+    <display value="ADT/ACK -  Change an outpatient to an inpatient"/>
+  </concept>
+  <concept>
+    <code value="A07"/>
+    <display value="ADT/ACK -  Change an inpatient to an outpatient"/>
+  </concept>
+  <concept>
+    <code value="A08"/>
+    <display value="ADT/ACK -  Update patient information"/>
+  </concept>
+  <concept>
+    <code value="A09"/>
+    <display value="ADT/ACK -  Patient departing - tracking"/>
+  </concept>
+  <concept>
+    <code value="A10"/>
+    <display value="ADT/ACK -  Patient arriving - tracking"/>
+  </concept>
+  <concept>
+    <code value="A11"/>
+    <display value="ADT/ACK -  Cancel admit/visit notification"/>
+  </concept>
+  <concept>
+    <code value="A12"/>
+    <display value="ADT/ACK -  Cancel transfer"/>
+  </concept>
+  <concept>
+    <code value="A13"/>
+    <display value="ADT/ACK -  Cancel discharge/end visit"/>
+  </concept>
+  <concept>
+    <code value="A14"/>
+    <display value="ADT/ACK -  Pending admit"/>
+  </concept>
+  <concept>
+    <code value="A15"/>
+    <display value="ADT/ACK -  Pending transfer"/>
+  </concept>
+  <concept>
+    <code value="A16"/>
+    <display value="ADT/ACK -  Pending discharge"/>
+  </concept>
+  <concept>
+    <code value="A17"/>
+    <display value="ADT/ACK -  Swap patients"/>
+  </concept>
+  <concept>
+    <code value="A18"/>
+    <display value="ADT/ACK -  Merge patient information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A19"/>
+    <display value="QRY/ADR -  Patient query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A20"/>
+    <display value="ADT/ACK -  Bed status update"/>
+  </concept>
+  <concept>
+    <code value="A21"/>
+    <display value="ADT/ACK -  Patient goes on a &quot;leave of absence&quot;"/>
+  </concept>
+  <concept>
+    <code value="A22"/>
+    <display value="ADT/ACK -  Patient returns from a &quot;leave of absence&quot;"/>
+  </concept>
+  <concept>
+    <code value="A23"/>
+    <display value="ADT/ACK -  Delete a patient record"/>
+  </concept>
+  <concept>
+    <code value="A24"/>
+    <display value="ADT/ACK -  Link patient information"/>
+  </concept>
+  <concept>
+    <code value="A25"/>
+    <display value="ADT/ACK -  Cancel pending discharge"/>
+  </concept>
+  <concept>
+    <code value="A26"/>
+    <display value="ADT/ACK -  Cancel pending transfer"/>
+  </concept>
+  <concept>
+    <code value="A27"/>
+    <display value="ADT/ACK -  Cancel pending admit"/>
+  </concept>
+  <concept>
+    <code value="A28"/>
+    <display value="ADT/ACK -  Add person information"/>
+  </concept>
+  <concept>
+    <code value="A29"/>
+    <display value="ADT/ACK -  Delete person information"/>
+  </concept>
+  <concept>
+    <code value="A30"/>
+    <display value="ADT/ACK -  Merge person information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A31"/>
+    <display value="ADT/ACK -  Update person information"/>
+  </concept>
+  <concept>
+    <code value="A32"/>
+    <display value="ADT/ACK -  Cancel patient arriving - tracking"/>
+  </concept>
+  <concept>
+    <code value="A33"/>
+    <display value="ADT/ACK -  Cancel patient departing - tracking"/>
+  </concept>
+  <concept>
+    <code value="A34"/>
+    <display value="ADT/ACK -  Merge patient information - patient ID only"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A35"/>
+    <display value="ADT/ACK -  Merge patient information - account number only"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A36"/>
+    <display value="ADT/ACK -  Merge patient information - patient ID and account number"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A37"/>
+    <display value="ADT/ACK -  Unlink patient information"/>
+  </concept>
+  <concept>
+    <code value="A38"/>
+    <display value="ADT/ACK - Cancel pre-admit"/>
+  </concept>
+  <concept>
+    <code value="A39"/>
+    <display value="ADT/ACK - Merge person - patient ID"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A40"/>
+    <display value="ADT/ACK - Merge patient - patient identifier list"/>
+  </concept>
+  <concept>
+    <code value="A41"/>
+    <display value="ADT/ACK - Merge account - patient account number"/>
+  </concept>
+  <concept>
+    <code value="A42"/>
+    <display value="ADT/ACK - Merge visit - visit number"/>
+  </concept>
+  <concept>
+    <code value="A43"/>
+    <display value="ADT/ACK - Move patient information - patient identifier list"/>
+  </concept>
+  <concept>
+    <code value="A44"/>
+    <display value="ADT/ACK - Move account information - patient account number"/>
+  </concept>
+  <concept>
+    <code value="A45"/>
+    <display value="ADT/ACK - Move visit information - visit number"/>
+  </concept>
+  <concept>
+    <code value="A46"/>
+    <display value="ADT/ACK - Change patient ID"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A47"/>
+    <display value="ADT/ACK - Change patient identifier list"/>
+  </concept>
+  <concept>
+    <code value="A48"/>
+    <display value="ADT/ACK - Change alternate patient ID"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A49"/>
+    <display value="ADT/ACK - Change patient account number"/>
+  </concept>
+  <concept>
+    <code value="A50"/>
+    <display value="ADT/ACK - Change visit number"/>
+  </concept>
+  <concept>
+    <code value="A51"/>
+    <display value="ADT/ACK - Change alternate visit ID"/>
+  </concept>
+  <concept>
+    <code value="A52"/>
+    <display value="ADT/ACK - Cancel leave of absence for a patient"/>
+  </concept>
+  <concept>
+    <code value="A53"/>
+    <display value="ADT/ACK - Cancel patient returns from a leave of absence"/>
+  </concept>
+  <concept>
+    <code value="A54"/>
+    <display value="ADT/ACK - Change attending doctor"/>
+  </concept>
+  <concept>
+    <code value="A55"/>
+    <display value="ADT/ACK - Cancel change attending doctor"/>
+  </concept>
+  <concept>
+    <code value="A60"/>
+    <display value="ADT/ACK - Update allergy information"/>
+  </concept>
+  <concept>
+    <code value="A61"/>
+    <display value="ADT/ACK - Change consulting doctor"/>
+  </concept>
+  <concept>
+    <code value="A62"/>
+    <display value="ADT/ACK - Cancel change consulting doctor"/>
+  </concept>
+  <concept>
+    <code value="B01"/>
+    <display value="PMU/ACK - Add personnel record"/>
+  </concept>
+  <concept>
+    <code value="B02"/>
+    <display value="PMU/ACK - Update personnel record"/>
+  </concept>
+  <concept>
+    <code value="B03"/>
+    <display value="PMU/ACK - Delete personnel re cord"/>
+  </concept>
+  <concept>
+    <code value="B04"/>
+    <display value="PMU/ACK - Active practicing person"/>
+  </concept>
+  <concept>
+    <code value="B05"/>
+    <display value="PMU/ACK - Deactivate practicing person"/>
+  </concept>
+  <concept>
+    <code value="B06"/>
+    <display value="PMU/ACK - Terminate practicing person"/>
+  </concept>
+  <concept>
+    <code value="B07"/>
+    <display value="PMU/ACK - Grant Certificate/Permission"/>
+  </concept>
+  <concept>
+    <code value="B08"/>
+    <display value="PMU/ACK - Revoke Certificate/Permission"/>
+  </concept>
+  <concept>
+    <code value="C01"/>
+    <display value="CRM - Register a patient on a clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C02"/>
+    <display value="CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)"/>
+  </concept>
+  <concept>
+    <code value="C03"/>
+    <display value="CRM - Correct/update registration information"/>
+  </concept>
+  <concept>
+    <code value="C04"/>
+    <display value="CRM - Patient has gone off a clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C05"/>
+    <display value="CRM - Patient enters phase of clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C06"/>
+    <display value="CRM - Cancel patient entering a phase (clerical mistake)"/>
+  </concept>
+  <concept>
+    <code value="C07"/>
+    <display value="CRM - Correct/update phase information"/>
+  </concept>
+  <concept>
+    <code value="C08"/>
+    <display value="CRM - Patient has gone off phase of clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C09"/>
+    <display value="CSU - Automated time intervals for reporting, like monthly"/>
+  </concept>
+  <concept>
+    <code value="C10"/>
+    <display value="CSU - Patient completes the clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C11"/>
+    <display value="CSU - Patient completes a phase of the clinical trial"/>
+  </concept>
+  <concept>
+    <code value="C12"/>
+    <display value="CSU - Update/correction of patient order/result information"/>
+  </concept>
+  <concept>
+    <code value="CNQ"/>
+    <display value="Cancel Query"/>
+  </concept>
+  <concept>
+    <code value="E01"/>
+    <display value="Submit HealthCare Services Invoice"/>
+  </concept>
+  <concept>
+    <code value="E02"/>
+    <display value="Cancel HealthCare Services Invoice"/>
+  </concept>
+  <concept>
+    <code value="E03"/>
+    <display value="HealthCare Services Invoice Status"/>
+  </concept>
+  <concept>
+    <code value="E04"/>
+    <display value="Re-Assess HealthCare Services Invoice Request"/>
+  </concept>
+  <concept>
+    <code value="E10"/>
+    <display value="Edit/Adjudication Results"/>
+  </concept>
+  <concept>
+    <code value="E12"/>
+    <display value="Request Additional Information"/>
+  </concept>
+  <concept>
+    <code value="E13"/>
+    <display value="Additional Information Response"/>
+  </concept>
+  <concept>
+    <code value="E15"/>
+    <display value="Payment/Remittance Advice"/>
+  </concept>
+  <concept>
+    <code value="E20"/>
+    <display value="Submit Authorization Request"/>
+  </concept>
+  <concept>
+    <code value="E21"/>
+    <display value="Cancel Authorization Request"/>
+  </concept>
+  <concept>
+    <code value="E22"/>
+    <display value="Authorization Request Status"/>
+  </concept>
+  <concept>
+    <code value="E24"/>
+    <display value="Authorization Response"/>
+  </concept>
+  <concept>
+    <code value="E30"/>
+    <display value="Submit Health Document related to Authorization Request"/>
+  </concept>
+  <concept>
+    <code value="E31"/>
+    <display value="Cancel Health Document related to Authorization Request"/>
+  </concept>
+  <concept>
+    <code value="I01"/>
+    <display value="RQI/RPI - Request for insurance information"/>
+  </concept>
+  <concept>
+    <code value="I02"/>
+    <display value="RQI/RPL - Request/receipt of patient selection display list"/>
+  </concept>
+  <concept>
+    <code value="I03"/>
+    <display value="RQI/RPR - Request/receipt of patient selection list"/>
+  </concept>
+  <concept>
+    <code value="I04"/>
+    <display value="RQD/RPI - Request for patient demographic data"/>
+  </concept>
+  <concept>
+    <code value="I05"/>
+    <display value="RQC/RCI - Request for patient clinical information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="I06"/>
+    <display value="RQC/RCL - Request/receipt of clinical data listing"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="I07"/>
+    <display value="PIN/ACK - Unsolicited insurance information"/>
+  </concept>
+  <concept>
+    <code value="I08"/>
+    <display value="RQA/RPA - Request for treatment authorization information"/>
+  </concept>
+  <concept>
+    <code value="I09"/>
+    <display value="RQA/RPA - Request for modification to an authorization"/>
+  </concept>
+  <concept>
+    <code value="I10"/>
+    <display value="RQA/RPA - Request for resubmission of an authorization"/>
+  </concept>
+  <concept>
+    <code value="I11"/>
+    <display value="RQA/RPA - Request for cancellation of an authorization"/>
+  </concept>
+  <concept>
+    <code value="I12"/>
+    <display value="REF/RRI - Patient referral"/>
+  </concept>
+  <concept>
+    <code value="I13"/>
+    <display value="REF/RRI - Modify patient referral"/>
+  </concept>
+  <concept>
+    <code value="I14"/>
+    <display value="REF/RRI - Cancel patient referral"/>
+  </concept>
+  <concept>
+    <code value="I15"/>
+    <display value="REF/RRI - Request patient referral status"/>
+  </concept>
+  <concept>
+    <code value="I16"/>
+    <display value="Collaborative Care Referral"/>
+  </concept>
+  <concept>
+    <code value="I17"/>
+    <display value="Modify Collaborative Care Referral"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="I18"/>
+    <display value="Cancel Collaborative Care Referral"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="I19"/>
+    <display value="Collaborative Care Query/Collaborative Care Query Update"/>
+  </concept>
+  <concept>
+    <code value="I20"/>
+    <display value="Asynchronous Collaborative Care Update"/>
+  </concept>
+  <concept>
+    <code value="I21"/>
+    <display value="Collaborative Care Message"/>
+  </concept>
+  <concept>
+    <code value="I22"/>
+    <display value="Collaborative Care Fetch / Collaborative Care Information"/>
+  </concept>
+  <concept>
+    <code value="J01"/>
+    <display value="QCN/ACK - Cancel query/acknowledge message"/>
+  </concept>
+  <concept>
+    <code value="J02"/>
+    <display value="QSX/ACK - Cancel subscription/acknowledge message"/>
+  </concept>
+  <concept>
+    <code value="K11"/>
+    <display value="RSP - Segment pattern response in response to QBP^Q11"/>
+  </concept>
+  <concept>
+    <code value="K13"/>
+    <display value="RTB - Tabular response in response to QBP^Q13"/>
+  </concept>
+  <concept>
+    <code value="K15"/>
+    <display value="RDY - Display response in response to QBP^Q15"/>
+  </concept>
+  <concept>
+    <code value="K21"/>
+    <display value="RSP - Get person demographics response"/>
+  </concept>
+  <concept>
+    <code value="K22"/>
+    <display value="RSP - Find candidates response"/>
+  </concept>
+  <concept>
+    <code value="K23"/>
+    <display value="RSP - Get corresponding identifiers response"/>
+  </concept>
+  <concept>
+    <code value="K24"/>
+    <display value="RSP - Allocate identifiers response"/>
+  </concept>
+  <concept>
+    <code value="K25"/>
+    <display value="RSP - Personnel Information by Segment Response"/>
+  </concept>
+  <concept>
+    <code value="K31"/>
+    <display value="RSP -Dispense History Response"/>
+  </concept>
+  <concept>
+    <code value="K32"/>
+    <display value="Find Candidates including Visit Information Response"/>
+  </concept>
+  <concept>
+    <code value="K33"/>
+    <display value="Get Donor Record Candidates Response Message"/>
+  </concept>
+  <concept>
+    <code value="K34"/>
+    <display value="Segment Pattern Response Message"/>
+  </concept>
+  <concept>
+    <code value="M01"/>
+    <display value="MFN/MFK - Master file not otherwise specified"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="M02"/>
+    <display value="MFN/MFK - Master file - staff practitioner"/>
+  </concept>
+  <concept>
+    <code value="M03"/>
+    <display value="MFN/MFK - Master file - test/observation"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="M04"/>
+    <display value="MFN/MFK - Master files charge description"/>
+  </concept>
+  <concept>
+    <code value="M05"/>
+    <display value="MFN/MFK - Patient location master file"/>
+  </concept>
+  <concept>
+    <code value="M06"/>
+    <display value="MFN/MFK - Clinical study with phases and schedules master file"/>
+  </concept>
+  <concept>
+    <code value="M07"/>
+    <display value="MFN/MFK - Clinical study without phases but with schedules master file"/>
+  </concept>
+  <concept>
+    <code value="M08"/>
+    <display value="MFN/MFK - Test/observation (numeric) master file"/>
+  </concept>
+  <concept>
+    <code value="M09"/>
+    <display value="MFN/MFK - Test/observation (categorical) master file"/>
+  </concept>
+  <concept>
+    <code value="M10"/>
+    <display value="MFN/MFK - Test /observation batteries master file"/>
+  </concept>
+  <concept>
+    <code value="M11"/>
+    <display value="MFN/MFK - Test/calculated observations master file"/>
+  </concept>
+  <concept>
+    <code value="M12"/>
+    <display value="MFN/MFK - Master file notification message"/>
+  </concept>
+  <concept>
+    <code value="M13"/>
+    <display value="MFN/MFK - Master file notification - general"/>
+  </concept>
+  <concept>
+    <code value="M14"/>
+    <display value="MFN/MFK - Master file notification - site defined"/>
+  </concept>
+  <concept>
+    <code value="M15"/>
+    <display value="MFN/MFK - Inventory item master file notification"/>
+  </concept>
+  <concept>
+    <code value="M16"/>
+    <display value="MFN/MFK - Master File Notification Inventory Item Enhanced"/>
+  </concept>
+  <concept>
+    <code value="M17"/>
+    <display value="DRG Master File Message"/>
+  </concept>
+  <concept>
+    <code value="M18"/>
+    <display value="MFN/MFK - Master file notification - Test/Observation (Payer)"/>
+  </concept>
+  <concept>
+    <code value="N01"/>
+    <display value="NMQ/NMR - Application management query message"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="N02"/>
+    <display value="NMD/ACK - Application management data message (unsolicited)"/>
+  </concept>
+  <concept>
+    <code value="O01"/>
+    <display value="ORM - Order message (also RDE, RDS, RGV, RAS)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="O02"/>
+    <display value="ORR - Order response (also RRE, RRD, RRG, RRA)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="O03"/>
+    <display value="OMD - Diet order"/>
+  </concept>
+  <concept>
+    <code value="O04"/>
+    <display value="ORD - Diet order acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O05"/>
+    <display value="OMS - Stock requisition order"/>
+  </concept>
+  <concept>
+    <code value="O06"/>
+    <display value="ORS - Stock requisition acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O07"/>
+    <display value="OMN - Non-stock requisition order"/>
+  </concept>
+  <concept>
+    <code value="O08"/>
+    <display value="ORN - Non-stock requisition acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O09"/>
+    <display value="OMP - Pharmacy/treatment order"/>
+  </concept>
+  <concept>
+    <code value="O10"/>
+    <display value="ORP - Pharmacy/treatment order acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O11"/>
+    <display value="RDE - Pharmacy/treatment encoded order"/>
+  </concept>
+  <concept>
+    <code value="O12"/>
+    <display value="RRE - Pharmacy/treatment encoded order acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O13"/>
+    <display value="RDS - Pharmacy/treatment dispense"/>
+  </concept>
+  <concept>
+    <code value="O14"/>
+    <display value="RRD - Pharmacy/treatment dispense acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O15"/>
+    <display value="RGV - Pharmacy/treatment give"/>
+  </concept>
+  <concept>
+    <code value="O16"/>
+    <display value="RRG - Pharmacy/treatment give acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O17"/>
+    <display value="RAS - Pharmacy/treatment administration"/>
+  </concept>
+  <concept>
+    <code value="O18"/>
+    <display value="RRA - Pharmacy/treatment administration acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O19"/>
+    <display value="OMG - General clinical order"/>
+  </concept>
+  <concept>
+    <code value="O20"/>
+    <display value="ORG/ORL - General clinical order response"/>
+  </concept>
+  <concept>
+    <code value="O21"/>
+    <display value="OML - Laboratory order"/>
+  </concept>
+  <concept>
+    <code value="O22"/>
+    <display value="ORL - General laboratory order response message to any OML"/>
+  </concept>
+  <concept>
+    <code value="O23"/>
+    <display value="OMI - Imaging order"/>
+  </concept>
+  <concept>
+    <code value="O24"/>
+    <display value="ORI - Imaging order response message to any OMI"/>
+  </concept>
+  <concept>
+    <code value="O25"/>
+    <display value="RDE - Pharmacy/treatment refill authorization request"/>
+  </concept>
+  <concept>
+    <code value="O26"/>
+    <display value="RRE - Pharmacy/Treatment Refill Authorization Acknowledgement"/>
+  </concept>
+  <concept>
+    <code value="O27"/>
+    <display value="OMB - Blood product order"/>
+  </concept>
+  <concept>
+    <code value="O28"/>
+    <display value="ORB - Blood product order acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O29"/>
+    <display value="BPS - Blood product dispense status"/>
+  </concept>
+  <concept>
+    <code value="O30"/>
+    <display value="BRP - Blood product dispense status acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O31"/>
+    <display value="BTS - Blood product transfusion/disposition"/>
+  </concept>
+  <concept>
+    <code value="O32"/>
+    <display value="BRT - Blood product transfusion/disposition acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O33"/>
+    <display value="OML - Laboratory order for multiple orders related to a single specimen"/>
+  </concept>
+  <concept>
+    <code value="O34"/>
+    <display value="ORL - Laboratory order response message to a multiple order related to single specimen OML"/>
+  </concept>
+  <concept>
+    <code value="O35"/>
+    <display value="OML - Laboratory order for multiple orders related to a single container of a specimen"/>
+  </concept>
+  <concept>
+    <code value="O36"/>
+    <display value="ORL - Laboratory order response message to a single container of a specimen OML"/>
+  </concept>
+  <concept>
+    <code value="O37"/>
+    <display value="OPL - Population/Location-Based Laboratory Order Message"/>
+  </concept>
+  <concept>
+    <code value="O38"/>
+    <display value="OPR - Population/Location-Based Laboratory Order Acknowledgment Message"/>
+  </concept>
+  <concept>
+    <code value="O39"/>
+    <display value="Specimen shipment centric laboratory order"/>
+  </concept>
+  <concept>
+    <code value="O40"/>
+    <display value="Specimen Shipment Centric Laboratory Order Acknowledgment Message"/>
+  </concept>
+  <concept>
+    <code value="O41"/>
+    <display value="DBC - Create Donor Record Message"/>
+  </concept>
+  <concept>
+    <code value="O42"/>
+    <display value="DBU - Update Donor Record Message"/>
+  </concept>
+  <concept>
+    <code value="O43"/>
+    <display value="General Order Message with Document Payload Acknowledgement Message"/>
+  </concept>
+  <concept>
+    <code value="O44"/>
+    <display value="Donor Registration - Minimal Message"/>
+  </concept>
+  <concept>
+    <code value="O45"/>
+    <display value="Donor Eligibility Observations Message"/>
+  </concept>
+  <concept>
+    <code value="O46"/>
+    <display value="Donor Eligiblity Message"/>
+  </concept>
+  <concept>
+    <code value="O47"/>
+    <display value="Donor Request to Collect Message"/>
+  </concept>
+  <concept>
+    <code value="O48"/>
+    <display value="Donation Procedure Message"/>
+  </concept>
+  <concept>
+    <code value="O49"/>
+    <display value="Pharmacy/Treatment Dispense Request Message"/>
+  </concept>
+  <concept>
+    <code value="O50"/>
+    <display value="Pharmacy/Treatment Encoded Order Acknowledgment"/>
+  </concept>
+  <concept>
+    <code value="O51"/>
+    <display value="OSU – Order Status Update"/>
+  </concept>
+  <concept>
+    <code value="O52"/>
+    <display value="OSU – Order Status Update Acknowledgement"/>
+  </concept>
+  <concept>
+    <code value="O53"/>
+    <display value="ORL - General Laboratory Order Acknowledgment Message (Patient Optional)"/>
+  </concept>
+  <concept>
+    <code value="O54"/>
+    <display value="ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)"/>
+  </concept>
+  <concept>
+    <code value="O55"/>
+    <display value="ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)"/>
+  </concept>
+  <concept>
+    <code value="O56"/>
+    <display value="ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)"/>
+  </concept>
+  <concept>
+    <code value="O57"/>
+    <display value="OMQ- General Order Message with Document Payload"/>
+  </concept>
+  <concept>
+    <code value="O58"/>
+    <display value="ORX - General Order Message with Document Payload Acknowledgement Message"/>
+  </concept>
+  <concept>
+    <code value="O59"/>
+    <display value="OML - Laboratory order for additional work up"/>
+  </concept>
+  <concept>
+    <code value="P01"/>
+    <display value="BAR/ACK - Add patient accounts"/>
+  </concept>
+  <concept>
+    <code value="P02"/>
+    <display value="BAR/ACK - Purge patient accounts"/>
+  </concept>
+  <concept>
+    <code value="P03"/>
+    <display value="DFT/ACK - Post detail financial transaction"/>
+  </concept>
+  <concept>
+    <code value="P04"/>
+    <display value="QRY/DSP - Generate bill and A/R statements"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="P05"/>
+    <display value="BAR/ACK - Update account"/>
+  </concept>
+  <concept>
+    <code value="P06"/>
+    <display value="BAR/ACK - End account"/>
+  </concept>
+  <concept>
+    <code value="P07"/>
+    <display value="PEX - Unsolicited initial individual product experience report"/>
+  </concept>
+  <concept>
+    <code value="P08"/>
+    <display value="PEX - Unsolicited update individual product experience report"/>
+  </concept>
+  <concept>
+    <code value="P09"/>
+    <display value="SUR - Summary product experience report"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="P10"/>
+    <display value="BAR/ACK -Transmit Ambulatory Payment  Classification(APC)"/>
+  </concept>
+  <concept>
+    <code value="P11"/>
+    <display value="DFT/ACK - Post Detail Financial Transactions - New"/>
+  </concept>
+  <concept>
+    <code value="P12"/>
+    <display value="BAR/ACK - Update Diagnosis/Procedure"/>
+  </concept>
+  <concept>
+    <code value="PC1"/>
+    <display value="PPR - PC/ problem add"/>
+  </concept>
+  <concept>
+    <code value="PC2"/>
+    <display value="PPR - PC/ problem update"/>
+  </concept>
+  <concept>
+    <code value="PC3"/>
+    <display value="PPR - PC/ problem delete"/>
+  </concept>
+  <concept>
+    <code value="PC4"/>
+    <display value="QRY - PC/ problem query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PC5"/>
+    <display value="PRR - PC/ problem response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PC6"/>
+    <display value="PGL - PC/ goal add"/>
+  </concept>
+  <concept>
+    <code value="PC7"/>
+    <display value="PGL - PC/ goal update"/>
+  </concept>
+  <concept>
+    <code value="PC8"/>
+    <display value="PGL - PC/ goal delete"/>
+  </concept>
+  <concept>
+    <code value="PC9"/>
+    <display value="QRY - PC/ goal query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PCA"/>
+    <display value="PPV - PC/ goal response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PCB"/>
+    <display value="PPP - PC/ pathway (problem-oriented) add"/>
+  </concept>
+  <concept>
+    <code value="PCC"/>
+    <display value="PPP - PC/ pathway (problem-oriented) update"/>
+  </concept>
+  <concept>
+    <code value="PCD"/>
+    <display value="PPP - PC/ pathway (problem-oriented) delete"/>
+  </concept>
+  <concept>
+    <code value="PCE"/>
+    <display value="QRY - PC/ pathway (problem-oriented) query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PCF"/>
+    <display value="PTR - PC/ pathway (problem-oriented) query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PCG"/>
+    <display value="PPG - PC/ pathway (goal-oriented) add"/>
+  </concept>
+  <concept>
+    <code value="PCH"/>
+    <display value="PPG - PC/ pathway (goal-oriented) update"/>
+  </concept>
+  <concept>
+    <code value="PCJ"/>
+    <display value="PPG - PC/ pathway (goal-oriented) delete"/>
+  </concept>
+  <concept>
+    <code value="PCK"/>
+    <display value="QRY - PC/ pathway (goal-oriented) query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PCL"/>
+    <display value="PPT - PC/ pathway (goal-oriented) query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2014-02"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q01"/>
+    <display value="QRY/DSR - Query sent for immediate response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q02"/>
+    <display value="QRY/QCK - Query sent for deferred response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q03"/>
+    <display value="DSR/ACK - Deferred response to a query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q04"/>
+    <display value="EQQ - Embedded query language query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q05"/>
+    <display value="UDM/ACK - Unsolicited display update message"/>
+  </concept>
+  <concept>
+    <code value="Q06"/>
+    <display value="OSQ/OSR - Query for order status"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q07"/>
+    <display value="VQQ - Virtual table query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q08"/>
+    <display value="SPQ - Stored procedure request"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q09"/>
+    <display value="RQQ - event replay query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q11"/>
+    <display value="QBP - Query by parameter requesting an RSP segment pattern response"/>
+  </concept>
+  <concept>
+    <code value="Q13"/>
+    <display value="QBP - Query by parameter requesting an  RTB - tabular response"/>
+  </concept>
+  <concept>
+    <code value="Q15"/>
+    <display value="QBP - Query by parameter requesting an RDY display response"/>
+  </concept>
+  <concept>
+    <code value="Q16"/>
+    <display value="QSB - Create subscription"/>
+  </concept>
+  <concept>
+    <code value="Q17"/>
+    <display value="QVR - Query for previous events"/>
+  </concept>
+  <concept>
+    <code value="Q21"/>
+    <display value="QBP - Get person demographics"/>
+  </concept>
+  <concept>
+    <code value="Q22"/>
+    <display value="QBP - Find candidates"/>
+  </concept>
+  <concept>
+    <code value="Q23"/>
+    <display value="QBP - Get corresponding identifiers"/>
+  </concept>
+  <concept>
+    <code value="Q24"/>
+    <display value="QBP - Allocate identifiers"/>
+  </concept>
+  <concept>
+    <code value="Q25"/>
+    <display value="QBP - Personnel Information by Segment Query"/>
+  </concept>
+  <concept>
+    <code value="Q26"/>
+    <display value="ROR - Pharmacy/treatment order response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q27"/>
+    <display value="RAR - Pharmacy/treatment administration information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q28"/>
+    <display value="RDR - Pharmacy/treatment dispense information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q29"/>
+    <display value="RER - Pharmacy/treatment encoded order information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q30"/>
+    <display value="RGR - Pharmacy/treatment dose information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="Q31"/>
+    <display value="QBP Query Dispense history"/>
+  </concept>
+  <concept>
+    <code value="Q32"/>
+    <display value="Find Candidates including Visit Information"/>
+  </concept>
+  <concept>
+    <code value="Q33"/>
+    <display value="QBP - Get Donor Record Candidates"/>
+  </concept>
+  <concept>
+    <code value="Q34"/>
+    <display value="QBP - Get Donor Record"/>
+  </concept>
+  <concept>
+    <code value="R01"/>
+    <display value="ORU/ACK - Unsolicited transmission of an observation message"/>
+  </concept>
+  <concept>
+    <code value="R02"/>
+    <display value="QRY - Query for results of observation"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R03"/>
+    <display value="QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R04"/>
+    <display value="ORF - Response to query; transmission of requested observation"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R05"/>
+    <display value="QRY/DSR - query for display results (See Q01)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R06"/>
+    <display value="UDM - unsolicited update/display results (See Q05)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R07"/>
+    <display value="EDR - Enhanced Display Response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R08"/>
+    <display value="TBR - Tabular Data Response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R09"/>
+    <display value="ERP - Event Replay Response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2007-04"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R0R"/>
+    <display value="R0R - Pharmacy prescription order query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="1999-05"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R21"/>
+    <display value="OUL - Unsolicited laboratory observation"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="R22"/>
+    <display value="OUL - Unsolicited Specimen Oriented Observation Message"/>
+  </concept>
+  <concept>
+    <code value="R23"/>
+    <display value="OUL - Unsolicited Specimen Container Oriented Observation Message"/>
+  </concept>
+  <concept>
+    <code value="R24"/>
+    <display value="OUL - Unsolicited Order Oriented Observation Message"/>
+  </concept>
+  <concept>
+    <code value="R25"/>
+    <display value="OPU - Unsolicited Population/Location-Based Laboratory Observation Message"/>
+  </concept>
+  <concept>
+    <code value="R26"/>
+    <display value="OSM - Unsolicited Specimen Shipment Manifest Message"/>
+  </concept>
+  <concept>
+    <code value="R30"/>
+    <display value="ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order"/>
+  </concept>
+  <concept>
+    <code value="R31"/>
+    <display value="ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order"/>
+  </concept>
+  <concept>
+    <code value="R32"/>
+    <display value="ORU - Unsolicited Pre-Ordered Point-Of-Care Observation"/>
+  </concept>
+  <concept>
+    <code value="R33"/>
+    <display value="ORA - Observation Report Acknowledgement"/>
+  </concept>
+  <concept>
+    <code value="R40"/>
+    <display value="ORU - Unsolicited Report Alarm"/>
+  </concept>
+  <concept>
+    <code value="R41"/>
+    <display value="Observation Report Alert Acknowledgement"/>
+  </concept>
+  <concept>
+    <code value="R42"/>
+    <display value="ORU – Unsolicited Device Event Observation Message"/>
+  </concept>
+  <concept>
+    <code value="R43"/>
+    <display value="ORU – Unsolicited Patient-Device Association Observation Message"/>
+  </concept>
+  <concept>
+    <code value="RAR"/>
+    <display value="RAR - Pharmacy administration information query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RDR"/>
+    <display value="RDR - Pharmacy dispense information query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RER"/>
+    <display value="RER - Pharmacy encoded order information query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RGR"/>
+    <display value="RGR - Pharmacy dose information query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2000-11"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ROR"/>
+    <display value="ROR - Pharmacy prescription order query response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="S01"/>
+    <display value="SRM/SRR - Request new appointment booking"/>
+  </concept>
+  <concept>
+    <code value="S02"/>
+    <display value="SRM/SRR - Request appointment rescheduling"/>
+  </concept>
+  <concept>
+    <code value="S03"/>
+    <display value="SRM/SRR - Request appointment modification"/>
+  </concept>
+  <concept>
+    <code value="S04"/>
+    <display value="SRM/SRR - Request appointment cancellation"/>
+  </concept>
+  <concept>
+    <code value="S05"/>
+    <display value="SRM/SRR - Request appointment discontinuation"/>
+  </concept>
+  <concept>
+    <code value="S06"/>
+    <display value="SRM/SRR - Request appointment deletion"/>
+  </concept>
+  <concept>
+    <code value="S07"/>
+    <display value="SRM/SRR - Request addition of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S08"/>
+    <display value="SRM/SRR - Request modification of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S09"/>
+    <display value="SRM/SRR - Request cancellation of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S10"/>
+    <display value="SRM/SRR - Request discontinuation of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S11"/>
+    <display value="SRM/SRR - Request deletion of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S12"/>
+    <display value="SIU/ACK - Notification of new appointment booking"/>
+  </concept>
+  <concept>
+    <code value="S13"/>
+    <display value="SIU/ACK - Notification of appointment rescheduling"/>
+  </concept>
+  <concept>
+    <code value="S14"/>
+    <display value="SIU/ACK - Notification of appointment modification"/>
+  </concept>
+  <concept>
+    <code value="S15"/>
+    <display value="SIU/ACK - Notification of appointment cancellation"/>
+  </concept>
+  <concept>
+    <code value="S16"/>
+    <display value="SIU/ACK - Notification of appointment discontinuation"/>
+  </concept>
+  <concept>
+    <code value="S17"/>
+    <display value="SIU/ACK - Notification of appointment deletion"/>
+  </concept>
+  <concept>
+    <code value="S18"/>
+    <display value="SIU/ACK - Notification of addition of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S19"/>
+    <display value="SIU/ACK - Notification of modification of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S20"/>
+    <display value="SIU/ACK - Notification of cancellation of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S21"/>
+    <display value="SIU/ACK - Notification of discontinuation of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S22"/>
+    <display value="SIU/ACK - Notification of deletion of service/resource on appointment"/>
+  </concept>
+  <concept>
+    <code value="S23"/>
+    <display value="SIU/ACK - Notification of blocked schedule time slot(s)"/>
+  </concept>
+  <concept>
+    <code value="S24"/>
+    <display value="SIU/ACK - Notification of opened (&quot;unblocked&quot;) schedule time slot(s)"/>
+  </concept>
+  <concept>
+    <code value="S25"/>
+    <display value="SQM/SQR - Schedule query message and response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="S26"/>
+    <display value="SIU/ACK Notification that patient did not show up for schedule appointment"/>
+  </concept>
+  <concept>
+    <code value="S27"/>
+    <display value="SIU/ACK - Broadcast Notification of Scheduled Appointments"/>
+  </concept>
+  <concept>
+    <code value="S28"/>
+    <display value="SLR/SLS - Request new sterilization lot"/>
+  </concept>
+  <concept>
+    <code value="S29"/>
+    <display value="SLR/SLS - Request Sterilization lot deletion"/>
+  </concept>
+  <concept>
+    <code value="S30"/>
+    <display value="STI/STS - Request item"/>
+  </concept>
+  <concept>
+    <code value="S31"/>
+    <display value="SDR/SDS - Request anti-microbial device data"/>
+  </concept>
+  <concept>
+    <code value="S32"/>
+    <display value="SMD/SMS - Request anti-microbial device cycle data"/>
+  </concept>
+  <concept>
+    <code value="S33"/>
+    <display value="STC/ACK - Notification of sterilization configuration"/>
+  </concept>
+  <concept>
+    <code value="S34"/>
+    <display value="SLN/ACK - Notification of sterilization lot"/>
+  </concept>
+  <concept>
+    <code value="S35"/>
+    <display value="SLN/ACK - Notification of sterilization lot deletion"/>
+  </concept>
+  <concept>
+    <code value="S36"/>
+    <display value="SDN/ACK - Notification of anti-microbial device data"/>
+  </concept>
+  <concept>
+    <code value="S37"/>
+    <display value="SCN/ACK - Notification of anti-microbial device cycle data"/>
+  </concept>
+  <concept>
+    <code value="T01"/>
+    <display value="MDM/ACK - Original document notification"/>
+  </concept>
+  <concept>
+    <code value="T02"/>
+    <display value="MDM/ACK - Original document notification and content"/>
+  </concept>
+  <concept>
+    <code value="T03"/>
+    <display value="MDM/ACK - Document status change notification"/>
+  </concept>
+  <concept>
+    <code value="T04"/>
+    <display value="MDM/ACK - Document status change notification and content"/>
+  </concept>
+  <concept>
+    <code value="T05"/>
+    <display value="MDM/ACK - Document addendum notification"/>
+  </concept>
+  <concept>
+    <code value="T06"/>
+    <display value="MDM/ACK - Document addendum notification and content"/>
+  </concept>
+  <concept>
+    <code value="T07"/>
+    <display value="MDM/ACK - Document edit notification"/>
+  </concept>
+  <concept>
+    <code value="T08"/>
+    <display value="MDM/ACK - Document edit notification and content"/>
+  </concept>
+  <concept>
+    <code value="T09"/>
+    <display value="MDM/ACK - Document replacement notification"/>
+  </concept>
+  <concept>
+    <code value="T10"/>
+    <display value="MDM/ACK - Document replacement notification and content"/>
+  </concept>
+  <concept>
+    <code value="T11"/>
+    <display value="MDM/ACK - Document cancel notification"/>
+  </concept>
+  <concept>
+    <code value="T12"/>
+    <display value="QRY/DOC - Document query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="U01"/>
+    <display value="ESU/ACK - Automated equipment status update"/>
+  </concept>
+  <concept>
+    <code value="U02"/>
+    <display value="ESR/ACK - Automated equipment status request"/>
+  </concept>
+  <concept>
+    <code value="U03"/>
+    <display value="SSU/ACK - Specimen status update"/>
+  </concept>
+  <concept>
+    <code value="U04"/>
+    <display value="SSR/ACK - specimen status request"/>
+  </concept>
+  <concept>
+    <code value="U05"/>
+    <display value="INU/ACK  - Automated equipment inventory update"/>
+  </concept>
+  <concept>
+    <code value="U06"/>
+    <display value="INR/ACK - Automated equipment inventory request"/>
+  </concept>
+  <concept>
+    <code value="U07"/>
+    <display value="EAC/ACK - Automated equipment command"/>
+  </concept>
+  <concept>
+    <code value="U08"/>
+    <display value="EAR/ACK - Automated equipment response"/>
+  </concept>
+  <concept>
+    <code value="U09"/>
+    <display value="EAN/ACK - Automated equipment notification"/>
+  </concept>
+  <concept>
+    <code value="U10"/>
+    <display value="TCU/ACK - Automated equipment test code settings update"/>
+  </concept>
+  <concept>
+    <code value="U11"/>
+    <display value="TCR/ACK - Automated equipment test code settings request"/>
+  </concept>
+  <concept>
+    <code value="U12"/>
+    <display value="LSU/ACK - Automated equipment log/service update"/>
+  </concept>
+  <concept>
+    <code value="U13"/>
+    <display value="LSR/ACK - Automated equipment log/service request"/>
+  </concept>
+  <concept>
+    <code value="U14"/>
+    <display value="INR/ACK – Automated Equipment Inventory Request"/>
+  </concept>
+  <concept>
+    <code value="V01"/>
+    <display value="VXQ - Query for vaccination record"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="V02"/>
+    <display value="VXX - Response to vaccination query returning multiple PID matches"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="V03"/>
+    <display value="VXR - Vaccination record response"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="V04"/>
+    <display value="VXU - Unsolicited vaccination record update"/>
+  </concept>
+  <concept>
+    <code value="Varies"/>
+    <display value="MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)"/>
+  </concept>
+  <concept>
+    <code value="W01"/>
+    <display value="ORU - Waveform result, unsolicited transmission of requested information"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="W02"/>
+    <display value="QRF - Waveform result, response to query"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2011-01"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="X01"/>
+    <display value="PEX - Product experience"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="1997-03"/>
+    </property>
+  </concept>
+</CodeSystem>

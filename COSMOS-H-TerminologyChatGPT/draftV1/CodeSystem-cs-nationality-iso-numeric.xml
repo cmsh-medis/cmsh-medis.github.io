@@ -1,0 +1,1044 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-nationality-iso-numeric"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-nationality-iso-numeric</b></p><a name="cs-nationality-iso-numeric"> </a><a name="hccs-nationality-iso-numeric"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-6</td><td>source-6</td><td>string</td><td>備考</td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>原出典の表示名</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-numeric</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-6</b></td><td><b>source-7</b></td></tr><tr><td style="white-space:nowrap">004<a name="cs-nationality-iso-numeric-004"> </a></td><td>Afghanistan</td><td/><td/></tr><tr><td style="white-space:nowrap">008<a name="cs-nationality-iso-numeric-008"> </a></td><td>Albania</td><td/><td/></tr><tr><td style="white-space:nowrap">010<a name="cs-nationality-iso-numeric-010"> </a></td><td>Antarctica</td><td/><td/></tr><tr><td style="white-space:nowrap">012<a name="cs-nationality-iso-numeric-012"> </a></td><td>Algeria</td><td/><td/></tr><tr><td style="white-space:nowrap">016<a name="cs-nationality-iso-numeric-016"> </a></td><td>American Samoa</td><td/><td/></tr><tr><td style="white-space:nowrap">020<a name="cs-nationality-iso-numeric-020"> </a></td><td>Andorra</td><td/><td/></tr><tr><td style="white-space:nowrap">024<a name="cs-nationality-iso-numeric-024"> </a></td><td>Angola</td><td/><td/></tr><tr><td style="white-space:nowrap">028<a name="cs-nationality-iso-numeric-028"> </a></td><td>Antigua and Barbuda</td><td/><td/></tr><tr><td style="white-space:nowrap">031<a name="cs-nationality-iso-numeric-031"> </a></td><td>Azerbaijan</td><td/><td/></tr><tr><td style="white-space:nowrap">032<a name="cs-nationality-iso-numeric-032"> </a></td><td>Argentina</td><td/><td/></tr><tr><td style="white-space:nowrap">036<a name="cs-nationality-iso-numeric-036"> </a></td><td>Australia</td><td/><td/></tr><tr><td style="white-space:nowrap">040<a name="cs-nationality-iso-numeric-040"> </a></td><td>Austria</td><td/><td/></tr><tr><td style="white-space:nowrap">044<a name="cs-nationality-iso-numeric-044"> </a></td><td>Bahamas</td><td/><td/></tr><tr><td style="white-space:nowrap">048<a name="cs-nationality-iso-numeric-048"> </a></td><td>Bahrain</td><td/><td/></tr><tr><td style="white-space:nowrap">050<a name="cs-nationality-iso-numeric-050"> </a></td><td>Bangladesh</td><td/><td/></tr><tr><td style="white-space:nowrap">051<a name="cs-nationality-iso-numeric-051"> </a></td><td>Armenia</td><td/><td/></tr><tr><td style="white-space:nowrap">052<a name="cs-nationality-iso-numeric-052"> </a></td><td>Barbados</td><td/><td/></tr><tr><td style="white-space:nowrap">056<a name="cs-nationality-iso-numeric-056"> </a></td><td>Belgium</td><td/><td/></tr><tr><td style="white-space:nowrap">060<a name="cs-nationality-iso-numeric-060"> </a></td><td>Bermuda</td><td/><td/></tr><tr><td style="white-space:nowrap">064<a name="cs-nationality-iso-numeric-064"> </a></td><td>Bhutan</td><td/><td/></tr><tr><td style="white-space:nowrap">068<a name="cs-nationality-iso-numeric-068"> </a></td><td>Bolivia, Plurinational State of</td><td/><td/></tr><tr><td style="white-space:nowrap">070<a name="cs-nationality-iso-numeric-070"> </a></td><td>Bosnia and Herzegovina</td><td/><td/></tr><tr><td style="white-space:nowrap">072<a name="cs-nationality-iso-numeric-072"> </a></td><td>Botswana</td><td/><td/></tr><tr><td style="white-space:nowrap">074<a name="cs-nationality-iso-numeric-074"> </a></td><td>Bouvet Island</td><td/><td/></tr><tr><td style="white-space:nowrap">076<a name="cs-nationality-iso-numeric-076"> </a></td><td>Brazil</td><td/><td/></tr><tr><td style="white-space:nowrap">084<a name="cs-nationality-iso-numeric-084"> </a></td><td>Belize</td><td/><td/></tr><tr><td style="white-space:nowrap">086<a name="cs-nationality-iso-numeric-086"> </a></td><td>British Indian Ocean Territory</td><td/><td/></tr><tr><td style="white-space:nowrap">090<a name="cs-nationality-iso-numeric-090"> </a></td><td>Solomon Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">092<a name="cs-nationality-iso-numeric-092"> </a></td><td>Virgin Islands, British</td><td/><td/></tr><tr><td style="white-space:nowrap">096<a name="cs-nationality-iso-numeric-096"> </a></td><td>Brunei Darussalam</td><td/><td/></tr><tr><td style="white-space:nowrap">100<a name="cs-nationality-iso-numeric-100"> </a></td><td>Bulgaria</td><td/><td/></tr><tr><td style="white-space:nowrap">104<a name="cs-nationality-iso-numeric-104"> </a></td><td>Myanmar</td><td/><td/></tr><tr><td style="white-space:nowrap">108<a name="cs-nationality-iso-numeric-108"> </a></td><td>Burundi</td><td/><td/></tr><tr><td style="white-space:nowrap">112<a name="cs-nationality-iso-numeric-112"> </a></td><td>Belarus</td><td/><td/></tr><tr><td style="white-space:nowrap">116<a name="cs-nationality-iso-numeric-116"> </a></td><td>Cambodia</td><td/><td/></tr><tr><td style="white-space:nowrap">120<a name="cs-nationality-iso-numeric-120"> </a></td><td>Cameroon</td><td/><td/></tr><tr><td style="white-space:nowrap">124<a name="cs-nationality-iso-numeric-124"> </a></td><td>Canada</td><td/><td/></tr><tr><td style="white-space:nowrap">132<a name="cs-nationality-iso-numeric-132"> </a></td><td>Cabo Verde</td><td/><td/></tr><tr><td style="white-space:nowrap">136<a name="cs-nationality-iso-numeric-136"> </a></td><td>Cayman Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">140<a name="cs-nationality-iso-numeric-140"> </a></td><td>Central African Republic</td><td/><td/></tr><tr><td style="white-space:nowrap">144<a name="cs-nationality-iso-numeric-144"> </a></td><td>Sri Lanka</td><td/><td/></tr><tr><td style="white-space:nowrap">148<a name="cs-nationality-iso-numeric-148"> </a></td><td>Chad</td><td/><td/></tr><tr><td style="white-space:nowrap">152<a name="cs-nationality-iso-numeric-152"> </a></td><td>Chile</td><td/><td/></tr><tr><td style="white-space:nowrap">156<a name="cs-nationality-iso-numeric-156"> </a></td><td>China</td><td/><td/></tr><tr><td style="white-space:nowrap">158<a name="cs-nationality-iso-numeric-158"> </a></td><td>Taiwan, Province of China</td><td/><td/></tr><tr><td style="white-space:nowrap">162<a name="cs-nationality-iso-numeric-162"> </a></td><td>Christmas Island</td><td/><td/></tr><tr><td style="white-space:nowrap">166<a name="cs-nationality-iso-numeric-166"> </a></td><td>Cocos (Keeling) Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">170<a name="cs-nationality-iso-numeric-170"> </a></td><td>Colombia</td><td/><td/></tr><tr><td style="white-space:nowrap">174<a name="cs-nationality-iso-numeric-174"> </a></td><td>Comoros</td><td/><td/></tr><tr><td style="white-space:nowrap">175<a name="cs-nationality-iso-numeric-175"> </a></td><td>Mayotte</td><td/><td/></tr><tr><td style="white-space:nowrap">178<a name="cs-nationality-iso-numeric-178"> </a></td><td>Congo</td><td/><td/></tr><tr><td style="white-space:nowrap">180<a name="cs-nationality-iso-numeric-180"> </a></td><td>Congo, the Democratic Republic of the</td><td/><td/></tr><tr><td style="white-space:nowrap">184<a name="cs-nationality-iso-numeric-184"> </a></td><td>Cook Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">188<a name="cs-nationality-iso-numeric-188"> </a></td><td>Costa Rica</td><td/><td/></tr><tr><td style="white-space:nowrap">191<a name="cs-nationality-iso-numeric-191"> </a></td><td>Croatia</td><td/><td/></tr><tr><td style="white-space:nowrap">192<a name="cs-nationality-iso-numeric-192"> </a></td><td>Cuba</td><td/><td/></tr><tr><td style="white-space:nowrap">196<a name="cs-nationality-iso-numeric-196"> </a></td><td>Cyprus</td><td/><td/></tr><tr><td style="white-space:nowrap">203<a name="cs-nationality-iso-numeric-203"> </a></td><td>Czechia</td><td/><td/></tr><tr><td style="white-space:nowrap">204<a name="cs-nationality-iso-numeric-204"> </a></td><td>Benin</td><td/><td/></tr><tr><td style="white-space:nowrap">208<a name="cs-nationality-iso-numeric-208"> </a></td><td>Denmark</td><td/><td/></tr><tr><td style="white-space:nowrap">212<a name="cs-nationality-iso-numeric-212"> </a></td><td>Dominica</td><td/><td/></tr><tr><td style="white-space:nowrap">214<a name="cs-nationality-iso-numeric-214"> </a></td><td>Dominican Republic</td><td/><td/></tr><tr><td style="white-space:nowrap">218<a name="cs-nationality-iso-numeric-218"> </a></td><td>Ecuador</td><td/><td/></tr><tr><td style="white-space:nowrap">222<a name="cs-nationality-iso-numeric-222"> </a></td><td>El Salvador</td><td/><td/></tr><tr><td style="white-space:nowrap">226<a name="cs-nationality-iso-numeric-226"> </a></td><td>Equatorial Guinea</td><td/><td/></tr><tr><td style="white-space:nowrap">231<a name="cs-nationality-iso-numeric-231"> </a></td><td>Ethiopia</td><td/><td/></tr><tr><td style="white-space:nowrap">232<a name="cs-nationality-iso-numeric-232"> </a></td><td>Eritrea</td><td/><td/></tr><tr><td style="white-space:nowrap">233<a name="cs-nationality-iso-numeric-233"> </a></td><td>Estonia</td><td/><td/></tr><tr><td style="white-space:nowrap">234<a name="cs-nationality-iso-numeric-234"> </a></td><td>Faroe Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">238<a name="cs-nationality-iso-numeric-238"> </a></td><td>Falkland Islands (Malvinas)</td><td/><td/></tr><tr><td style="white-space:nowrap">239<a name="cs-nationality-iso-numeric-239"> </a></td><td>South Georgia and the South Sandwich Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">242<a name="cs-nationality-iso-numeric-242"> </a></td><td>Fiji</td><td/><td/></tr><tr><td style="white-space:nowrap">246<a name="cs-nationality-iso-numeric-246"> </a></td><td>Finland</td><td>JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview</td><td>Finland
+* #248	Åland Islands</td></tr><tr><td style="white-space:nowrap">250<a name="cs-nationality-iso-numeric-250"> </a></td><td>France</td><td/><td/></tr><tr><td style="white-space:nowrap">254<a name="cs-nationality-iso-numeric-254"> </a></td><td>French Guiana</td><td/><td/></tr><tr><td style="white-space:nowrap">258<a name="cs-nationality-iso-numeric-258"> </a></td><td>French Polynesia</td><td/><td/></tr><tr><td style="white-space:nowrap">260<a name="cs-nationality-iso-numeric-260"> </a></td><td>French Southern Territories</td><td/><td/></tr><tr><td style="white-space:nowrap">262<a name="cs-nationality-iso-numeric-262"> </a></td><td>Djibouti</td><td/><td/></tr><tr><td style="white-space:nowrap">266<a name="cs-nationality-iso-numeric-266"> </a></td><td>Gabon</td><td/><td/></tr><tr><td style="white-space:nowrap">268<a name="cs-nationality-iso-numeric-268"> </a></td><td>Georgia</td><td/><td/></tr><tr><td style="white-space:nowrap">270<a name="cs-nationality-iso-numeric-270"> </a></td><td>Gambia</td><td/><td/></tr><tr><td style="white-space:nowrap">275<a name="cs-nationality-iso-numeric-275"> </a></td><td>Palestine, State of</td><td/><td/></tr><tr><td style="white-space:nowrap">276<a name="cs-nationality-iso-numeric-276"> </a></td><td>Germany</td><td/><td/></tr><tr><td style="white-space:nowrap">288<a name="cs-nationality-iso-numeric-288"> </a></td><td>Ghana</td><td/><td/></tr><tr><td style="white-space:nowrap">292<a name="cs-nationality-iso-numeric-292"> </a></td><td>Gibraltar</td><td/><td/></tr><tr><td style="white-space:nowrap">296<a name="cs-nationality-iso-numeric-296"> </a></td><td>Kiribati</td><td/><td/></tr><tr><td style="white-space:nowrap">300<a name="cs-nationality-iso-numeric-300"> </a></td><td>Greece</td><td/><td/></tr><tr><td style="white-space:nowrap">304<a name="cs-nationality-iso-numeric-304"> </a></td><td>Greenland</td><td/><td/></tr><tr><td style="white-space:nowrap">308<a name="cs-nationality-iso-numeric-308"> </a></td><td>Grenada</td><td/><td/></tr><tr><td style="white-space:nowrap">312<a name="cs-nationality-iso-numeric-312"> </a></td><td>Guadeloupe</td><td/><td/></tr><tr><td style="white-space:nowrap">316<a name="cs-nationality-iso-numeric-316"> </a></td><td>Guam</td><td/><td/></tr><tr><td style="white-space:nowrap">320<a name="cs-nationality-iso-numeric-320"> </a></td><td>Guatemala</td><td/><td/></tr><tr><td style="white-space:nowrap">324<a name="cs-nationality-iso-numeric-324"> </a></td><td>Guinea</td><td/><td/></tr><tr><td style="white-space:nowrap">328<a name="cs-nationality-iso-numeric-328"> </a></td><td>Guyana</td><td/><td/></tr><tr><td style="white-space:nowrap">332<a name="cs-nationality-iso-numeric-332"> </a></td><td>Haiti</td><td/><td/></tr><tr><td style="white-space:nowrap">334<a name="cs-nationality-iso-numeric-334"> </a></td><td>Heard Island and McDonald Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">336<a name="cs-nationality-iso-numeric-336"> </a></td><td>Holy See</td><td/><td/></tr><tr><td style="white-space:nowrap">340<a name="cs-nationality-iso-numeric-340"> </a></td><td>Honduras</td><td/><td/></tr><tr><td style="white-space:nowrap">344<a name="cs-nationality-iso-numeric-344"> </a></td><td>Hong Kong</td><td/><td/></tr><tr><td style="white-space:nowrap">348<a name="cs-nationality-iso-numeric-348"> </a></td><td>Hungary</td><td/><td/></tr><tr><td style="white-space:nowrap">352<a name="cs-nationality-iso-numeric-352"> </a></td><td>Iceland</td><td/><td/></tr><tr><td style="white-space:nowrap">356<a name="cs-nationality-iso-numeric-356"> </a></td><td>India</td><td/><td/></tr><tr><td style="white-space:nowrap">360<a name="cs-nationality-iso-numeric-360"> </a></td><td>Indonesia</td><td/><td/></tr><tr><td style="white-space:nowrap">364<a name="cs-nationality-iso-numeric-364"> </a></td><td>Iran, Islamic Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">368<a name="cs-nationality-iso-numeric-368"> </a></td><td>Iraq</td><td/><td/></tr><tr><td style="white-space:nowrap">372<a name="cs-nationality-iso-numeric-372"> </a></td><td>Ireland</td><td/><td/></tr><tr><td style="white-space:nowrap">376<a name="cs-nationality-iso-numeric-376"> </a></td><td>Israel</td><td/><td/></tr><tr><td style="white-space:nowrap">380<a name="cs-nationality-iso-numeric-380"> </a></td><td>Italy</td><td/><td/></tr><tr><td style="white-space:nowrap">384<a name="cs-nationality-iso-numeric-384"> </a></td><td>Côte d'Ivoire</td><td/><td/></tr><tr><td style="white-space:nowrap">388<a name="cs-nationality-iso-numeric-388"> </a></td><td>Jamaica</td><td/><td/></tr><tr><td style="white-space:nowrap">392<a name="cs-nationality-iso-numeric-392"> </a></td><td>Japan</td><td/><td/></tr><tr><td style="white-space:nowrap">398<a name="cs-nationality-iso-numeric-398"> </a></td><td>Kazakhstan</td><td/><td/></tr><tr><td style="white-space:nowrap">400<a name="cs-nationality-iso-numeric-400"> </a></td><td>Jordan</td><td/><td/></tr><tr><td style="white-space:nowrap">404<a name="cs-nationality-iso-numeric-404"> </a></td><td>Kenya</td><td/><td/></tr><tr><td style="white-space:nowrap">408<a name="cs-nationality-iso-numeric-408"> </a></td><td>Korea, Democratic People's Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">410<a name="cs-nationality-iso-numeric-410"> </a></td><td>Korea, Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">414<a name="cs-nationality-iso-numeric-414"> </a></td><td>Kuwait</td><td/><td/></tr><tr><td style="white-space:nowrap">417<a name="cs-nationality-iso-numeric-417"> </a></td><td>Kyrgyzstan</td><td/><td/></tr><tr><td style="white-space:nowrap">418<a name="cs-nationality-iso-numeric-418"> </a></td><td>Lao People's Democratic Republic</td><td/><td/></tr><tr><td style="white-space:nowrap">422<a name="cs-nationality-iso-numeric-422"> </a></td><td>Lebanon</td><td/><td/></tr><tr><td style="white-space:nowrap">426<a name="cs-nationality-iso-numeric-426"> </a></td><td>Lesotho</td><td/><td/></tr><tr><td style="white-space:nowrap">428<a name="cs-nationality-iso-numeric-428"> </a></td><td>Latvia</td><td/><td/></tr><tr><td style="white-space:nowrap">430<a name="cs-nationality-iso-numeric-430"> </a></td><td>Liberia</td><td/><td/></tr><tr><td style="white-space:nowrap">434<a name="cs-nationality-iso-numeric-434"> </a></td><td>Libya</td><td/><td/></tr><tr><td style="white-space:nowrap">438<a name="cs-nationality-iso-numeric-438"> </a></td><td>Liechtenstein</td><td/><td/></tr><tr><td style="white-space:nowrap">440<a name="cs-nationality-iso-numeric-440"> </a></td><td>Lithuania</td><td/><td/></tr><tr><td style="white-space:nowrap">442<a name="cs-nationality-iso-numeric-442"> </a></td><td>Luxembourg</td><td/><td/></tr><tr><td style="white-space:nowrap">446<a name="cs-nationality-iso-numeric-446"> </a></td><td>Macao</td><td/><td/></tr><tr><td style="white-space:nowrap">450<a name="cs-nationality-iso-numeric-450"> </a></td><td>Madagascar</td><td/><td/></tr><tr><td style="white-space:nowrap">454<a name="cs-nationality-iso-numeric-454"> </a></td><td>Malawi</td><td/><td/></tr><tr><td style="white-space:nowrap">458<a name="cs-nationality-iso-numeric-458"> </a></td><td>Malaysia</td><td/><td/></tr><tr><td style="white-space:nowrap">462<a name="cs-nationality-iso-numeric-462"> </a></td><td>Maldives</td><td/><td/></tr><tr><td style="white-space:nowrap">466<a name="cs-nationality-iso-numeric-466"> </a></td><td>Mali</td><td/><td/></tr><tr><td style="white-space:nowrap">470<a name="cs-nationality-iso-numeric-470"> </a></td><td>Malta</td><td/><td/></tr><tr><td style="white-space:nowrap">474<a name="cs-nationality-iso-numeric-474"> </a></td><td>Martinique</td><td/><td/></tr><tr><td style="white-space:nowrap">478<a name="cs-nationality-iso-numeric-478"> </a></td><td>Mauritania</td><td/><td/></tr><tr><td style="white-space:nowrap">480<a name="cs-nationality-iso-numeric-480"> </a></td><td>Mauritius</td><td/><td/></tr><tr><td style="white-space:nowrap">484<a name="cs-nationality-iso-numeric-484"> </a></td><td>Mexico</td><td/><td/></tr><tr><td style="white-space:nowrap">492<a name="cs-nationality-iso-numeric-492"> </a></td><td>Monaco</td><td/><td/></tr><tr><td style="white-space:nowrap">496<a name="cs-nationality-iso-numeric-496"> </a></td><td>Mongolia</td><td/><td/></tr><tr><td style="white-space:nowrap">498<a name="cs-nationality-iso-numeric-498"> </a></td><td>Moldova, Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">499<a name="cs-nationality-iso-numeric-499"> </a></td><td>Montenegro</td><td/><td/></tr><tr><td style="white-space:nowrap">500<a name="cs-nationality-iso-numeric-500"> </a></td><td>Montserrat</td><td/><td/></tr><tr><td style="white-space:nowrap">504<a name="cs-nationality-iso-numeric-504"> </a></td><td>Morocco</td><td/><td/></tr><tr><td style="white-space:nowrap">508<a name="cs-nationality-iso-numeric-508"> </a></td><td>Mozambique</td><td/><td/></tr><tr><td style="white-space:nowrap">512<a name="cs-nationality-iso-numeric-512"> </a></td><td>Oman</td><td/><td/></tr><tr><td style="white-space:nowrap">516<a name="cs-nationality-iso-numeric-516"> </a></td><td>Namibia</td><td/><td/></tr><tr><td style="white-space:nowrap">520<a name="cs-nationality-iso-numeric-520"> </a></td><td>Nauru</td><td/><td/></tr><tr><td style="white-space:nowrap">524<a name="cs-nationality-iso-numeric-524"> </a></td><td>Nepal</td><td/><td/></tr><tr><td style="white-space:nowrap">528<a name="cs-nationality-iso-numeric-528"> </a></td><td>Netherlands</td><td/><td/></tr><tr><td style="white-space:nowrap">531<a name="cs-nationality-iso-numeric-531"> </a></td><td>Curaçao</td><td/><td/></tr><tr><td style="white-space:nowrap">533<a name="cs-nationality-iso-numeric-533"> </a></td><td>Aruba</td><td/><td/></tr><tr><td style="white-space:nowrap">534<a name="cs-nationality-iso-numeric-534"> </a></td><td>Sint Maarten (Dutch part)</td><td/><td/></tr><tr><td style="white-space:nowrap">535<a name="cs-nationality-iso-numeric-535"> </a></td><td>Bonaire, Sint Eustatius and Saba</td><td/><td/></tr><tr><td style="white-space:nowrap">540<a name="cs-nationality-iso-numeric-540"> </a></td><td>New Caledonia</td><td/><td/></tr><tr><td style="white-space:nowrap">548<a name="cs-nationality-iso-numeric-548"> </a></td><td>Vanuatu</td><td/><td/></tr><tr><td style="white-space:nowrap">554<a name="cs-nationality-iso-numeric-554"> </a></td><td>New Zealand</td><td/><td/></tr><tr><td style="white-space:nowrap">558<a name="cs-nationality-iso-numeric-558"> </a></td><td>Nicaragua</td><td/><td/></tr><tr><td style="white-space:nowrap">562<a name="cs-nationality-iso-numeric-562"> </a></td><td>Niger</td><td/><td/></tr><tr><td style="white-space:nowrap">566<a name="cs-nationality-iso-numeric-566"> </a></td><td>Nigeria</td><td/><td/></tr><tr><td style="white-space:nowrap">570<a name="cs-nationality-iso-numeric-570"> </a></td><td>Niue</td><td/><td/></tr><tr><td style="white-space:nowrap">574<a name="cs-nationality-iso-numeric-574"> </a></td><td>Norfolk Island</td><td/><td/></tr><tr><td style="white-space:nowrap">578<a name="cs-nationality-iso-numeric-578"> </a></td><td>Norway</td><td/><td/></tr><tr><td style="white-space:nowrap">580<a name="cs-nationality-iso-numeric-580"> </a></td><td>Northern Mariana Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">581<a name="cs-nationality-iso-numeric-581"> </a></td><td>United States Minor Outlying Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">583<a name="cs-nationality-iso-numeric-583"> </a></td><td>Micronesia, Federated States of</td><td/><td/></tr><tr><td style="white-space:nowrap">584<a name="cs-nationality-iso-numeric-584"> </a></td><td>Marshall Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">585<a name="cs-nationality-iso-numeric-585"> </a></td><td>Palau</td><td/><td/></tr><tr><td style="white-space:nowrap">586<a name="cs-nationality-iso-numeric-586"> </a></td><td>Pakistan</td><td/><td/></tr><tr><td style="white-space:nowrap">591<a name="cs-nationality-iso-numeric-591"> </a></td><td>Panama</td><td/><td/></tr><tr><td style="white-space:nowrap">598<a name="cs-nationality-iso-numeric-598"> </a></td><td>Papua New Guinea</td><td/><td/></tr><tr><td style="white-space:nowrap">600<a name="cs-nationality-iso-numeric-600"> </a></td><td>Paraguay</td><td/><td/></tr><tr><td style="white-space:nowrap">604<a name="cs-nationality-iso-numeric-604"> </a></td><td>Peru</td><td/><td/></tr><tr><td style="white-space:nowrap">608<a name="cs-nationality-iso-numeric-608"> </a></td><td>Philippines</td><td/><td/></tr><tr><td style="white-space:nowrap">612<a name="cs-nationality-iso-numeric-612"> </a></td><td>Pitcairn</td><td/><td/></tr><tr><td style="white-space:nowrap">616<a name="cs-nationality-iso-numeric-616"> </a></td><td>Poland</td><td/><td/></tr><tr><td style="white-space:nowrap">620<a name="cs-nationality-iso-numeric-620"> </a></td><td>Portugal</td><td/><td/></tr><tr><td style="white-space:nowrap">624<a name="cs-nationality-iso-numeric-624"> </a></td><td>Guinea-Bissau</td><td/><td/></tr><tr><td style="white-space:nowrap">626<a name="cs-nationality-iso-numeric-626"> </a></td><td>Timor-Leste</td><td/><td/></tr><tr><td style="white-space:nowrap">630<a name="cs-nationality-iso-numeric-630"> </a></td><td>Puerto Rico</td><td/><td/></tr><tr><td style="white-space:nowrap">634<a name="cs-nationality-iso-numeric-634"> </a></td><td>Qatar</td><td/><td/></tr><tr><td style="white-space:nowrap">638<a name="cs-nationality-iso-numeric-638"> </a></td><td>Réunion</td><td/><td/></tr><tr><td style="white-space:nowrap">642<a name="cs-nationality-iso-numeric-642"> </a></td><td>Romania</td><td/><td/></tr><tr><td style="white-space:nowrap">643<a name="cs-nationality-iso-numeric-643"> </a></td><td>Russian Federation</td><td/><td/></tr><tr><td style="white-space:nowrap">646<a name="cs-nationality-iso-numeric-646"> </a></td><td>Rwanda</td><td/><td/></tr><tr><td style="white-space:nowrap">652<a name="cs-nationality-iso-numeric-652"> </a></td><td>Saint Barthélemy</td><td/><td/></tr><tr><td style="white-space:nowrap">654<a name="cs-nationality-iso-numeric-654"> </a></td><td>Saint Helena, Ascension and Tristan da Cunha</td><td/><td/></tr><tr><td style="white-space:nowrap">659<a name="cs-nationality-iso-numeric-659"> </a></td><td>Saint Kitts and Nevis</td><td/><td/></tr><tr><td style="white-space:nowrap">660<a name="cs-nationality-iso-numeric-660"> </a></td><td>Anguilla</td><td/><td/></tr><tr><td style="white-space:nowrap">662<a name="cs-nationality-iso-numeric-662"> </a></td><td>Saint Lucia</td><td/><td/></tr><tr><td style="white-space:nowrap">663<a name="cs-nationality-iso-numeric-663"> </a></td><td>Saint Martin (French part)</td><td/><td/></tr><tr><td style="white-space:nowrap">666<a name="cs-nationality-iso-numeric-666"> </a></td><td>Saint Pierre and Miquelon</td><td/><td/></tr><tr><td style="white-space:nowrap">670<a name="cs-nationality-iso-numeric-670"> </a></td><td>Saint Vincent and the Grenadines</td><td/><td/></tr><tr><td style="white-space:nowrap">674<a name="cs-nationality-iso-numeric-674"> </a></td><td>San Marino</td><td/><td/></tr><tr><td style="white-space:nowrap">678<a name="cs-nationality-iso-numeric-678"> </a></td><td>Sao Tome and Principe</td><td/><td/></tr><tr><td style="white-space:nowrap">682<a name="cs-nationality-iso-numeric-682"> </a></td><td>Saudi Arabia</td><td/><td/></tr><tr><td style="white-space:nowrap">686<a name="cs-nationality-iso-numeric-686"> </a></td><td>Senegal</td><td/><td/></tr><tr><td style="white-space:nowrap">688<a name="cs-nationality-iso-numeric-688"> </a></td><td>Serbia</td><td/><td/></tr><tr><td style="white-space:nowrap">690<a name="cs-nationality-iso-numeric-690"> </a></td><td>Seychelles</td><td/><td/></tr><tr><td style="white-space:nowrap">694<a name="cs-nationality-iso-numeric-694"> </a></td><td>Sierra Leone</td><td/><td/></tr><tr><td style="white-space:nowrap">702<a name="cs-nationality-iso-numeric-702"> </a></td><td>Singapore</td><td/><td/></tr><tr><td style="white-space:nowrap">703<a name="cs-nationality-iso-numeric-703"> </a></td><td>Slovakia</td><td/><td/></tr><tr><td style="white-space:nowrap">704<a name="cs-nationality-iso-numeric-704"> </a></td><td>Viet Nam</td><td/><td/></tr><tr><td style="white-space:nowrap">705<a name="cs-nationality-iso-numeric-705"> </a></td><td>Slovenia</td><td/><td/></tr><tr><td style="white-space:nowrap">706<a name="cs-nationality-iso-numeric-706"> </a></td><td>Somalia</td><td/><td/></tr><tr><td style="white-space:nowrap">710<a name="cs-nationality-iso-numeric-710"> </a></td><td>South Africa</td><td/><td/></tr><tr><td style="white-space:nowrap">716<a name="cs-nationality-iso-numeric-716"> </a></td><td>Zimbabwe</td><td/><td/></tr><tr><td style="white-space:nowrap">724<a name="cs-nationality-iso-numeric-724"> </a></td><td>Spain</td><td/><td/></tr><tr><td style="white-space:nowrap">728<a name="cs-nationality-iso-numeric-728"> </a></td><td>South Sudan</td><td/><td/></tr><tr><td style="white-space:nowrap">729<a name="cs-nationality-iso-numeric-729"> </a></td><td>Sudan</td><td/><td/></tr><tr><td style="white-space:nowrap">732<a name="cs-nationality-iso-numeric-732"> </a></td><td>Western Sahara</td><td/><td/></tr><tr><td style="white-space:nowrap">740<a name="cs-nationality-iso-numeric-740"> </a></td><td>Suriname</td><td/><td/></tr><tr><td style="white-space:nowrap">744<a name="cs-nationality-iso-numeric-744"> </a></td><td>Svalbard and Jan Mayen</td><td/><td/></tr><tr><td style="white-space:nowrap">748<a name="cs-nationality-iso-numeric-748"> </a></td><td>Swaziland</td><td/><td/></tr><tr><td style="white-space:nowrap">752<a name="cs-nationality-iso-numeric-752"> </a></td><td>Sweden</td><td/><td/></tr><tr><td style="white-space:nowrap">756<a name="cs-nationality-iso-numeric-756"> </a></td><td>Switzerland</td><td/><td/></tr><tr><td style="white-space:nowrap">760<a name="cs-nationality-iso-numeric-760"> </a></td><td>Syrian Arab Republic</td><td/><td/></tr><tr><td style="white-space:nowrap">762<a name="cs-nationality-iso-numeric-762"> </a></td><td>Tajikistan</td><td/><td/></tr><tr><td style="white-space:nowrap">764<a name="cs-nationality-iso-numeric-764"> </a></td><td>Thailand</td><td/><td/></tr><tr><td style="white-space:nowrap">768<a name="cs-nationality-iso-numeric-768"> </a></td><td>Togo</td><td/><td/></tr><tr><td style="white-space:nowrap">772<a name="cs-nationality-iso-numeric-772"> </a></td><td>Tokelau</td><td/><td/></tr><tr><td style="white-space:nowrap">776<a name="cs-nationality-iso-numeric-776"> </a></td><td>Tonga</td><td/><td/></tr><tr><td style="white-space:nowrap">780<a name="cs-nationality-iso-numeric-780"> </a></td><td>Trinidad and Tobago</td><td/><td/></tr><tr><td style="white-space:nowrap">784<a name="cs-nationality-iso-numeric-784"> </a></td><td>United Arab Emirates</td><td/><td/></tr><tr><td style="white-space:nowrap">788<a name="cs-nationality-iso-numeric-788"> </a></td><td>Tunisia</td><td/><td/></tr><tr><td style="white-space:nowrap">792<a name="cs-nationality-iso-numeric-792"> </a></td><td>Turkey</td><td/><td/></tr><tr><td style="white-space:nowrap">795<a name="cs-nationality-iso-numeric-795"> </a></td><td>Turkmenistan</td><td/><td/></tr><tr><td style="white-space:nowrap">796<a name="cs-nationality-iso-numeric-796"> </a></td><td>Turks and Caicos Islands</td><td/><td/></tr><tr><td style="white-space:nowrap">798<a name="cs-nationality-iso-numeric-798"> </a></td><td>Tuvalu</td><td/><td/></tr><tr><td style="white-space:nowrap">800<a name="cs-nationality-iso-numeric-800"> </a></td><td>Uganda</td><td/><td/></tr><tr><td style="white-space:nowrap">804<a name="cs-nationality-iso-numeric-804"> </a></td><td>Ukraine</td><td/><td/></tr><tr><td style="white-space:nowrap">807<a name="cs-nationality-iso-numeric-807"> </a></td><td>Macedonia, the former Yugoslav Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">818<a name="cs-nationality-iso-numeric-818"> </a></td><td>Egypt</td><td/><td/></tr><tr><td style="white-space:nowrap">826<a name="cs-nationality-iso-numeric-826"> </a></td><td>United Kingdom</td><td/><td/></tr><tr><td style="white-space:nowrap">831<a name="cs-nationality-iso-numeric-831"> </a></td><td>Guernsey</td><td/><td/></tr><tr><td style="white-space:nowrap">832<a name="cs-nationality-iso-numeric-832"> </a></td><td>Jersey</td><td/><td/></tr><tr><td style="white-space:nowrap">833<a name="cs-nationality-iso-numeric-833"> </a></td><td>Isle of Man</td><td/><td/></tr><tr><td style="white-space:nowrap">834<a name="cs-nationality-iso-numeric-834"> </a></td><td>Tanzania, United Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">840<a name="cs-nationality-iso-numeric-840"> </a></td><td>United States of America</td><td/><td/></tr><tr><td style="white-space:nowrap">850<a name="cs-nationality-iso-numeric-850"> </a></td><td>Virgin Islands, U.S.</td><td/><td/></tr><tr><td style="white-space:nowrap">854<a name="cs-nationality-iso-numeric-854"> </a></td><td>Burkina Faso</td><td/><td/></tr><tr><td style="white-space:nowrap">858<a name="cs-nationality-iso-numeric-858"> </a></td><td>Uruguay</td><td/><td/></tr><tr><td style="white-space:nowrap">860<a name="cs-nationality-iso-numeric-860"> </a></td><td>Uzbekistan</td><td/><td/></tr><tr><td style="white-space:nowrap">862<a name="cs-nationality-iso-numeric-862"> </a></td><td>Venezuela, Bolivarian Republic of</td><td/><td/></tr><tr><td style="white-space:nowrap">876<a name="cs-nationality-iso-numeric-876"> </a></td><td>Wallis and Futuna</td><td/><td/></tr><tr><td style="white-space:nowrap">882<a name="cs-nationality-iso-numeric-882"> </a></td><td>Samoa</td><td/><td/></tr><tr><td style="white-space:nowrap">887<a name="cs-nationality-iso-numeric-887"> </a></td><td>Yemen</td><td/><td/></tr><tr><td style="white-space:nowrap">894<a name="cs-nationality-iso-numeric-894"> </a></td><td>Zambia</td><td/><td/></tr><tr><td style="white-space:nowrap">248<a name="cs-nationality-iso-numeric-248"> </a></td><td>Åland Islands</td><td>JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview</td><td/></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-numeric"/>
+  <name value="CosmosHNationalityIsoNumericCS"/>
+  <title value="国籍：iso3166-part1-N"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。&#xA;&#xA;コード体系URI：urn:iso:std:iso:3166-N&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：iso3166-part1-N 3digits numeric code&#xA;content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview&#xA;ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="249"/>
+  <property>
+    <code value="source-6"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-7"/>
+    <description value="原出典の表示名"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="004"/>
+    <display value="Afghanistan"/>
+  </concept>
+  <concept>
+    <code value="008"/>
+    <display value="Albania"/>
+  </concept>
+  <concept>
+    <code value="010"/>
+    <display value="Antarctica"/>
+  </concept>
+  <concept>
+    <code value="012"/>
+    <display value="Algeria"/>
+  </concept>
+  <concept>
+    <code value="016"/>
+    <display value="American Samoa"/>
+  </concept>
+  <concept>
+    <code value="020"/>
+    <display value="Andorra"/>
+  </concept>
+  <concept>
+    <code value="024"/>
+    <display value="Angola"/>
+  </concept>
+  <concept>
+    <code value="028"/>
+    <display value="Antigua and Barbuda"/>
+  </concept>
+  <concept>
+    <code value="031"/>
+    <display value="Azerbaijan"/>
+  </concept>
+  <concept>
+    <code value="032"/>
+    <display value="Argentina"/>
+  </concept>
+  <concept>
+    <code value="036"/>
+    <display value="Australia"/>
+  </concept>
+  <concept>
+    <code value="040"/>
+    <display value="Austria"/>
+  </concept>
+  <concept>
+    <code value="044"/>
+    <display value="Bahamas"/>
+  </concept>
+  <concept>
+    <code value="048"/>
+    <display value="Bahrain"/>
+  </concept>
+  <concept>
+    <code value="050"/>
+    <display value="Bangladesh"/>
+  </concept>
+  <concept>
+    <code value="051"/>
+    <display value="Armenia"/>
+  </concept>
+  <concept>
+    <code value="052"/>
+    <display value="Barbados"/>
+  </concept>
+  <concept>
+    <code value="056"/>
+    <display value="Belgium"/>
+  </concept>
+  <concept>
+    <code value="060"/>
+    <display value="Bermuda"/>
+  </concept>
+  <concept>
+    <code value="064"/>
+    <display value="Bhutan"/>
+  </concept>
+  <concept>
+    <code value="068"/>
+    <display value="Bolivia, Plurinational State of"/>
+  </concept>
+  <concept>
+    <code value="070"/>
+    <display value="Bosnia and Herzegovina"/>
+  </concept>
+  <concept>
+    <code value="072"/>
+    <display value="Botswana"/>
+  </concept>
+  <concept>
+    <code value="074"/>
+    <display value="Bouvet Island"/>
+  </concept>
+  <concept>
+    <code value="076"/>
+    <display value="Brazil"/>
+  </concept>
+  <concept>
+    <code value="084"/>
+    <display value="Belize"/>
+  </concept>
+  <concept>
+    <code value="086"/>
+    <display value="British Indian Ocean Territory"/>
+  </concept>
+  <concept>
+    <code value="090"/>
+    <display value="Solomon Islands"/>
+  </concept>
+  <concept>
+    <code value="092"/>
+    <display value="Virgin Islands, British"/>
+  </concept>
+  <concept>
+    <code value="096"/>
+    <display value="Brunei Darussalam"/>
+  </concept>
+  <concept>
+    <code value="100"/>
+    <display value="Bulgaria"/>
+  </concept>
+  <concept>
+    <code value="104"/>
+    <display value="Myanmar"/>
+  </concept>
+  <concept>
+    <code value="108"/>
+    <display value="Burundi"/>
+  </concept>
+  <concept>
+    <code value="112"/>
+    <display value="Belarus"/>
+  </concept>
+  <concept>
+    <code value="116"/>
+    <display value="Cambodia"/>
+  </concept>
+  <concept>
+    <code value="120"/>
+    <display value="Cameroon"/>
+  </concept>
+  <concept>
+    <code value="124"/>
+    <display value="Canada"/>
+  </concept>
+  <concept>
+    <code value="132"/>
+    <display value="Cabo Verde"/>
+  </concept>
+  <concept>
+    <code value="136"/>
+    <display value="Cayman Islands"/>
+  </concept>
+  <concept>
+    <code value="140"/>
+    <display value="Central African Republic"/>
+  </concept>
+  <concept>
+    <code value="144"/>
+    <display value="Sri Lanka"/>
+  </concept>
+  <concept>
+    <code value="148"/>
+    <display value="Chad"/>
+  </concept>
+  <concept>
+    <code value="152"/>
+    <display value="Chile"/>
+  </concept>
+  <concept>
+    <code value="156"/>
+    <display value="China"/>
+  </concept>
+  <concept>
+    <code value="158"/>
+    <display value="Taiwan, Province of China"/>
+  </concept>
+  <concept>
+    <code value="162"/>
+    <display value="Christmas Island"/>
+  </concept>
+  <concept>
+    <code value="166"/>
+    <display value="Cocos (Keeling) Islands"/>
+  </concept>
+  <concept>
+    <code value="170"/>
+    <display value="Colombia"/>
+  </concept>
+  <concept>
+    <code value="174"/>
+    <display value="Comoros"/>
+  </concept>
+  <concept>
+    <code value="175"/>
+    <display value="Mayotte"/>
+  </concept>
+  <concept>
+    <code value="178"/>
+    <display value="Congo"/>
+  </concept>
+  <concept>
+    <code value="180"/>
+    <display value="Congo, the Democratic Republic of the"/>
+  </concept>
+  <concept>
+    <code value="184"/>
+    <display value="Cook Islands"/>
+  </concept>
+  <concept>
+    <code value="188"/>
+    <display value="Costa Rica"/>
+  </concept>
+  <concept>
+    <code value="191"/>
+    <display value="Croatia"/>
+  </concept>
+  <concept>
+    <code value="192"/>
+    <display value="Cuba"/>
+  </concept>
+  <concept>
+    <code value="196"/>
+    <display value="Cyprus"/>
+  </concept>
+  <concept>
+    <code value="203"/>
+    <display value="Czechia"/>
+  </concept>
+  <concept>
+    <code value="204"/>
+    <display value="Benin"/>
+  </concept>
+  <concept>
+    <code value="208"/>
+    <display value="Denmark"/>
+  </concept>
+  <concept>
+    <code value="212"/>
+    <display value="Dominica"/>
+  </concept>
+  <concept>
+    <code value="214"/>
+    <display value="Dominican Republic"/>
+  </concept>
+  <concept>
+    <code value="218"/>
+    <display value="Ecuador"/>
+  </concept>
+  <concept>
+    <code value="222"/>
+    <display value="El Salvador"/>
+  </concept>
+  <concept>
+    <code value="226"/>
+    <display value="Equatorial Guinea"/>
+  </concept>
+  <concept>
+    <code value="231"/>
+    <display value="Ethiopia"/>
+  </concept>
+  <concept>
+    <code value="232"/>
+    <display value="Eritrea"/>
+  </concept>
+  <concept>
+    <code value="233"/>
+    <display value="Estonia"/>
+  </concept>
+  <concept>
+    <code value="234"/>
+    <display value="Faroe Islands"/>
+  </concept>
+  <concept>
+    <code value="238"/>
+    <display value="Falkland Islands (Malvinas)"/>
+  </concept>
+  <concept>
+    <code value="239"/>
+    <display value="South Georgia and the South Sandwich Islands"/>
+  </concept>
+  <concept>
+    <code value="242"/>
+    <display value="Fiji"/>
+  </concept>
+  <concept>
+    <code value="246"/>
+    <display value="Finland"/>
+    <property>
+      <code value="source-6"/>
+      <valueString value="JP配布表での表示名の連結・エスケープ・欠落を国連公表表で補正。出典: https://unstats.un.org/unsd/methodology/m49/overview"/>
+    </property>
+    <property>
+      <code value="source-7"/>
+      <valueString value="Finland&#xA;* #248&#x9;Åland Islands"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="250"/>
+    <display value="France"/>
+  </concept>
+  <concept>
+    <code value="254"/>
+    <display value="French Guiana"/>
+  </concept>
+  <concept>
+    <code value="258"/>
+    <display value="French Polynesia"/>
+  </concept>
+  <concept>
+    <code value="260"/>
+    <display value="French Southern Territories"/>
+  </concept>
+  <concept>
+    <code value="262"/>
+    <display value="Djibouti"/>
+  </concept>
+  <concept>
+    <code value="266"/>
+    <display value="Gabon"/>
+  </concept>
+  <concept>
+    <code value="268"/>
+    <display value="Georgia"/>
+  </concept>
+  <concept>
+    <code value="270"/>
+    <display value="Gambia"/>
+  </concept>
+  <concept>
+    <code value="275"/>
+    <display value="Palestine, State of"/>
+  </concept>
+  <concept>
+    <code value="276"/>
+    <display value="Germany"/>
+  </concept>
+  <concept>
+    <code value="288"/>
+    <display value="Ghana"/>
+  </concept>
+  <concept>
+    <code value="292"/>
+    <display value="Gibraltar"/>
+  </concept>
+  <concept>
+    <code value="296"/>
+    <display value="Kiribati"/>
+  </concept>
+  <concept>
+    <code value="300"/>
+    <display value="Greece"/>
+  </concept>
+  <concept>
+    <code value="304"/>
+    <display value="Greenland"/>
+  </concept>
+  <concept>
+    <code value="308"/>
+    <display value="Grenada"/>
+  </concept>
+  <concept>
+    <code value="312"/>
+    <display value="Guadeloupe"/>
+  </concept>
+  <concept>
+    <code value="316"/>
+    <display value="Guam"/>
+  </concept>
+  <concept>
+    <code value="320"/>
+    <display value="Guatemala"/>
+  </concept>
+  <concept>
+    <code value="324"/>
+    <display value="Guinea"/>
+  </concept>
+  <concept>
+    <code value="328"/>
+    <display value="Guyana"/>
+  </concept>
+  <concept>
+    <code value="332"/>
+    <display value="Haiti"/>
+  </concept>
+  <concept>
+    <code value="334"/>
+    <display value="Heard Island and McDonald Islands"/>
+  </concept>
+  <concept>
+    <code value="336"/>
+    <display value="Holy See"/>
+  </concept>
+  <concept>
+    <code value="340"/>
+    <display value="Honduras"/>
+  </concept>
+  <concept>
+    <code value="344"/>
+    <display value="Hong Kong"/>
+  </concept>
+  <concept>
+    <code value="348"/>
+    <display value="Hungary"/>
+  </concept>
+  <concept>
+    <code value="352"/>
+    <display value="Iceland"/>
+  </concept>
+  <concept>
+    <code value="356"/>
+    <display value="India"/>
+  </concept>
+  <concept>
+    <code value="360"/>
+    <display value="Indonesia"/>
+  </concept>
+  <concept>
+    <code value="364"/>
+    <display value="Iran, Islamic Republic of"/>
+  </concept>
+  <concept>
+    <code value="368"/>
+    <display value="Iraq"/>
+  </concept>
+  <concept>
+    <code value="372"/>
+    <display value="Ireland"/>
+  </concept>
+  <concept>
+    <code value="376"/>
+    <display value="Israel"/>
+  </concept>
+  <concept>
+    <code value="380"/>
+    <display value="Italy"/>
+  </concept>
+  <concept>
+    <code value="384"/>
+    <display value="Côte d'Ivoire"/>
+  </concept>
+  <concept>
+    <code value="388"/>
+    <display value="Jamaica"/>
+  </concept>
+  <concept>
+    <code value="392"/>
+    <display value="Japan"/>
+  </concept>
+  <concept>
+    <code value="398"/>
+    <display value="Kazakhstan"/>
+  </concept>
+  <concept>
+    <code value="400"/>
+    <display value="Jordan"/>
+  </concept>
+  <concept>
+    <code value="404"/>
+    <display value="Kenya"/>
+  </concept>
+  <concept>
+    <code value="408"/>
+    <display value="Korea, Democratic People's Republic of"/>
+  </concept>
+  <concept>
+    <code value="410"/>
+    <display value="Korea, Republic of"/>
+  </concept>
+  <concept>
+    <code value="414"/>
+    <display value="Kuwait"/>
+  </concept>
+  <concept>
+    <code value="417"/>
+    <display value="Kyrgyzstan"/>
+  </concept>
+  <concept>
+    <code value="418"/>
+    <display value="Lao People's Democratic Republic"/>
+  </concept>
+  <concept>
+    <code value="422"/>
+    <display value="Lebanon"/>
+  </concept>
+  <concept>
+    <code value="426"/>
+    <display value="Lesotho"/>
+  </concept>
+  <concept>
+    <code value="428"/>
+    <display value="Latvia"/>
+  </concept>
+  <concept>
+    <code value="430"/>
+    <display value="Liberia"/>
+  </concept>
+  <concept>
+    <code value="434"/>
+    <display value="Libya"/>
+  </concept>
+  <concept>
+    <code value="438"/>
+    <display value="Liechtenstein"/>
+  </concept>
+  <concept>
+    <code value="440"/>
+    <display value="Lithuania"/>
+  </concept>
+  <concept>
+    <code value="442"/>
+    <display value="Luxembourg"/>
+  </concept>
+  <concept>
+    <code value="446"/>
+    <display value="Macao"/>
+  </concept>
+  <concept>
+    <code value="450"/>
+    <display value="Madagascar"/>
+  </concept>
+  <concept>
+    <code value="454"/>
+    <display value="Malawi"/>
+  </concept>
+  <concept>
+    <code value="458"/>
+    <display value="Malaysia"/>
+  </concept>
+  <concept>
+    <code value="462"/>
+    <display value="Maldives"/>
+  </concept>
+  <concept>
+    <code value="466"/>
+    <display value="Mali"/>
+  </concept>
+  <concept>
+    <code value="470"/>
+    <display value="Malta"/>
+  </concept>
+  <concept>
+    <code value="474"/>
+    <display value="Martinique"/>
+  </concept>
+  <concept>
+    <code value="478"/>
+    <display value="Mauritania"/>
+  </concept>
+  <concept>
+    <code value="480"/>
+    <display value="Mauritius"/>
+  </concept>
+  <concept>
+    <code value="484"/>
+    <display value="Mexico"/>
+  </concept>
+  <concept>
+    <code value="492"/>
+    <display value="Monaco"/>
+  </concept>
+  <concept>
+    <code value="496"/>
+    <display value="Mongolia"/>
+  </concept>
+  <concept>
+    <code value="498"/>
+    <display value="Moldova, Republic of"/>
+  </concept>
+  <concept>
+    <code value="499"/>
+    <display value="Montenegro"/>
+  </concept>
+  <concept>
+    <code value="500"/>
+    <display value="Montserrat"/>
+  </concept>
+  <concept>
+    <code value="504"/>
+    <display value="Morocco"/>
+  </concept>
+  <concept>
+    <code value="508"/>
+    <display value="Mozambique"/>
+  </concept>
+  <concept>
+    <code value="512"/>
+    <display value="Oman"/>
+  </concept>
+  <concept>
+    <code value="516"/>
+    <display value="Namibia"/>
+  </concept>
+  <concept>
+    <code value="520"/>
+    <display value="Nauru"/>
+  </concept>
+  <concept>
+    <code value="524"/>
+    <display value="Nepal"/>
+  </concept>
+  <concept>
+    <code value="528"/>
+    <display value="Netherlands"/>
+  </concept>
+  <concept>
+    <code value="531"/>
+    <display value="Curaçao"/>
+  </concept>
+  <concept>
+    <code value="533"/>
+    <display value="Aruba"/>
+  </concept>
+  <concept>
+    <code value="534"/>
+    <display value="Sint Maarten (Dutch part)"/>
+  </concept>
+  <concept>
+    <code value="535"/>
+    <display value="Bonaire, Sint Eustatius and Saba"/>
+  </concept>
+  <concept>
+    <code value="540"/>
+    <display value="New Caledonia"/>
+  </concept>
+  <concept>
+    <code value="548"/>
+    <display value="Vanuatu"/>
+  </concept>
+  <concept>
+    <code value="554"/>
+    <display value="New Zealand"/>
+  </concept>
+  <concept>
+    <code value="558"/>
+    <display value="Nicaragua"/>
+  </concept>
+  <concept>
+    <code value="562"/>
+    <display value="Niger"/>
+  </concept>
+  <concept>
+    <code value="566"/>
+    <display value="Nigeria"/>
+  </concept>
+  <concept>
+    <code value="570"/>
+    <display value="Niue"/>
+  </concept>
+  <concept>
+    <code value="574"/>
+    <display value="Norfolk Island"/>
+  </concept>
+  <concept>
+    <code value="578"/>
+    <display value="Norway"/>
+  </concept>
+  <concept>
+    <code value="580"/>
+    <display value="Northern Mariana Islands"/>
+  </concept>
+  <concept>
+    <code value="581"/>
+    <display value="United States Minor Outlying Islands"/>
+  </concept>
+  <concept>
+    <code value="583"/>
+    <display value="Micronesia, Federated States of"/>
+  </concept>
+  <concept>
+    <code value="584"/>
+    <display value="Marshall Islands"/>
+  </concept>
+  <concept>
+    <code value="585"/>
+    <display value="Palau"/>
+  </concept>
+  <concept>
+    <code value="586"/>
+    <display value="Pakistan"/>
+  </concept>
+  <concept>
+    <code value="591"/>
+    <display value="Panama"/>
+  </concept>
+  <concept>
+    <code value="598"/>
+    <display value="Papua New Guinea"/>
+  </concept>
+  <concept>
+    <code value="600"/>
+    <display value="Paraguay"/>
+  </concept>
+  <concept>
+    <code value="604"/>
+    <display value="Peru"/>
+  </concept>
+  <concept>
+    <code value="608"/>
+    <display value="Philippines"/>
+  </concept>
+  <concept>
+    <code value="612"/>
+    <display value="Pitcairn"/>
+  </concept>
+  <concept>
+    <code value="616"/>
+    <display value="Poland"/>
+  </concept>
+  <concept>
+    <code value="620"/>
+    <display value="Portugal"/>
+  </concept>
+  <concept>
+    <code value="624"/>
+    <display value="Guinea-Bissau"/>
+  </concept>
+  <concept>
+    <code value="626"/>
+    <display value="Timor-Leste"/>
+  </concept>
+  <concept>
+    <code value="630"/>
+    <display value="Puerto Rico"/>
+  </concept>
+  <concept>
+    <code value="634"/>
+    <display value="Qatar"/>
+  </concept>
+  <concept>
+    <code value="638"/>
+    <display value="Réunion"/>
+  </concept>
+  <concept>
+    <code value="642"/>
+    <display value="Romania"/>
+  </concept>
+  <concept>
+    <code value="643"/>
+    <display value="Russian Federation"/>
+  </concept>
+  <concept>
+    <code value="646"/>
+    <display value="Rwanda"/>
+  </concept>
+  <concept>
+    <code value="652"/>
+    <display value="Saint Barthélemy"/>
+  </concept>
+  <concept>
+    <code value="654"/>
+    <display value="Saint Helena, Ascension and Tristan da Cunha"/>
+  </concept>
+  <concept>
+    <code value="659"/>
+    <display value="Saint Kitts and Nevis"/>
+  </concept>
+  <concept>
+    <code value="660"/>
+    <display value="Anguilla"/>
+  </concept>
+  <concept>
+    <code value="662"/>
+    <display value="Saint Lucia"/>
+  </concept>
+  <concept>
+    <code value="663"/>
+    <display value="Saint Martin (French part)"/>
+  </concept>
+  <concept>
+    <code value="666"/>
+    <display value="Saint Pierre and Miquelon"/>
+  </concept>
+  <concept>
+    <code value="670"/>
+    <display value="Saint Vincent and the Grenadines"/>
+  </concept>
+  <concept>
+    <code value="674"/>
+    <display value="San Marino"/>
+  </concept>
+  <concept>
+    <code value="678"/>
+    <display value="Sao Tome and Principe"/>
+  </concept>
+  <concept>
+    <code value="682"/>
+    <display value="Saudi Arabia"/>
+  </concept>
+  <concept>
+    <code value="686"/>
+    <display value="Senegal"/>
+  </concept>
+  <concept>
+    <code value="688"/>
+    <display value="Serbia"/>
+  </concept>
+  <concept>
+    <code value="690"/>
+    <display value="Seychelles"/>
+  </concept>
+  <concept>
+    <code value="694"/>
+    <display value="Sierra Leone"/>
+  </concept>
+  <concept>
+    <code value="702"/>
+    <display value="Singapore"/>
+  </concept>
+  <concept>
+    <code value="703"/>
+    <display value="Slovakia"/>
+  </concept>
+  <concept>
+    <code value="704"/>
+    <display value="Viet Nam"/>
+  </concept>
+  <concept>
+    <code value="705"/>
+    <display value="Slovenia"/>
+  </concept>
+  <concept>
+    <code value="706"/>
+    <display value="Somalia"/>
+  </concept>
+  <concept>
+    <code value="710"/>
+    <display value="South Africa"/>
+  </concept>
+  <concept>
+    <code value="716"/>
+    <display value="Zimbabwe"/>
+  </concept>
+  <concept>
+    <code value="724"/>
+    <display value="Spain"/>
+  </concept>
+  <concept>
+    <code value="728"/>
+    <display value="South Sudan"/>
+  </concept>
+  <concept>
+    <code value="729"/>
+    <display value="Sudan"/>
+  </concept>
+  <concept>
+    <code value="732"/>
+    <display value="Western Sahara"/>
+  </concept>
+  <concept>
+    <code value="740"/>
+    <display value="Suriname"/>
+  </concept>
+  <concept>
+    <code value="744"/>
+    <display value="Svalbard and Jan Mayen"/>
+  </concept>
+  <concept>
+    <code value="748"/>
+    <display value="Swaziland"/>
+  </concept>
+  <concept>
+    <code value="752"/>
+    <display value="Sweden"/>
+  </concept>
+  <concept>
+    <code value="756"/>
+    <display value="Switzerland"/>
+  </concept>
+  <concept>
+    <code value="760"/>
+    <display value="Syrian Arab Republic"/>
+  </concept>
+  <concept>
+    <code value="762"/>
+    <display value="Tajikistan"/>
+  </concept>
+  <concept>
+    <code value="764"/>
+    <display value="Thailand"/>
+  </concept>
+  <concept>
+    <code value="768"/>
+    <display value="Togo"/>
+  </concept>
+  <concept>
+    <code value="772"/>
+    <display value="Tokelau"/>
+  </concept>
+  <concept>
+    <code value="776"/>
+    <display value="Tonga"/>
+  </concept>
+  <concept>
+    <code value="780"/>
+    <display value="Trinidad and Tobago"/>
+  </concept>
+  <concept>
+    <code value="784"/>
+    <display value="United Arab Emirates"/>
+  </concept>
+  <concept>
+    <code value="788"/>
+    <display value="Tunisia"/>
+  </concept>
+  <concept>
+    <code value="792"/>
+    <display value="Turkey"/>
+  </concept>
+  <concept>
+    <code value="795"/>
+    <display value="Turkmenistan"/>
+  </concept>
+  <concept>
+    <code value="796"/>
+    <display value="Turks and Caicos Islands"/>
+  </concept>
+  <concept>
+    <code value="798"/>
+    <display value="Tuvalu"/>
+  </concept>
+  <concept>
+    <code value="800"/>
+    <display value="Uganda"/>
+  </concept>
+  <concept>
+    <code value="804"/>
+    <display value="Ukraine"/>
+  </concept>
+  <concept>
+    <code value="807"/>
+    <display value="Macedonia, the former Yugoslav Republic of"/>
+  </concept>
+  <concept>
+    <code value="818"/>
+    <display value="Egypt"/>
+  </concept>
+  <concept>
+    <code value="826"/>
+    <display value="United Kingdom"/>
+  </concept>
+  <concept>
+    <code value="831"/>
+    <display value="Guernsey"/>
+  </concept>
+  <concept>
+    <code value="832"/>
+    <display value="Jersey"/>
+  </concept>
+  <concept>
+    <code value="833"/>
+    <display value="Isle of Man"/>
+  </concept>
+  <concept>
+    <code value="834"/>
+    <display value="Tanzania, United Republic of"/>
+  </concept>
+  <concept>
+    <code value="840"/>
+    <display value="United States of America"/>
+  </concept>
+  <concept>
+    <code value="850"/>
+    <display value="Virgin Islands, U.S."/>
+  </concept>
+  <concept>
+    <code value="854"/>
+    <display value="Burkina Faso"/>
+  </concept>
+  <concept>
+    <code value="858"/>
+    <display value="Uruguay"/>
+  </concept>
+  <concept>
+    <code value="860"/>
+    <display value="Uzbekistan"/>
+  </concept>
+  <concept>
+    <code value="862"/>
+    <display value="Venezuela, Bolivarian Republic of"/>
+  </concept>
+  <concept>
+    <code value="876"/>
+    <display value="Wallis and Futuna"/>
+  </concept>
+  <concept>
+    <code value="882"/>
+    <display value="Samoa"/>
+  </concept>
+  <concept>
+    <code value="887"/>
+    <display value="Yemen"/>
+  </concept>
+  <concept>
+    <code value="894"/>
+    <display value="Zambia"/>
+  </concept>
+  <concept>
+    <code value="248"/>
+    <display value="Åland Islands"/>
+    <property>
+      <code value="source-6"/>
+      <valueString value="JP配布表に独立したコンセプト行がないため補充。ISO 3166-1 Newsletter V-9 / 国連M49。出典: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf ; https://unstats.un.org/unsd/methodology/m49/overview"/>
+    </property>
+  </concept>
+</CodeSystem>

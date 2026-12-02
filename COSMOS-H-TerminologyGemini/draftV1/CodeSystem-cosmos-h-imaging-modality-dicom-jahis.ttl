@@ -1,0 +1,350 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-imaging-modality-dicom-jahis"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-imaging-modality-dicom-jahis</b></p><a name=\"cosmos-h-imaging-modality-dicom-jahis\"> </a><a name=\"hccosmos-h-imaging-modality-dicom-jahis\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">CR<a name=\"cosmos-h-imaging-modality-dicom-jahis-CR\"> </a></td><td>コンピューテッドラジオグラフィ（CR：一般撮影）</td><td>1</td><td>1</td><td>Computed Radiography</td><td>DICOM PS3.3 (0008,0060) CR / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">DX<a name=\"cosmos-h-imaging-modality-dicom-jahis-DX\"> </a></td><td>デジタルラジオグラフィ（DX：FPD一般撮影）</td><td>2</td><td>1</td><td>Digital Radiography</td><td>DICOM PS3.3 (0008,0060) DX / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cosmos-h-imaging-modality-dicom-jahis-CT\"> </a></td><td>X線コンピュータ断層撮影（CT）</td><td>3</td><td>1</td><td>Computed Tomography</td><td>DICOM PS3.3 (0008,0060) CT / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">MR<a name=\"cosmos-h-imaging-modality-dicom-jahis-MR\"> </a></td><td>磁気共鳴画像診断（MRI）</td><td>4</td><td>1</td><td>Magnetic Resonance</td><td>DICOM PS3.3 (0008,0060) MR / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">US<a name=\"cosmos-h-imaging-modality-dicom-jahis-US\"> </a></td><td>超音波診断装置（US：エコー）</td><td>5</td><td>1</td><td>Ultrasound</td><td>DICOM PS3.3 (0008,0060) US / JAHIS 放射線・生理検査データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">XA<a name=\"cosmos-h-imaging-modality-dicom-jahis-XA\"> </a></td><td>X線血管造影装置（Angio）</td><td>6</td><td>1</td><td>X-Ray Angiography</td><td>DICOM PS3.3 (0008,0060) XA / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">RF<a name=\"cosmos-h-imaging-modality-dicom-jahis-RF\"> </a></td><td>X線透視撮影装置（Radio Fluoroscopy）</td><td>7</td><td>1</td><td>Radio Fluoroscopy</td><td>DICOM PS3.3 (0008,0060) RF / 上部・下部消化管造影等</td></tr><tr><td style=\"white-space:nowrap\">MG<a name=\"cosmos-h-imaging-modality-dicom-jahis-MG\"> </a></td><td>マンモグラフィ（乳房X線撮影）</td><td>8</td><td>1</td><td>Mammography</td><td>DICOM PS3.3 (0008,0060) MG / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cosmos-h-imaging-modality-dicom-jahis-NM\"> </a></td><td>核医学診断装置（シンチグラフィ・SPECT）</td><td>9</td><td>1</td><td>Nuclear Medicine</td><td>DICOM PS3.3 (0008,0060) NM / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cosmos-h-imaging-modality-dicom-jahis-PT\"> </a></td><td>ポジトロン断層撮影（PET / PET-CT）</td><td>10</td><td>1</td><td>Positron Emission Tomography (PET)</td><td>DICOM PS3.3 (0008,0060) PT / JAHIS 放射線データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">ES<a name=\"cosmos-h-imaging-modality-dicom-jahis-ES\"> </a></td><td>内視鏡（Endoscopy）</td><td>11</td><td>1</td><td>Endoscopy</td><td>DICOM PS3.3 (0008,0060) ES / JAHIS 内視鏡データ交換規約</td></tr><tr><td style=\"white-space:nowrap\">ECG<a name=\"cosmos-h-imaging-modality-dicom-jahis-ECG\"> </a></td><td>心電図（Electrocardiography）</td><td>12</td><td>1</td><td>Electrocardiography</td><td>DICOM PS3.3 (0008,0060) ECG / MFER</td></tr><tr><td style=\"white-space:nowrap\">BMD<a name=\"cosmos-h-imaging-modality-dicom-jahis-BMD\"> </a></td><td>骨密度測定装置（DEXA等）</td><td>13</td><td>1</td><td>Bone Mineral Densitometry</td><td>DICOM PS3.3 (0008,0060) BMD</td></tr><tr><td style=\"white-space:nowrap\">RTIMAGE<a name=\"cosmos-h-imaging-modality-dicom-jahis-RTIMAGE\"> </a></td><td>放射線治療計画・照合画像</td><td>14</td><td>1</td><td>Radiotherapy Image</td><td>DICOM PS3.3 (0008,0060) RTIMAGE / RTPLAN</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHImagingModalityDicomJahisCS"] ;
+  fhir:CodeSystem.title [ fhir:value "モダリティ区分（DICOM PS3.3 Modality / JAHIS 放射線データ交換規約 / HL7 FHIR ImagingStudy）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "DICOM PS3.3 属性 (0008,0060) Modality および JAHIS 放射線データ交換規約・HL7 FHIR ImagingStudy.modality に準拠したモダリティ区分コードマスタ\n出典（原資料記載）: DICOM PS3.3 C.7.3.1.1.1 Modality / JAHIS 放射線データ交換規約 / HL7 FHIR R4 ValueSet AcquisitionModality"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "14"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "コンピューテッドラジオグラフィ（CR：一般撮影）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Computed Radiography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) CR / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "デジタルラジオグラフィ（DX：FPD一般撮影）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Digital Radiography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) DX / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X線コンピュータ断層撮影（CT）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Computed Tomography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) CT / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "磁気共鳴画像診断（MRI）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Magnetic Resonance" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) MR / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "US" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "超音波診断装置（US：エコー）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Ultrasound" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) US / JAHIS 放射線・生理検査データ交換規約" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X線血管造影装置（Angio）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "X-Ray Angiography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) XA / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X線透視撮影装置（Radio Fluoroscopy）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Radio Fluoroscopy" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) RF / 上部・下部消化管造影等" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "マンモグラフィ（乳房X線撮影）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Mammography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) MG / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "核医学診断装置（シンチグラフィ・SPECT）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Nuclear Medicine" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) NM / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ポジトロン断層撮影（PET / PET-CT）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Positron Emission Tomography (PET)" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) PT / JAHIS 放射線データ交換規約" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ES" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "内視鏡（Endoscopy）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Endoscopy" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) ES / JAHIS 内視鏡データ交換規約" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ECG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "心電図（Electrocardiography）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Electrocardiography" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) ECG / MFER" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BMD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "骨密度測定装置（DEXA等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "13" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Bone Mineral Densitometry" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) BMD" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTIMAGE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "放射線治療計画・照合画像" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "14" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Radiotherapy Image" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "DICOM PS3.3 (0008,0060) RTIMAGE / RTPLAN" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

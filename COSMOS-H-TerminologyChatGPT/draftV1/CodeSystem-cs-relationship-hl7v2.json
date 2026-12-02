@@ -1,0 +1,153 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-relationship-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-relationship-hl7v2</b></p><a name=\"cs-relationship-hl7v2\"> </a><a name=\"hccs-relationship-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">ASC<a name=\"cs-relationship-hl7v2-ASC\"> </a></td><td>Associate</td></tr><tr><td style=\"white-space:nowrap\">BRO<a name=\"cs-relationship-hl7v2-BRO\"> </a></td><td>Brother</td></tr><tr><td style=\"white-space:nowrap\">CGV<a name=\"cs-relationship-hl7v2-CGV\"> </a></td><td>Care giver</td></tr><tr><td style=\"white-space:nowrap\">CHD<a name=\"cs-relationship-hl7v2-CHD\"> </a></td><td>Child</td></tr><tr><td style=\"white-space:nowrap\">DEP<a name=\"cs-relationship-hl7v2-DEP\"> </a></td><td>Handicapped dependent</td></tr><tr><td style=\"white-space:nowrap\">DOM<a name=\"cs-relationship-hl7v2-DOM\"> </a></td><td>Life partner</td></tr><tr><td style=\"white-space:nowrap\">EMC<a name=\"cs-relationship-hl7v2-EMC\"> </a></td><td>Emergency contact</td></tr><tr><td style=\"white-space:nowrap\">EME<a name=\"cs-relationship-hl7v2-EME\"> </a></td><td>Employee</td></tr><tr><td style=\"white-space:nowrap\">EMR<a name=\"cs-relationship-hl7v2-EMR\"> </a></td><td>Employer</td></tr><tr><td style=\"white-space:nowrap\">EXF<a name=\"cs-relationship-hl7v2-EXF\"> </a></td><td>Extended family</td></tr><tr><td style=\"white-space:nowrap\">FCH<a name=\"cs-relationship-hl7v2-FCH\"> </a></td><td>Foster child</td></tr><tr><td style=\"white-space:nowrap\">FND<a name=\"cs-relationship-hl7v2-FND\"> </a></td><td>Friend</td></tr><tr><td style=\"white-space:nowrap\">FTH<a name=\"cs-relationship-hl7v2-FTH\"> </a></td><td>Father</td></tr><tr><td style=\"white-space:nowrap\">GCH<a name=\"cs-relationship-hl7v2-GCH\"> </a></td><td>Grandchild</td></tr><tr><td style=\"white-space:nowrap\">GRD<a name=\"cs-relationship-hl7v2-GRD\"> </a></td><td>Guardian</td></tr><tr><td style=\"white-space:nowrap\">GRP<a name=\"cs-relationship-hl7v2-GRP\"> </a></td><td>Grandparent</td></tr><tr><td style=\"white-space:nowrap\">MGR<a name=\"cs-relationship-hl7v2-MGR\"> </a></td><td>Manager</td></tr><tr><td style=\"white-space:nowrap\">MTH<a name=\"cs-relationship-hl7v2-MTH\"> </a></td><td>Mother</td></tr><tr><td style=\"white-space:nowrap\">NCH<a name=\"cs-relationship-hl7v2-NCH\"> </a></td><td>Natural child</td></tr><tr><td style=\"white-space:nowrap\">NON<a name=\"cs-relationship-hl7v2-NON\"> </a></td><td>None</td></tr><tr><td style=\"white-space:nowrap\">OAD<a name=\"cs-relationship-hl7v2-OAD\"> </a></td><td>Other adult</td></tr><tr><td style=\"white-space:nowrap\">OTH<a name=\"cs-relationship-hl7v2-OTH\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">OWN<a name=\"cs-relationship-hl7v2-OWN\"> </a></td><td>Owner</td></tr><tr><td style=\"white-space:nowrap\">PAR<a name=\"cs-relationship-hl7v2-PAR\"> </a></td><td>Parent</td></tr><tr><td style=\"white-space:nowrap\">SCH<a name=\"cs-relationship-hl7v2-SCH\"> </a></td><td>Stepchild</td></tr><tr><td style=\"white-space:nowrap\">SEL<a name=\"cs-relationship-hl7v2-SEL\"> </a></td><td>Self</td></tr><tr><td style=\"white-space:nowrap\">SIB<a name=\"cs-relationship-hl7v2-SIB\"> </a></td><td>Sibling</td></tr><tr><td style=\"white-space:nowrap\">SIS<a name=\"cs-relationship-hl7v2-SIS\"> </a></td><td>Sister</td></tr><tr><td style=\"white-space:nowrap\">SPO<a name=\"cs-relationship-hl7v2-SPO\"> </a></td><td>Spouse</td></tr><tr><td style=\"white-space:nowrap\">TRA<a name=\"cs-relationship-hl7v2-TRA\"> </a></td><td>Trainer</td></tr><tr><td style=\"white-space:nowrap\">UNK<a name=\"cs-relationship-hl7v2-UNK\"> </a></td><td>Unknown</td></tr><tr><td style=\"white-space:nowrap\">WRD<a name=\"cs-relationship-hl7v2-WRD\"> </a></td><td>Ward of court</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2",
+  "name" : "CosmosHRelationshipHl7v2CS",
+  "title" : "本人との続柄：v2 Relationship",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：v2 Relationship\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0063\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0063 ( Relationship)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0063/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 32,
+  "concept" : [{
+    "code" : "ASC",
+    "display" : "Associate"
+  },
+  {
+    "code" : "BRO",
+    "display" : "Brother"
+  },
+  {
+    "code" : "CGV",
+    "display" : "Care giver"
+  },
+  {
+    "code" : "CHD",
+    "display" : "Child"
+  },
+  {
+    "code" : "DEP",
+    "display" : "Handicapped dependent"
+  },
+  {
+    "code" : "DOM",
+    "display" : "Life partner"
+  },
+  {
+    "code" : "EMC",
+    "display" : "Emergency contact"
+  },
+  {
+    "code" : "EME",
+    "display" : "Employee"
+  },
+  {
+    "code" : "EMR",
+    "display" : "Employer"
+  },
+  {
+    "code" : "EXF",
+    "display" : "Extended family"
+  },
+  {
+    "code" : "FCH",
+    "display" : "Foster child"
+  },
+  {
+    "code" : "FND",
+    "display" : "Friend"
+  },
+  {
+    "code" : "FTH",
+    "display" : "Father"
+  },
+  {
+    "code" : "GCH",
+    "display" : "Grandchild"
+  },
+  {
+    "code" : "GRD",
+    "display" : "Guardian"
+  },
+  {
+    "code" : "GRP",
+    "display" : "Grandparent"
+  },
+  {
+    "code" : "MGR",
+    "display" : "Manager"
+  },
+  {
+    "code" : "MTH",
+    "display" : "Mother"
+  },
+  {
+    "code" : "NCH",
+    "display" : "Natural child"
+  },
+  {
+    "code" : "NON",
+    "display" : "None"
+  },
+  {
+    "code" : "OAD",
+    "display" : "Other adult"
+  },
+  {
+    "code" : "OTH",
+    "display" : "Other"
+  },
+  {
+    "code" : "OWN",
+    "display" : "Owner"
+  },
+  {
+    "code" : "PAR",
+    "display" : "Parent"
+  },
+  {
+    "code" : "SCH",
+    "display" : "Stepchild"
+  },
+  {
+    "code" : "SEL",
+    "display" : "Self"
+  },
+  {
+    "code" : "SIB",
+    "display" : "Sibling"
+  },
+  {
+    "code" : "SIS",
+    "display" : "Sister"
+  },
+  {
+    "code" : "SPO",
+    "display" : "Spouse"
+  },
+  {
+    "code" : "TRA",
+    "display" : "Trainer"
+  },
+  {
+    "code" : "UNK",
+    "display" : "Unknown"
+  },
+  {
+    "code" : "WRD",
+    "display" : "Ward of court"
+  }]
+}

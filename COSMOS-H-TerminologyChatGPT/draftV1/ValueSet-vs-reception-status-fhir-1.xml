@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="vs-reception-status-fhir-1"/>
+  <language value="ja"/>
+  <text>
+    <status value="extensions"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ValueSet vs-reception-status-fhir-1</b></p><a name="vs-reception-status-fhir-1"> </a><a name="hcvs-reception-status-fhir-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><ul><li>Include these codes as defined in <a href="CodeSystem-cs-reception-status-fhir.html"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href="CodeSystem-cs-reception-status-fhir.html#cs-reception-status-fhir-arrived">arrived</a></td><td style="color: #cccccc">Arrived</td><td>The patient/patients has/have arrived and is/are waiting to be seen.</td></tr><tr><td><a href="CodeSystem-cs-reception-status-fhir.html#cs-reception-status-fhir-cancelled">cancelled</a></td><td style="color: #cccccc">Cancelled</td><td>The appointment has been cancelled.</td></tr><tr><td><a href="CodeSystem-cs-reception-status-fhir.html#cs-reception-status-fhir-noshow">noshow</a></td><td style="color: #cccccc">No Show</td><td>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</td></tr><tr><td><a href="CodeSystem-cs-reception-status-fhir.html#cs-reception-status-fhir-checked-in">checked-in</a></td><td style="color: #cccccc">Checked In</td><td>When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present).</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1"/>
+  <name value="CosmosHReceptionStatusFhirVS1"/>
+  <title value="受付に関係する状態（抽出案）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="https://hl7.org/fhir/R4/codesystem-appointmentstatus.html&#xA;本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir"/>
+      <concept>
+        <code value="arrived"/>
+      </concept>
+      <concept>
+        <code value="cancelled"/>
+      </concept>
+      <concept>
+        <code value="noshow"/>
+      </concept>
+      <concept>
+        <code value="checked-in"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

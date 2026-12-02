@@ -1,0 +1,239 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-alcohol-type-jfagy"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-alcohol-type-jfagy</b></p><a name=\"cs-alcohol-type-jfagy\"> </a><a name=\"hccs-alcohol-type-jfagy\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>子概念あり</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>元の階層番号</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy</code> defines the following codes in a Grouped By hierarchy:</p><table class=\"codes\"><tr><td><b>Lvl</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td>1</td><td style=\"white-space:nowrap\">J9FH13000000<a name=\"cs-alcohol-type-jfagy-J9FH13000000\"> </a></td><td>アルコール飲料</td><td>true</td><td>1.9.3</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13110000<a name=\"cs-alcohol-type-jfagy-J9FH13110000\"> </a></td><td>ビール</td><td>true</td><td>1.9.3.1</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13120000<a name=\"cs-alcohol-type-jfagy-J9FH13120000\"> </a></td><td>果実酒</td><td>true</td><td>1.9.3.2</td></tr><tr><td>3</td><td style=\"white-space:nowrap\">    J9FH13121100<a name=\"cs-alcohol-type-jfagy-J9FH13121100\"> </a></td><td>ぶどう酒</td><td/><td>1.9.3.2.1</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13130000<a name=\"cs-alcohol-type-jfagy-J9FH13130000\"> </a></td><td>清酒</td><td/><td>1.9.3.3</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13140000<a name=\"cs-alcohol-type-jfagy-J9FH13140000\"> </a></td><td>濁酒</td><td/><td>1.9.3.4</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13150000<a name=\"cs-alcohol-type-jfagy-J9FH13150000\"> </a></td><td>焼酎</td><td/><td>1.9.3.5</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13160000<a name=\"cs-alcohol-type-jfagy-J9FH13160000\"> </a></td><td>ウイスキー</td><td/><td>1.9.3.6</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13170000<a name=\"cs-alcohol-type-jfagy-J9FH13170000\"> </a></td><td>ブランデー</td><td/><td>1.9.3.7</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13180000<a name=\"cs-alcohol-type-jfagy-J9FH13180000\"> </a></td><td>ジン</td><td/><td>1.9.3.8</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13190000<a name=\"cs-alcohol-type-jfagy-J9FH13190000\"> </a></td><td>ラム</td><td/><td>1.9.3.9</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13210000<a name=\"cs-alcohol-type-jfagy-J9FH13210000\"> </a></td><td>ウオッカ</td><td/><td>1.9.3.10</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13220000<a name=\"cs-alcohol-type-jfagy-J9FH13220000\"> </a></td><td>エチルアルコール</td><td/><td>1.9.3.11</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13230000<a name=\"cs-alcohol-type-jfagy-J9FH13230000\"> </a></td><td>みりん</td><td/><td>1.9.3.12</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13240000<a name=\"cs-alcohol-type-jfagy-J9FH13240000\"> </a></td><td>合成清酒</td><td/><td>1.9.3.13</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13250000<a name=\"cs-alcohol-type-jfagy-J9FH13250000\"> </a></td><td>白酒</td><td/><td>1.9.3.14</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13260000<a name=\"cs-alcohol-type-jfagy-J9FH13260000\"> </a></td><td>リキュール</td><td/><td>1.9.3.15</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13980000<a name=\"cs-alcohol-type-jfagy-J9FH13980000\"> </a></td><td>アルコール飲料（その他）</td><td/><td>1.9.3.16</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  J9FH13990000<a name=\"cs-alcohol-type-jfagy-J9FH13990000\"> </a></td><td>アルコール飲料（詳細不明）</td><td/><td>1.9.3.17</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAlcoholTypeJfagyCS"] ;
+  fhir:CodeSystem.title [ fhir:value "飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_JfagyFoodAllergen_CS\n\n出典の版・時点：2026.9.25\n\n収載範囲：JFAGY食品分類の酒類配下からビール酵母を除く19コードを収載。食品全体のコード表は収載しない。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright 東京大学大学院医学系研究科医療情報学分野, 一般社団法人日本医療情報学会\n\n備考情報：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.hierarchyMeaning [ fhir:value "grouped-by"] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "19"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "子概念あり" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-8" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "元の階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J9FH13000000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "アルコール飲料" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13110000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ビール" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.1" ]
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13120000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "果実酒" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.2" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "J9FH13121100" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "ぶどう酒" ] ;
+         fhir:CodeSystem.concept.property [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+           fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.2.1" ]
+         ]
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13130000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "清酒" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.3" ]
+       ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13140000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "濁酒" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.4" ]
+       ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13150000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "焼酎" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.5" ]
+       ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13160000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ウイスキー" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.6" ]
+       ]
+     ], [
+       fhir:index 6 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13170000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ブランデー" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.7" ]
+       ]
+     ], [
+       fhir:index 7 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13180000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ジン" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.8" ]
+       ]
+     ], [
+       fhir:index 8 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13190000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ラム" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.9" ]
+       ]
+     ], [
+       fhir:index 9 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13210000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "ウオッカ" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.10" ]
+       ]
+     ], [
+       fhir:index 10 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13220000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "エチルアルコール" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.11" ]
+       ]
+     ], [
+       fhir:index 11 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13230000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "みりん" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.12" ]
+       ]
+     ], [
+       fhir:index 12 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13240000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "合成清酒" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.13" ]
+       ]
+     ], [
+       fhir:index 13 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13250000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "白酒" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.14" ]
+       ]
+     ], [
+       fhir:index 14 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13260000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "リキュール" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.15" ]
+       ]
+     ], [
+       fhir:index 15 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13980000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "アルコール飲料（その他）" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.16" ]
+       ]
+     ], [
+       fhir:index 16 ;
+       fhir:CodeSystem.concept.code [ fhir:value "J9FH13990000" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "アルコール飲料（詳細不明）" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "1.9.3.17" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

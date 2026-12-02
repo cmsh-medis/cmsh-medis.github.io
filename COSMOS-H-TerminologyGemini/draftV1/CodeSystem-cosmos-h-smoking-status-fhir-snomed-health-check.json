@@ -1,0 +1,66 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-smoking-status-fhir-snomed-health-check",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-smoking-status-fhir-snomed-health-check</b></p><a name=\"cosmos-h-smoking-status-fhir-snomed-health-check\"> </a><a name=\"hccosmos-h-smoking-status-fhir-snomed-health-check\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed-health-check</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-smoking-status-fhir-snomed-health-check-1\"> </a></td><td>はい（現在、たばこを習慣的に吸っている）</td><td>1</td><td>1</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-smoking-status-fhir-snomed-health-check-2\"> </a></td><td>いいえ（吸っていない）</td><td>2</td><td>1</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cosmos-h-smoking-status-fhir-snomed-health-check-3\"> </a></td><td>以前は吸っていたが、最近1ヶ月間は吸っていない</td><td>3</td><td>1</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-smoking-status-fhir-snomed-health-check",
+  "version" : "0.1.0",
+  "name" : "CosmosHSmokingStatusFhirSnomedHealthCheckCS",
+  "title" : "喫煙歴（厚生労働省特定健診）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省 特定健康診査標準質問票に準拠した喫煙歴コードマスタ\n出典（原資料記載）: 厚生労働省 特定健康診査標準質問票に準拠した喫煙歴コードマスタ",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 3,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "1",
+    "display" : "はい（現在、たばこを習慣的に吸っている）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    }]
+  },
+  {
+    "code" : "2",
+    "display" : "いいえ（吸っていない）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    }]
+  },
+  {
+    "code" : "3",
+    "display" : "以前は吸っていたが、最近1ヶ月間は吸っていない",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    }]
+  }]
+}

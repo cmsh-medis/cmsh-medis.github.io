@@ -1,0 +1,285 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-medication-master-hot-yj",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-medication-master-hot-yj</b></p><a name=\"cosmos-h-medication-master-hot-yj\"> </a><a name=\"hccosmos-h-medication-master-hot-yj\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>YJコード(12桁)</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>コード体系</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>薬効・備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-master-hot-yj</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">103835402<a name=\"cosmos-h-medication-master-hot-yj-103835402\"> </a></td><td>ロキソプロフェンナトリウム錠60mg</td><td>1</td><td>1</td><td>1141007F1063</td><td>YJコード / HOT9</td><td>解熱鎮痛消炎剤（MEDIS医薬品HOT基準番号・YJコード）</td></tr><tr><td style=\"white-space:nowrap\">100991202<a name=\"cosmos-h-medication-master-hot-yj-100991202\"> </a></td><td>カロナール錠200（アセトアミノフェン）</td><td>2</td><td>1</td><td>1141007F2027</td><td>YJコード / HOT9</td><td>解熱鎮痛剤</td></tr><tr><td style=\"white-space:nowrap\">110862602<a name=\"cosmos-h-medication-master-hot-yj-110862602\"> </a></td><td>サワシリンカプセル250（アモキシシリン）</td><td>3</td><td>1</td><td>6131001C1030</td><td>YJコード / HOT9</td><td>ペニシリン系抗菌薬</td></tr><tr><td style=\"white-space:nowrap\">104073401<a name=\"cosmos-h-medication-master-hot-yj-104073401\"> </a></td><td>アムロジピン錠5mg</td><td>4</td><td>1</td><td>2149040F1028</td><td>YJコード / HOT9</td><td>カルシウム拮抗薬（降圧剤）</td></tr><tr><td style=\"white-space:nowrap\">107354001<a name=\"cosmos-h-medication-master-hot-yj-107354001\"> </a></td><td>ランソプラゾールOD錠15mg</td><td>5</td><td>1</td><td>2329029F1021</td><td>YJコード / HOT9</td><td>プロトンポンプ阻害薬（PPI）</td></tr><tr><td style=\"white-space:nowrap\">108474501<a name=\"cosmos-h-medication-master-hot-yj-108474501\"> </a></td><td>ジャヌビア錠50mg（シタグリプチン）</td><td>6</td><td>1</td><td>3969007F1022</td><td>YJコード / HOT9</td><td>DPP-4阻害薬（糖尿病用薬）</td></tr><tr><td style=\"white-space:nowrap\">107228401<a name=\"cosmos-h-medication-master-hot-yj-107228401\"> </a></td><td>ロスバスタチン錠2.5mg</td><td>7</td><td>1</td><td>2189016F1020</td><td>YJコード / HOT9</td><td>HMG-CoA還元酵素阻害薬（脂質異常症治療薬）</td></tr><tr><td style=\"white-space:nowrap\">108097201<a name=\"cosmos-h-medication-master-hot-yj-108097201\"> </a></td><td>イグザレルト錠15mg（リバーロキサバン）</td><td>8</td><td>1</td><td>3339003F1026</td><td>YJコード / HOT9</td><td>直接作用型経口抗凝固薬（DOAC）</td></tr><tr><td style=\"white-space:nowrap\">111450201<a name=\"cosmos-h-medication-master-hot-yj-111450201\"> </a></td><td>セファゾリンNa注射用1g</td><td>9</td><td>1</td><td>6132419D1020</td><td>YJコード / HOT9</td><td>注射用第1世代セフェム系抗菌薬</td></tr><tr><td style=\"white-space:nowrap\">107727401<a name=\"cosmos-h-medication-master-hot-yj-107727401\"> </a></td><td>生理食塩液500mL</td><td>10</td><td>1</td><td>3311401A2026</td><td>YJコード / HOT9</td><td>基本輸液製剤</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medication-master-hot-yj",
+  "version" : "0.1.0",
+  "name" : "CosmosHMedicationMasterHotYjCS",
+  "title" : "医薬品（MEDIS-DC 医薬品HOT基準番号 / 厚生労働省 YJコード・一般名処方マスタ / FHIR JP Core Medication）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省標準規格 MEDIS-DC 医薬品HOT基準番号（HOT9/HOT13）および個別医薬品コード（YJコード）・FHIR JP Core Medication に準拠した医薬品コードマスタ（※約2万品目の全件マスタはMEDIS HOTマスターCSVと連携して運用）\n出典（原資料記載）: 厚生労働省標準規格 MEDIS-DC 医薬品HOT基準番号マスター (https://www2.medis.or.jp/stdcd/iyakuhin/) / 厚生労働省 YJコード / HL7 FHIR JP Core Medication",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 10,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "YJコード(12桁)",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "コード体系",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "薬効・備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "103835402",
+    "display" : "ロキソプロフェンナトリウム錠60mg",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "1141007F1063"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "解熱鎮痛消炎剤（MEDIS医薬品HOT基準番号・YJコード）"
+    }]
+  },
+  {
+    "code" : "100991202",
+    "display" : "カロナール錠200（アセトアミノフェン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "1141007F2027"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "解熱鎮痛剤"
+    }]
+  },
+  {
+    "code" : "110862602",
+    "display" : "サワシリンカプセル250（アモキシシリン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "6131001C1030"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "ペニシリン系抗菌薬"
+    }]
+  },
+  {
+    "code" : "104073401",
+    "display" : "アムロジピン錠5mg",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "2149040F1028"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "カルシウム拮抗薬（降圧剤）"
+    }]
+  },
+  {
+    "code" : "107354001",
+    "display" : "ランソプラゾールOD錠15mg",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "2329029F1021"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "プロトンポンプ阻害薬（PPI）"
+    }]
+  },
+  {
+    "code" : "108474501",
+    "display" : "ジャヌビア錠50mg（シタグリプチン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "3969007F1022"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "DPP-4阻害薬（糖尿病用薬）"
+    }]
+  },
+  {
+    "code" : "107228401",
+    "display" : "ロスバスタチン錠2.5mg",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "2189016F1020"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HMG-CoA還元酵素阻害薬（脂質異常症治療薬）"
+    }]
+  },
+  {
+    "code" : "108097201",
+    "display" : "イグザレルト錠15mg（リバーロキサバン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "3339003F1026"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "直接作用型経口抗凝固薬（DOAC）"
+    }]
+  },
+  {
+    "code" : "111450201",
+    "display" : "セファゾリンNa注射用1g",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "6132419D1020"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "注射用第1世代セフェム系抗菌薬"
+    }]
+  },
+  {
+    "code" : "107727401",
+    "display" : "生理食塩液500mL",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "3311401A2026"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "YJコード / HOT9"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "基本輸液製剤"
+    }]
+  }]
+}

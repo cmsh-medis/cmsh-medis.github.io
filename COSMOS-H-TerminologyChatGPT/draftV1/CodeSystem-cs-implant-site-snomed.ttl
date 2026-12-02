@@ -1,0 +1,1434 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-implant-site-snomed"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-implant-site-snomed</b></p><a name=\"cs-implant-site-snomed\"> </a><a name=\"hccs-implant-site-snomed\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">818981001<a name=\"cs-implant-site-snomed-818981001\"> </a></td><td>Abdomen</td></tr><tr><td style=\"white-space:nowrap\">818982008<a name=\"cs-implant-site-snomed-818982008\"> </a></td><td>Abdomen and Pelvis</td></tr><tr><td style=\"white-space:nowrap\">85856004<a name=\"cs-implant-site-snomed-85856004\"> </a></td><td>Acromioclavicular joint</td></tr><tr><td style=\"white-space:nowrap\">70258002<a name=\"cs-implant-site-snomed-70258002\"> </a></td><td>Ankle joint</td></tr><tr><td style=\"white-space:nowrap\">53505006<a name=\"cs-implant-site-snomed-53505006\"> </a></td><td>Anus</td></tr><tr><td style=\"white-space:nowrap\">86598002<a name=\"cs-implant-site-snomed-86598002\"> </a></td><td>Apex of Lung</td></tr><tr><td style=\"white-space:nowrap\">28273000<a name=\"cs-implant-site-snomed-28273000\"> </a></td><td>Bile duct</td></tr><tr><td style=\"white-space:nowrap\">34707002<a name=\"cs-implant-site-snomed-34707002\"> </a></td><td>Biliary tract</td></tr><tr><td style=\"white-space:nowrap\">89837001<a name=\"cs-implant-site-snomed-89837001\"> </a></td><td>Bladder</td></tr><tr><td style=\"white-space:nowrap\">72001000<a name=\"cs-implant-site-snomed-72001000\"> </a></td><td>Bone of lower limb</td></tr><tr><td style=\"white-space:nowrap\">371195002<a name=\"cs-implant-site-snomed-371195002\"> </a></td><td>Bone of upper limb</td></tr><tr><td style=\"white-space:nowrap\">76752008<a name=\"cs-implant-site-snomed-76752008\"> </a></td><td>Breast</td></tr><tr><td style=\"white-space:nowrap\">955009<a name=\"cs-implant-site-snomed-955009\"> </a></td><td>Bronchus</td></tr><tr><td style=\"white-space:nowrap\">80144004<a name=\"cs-implant-site-snomed-80144004\"> </a></td><td>Calcaneus</td></tr><tr><td style=\"white-space:nowrap\">113257007<a name=\"cs-implant-site-snomed-113257007\"> </a></td><td>Cardiovascular system</td></tr><tr><td style=\"white-space:nowrap\">122494005<a name=\"cs-implant-site-snomed-122494005\"> </a></td><td>Cervical spine</td></tr><tr><td style=\"white-space:nowrap\">1217257000<a name=\"cs-implant-site-snomed-1217257000\"> </a></td><td>Cervico-thoracic spine</td></tr><tr><td style=\"white-space:nowrap\">816094009<a name=\"cs-implant-site-snomed-816094009\"> </a></td><td>Chest</td></tr><tr><td style=\"white-space:nowrap\">416775004<a name=\"cs-implant-site-snomed-416775004\"> </a></td><td>Chest, Abdomen and Pelvis</td></tr><tr><td style=\"white-space:nowrap\">416550000<a name=\"cs-implant-site-snomed-416550000\"> </a></td><td>Chest and Abdomen</td></tr><tr><td style=\"white-space:nowrap\">51299004<a name=\"cs-implant-site-snomed-51299004\"> </a></td><td>Clavicle</td></tr><tr><td style=\"white-space:nowrap\">64688005<a name=\"cs-implant-site-snomed-64688005\"> </a></td><td>Coccyx</td></tr><tr><td style=\"white-space:nowrap\">71854001<a name=\"cs-implant-site-snomed-71854001\"> </a></td><td>Colon</td></tr><tr><td style=\"white-space:nowrap\">79741001<a name=\"cs-implant-site-snomed-79741001\"> </a></td><td>Common bile duct</td></tr><tr><td style=\"white-space:nowrap\">38848004<a name=\"cs-implant-site-snomed-38848004\"> </a></td><td>Duodenum</td></tr><tr><td style=\"white-space:nowrap\">16953009<a name=\"cs-implant-site-snomed-16953009\"> </a></td><td>Elbow joint</td></tr><tr><td style=\"white-space:nowrap\">38266002<a name=\"cs-implant-site-snomed-38266002\"> </a></td><td>Entire body</td></tr><tr><td style=\"white-space:nowrap\">32849002<a name=\"cs-implant-site-snomed-32849002\"> </a></td><td>Intra-esophageal</td></tr><tr><td style=\"white-space:nowrap\">110861005<a name=\"cs-implant-site-snomed-110861005\"> </a></td><td>Esophagus, stomach and duodenum</td></tr><tr><td style=\"white-space:nowrap\">66019005<a name=\"cs-implant-site-snomed-66019005\"> </a></td><td>Extremity</td></tr><tr><td style=\"white-space:nowrap\">81745001<a name=\"cs-implant-site-snomed-81745001\"> </a></td><td>Eye</td></tr><tr><td style=\"white-space:nowrap\">371398005<a name=\"cs-implant-site-snomed-371398005\"> </a></td><td>Eye region</td></tr><tr><td style=\"white-space:nowrap\">91397008<a name=\"cs-implant-site-snomed-91397008\"> </a></td><td>Facial bones</td></tr><tr><td style=\"white-space:nowrap\">71341001<a name=\"cs-implant-site-snomed-71341001\"> </a></td><td>Femur</td></tr><tr><td style=\"white-space:nowrap\">87342007<a name=\"cs-implant-site-snomed-87342007\"> </a></td><td>Fibula</td></tr><tr><td style=\"white-space:nowrap\">7569003<a name=\"cs-implant-site-snomed-7569003\"> </a></td><td>Finger</td></tr><tr><td style=\"white-space:nowrap\">56459004<a name=\"cs-implant-site-snomed-56459004\"> </a></td><td>Foot</td></tr><tr><td style=\"white-space:nowrap\">14975008<a name=\"cs-implant-site-snomed-14975008\"> </a></td><td>Forearm</td></tr><tr><td style=\"white-space:nowrap\">28231008<a name=\"cs-implant-site-snomed-28231008\"> </a></td><td>Gallbladder</td></tr><tr><td style=\"white-space:nowrap\">85562004<a name=\"cs-implant-site-snomed-85562004\"> </a></td><td>Hand</td></tr><tr><td style=\"white-space:nowrap\">69536005<a name=\"cs-implant-site-snomed-69536005\"> </a></td><td>Head</td></tr><tr><td style=\"white-space:nowrap\">774007<a name=\"cs-implant-site-snomed-774007\"> </a></td><td>Head and Neck</td></tr><tr><td style=\"white-space:nowrap\">80891009<a name=\"cs-implant-site-snomed-80891009\"> </a></td><td>Endo-cardiac</td></tr><tr><td style=\"white-space:nowrap\">29836001<a name=\"cs-implant-site-snomed-29836001\"> </a></td><td>Hip</td></tr><tr><td style=\"white-space:nowrap\">24136001<a name=\"cs-implant-site-snomed-24136001\"> </a></td><td>Hip joint</td></tr><tr><td style=\"white-space:nowrap\">85050009<a name=\"cs-implant-site-snomed-85050009\"> </a></td><td>Humerus</td></tr><tr><td style=\"white-space:nowrap\">34516001<a name=\"cs-implant-site-snomed-34516001\"> </a></td><td>Ileum</td></tr><tr><td style=\"white-space:nowrap\">22356005<a name=\"cs-implant-site-snomed-22356005\"> </a></td><td>Ilium</td></tr><tr><td style=\"white-space:nowrap\">361078006<a name=\"cs-implant-site-snomed-361078006\"> </a></td><td>Internal Auditory Canal</td></tr><tr><td style=\"white-space:nowrap\">661005<a name=\"cs-implant-site-snomed-661005\"> </a></td><td>Jaw region</td></tr><tr><td style=\"white-space:nowrap\">21306003<a name=\"cs-implant-site-snomed-21306003\"> </a></td><td>Jejunum</td></tr><tr><td style=\"white-space:nowrap\">72696002<a name=\"cs-implant-site-snomed-72696002\"> </a></td><td>Knee</td></tr><tr><td style=\"white-space:nowrap\">14742008<a name=\"cs-implant-site-snomed-14742008\"> </a></td><td>Large intestine</td></tr><tr><td style=\"white-space:nowrap\">4596009<a name=\"cs-implant-site-snomed-4596009\"> </a></td><td>Larynx</td></tr><tr><td style=\"white-space:nowrap\">303270005<a name=\"cs-implant-site-snomed-303270005\"> </a></td><td>Liver and biliary structure</td></tr><tr><td style=\"white-space:nowrap\">30021000<a name=\"cs-implant-site-snomed-30021000\"> </a></td><td>Lower leg</td></tr><tr><td style=\"white-space:nowrap\">61685007<a name=\"cs-implant-site-snomed-61685007\"> </a></td><td>Lower limb</td></tr><tr><td style=\"white-space:nowrap\">63337009<a name=\"cs-implant-site-snomed-63337009\"> </a></td><td>Lower trunk</td></tr><tr><td style=\"white-space:nowrap\">122496007<a name=\"cs-implant-site-snomed-122496007\"> </a></td><td>Lumbar spine</td></tr><tr><td style=\"white-space:nowrap\">1217253001<a name=\"cs-implant-site-snomed-1217253001\"> </a></td><td>Lumbo-sacral spine</td></tr><tr><td style=\"white-space:nowrap\">91609006<a name=\"cs-implant-site-snomed-91609006\"> </a></td><td>Mandible</td></tr><tr><td style=\"white-space:nowrap\">59066005<a name=\"cs-implant-site-snomed-59066005\"> </a></td><td>Mastoid bone</td></tr><tr><td style=\"white-space:nowrap\">70925003<a name=\"cs-implant-site-snomed-70925003\"> </a></td><td>Maxilla</td></tr><tr><td style=\"white-space:nowrap\">72410000<a name=\"cs-implant-site-snomed-72410000\"> </a></td><td>Mediastinum</td></tr><tr><td style=\"white-space:nowrap\">102292000<a name=\"cs-implant-site-snomed-102292000\"> </a></td><td>Muscle of lower limb</td></tr><tr><td style=\"white-space:nowrap\">30608006<a name=\"cs-implant-site-snomed-30608006\"> </a></td><td>Muscle of upper limb</td></tr><tr><td style=\"white-space:nowrap\">74386004<a name=\"cs-implant-site-snomed-74386004\"> </a></td><td>Nasal bone</td></tr><tr><td style=\"white-space:nowrap\">45048000<a name=\"cs-implant-site-snomed-45048000\"> </a></td><td>Neck</td></tr><tr><td style=\"white-space:nowrap\">416319003<a name=\"cs-implant-site-snomed-416319003\"> </a></td><td>Neck, Chest, Abdomen and Pelvis</td></tr><tr><td style=\"white-space:nowrap\">416152001<a name=\"cs-implant-site-snomed-416152001\"> </a></td><td>Neck, Chest and Abdomen</td></tr><tr><td style=\"white-space:nowrap\">417437006<a name=\"cs-implant-site-snomed-417437006\"> </a></td><td>Neck and Chest</td></tr><tr><td style=\"white-space:nowrap\">55024004<a name=\"cs-implant-site-snomed-55024004\"> </a></td><td>Optic canal</td></tr><tr><td style=\"white-space:nowrap\">363654007<a name=\"cs-implant-site-snomed-363654007\"> </a></td><td>Orbital structure</td></tr><tr><td style=\"white-space:nowrap\">15776009<a name=\"cs-implant-site-snomed-15776009\"> </a></td><td>Pancreas</td></tr><tr><td style=\"white-space:nowrap\">69930009<a name=\"cs-implant-site-snomed-69930009\"> </a></td><td>Pancreatic duct</td></tr><tr><td style=\"white-space:nowrap\">110621006<a name=\"cs-implant-site-snomed-110621006\"> </a></td><td>Pancreatic duct and bile duct systems</td></tr><tr><td style=\"white-space:nowrap\">2095001<a name=\"cs-implant-site-snomed-2095001\"> </a></td><td>Paranasal sinus</td></tr><tr><td style=\"white-space:nowrap\">45289007<a name=\"cs-implant-site-snomed-45289007\"> </a></td><td>Parotid gland</td></tr><tr><td style=\"white-space:nowrap\">64234005<a name=\"cs-implant-site-snomed-64234005\"> </a></td><td>Patella</td></tr><tr><td style=\"white-space:nowrap\">816092008<a name=\"cs-implant-site-snomed-816092008\"> </a></td><td>Pelvis</td></tr><tr><td style=\"white-space:nowrap\">1231522001<a name=\"cs-implant-site-snomed-1231522001\"> </a></td><td>Pelvis and lower extremities</td></tr><tr><td style=\"white-space:nowrap\">706342009<a name=\"cs-implant-site-snomed-706342009\"> </a></td><td>Phantom</td></tr><tr><td style=\"white-space:nowrap\">41216001<a name=\"cs-implant-site-snomed-41216001\"> </a></td><td>Prostate</td></tr><tr><td style=\"white-space:nowrap\">34402009<a name=\"cs-implant-site-snomed-34402009\"> </a></td><td>Endo-rectal</td></tr><tr><td style=\"white-space:nowrap\">113197003<a name=\"cs-implant-site-snomed-113197003\"> </a></td><td>Rib</td></tr><tr><td style=\"white-space:nowrap\">1217254007<a name=\"cs-implant-site-snomed-1217254007\"> </a></td><td>Sacro-coccygeal Spine</td></tr><tr><td style=\"white-space:nowrap\">39723000<a name=\"cs-implant-site-snomed-39723000\"> </a></td><td>Sacroiliac joint</td></tr><tr><td style=\"white-space:nowrap\">54735007<a name=\"cs-implant-site-snomed-54735007\"> </a></td><td>Sacrum</td></tr><tr><td style=\"white-space:nowrap\">79601000<a name=\"cs-implant-site-snomed-79601000\"> </a></td><td>Scapula</td></tr><tr><td style=\"white-space:nowrap\">42575006<a name=\"cs-implant-site-snomed-42575006\"> </a></td><td>Sella turcica</td></tr><tr><td style=\"white-space:nowrap\">58742003<a name=\"cs-implant-site-snomed-58742003\"> </a></td><td>Sesamoid bones of foot</td></tr><tr><td style=\"white-space:nowrap\">16982005<a name=\"cs-implant-site-snomed-16982005\"> </a></td><td>Shoulder</td></tr><tr><td style=\"white-space:nowrap\">89546000<a name=\"cs-implant-site-snomed-89546000\"> </a></td><td>Skull</td></tr><tr><td style=\"white-space:nowrap\">30315005<a name=\"cs-implant-site-snomed-30315005\"> </a></td><td>Small intestine</td></tr><tr><td style=\"white-space:nowrap\">421060004<a name=\"cs-implant-site-snomed-421060004\"> </a></td><td>Spine</td></tr><tr><td style=\"white-space:nowrap\">737561001<a name=\"cs-implant-site-snomed-737561001\"> </a></td><td>Spine and/or cord</td></tr><tr><td style=\"white-space:nowrap\">7844006<a name=\"cs-implant-site-snomed-7844006\"> </a></td><td>Sternoclavicular joint</td></tr><tr><td style=\"white-space:nowrap\">56873002<a name=\"cs-implant-site-snomed-56873002\"> </a></td><td>Sternum</td></tr><tr><td style=\"white-space:nowrap\">69695003<a name=\"cs-implant-site-snomed-69695003\"> </a></td><td>Stomach</td></tr><tr><td style=\"white-space:nowrap\">54019009<a name=\"cs-implant-site-snomed-54019009\"> </a></td><td>Submandibular gland</td></tr><tr><td style=\"white-space:nowrap\">27949001<a name=\"cs-implant-site-snomed-27949001\"> </a></td><td>Tarsal joint</td></tr><tr><td style=\"white-space:nowrap\">53620006<a name=\"cs-implant-site-snomed-53620006\"> </a></td><td>Temporomandibular joint</td></tr><tr><td style=\"white-space:nowrap\">68367000<a name=\"cs-implant-site-snomed-68367000\"> </a></td><td>Thigh</td></tr><tr><td style=\"white-space:nowrap\">122495006<a name=\"cs-implant-site-snomed-122495006\"> </a></td><td>Thoracic spine</td></tr><tr><td style=\"white-space:nowrap\">1217256009<a name=\"cs-implant-site-snomed-1217256009\"> </a></td><td>Thoraco-lumbar spine</td></tr><tr><td style=\"white-space:nowrap\">76505004<a name=\"cs-implant-site-snomed-76505004\"> </a></td><td>Thumb</td></tr><tr><td style=\"white-space:nowrap\">29707007<a name=\"cs-implant-site-snomed-29707007\"> </a></td><td>Toe</td></tr><tr><td style=\"white-space:nowrap\">44567001<a name=\"cs-implant-site-snomed-44567001\"> </a></td><td>Trachea</td></tr><tr><td style=\"white-space:nowrap\">22943007<a name=\"cs-implant-site-snomed-22943007\"> </a></td><td>Trunk</td></tr><tr><td style=\"white-space:nowrap\">40983000<a name=\"cs-implant-site-snomed-40983000\"> </a></td><td>Upper arm</td></tr><tr><td style=\"white-space:nowrap\">53120007<a name=\"cs-implant-site-snomed-53120007\"> </a></td><td>Upper limb</td></tr><tr><td style=\"white-space:nowrap\">67734004<a name=\"cs-implant-site-snomed-67734004\"> </a></td><td>Upper trunk</td></tr><tr><td style=\"white-space:nowrap\">431491007<a name=\"cs-implant-site-snomed-431491007\"> </a></td><td>Upper urinary tract</td></tr><tr><td style=\"white-space:nowrap\">87953007<a name=\"cs-implant-site-snomed-87953007\"> </a></td><td>Endo-ureteric</td></tr><tr><td style=\"white-space:nowrap\">13648007<a name=\"cs-implant-site-snomed-13648007\"> </a></td><td>Endo-urethral</td></tr><tr><td style=\"white-space:nowrap\">110639002<a name=\"cs-implant-site-snomed-110639002\"> </a></td><td>Uterus and fallopian tubes</td></tr><tr><td style=\"white-space:nowrap\">110517009<a name=\"cs-implant-site-snomed-110517009\"> </a></td><td>Vertebral column and cranium</td></tr><tr><td style=\"white-space:nowrap\">74670003<a name=\"cs-implant-site-snomed-74670003\"> </a></td><td>Wrist joint</td></tr><tr><td style=\"white-space:nowrap\">13881006<a name=\"cs-implant-site-snomed-13881006\"> </a></td><td>Zygoma</td></tr><tr><td style=\"white-space:nowrap\">7832008<a name=\"cs-implant-site-snomed-7832008\"> </a></td><td>Abdominal aorta</td></tr><tr><td style=\"white-space:nowrap\">23451007<a name=\"cs-implant-site-snomed-23451007\"> </a></td><td>Adrenal gland</td></tr><tr><td style=\"white-space:nowrap\">57034009<a name=\"cs-implant-site-snomed-57034009\"> </a></td><td>Aortic arch</td></tr><tr><td style=\"white-space:nowrap\">12738006<a name=\"cs-implant-site-snomed-12738006\"> </a></td><td>Brain</td></tr><tr><td style=\"white-space:nowrap\">69105007<a name=\"cs-implant-site-snomed-69105007\"> </a></td><td>Carotid Artery</td></tr><tr><td style=\"white-space:nowrap\">113305005<a name=\"cs-implant-site-snomed-113305005\"> </a></td><td>Cerebellum</td></tr><tr><td style=\"white-space:nowrap\">11279006<a name=\"cs-implant-site-snomed-11279006\"> </a></td><td>Circle of Willis</td></tr><tr><td style=\"white-space:nowrap\">41801008<a name=\"cs-implant-site-snomed-41801008\"> </a></td><td>Coronary artery</td></tr><tr><td style=\"white-space:nowrap\">128320002<a name=\"cs-implant-site-snomed-128320002\"> </a></td><td>Cranial venous system</td></tr><tr><td style=\"white-space:nowrap\">299716001<a name=\"cs-implant-site-snomed-299716001\"> </a></td><td>Iliac and/or femoral artery</td></tr><tr><td style=\"white-space:nowrap\">64033007<a name=\"cs-implant-site-snomed-64033007\"> </a></td><td>Endo-renal</td></tr><tr><td style=\"white-space:nowrap\">10200004<a name=\"cs-implant-site-snomed-10200004\"> </a></td><td>Liver</td></tr><tr><td style=\"white-space:nowrap\">111002<a name=\"cs-implant-site-snomed-111002\"> </a></td><td>Parathyroid</td></tr><tr><td style=\"white-space:nowrap\">81040000<a name=\"cs-implant-site-snomed-81040000\"> </a></td><td>Pulmonary artery</td></tr><tr><td style=\"white-space:nowrap\">2841007<a name=\"cs-implant-site-snomed-2841007\"> </a></td><td>Renal artery</td></tr><tr><td style=\"white-space:nowrap\">78961009<a name=\"cs-implant-site-snomed-78961009\"> </a></td><td>Spleen</td></tr><tr><td style=\"white-space:nowrap\">40689003<a name=\"cs-implant-site-snomed-40689003\"> </a></td><td>Testis</td></tr><tr><td style=\"white-space:nowrap\">113262008<a name=\"cs-implant-site-snomed-113262008\"> </a></td><td>Thoracic aorta</td></tr><tr><td style=\"white-space:nowrap\">9875009<a name=\"cs-implant-site-snomed-9875009\"> </a></td><td>Thymus</td></tr><tr><td style=\"white-space:nowrap\">69748006<a name=\"cs-implant-site-snomed-69748006\"> </a></td><td>Thyroid</td></tr><tr><td style=\"white-space:nowrap\">35039007<a name=\"cs-implant-site-snomed-35039007\"> </a></td><td>Uterus</td></tr><tr><td style=\"white-space:nowrap\">110612005<a name=\"cs-implant-site-snomed-110612005\"> </a></td><td>Anus, rectum and sigmoid colon</td></tr><tr><td style=\"white-space:nowrap\">110837003<a name=\"cs-implant-site-snomed-110837003\"> </a></td><td>Bladder and urethra</td></tr><tr><td style=\"white-space:nowrap\">71252005<a name=\"cs-implant-site-snomed-71252005\"> </a></td><td>Cervix</td></tr><tr><td style=\"white-space:nowrap\">84301002<a name=\"cs-implant-site-snomed-84301002\"> </a></td><td>External auditory canal</td></tr><tr><td style=\"white-space:nowrap\">26893007<a name=\"cs-implant-site-snomed-26893007\"> </a></td><td>Inguinal region</td></tr><tr><td style=\"white-space:nowrap\">818987002<a name=\"cs-implant-site-snomed-818987002\"> </a></td><td>Intra-abdominopelvic</td></tr><tr><td style=\"white-space:nowrap\">816989007<a name=\"cs-implant-site-snomed-816989007\"> </a></td><td>Intra-pelvic</td></tr><tr><td style=\"white-space:nowrap\">43799004<a name=\"cs-implant-site-snomed-43799004\"> </a></td><td>Intra-thoracic</td></tr><tr><td style=\"white-space:nowrap\">39352004<a name=\"cs-implant-site-snomed-39352004\"> </a></td><td>Joint</td></tr><tr><td style=\"white-space:nowrap\">91747007<a name=\"cs-implant-site-snomed-91747007\"> </a></td><td>Lumen of blood vessel</td></tr><tr><td style=\"white-space:nowrap\">360955006<a name=\"cs-implant-site-snomed-360955006\"> </a></td><td>Nasopharynx</td></tr><tr><td style=\"white-space:nowrap\">54066008<a name=\"cs-implant-site-snomed-54066008\"> </a></td><td>Pharynx</td></tr><tr><td style=\"white-space:nowrap\">312535008<a name=\"cs-implant-site-snomed-312535008\"> </a></td><td>Pharynx and larynx</td></tr><tr><td style=\"white-space:nowrap\">60184004<a name=\"cs-implant-site-snomed-60184004\"> </a></td><td>Sigmoid colon</td></tr><tr><td style=\"white-space:nowrap\">110726009<a name=\"cs-implant-site-snomed-110726009\"> </a></td><td>Trachea and bronchus</td></tr><tr><td style=\"white-space:nowrap\">128585006<a name=\"cs-implant-site-snomed-128585006\"> </a></td><td>Anomalous pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">128553008<a name=\"cs-implant-site-snomed-128553008\"> </a></td><td>Antecubital vein</td></tr><tr><td style=\"white-space:nowrap\">194996006<a name=\"cs-implant-site-snomed-194996006\"> </a></td><td>Anterior cardiac vein</td></tr><tr><td style=\"white-space:nowrap\">8012006<a name=\"cs-implant-site-snomed-8012006\"> </a></td><td>Anterior communicating artery</td></tr><tr><td style=\"white-space:nowrap\">17388009<a name=\"cs-implant-site-snomed-17388009\"> </a></td><td>Anterior spinal artery</td></tr><tr><td style=\"white-space:nowrap\">68053000<a name=\"cs-implant-site-snomed-68053000\"> </a></td><td>Anterior tibial artery</td></tr><tr><td style=\"white-space:nowrap\">15825003<a name=\"cs-implant-site-snomed-15825003\"> </a></td><td>Aorta</td></tr><tr><td style=\"white-space:nowrap\">128551005<a name=\"cs-implant-site-snomed-128551005\"> </a></td><td>Aortic fistula</td></tr><tr><td style=\"white-space:nowrap\">128564006<a name=\"cs-implant-site-snomed-128564006\"> </a></td><td>Apex of left ventricle</td></tr><tr><td style=\"white-space:nowrap\">128565007<a name=\"cs-implant-site-snomed-128565007\"> </a></td><td>Apex of right ventricle</td></tr><tr><td style=\"white-space:nowrap\">51114001<a name=\"cs-implant-site-snomed-51114001\"> </a></td><td>Endo-arterial</td></tr><tr><td style=\"white-space:nowrap\">54247002<a name=\"cs-implant-site-snomed-54247002\"> </a></td><td>Ascending aorta</td></tr><tr><td style=\"white-space:nowrap\">67937003<a name=\"cs-implant-site-snomed-67937003\"> </a></td><td>Axillary Artery</td></tr><tr><td style=\"white-space:nowrap\">68705008<a name=\"cs-implant-site-snomed-68705008\"> </a></td><td>Axillary vein</td></tr><tr><td style=\"white-space:nowrap\">72107004<a name=\"cs-implant-site-snomed-72107004\"> </a></td><td>Azygos vein</td></tr><tr><td style=\"white-space:nowrap\">128981007<a name=\"cs-implant-site-snomed-128981007\"> </a></td><td>Baffle</td></tr><tr><td style=\"white-space:nowrap\">59011009<a name=\"cs-implant-site-snomed-59011009\"> </a></td><td>Basilar artery</td></tr><tr><td style=\"white-space:nowrap\">91830000<a name=\"cs-implant-site-snomed-91830000\"> </a></td><td>Body conduit</td></tr><tr><td style=\"white-space:nowrap\">128548003<a name=\"cs-implant-site-snomed-128548003\"> </a></td><td>Boyd's perforating vein</td></tr><tr><td style=\"white-space:nowrap\">17137000<a name=\"cs-implant-site-snomed-17137000\"> </a></td><td>Brachial artery</td></tr><tr><td style=\"white-space:nowrap\">20115005<a name=\"cs-implant-site-snomed-20115005\"> </a></td><td>Brachial vein</td></tr><tr><td style=\"white-space:nowrap\">20699002<a name=\"cs-implant-site-snomed-20699002\"> </a></td><td>Cephalic vein</td></tr><tr><td style=\"white-space:nowrap\">88556005<a name=\"cs-implant-site-snomed-88556005\"> </a></td><td>Cerebral artery</td></tr><tr><td style=\"white-space:nowrap\">253276007<a name=\"cs-implant-site-snomed-253276007\"> </a></td><td>Common atrium</td></tr><tr><td style=\"white-space:nowrap\">32062004<a name=\"cs-implant-site-snomed-32062004\"> </a></td><td>Common carotid artery</td></tr><tr><td style=\"white-space:nowrap\">181347005<a name=\"cs-implant-site-snomed-181347005\"> </a></td><td>Common Femoral Artery</td></tr><tr><td style=\"white-space:nowrap\">73634005<a name=\"cs-implant-site-snomed-73634005\"> </a></td><td>Common iliac artery</td></tr><tr><td style=\"white-space:nowrap\">46027005<a name=\"cs-implant-site-snomed-46027005\"> </a></td><td>Common iliac vein</td></tr><tr><td style=\"white-space:nowrap\">45503006<a name=\"cs-implant-site-snomed-45503006\"> </a></td><td>Common ventricle</td></tr><tr><td style=\"white-space:nowrap\">128555001<a name=\"cs-implant-site-snomed-128555001\"> </a></td><td>Congenital coronary artery fistula to left atrium</td></tr><tr><td style=\"white-space:nowrap\">128556000<a name=\"cs-implant-site-snomed-128556000\"> </a></td><td>Congenital coronary artery fistula to left ventricle</td></tr><tr><td style=\"white-space:nowrap\">128557009<a name=\"cs-implant-site-snomed-128557009\"> </a></td><td>Congenital coronary artery fistula to right atrium</td></tr><tr><td style=\"white-space:nowrap\">128558004<a name=\"cs-implant-site-snomed-128558004\"> </a></td><td>Congenital coronary artery fistula to right ventricle</td></tr><tr><td style=\"white-space:nowrap\">111289009<a name=\"cs-implant-site-snomed-111289009\"> </a></td><td>Pulmonary arteriovenous fistula</td></tr><tr><td style=\"white-space:nowrap\">90219004<a name=\"cs-implant-site-snomed-90219004\"> </a></td><td>Coronary sinus</td></tr><tr><td style=\"white-space:nowrap\">32672002<a name=\"cs-implant-site-snomed-32672002\"> </a></td><td>Descending thoracic aorta</td></tr><tr><td style=\"white-space:nowrap\">128554002<a name=\"cs-implant-site-snomed-128554002\"> </a></td><td>Dodd's perforating vein</td></tr><tr><td style=\"white-space:nowrap\">22286001<a name=\"cs-implant-site-snomed-22286001\"> </a></td><td>External carotid artery</td></tr><tr><td style=\"white-space:nowrap\">113269004<a name=\"cs-implant-site-snomed-113269004\"> </a></td><td>External iliac artery</td></tr><tr><td style=\"white-space:nowrap\">63507001<a name=\"cs-implant-site-snomed-63507001\"> </a></td><td>External iliac vein</td></tr><tr><td style=\"white-space:nowrap\">23074001<a name=\"cs-implant-site-snomed-23074001\"> </a></td><td>Facial artery</td></tr><tr><td style=\"white-space:nowrap\">7657000<a name=\"cs-implant-site-snomed-7657000\"> </a></td><td>Femoral artery</td></tr><tr><td style=\"white-space:nowrap\">83419000<a name=\"cs-implant-site-snomed-83419000\"> </a></td><td>Femoral vein</td></tr><tr><td style=\"white-space:nowrap\">110568007<a name=\"cs-implant-site-snomed-110568007\"> </a></td><td>Gastric vein</td></tr><tr><td style=\"white-space:nowrap\">128559007<a name=\"cs-implant-site-snomed-128559007\"> </a></td><td>Genicular artery</td></tr><tr><td style=\"white-space:nowrap\">5928000<a name=\"cs-implant-site-snomed-5928000\"> </a></td><td>Great cardiac vein</td></tr><tr><td style=\"white-space:nowrap\">60734001<a name=\"cs-implant-site-snomed-60734001\"> </a></td><td>Great saphenous vein</td></tr><tr><td style=\"white-space:nowrap\">76015000<a name=\"cs-implant-site-snomed-76015000\"> </a></td><td>Hepatic artery</td></tr><tr><td style=\"white-space:nowrap\">8993003<a name=\"cs-implant-site-snomed-8993003\"> </a></td><td>Hepatic vein</td></tr><tr><td style=\"white-space:nowrap\">128560002<a name=\"cs-implant-site-snomed-128560002\"> </a></td><td>Hunterian perforating vein</td></tr><tr><td style=\"white-space:nowrap\">10293006<a name=\"cs-implant-site-snomed-10293006\"> </a></td><td>Iliac artery</td></tr><tr><td style=\"white-space:nowrap\">244411005<a name=\"cs-implant-site-snomed-244411005\"> </a></td><td>Iliac vein</td></tr><tr><td style=\"white-space:nowrap\">195416006<a name=\"cs-implant-site-snomed-195416006\"> </a></td><td>Inferior cardiac vein</td></tr><tr><td style=\"white-space:nowrap\">51249003<a name=\"cs-implant-site-snomed-51249003\"> </a></td><td>Inferior left pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">33795007<a name=\"cs-implant-site-snomed-33795007\"> </a></td><td>Inferior mesenteric artery</td></tr><tr><td style=\"white-space:nowrap\">113273001<a name=\"cs-implant-site-snomed-113273001\"> </a></td><td>Inferior right pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">64131007<a name=\"cs-implant-site-snomed-64131007\"> </a></td><td>Inferior vena cava</td></tr><tr><td style=\"white-space:nowrap\">12691009<a name=\"cs-implant-site-snomed-12691009\"> </a></td><td>Innominate artery</td></tr><tr><td style=\"white-space:nowrap\">8887007<a name=\"cs-implant-site-snomed-8887007\"> </a></td><td>Innominate vein</td></tr><tr><td style=\"white-space:nowrap\">86117002<a name=\"cs-implant-site-snomed-86117002\"> </a></td><td>Internal carotid artery</td></tr><tr><td style=\"white-space:nowrap\">12123001<a name=\"cs-implant-site-snomed-12123001\"> </a></td><td>Internal jugular vein</td></tr><tr><td style=\"white-space:nowrap\">90024005<a name=\"cs-implant-site-snomed-90024005\"> </a></td><td>Internal iliac artery</td></tr><tr><td style=\"white-space:nowrap\">69327007<a name=\"cs-implant-site-snomed-69327007\"> </a></td><td>Internal mammary artery</td></tr><tr><td style=\"white-space:nowrap\">128563000<a name=\"cs-implant-site-snomed-128563000\"> </a></td><td>Juxtaposed atrial appendage</td></tr><tr><td style=\"white-space:nowrap\">59749000<a name=\"cs-implant-site-snomed-59749000\"> </a></td><td>Lacrimal artery</td></tr><tr><td style=\"white-space:nowrap\">128979005<a name=\"cs-implant-site-snomed-128979005\"> </a></td><td>Lacrimal artery of right eye</td></tr><tr><td style=\"white-space:nowrap\">82471001<a name=\"cs-implant-site-snomed-82471001\"> </a></td><td>Left atrium</td></tr><tr><td style=\"white-space:nowrap\">33626005<a name=\"cs-implant-site-snomed-33626005\"> </a></td><td>Left auricular appendage</td></tr><tr><td style=\"white-space:nowrap\">113270003<a name=\"cs-implant-site-snomed-113270003\"> </a></td><td>Left femoral artery</td></tr><tr><td style=\"white-space:nowrap\">50408007<a name=\"cs-implant-site-snomed-50408007\"> </a></td><td>Left pulmonary artery</td></tr><tr><td style=\"white-space:nowrap\">87878005<a name=\"cs-implant-site-snomed-87878005\"> </a></td><td>Left ventricle</td></tr><tr><td style=\"white-space:nowrap\">70238003<a name=\"cs-implant-site-snomed-70238003\"> </a></td><td>Left ventricle inflow tract</td></tr><tr><td style=\"white-space:nowrap\">13418002<a name=\"cs-implant-site-snomed-13418002\"> </a></td><td>Left ventricle outflow tract</td></tr><tr><td style=\"white-space:nowrap\">113264009<a name=\"cs-implant-site-snomed-113264009\"> </a></td><td>Lingual artery</td></tr><tr><td style=\"white-space:nowrap\">34635009<a name=\"cs-implant-site-snomed-34635009\"> </a></td><td>Lumbar artery</td></tr><tr><td style=\"white-space:nowrap\">86570000<a name=\"cs-implant-site-snomed-86570000\"> </a></td><td>Mesenteric artery</td></tr><tr><td style=\"white-space:nowrap\">128583004<a name=\"cs-implant-site-snomed-128583004\"> </a></td><td>Mesenteric vein</td></tr><tr><td style=\"white-space:nowrap\">31145008<a name=\"cs-implant-site-snomed-31145008\"> </a></td><td>Occipital artery</td></tr><tr><td style=\"white-space:nowrap\">32114007<a name=\"cs-implant-site-snomed-32114007\"> </a></td><td>Occipital vein</td></tr><tr><td style=\"white-space:nowrap\">53549008<a name=\"cs-implant-site-snomed-53549008\"> </a></td><td>Ophthalmic artery</td></tr><tr><td style=\"white-space:nowrap\">83330001<a name=\"cs-implant-site-snomed-83330001\"> </a></td><td>Patent ductus arteriosus</td></tr><tr><td style=\"white-space:nowrap\">8821006<a name=\"cs-implant-site-snomed-8821006\"> </a></td><td>Peroneal artery</td></tr><tr><td style=\"white-space:nowrap\">43899006<a name=\"cs-implant-site-snomed-43899006\"> </a></td><td>Popliteal artery</td></tr><tr><td style=\"white-space:nowrap\">32764006<a name=\"cs-implant-site-snomed-32764006\"> </a></td><td>Portal vein</td></tr><tr><td style=\"white-space:nowrap\">43119007<a name=\"cs-implant-site-snomed-43119007\"> </a></td><td>Posterior communication artery</td></tr><tr><td style=\"white-space:nowrap\">128569001<a name=\"cs-implant-site-snomed-128569001\"> </a></td><td>Posterior medial tributary</td></tr><tr><td style=\"white-space:nowrap\">13363002<a name=\"cs-implant-site-snomed-13363002\"> </a></td><td>Posterior tibial artery</td></tr><tr><td style=\"white-space:nowrap\">14944004<a name=\"cs-implant-site-snomed-14944004\"> </a></td><td>Primitive aorta</td></tr><tr><td style=\"white-space:nowrap\">91707000<a name=\"cs-implant-site-snomed-91707000\"> </a></td><td>Primitive pulmonary artery</td></tr><tr><td style=\"white-space:nowrap\">31677005<a name=\"cs-implant-site-snomed-31677005\"> </a></td><td>Profunda Femoris Artery</td></tr><tr><td style=\"white-space:nowrap\">128584005<a name=\"cs-implant-site-snomed-128584005\"> </a></td><td>Pulmonary artery conduit</td></tr><tr><td style=\"white-space:nowrap\">128586007<a name=\"cs-implant-site-snomed-128586007\"> </a></td><td>Pulmonary chamber of cor triatriatum</td></tr><tr><td style=\"white-space:nowrap\">122972007<a name=\"cs-implant-site-snomed-122972007\"> </a></td><td>Pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">128566008<a name=\"cs-implant-site-snomed-128566008\"> </a></td><td>Pulmonary vein confluence</td></tr><tr><td style=\"white-space:nowrap\">128567004<a name=\"cs-implant-site-snomed-128567004\"> </a></td><td>Pulmonary venous atrium</td></tr><tr><td style=\"white-space:nowrap\">45631007<a name=\"cs-implant-site-snomed-45631007\"> </a></td><td>Radial artery</td></tr><tr><td style=\"white-space:nowrap\">56400007<a name=\"cs-implant-site-snomed-56400007\"> </a></td><td>Renal vein</td></tr><tr><td style=\"white-space:nowrap\">73829009<a name=\"cs-implant-site-snomed-73829009\"> </a></td><td>Right atrium</td></tr><tr><td style=\"white-space:nowrap\">68300000<a name=\"cs-implant-site-snomed-68300000\"> </a></td><td>Right auricular appendage</td></tr><tr><td style=\"white-space:nowrap\">69833005<a name=\"cs-implant-site-snomed-69833005\"> </a></td><td>Right femoral artery</td></tr><tr><td style=\"white-space:nowrap\">78480002<a name=\"cs-implant-site-snomed-78480002\"> </a></td><td>Right pulmonary artery</td></tr><tr><td style=\"white-space:nowrap\">53085002<a name=\"cs-implant-site-snomed-53085002\"> </a></td><td>Right ventricle</td></tr><tr><td style=\"white-space:nowrap\">8017000<a name=\"cs-implant-site-snomed-8017000\"> </a></td><td>Right ventricle inflow</td></tr><tr><td style=\"white-space:nowrap\">44627009<a name=\"cs-implant-site-snomed-44627009\"> </a></td><td>Right ventricle outflow tract</td></tr><tr><td style=\"white-space:nowrap\">128587003<a name=\"cs-implant-site-snomed-128587003\"> </a></td><td>Saphenofemoral junction</td></tr><tr><td style=\"white-space:nowrap\">362072009<a name=\"cs-implant-site-snomed-362072009\"> </a></td><td>Saphenous vein</td></tr><tr><td style=\"white-space:nowrap\">22083002<a name=\"cs-implant-site-snomed-22083002\"> </a></td><td>Splenic artery</td></tr><tr><td style=\"white-space:nowrap\">35819009<a name=\"cs-implant-site-snomed-35819009\"> </a></td><td>Splenic vein</td></tr><tr><td style=\"white-space:nowrap\">36765005<a name=\"cs-implant-site-snomed-36765005\"> </a></td><td>Subclavian artery</td></tr><tr><td style=\"white-space:nowrap\">9454009<a name=\"cs-implant-site-snomed-9454009\"> </a></td><td>Subclavian vein</td></tr><tr><td style=\"white-space:nowrap\">181349008<a name=\"cs-implant-site-snomed-181349008\"> </a></td><td>Superficial Femoral Artery</td></tr><tr><td style=\"white-space:nowrap\">15672000<a name=\"cs-implant-site-snomed-15672000\"> </a></td><td>Superficial temporal artery</td></tr><tr><td style=\"white-space:nowrap\">43863001<a name=\"cs-implant-site-snomed-43863001\"> </a></td><td>Superior left pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">42258001<a name=\"cs-implant-site-snomed-42258001\"> </a></td><td>Superior mesenteric artery</td></tr><tr><td style=\"white-space:nowrap\">8629005<a name=\"cs-implant-site-snomed-8629005\"> </a></td><td>Superior right pulmonary vein</td></tr><tr><td style=\"white-space:nowrap\">72021004<a name=\"cs-implant-site-snomed-72021004\"> </a></td><td>Superior thyroid artery</td></tr><tr><td style=\"white-space:nowrap\">48345005<a name=\"cs-implant-site-snomed-48345005\"> </a></td><td>Superior vena cava</td></tr><tr><td style=\"white-space:nowrap\">128589000<a name=\"cs-implant-site-snomed-128589000\"> </a></td><td>Systemic collateral artery to lung</td></tr><tr><td style=\"white-space:nowrap\">128568009<a name=\"cs-implant-site-snomed-128568009\"> </a></td><td>Systemic venous atrium</td></tr><tr><td style=\"white-space:nowrap\">61959006<a name=\"cs-implant-site-snomed-61959006\"> </a></td><td>Truncus arteriosus communis</td></tr><tr><td style=\"white-space:nowrap\">57850000<a name=\"cs-implant-site-snomed-57850000\"> </a></td><td>Truncus coeliacus</td></tr><tr><td style=\"white-space:nowrap\">44984001<a name=\"cs-implant-site-snomed-44984001\"> </a></td><td>Ulnar artery</td></tr><tr><td style=\"white-space:nowrap\">50536004<a name=\"cs-implant-site-snomed-50536004\"> </a></td><td>Umbilical artery</td></tr><tr><td style=\"white-space:nowrap\">284639000<a name=\"cs-implant-site-snomed-284639000\"> </a></td><td>Umbilical vein</td></tr><tr><td style=\"white-space:nowrap\">29092000<a name=\"cs-implant-site-snomed-29092000\"> </a></td><td>Endo-venous</td></tr><tr><td style=\"white-space:nowrap\">35532006<a name=\"cs-implant-site-snomed-35532006\"> </a></td><td>Vena cava</td></tr><tr><td style=\"white-space:nowrap\">34340008<a name=\"cs-implant-site-snomed-34340008\"> </a></td><td>Venous network</td></tr><tr><td style=\"white-space:nowrap\">85234005<a name=\"cs-implant-site-snomed-85234005\"> </a></td><td>Vertebral artery</td></tr><tr><td style=\"white-space:nowrap\">59652004<a name=\"cs-implant-site-snomed-59652004\"> </a></td><td>Atrium</td></tr><tr><td style=\"white-space:nowrap\">91470000<a name=\"cs-implant-site-snomed-91470000\"> </a></td><td>Axilla</td></tr><tr><td style=\"white-space:nowrap\">77568009<a name=\"cs-implant-site-snomed-77568009\"> </a></td><td>Back</td></tr><tr><td style=\"white-space:nowrap\">34411009<a name=\"cs-implant-site-snomed-34411009\"> </a></td><td>Broad ligament</td></tr><tr><td style=\"white-space:nowrap\">46862004<a name=\"cs-implant-site-snomed-46862004\"> </a></td><td>Gluteal region</td></tr><tr><td style=\"white-space:nowrap\">2334006<a name=\"cs-implant-site-snomed-2334006\"> </a></td><td>Calyx</td></tr><tr><td style=\"white-space:nowrap\">60819002<a name=\"cs-implant-site-snomed-60819002\"> </a></td><td>Cheek</td></tr><tr><td style=\"white-space:nowrap\">28726007<a name=\"cs-implant-site-snomed-28726007\"> </a></td><td>Cornea</td></tr><tr><td style=\"white-space:nowrap\">117590005<a name=\"cs-implant-site-snomed-117590005\"> </a></td><td>Ear</td></tr><tr><td style=\"white-space:nowrap\">53342003<a name=\"cs-implant-site-snomed-53342003\"> </a></td><td>Endo-nasal</td></tr><tr><td style=\"white-space:nowrap\">18962004<a name=\"cs-implant-site-snomed-18962004\"> </a></td><td>Endo-nasopharyngeal</td></tr><tr><td style=\"white-space:nowrap\">76784001<a name=\"cs-implant-site-snomed-76784001\"> </a></td><td>Vagina</td></tr><tr><td style=\"white-space:nowrap\">59820001<a name=\"cs-implant-site-snomed-59820001\"> </a></td><td>Endo-vascular</td></tr><tr><td style=\"white-space:nowrap\">48367006<a name=\"cs-implant-site-snomed-48367006\"> </a></td><td>Endo-vesical</td></tr><tr><td style=\"white-space:nowrap\">27947004<a name=\"cs-implant-site-snomed-27947004\"> </a></td><td>Epigastric region</td></tr><tr><td style=\"white-space:nowrap\">80243003<a name=\"cs-implant-site-snomed-80243003\"> </a></td><td>Eyelid</td></tr><tr><td style=\"white-space:nowrap\">89545001<a name=\"cs-implant-site-snomed-89545001\"> </a></td><td>Face</td></tr><tr><td style=\"white-space:nowrap\">58602004<a name=\"cs-implant-site-snomed-58602004\"> </a></td><td>Flank</td></tr><tr><td style=\"white-space:nowrap\">79361005<a name=\"cs-implant-site-snomed-79361005\"> </a></td><td>Fontanel of skull</td></tr><tr><td style=\"white-space:nowrap\">11708003<a name=\"cs-implant-site-snomed-11708003\"> </a></td><td>Suprapubic region</td></tr><tr><td style=\"white-space:nowrap\">170887008<a name=\"cs-implant-site-snomed-170887008\"> </a></td><td>Submental</td></tr><tr><td style=\"white-space:nowrap\">81502006<a name=\"cs-implant-site-snomed-81502006\"> </a></td><td>Hypopharynx</td></tr><tr><td style=\"white-space:nowrap\">131183008<a name=\"cs-implant-site-snomed-131183008\"> </a></td><td>Intra-articular</td></tr><tr><td style=\"white-space:nowrap\">1101003<a name=\"cs-implant-site-snomed-1101003\"> </a></td><td>Intracranial</td></tr><tr><td style=\"white-space:nowrap\">133945003<a name=\"cs-implant-site-snomed-133945003\"> </a></td><td>Left hypochondriac region</td></tr><tr><td style=\"white-space:nowrap\">85119005<a name=\"cs-implant-site-snomed-85119005\"> </a></td><td>Left inguinal region</td></tr><tr><td style=\"white-space:nowrap\">68505006<a name=\"cs-implant-site-snomed-68505006\"> </a></td><td>Left lower quadrant of abdomen</td></tr><tr><td style=\"white-space:nowrap\">1017210004<a name=\"cs-implant-site-snomed-1017210004\"> </a></td><td>Left lumbar region</td></tr><tr><td style=\"white-space:nowrap\">86367003<a name=\"cs-implant-site-snomed-86367003\"> </a></td><td>Left upper quadrant of abdomen</td></tr><tr><td style=\"white-space:nowrap\">19100000<a name=\"cs-implant-site-snomed-19100000\"> </a></td><td>Lower inner quadrant of breast</td></tr><tr><td style=\"white-space:nowrap\">33564002<a name=\"cs-implant-site-snomed-33564002\"> </a></td><td>Lower outer quadrant of breast</td></tr><tr><td style=\"white-space:nowrap\">52612000<a name=\"cs-implant-site-snomed-52612000\"> </a></td><td>Lumbar region</td></tr><tr><td style=\"white-space:nowrap\">39607008<a name=\"cs-implant-site-snomed-39607008\"> </a></td><td>Lung</td></tr><tr><td style=\"white-space:nowrap\">123851003<a name=\"cs-implant-site-snomed-123851003\"> </a></td><td>Mouth</td></tr><tr><td style=\"white-space:nowrap\">45206002<a name=\"cs-implant-site-snomed-45206002\"> </a></td><td>Nose</td></tr><tr><td style=\"white-space:nowrap\">113346000<a name=\"cs-implant-site-snomed-113346000\"> </a></td><td>Omental bursa</td></tr><tr><td style=\"white-space:nowrap\">27398004<a name=\"cs-implant-site-snomed-27398004\"> </a></td><td>Omentum</td></tr><tr><td style=\"white-space:nowrap\">15497006<a name=\"cs-implant-site-snomed-15497006\"> </a></td><td>Ovary</td></tr><tr><td style=\"white-space:nowrap\">91691001<a name=\"cs-implant-site-snomed-91691001\"> </a></td><td>Parasternal</td></tr><tr><td style=\"white-space:nowrap\">18911002<a name=\"cs-implant-site-snomed-18911002\"> </a></td><td>Penis</td></tr><tr><td style=\"white-space:nowrap\">38864007<a name=\"cs-implant-site-snomed-38864007\"> </a></td><td>Perineum</td></tr><tr><td style=\"white-space:nowrap\">32361000<a name=\"cs-implant-site-snomed-32361000\"> </a></td><td>Popliteal fossa</td></tr><tr><td style=\"white-space:nowrap\">25990002<a name=\"cs-implant-site-snomed-25990002\"> </a></td><td>Renal pelvis</td></tr><tr><td style=\"white-space:nowrap\">82849001<a name=\"cs-implant-site-snomed-82849001\"> </a></td><td>Retroperitoneum</td></tr><tr><td style=\"white-space:nowrap\">133946002<a name=\"cs-implant-site-snomed-133946002\"> </a></td><td>Right hypochondriac region</td></tr><tr><td style=\"white-space:nowrap\">37117007<a name=\"cs-implant-site-snomed-37117007\"> </a></td><td>Right inguinal region</td></tr><tr><td style=\"white-space:nowrap\">48544008<a name=\"cs-implant-site-snomed-48544008\"> </a></td><td>Right lower quadrant of abdomen</td></tr><tr><td style=\"white-space:nowrap\">1017211000<a name=\"cs-implant-site-snomed-1017211000\"> </a></td><td>Right lumbar region</td></tr><tr><td style=\"white-space:nowrap\">50519007<a name=\"cs-implant-site-snomed-50519007\"> </a></td><td>Right upper quadrant of abdomen</td></tr><tr><td style=\"white-space:nowrap\">41695006<a name=\"cs-implant-site-snomed-41695006\"> </a></td><td>Scalp</td></tr><tr><td style=\"white-space:nowrap\">18619003<a name=\"cs-implant-site-snomed-18619003\"> </a></td><td>Sclera</td></tr><tr><td style=\"white-space:nowrap\">20233005<a name=\"cs-implant-site-snomed-20233005\"> </a></td><td>Scrotum</td></tr><tr><td style=\"white-space:nowrap\">2748008<a name=\"cs-implant-site-snomed-2748008\"> </a></td><td>Spinal cord</td></tr><tr><td style=\"white-space:nowrap\">19695001<a name=\"cs-implant-site-snomed-19695001\"> </a></td><td>Subcostal</td></tr><tr><td style=\"white-space:nowrap\">5713008<a name=\"cs-implant-site-snomed-5713008\"> </a></td><td>Submandibular area</td></tr><tr><td style=\"white-space:nowrap\">5076001<a name=\"cs-implant-site-snomed-5076001\"> </a></td><td>Subxiphoid</td></tr><tr><td style=\"white-space:nowrap\">77621008<a name=\"cs-implant-site-snomed-77621008\"> </a></td><td>Supraclavicular region of neck</td></tr><tr><td style=\"white-space:nowrap\">26493002<a name=\"cs-implant-site-snomed-26493002\"> </a></td><td>Suprasternal notch</td></tr><tr><td style=\"white-space:nowrap\">21974007<a name=\"cs-implant-site-snomed-21974007\"> </a></td><td>Tongue</td></tr><tr><td style=\"white-space:nowrap\">90290004<a name=\"cs-implant-site-snomed-90290004\"> </a></td><td>Umbilical region</td></tr><tr><td style=\"white-space:nowrap\">77831004<a name=\"cs-implant-site-snomed-77831004\"> </a></td><td>Upper inner quadrant of breast</td></tr><tr><td style=\"white-space:nowrap\">76365002<a name=\"cs-implant-site-snomed-76365002\"> </a></td><td>Upper outer quadrant of breast</td></tr><tr><td style=\"white-space:nowrap\">312288001<a name=\"cs-implant-site-snomed-312288001\"> </a></td><td>Vascular graft</td></tr><tr><td style=\"white-space:nowrap\">21814001<a name=\"cs-implant-site-snomed-21814001\"> </a></td><td>Ventricle</td></tr><tr><td style=\"white-space:nowrap\">45292006<a name=\"cs-implant-site-snomed-45292006\"> </a></td><td>Vulva</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHImplantSiteSnomedCS"] ;
+  fhir:CodeSystem.title [ fhir:value "インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。\n\nコード体系URI：http://snomed.info/sct\n\n出典の版・時点：DICOM 2025e\n\n収載範囲：CID4および参照CIDの明示コードを再帰展開し、同一体系・コードで重複排除。\n\n引用ベースとなったマスタ出典名またはURL：https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4030.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4031.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4040.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4042.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_3010.html\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "348"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "818981001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Abdomen" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "818982008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Abdomen and Pelvis" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85856004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acromioclavicular joint" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "70258002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ankle joint" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53505006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anus" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "86598002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Apex of Lung" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28273000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bile duct" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34707002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Biliary tract" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "89837001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bladder" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72001000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bone of lower limb" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "371195002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bone of upper limb" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76752008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Breast" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "955009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bronchus" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "80144004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Calcaneus" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113257007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiovascular system" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "122494005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cervical spine" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1217257000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cervico-thoracic spine" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "816094009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chest" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "416775004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chest, Abdomen and Pelvis" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "416550000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chest and Abdomen" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "51299004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clavicle" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "64688005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coccyx" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "71854001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Colon" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "79741001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common bile duct" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38848004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Duodenum" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16953009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Elbow joint" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38266002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entire body" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32849002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-esophageal" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110861005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Esophagus, stomach and duodenum" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "66019005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Extremity" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "81745001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eye" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "371398005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eye region" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91397008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Facial bones" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "71341001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Femur" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "87342007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fibula" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7569003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Finger" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "56459004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Foot" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14975008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Forearm" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28231008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gallbladder" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85562004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hand" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69536005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Head" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "774007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Head and Neck" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "80891009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-cardiac" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "29836001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hip" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "24136001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hip joint" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85050009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Humerus" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34516001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ileum" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22356005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ilium" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "361078006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Internal Auditory Canal" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "661005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jaw region" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21306003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jejunum" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72696002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Knee" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14742008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Large intestine" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4596009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Larynx" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "303270005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Liver and biliary structure" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30021000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lower leg" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "61685007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lower limb" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "63337009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lower trunk" ]
+  ], [
+     fhir:index 58 ;
+     fhir:CodeSystem.concept.code [ fhir:value "122496007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lumbar spine" ]
+  ], [
+     fhir:index 59 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1217253001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lumbo-sacral spine" ]
+  ], [
+     fhir:index 60 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91609006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mandible" ]
+  ], [
+     fhir:index 61 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59066005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mastoid bone" ]
+  ], [
+     fhir:index 62 ;
+     fhir:CodeSystem.concept.code [ fhir:value "70925003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Maxilla" ]
+  ], [
+     fhir:index 63 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72410000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mediastinum" ]
+  ], [
+     fhir:index 64 ;
+     fhir:CodeSystem.concept.code [ fhir:value "102292000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Muscle of lower limb" ]
+  ], [
+     fhir:index 65 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30608006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Muscle of upper limb" ]
+  ], [
+     fhir:index 66 ;
+     fhir:CodeSystem.concept.code [ fhir:value "74386004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasal bone" ]
+  ], [
+     fhir:index 67 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45048000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neck" ]
+  ], [
+     fhir:index 68 ;
+     fhir:CodeSystem.concept.code [ fhir:value "416319003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neck, Chest, Abdomen and Pelvis" ]
+  ], [
+     fhir:index 69 ;
+     fhir:CodeSystem.concept.code [ fhir:value "416152001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neck, Chest and Abdomen" ]
+  ], [
+     fhir:index 70 ;
+     fhir:CodeSystem.concept.code [ fhir:value "417437006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neck and Chest" ]
+  ], [
+     fhir:index 71 ;
+     fhir:CodeSystem.concept.code [ fhir:value "55024004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Optic canal" ]
+  ], [
+     fhir:index 72 ;
+     fhir:CodeSystem.concept.code [ fhir:value "363654007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Orbital structure" ]
+  ], [
+     fhir:index 73 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15776009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pancreas" ]
+  ], [
+     fhir:index 74 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69930009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pancreatic duct" ]
+  ], [
+     fhir:index 75 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110621006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pancreatic duct and bile duct systems" ]
+  ], [
+     fhir:index 76 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2095001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Paranasal sinus" ]
+  ], [
+     fhir:index 77 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45289007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parotid gland" ]
+  ], [
+     fhir:index 78 ;
+     fhir:CodeSystem.concept.code [ fhir:value "64234005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Patella" ]
+  ], [
+     fhir:index 79 ;
+     fhir:CodeSystem.concept.code [ fhir:value "816092008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pelvis" ]
+  ], [
+     fhir:index 80 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1231522001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pelvis and lower extremities" ]
+  ], [
+     fhir:index 81 ;
+     fhir:CodeSystem.concept.code [ fhir:value "706342009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Phantom" ]
+  ], [
+     fhir:index 82 ;
+     fhir:CodeSystem.concept.code [ fhir:value "41216001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prostate" ]
+  ], [
+     fhir:index 83 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34402009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-rectal" ]
+  ], [
+     fhir:index 84 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113197003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rib" ]
+  ], [
+     fhir:index 85 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1217254007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sacro-coccygeal Spine" ]
+  ], [
+     fhir:index 86 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39723000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sacroiliac joint" ]
+  ], [
+     fhir:index 87 ;
+     fhir:CodeSystem.concept.code [ fhir:value "54735007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sacrum" ]
+  ], [
+     fhir:index 88 ;
+     fhir:CodeSystem.concept.code [ fhir:value "79601000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Scapula" ]
+  ], [
+     fhir:index 89 ;
+     fhir:CodeSystem.concept.code [ fhir:value "42575006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sella turcica" ]
+  ], [
+     fhir:index 90 ;
+     fhir:CodeSystem.concept.code [ fhir:value "58742003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sesamoid bones of foot" ]
+  ], [
+     fhir:index 91 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16982005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shoulder" ]
+  ], [
+     fhir:index 92 ;
+     fhir:CodeSystem.concept.code [ fhir:value "89546000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Skull" ]
+  ], [
+     fhir:index 93 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30315005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Small intestine" ]
+  ], [
+     fhir:index 94 ;
+     fhir:CodeSystem.concept.code [ fhir:value "421060004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spine" ]
+  ], [
+     fhir:index 95 ;
+     fhir:CodeSystem.concept.code [ fhir:value "737561001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spine and/or cord" ]
+  ], [
+     fhir:index 96 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7844006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sternoclavicular joint" ]
+  ], [
+     fhir:index 97 ;
+     fhir:CodeSystem.concept.code [ fhir:value "56873002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sternum" ]
+  ], [
+     fhir:index 98 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69695003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Stomach" ]
+  ], [
+     fhir:index 99 ;
+     fhir:CodeSystem.concept.code [ fhir:value "54019009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submandibular gland" ]
+  ], [
+     fhir:index 100 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27949001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tarsal joint" ]
+  ], [
+     fhir:index 101 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53620006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Temporomandibular joint" ]
+  ], [
+     fhir:index 102 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68367000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thigh" ]
+  ], [
+     fhir:index 103 ;
+     fhir:CodeSystem.concept.code [ fhir:value "122495006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thoracic spine" ]
+  ], [
+     fhir:index 104 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1217256009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thoraco-lumbar spine" ]
+  ], [
+     fhir:index 105 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76505004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thumb" ]
+  ], [
+     fhir:index 106 ;
+     fhir:CodeSystem.concept.code [ fhir:value "29707007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Toe" ]
+  ], [
+     fhir:index 107 ;
+     fhir:CodeSystem.concept.code [ fhir:value "44567001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trachea" ]
+  ], [
+     fhir:index 108 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22943007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trunk" ]
+  ], [
+     fhir:index 109 ;
+     fhir:CodeSystem.concept.code [ fhir:value "40983000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper arm" ]
+  ], [
+     fhir:index 110 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53120007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper limb" ]
+  ], [
+     fhir:index 111 ;
+     fhir:CodeSystem.concept.code [ fhir:value "67734004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper trunk" ]
+  ], [
+     fhir:index 112 ;
+     fhir:CodeSystem.concept.code [ fhir:value "431491007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper urinary tract" ]
+  ], [
+     fhir:index 113 ;
+     fhir:CodeSystem.concept.code [ fhir:value "87953007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-ureteric" ]
+  ], [
+     fhir:index 114 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13648007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-urethral" ]
+  ], [
+     fhir:index 115 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110639002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Uterus and fallopian tubes" ]
+  ], [
+     fhir:index 116 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110517009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vertebral column and cranium" ]
+  ], [
+     fhir:index 117 ;
+     fhir:CodeSystem.concept.code [ fhir:value "74670003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wrist joint" ]
+  ], [
+     fhir:index 118 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13881006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Zygoma" ]
+  ], [
+     fhir:index 119 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7832008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Abdominal aorta" ]
+  ], [
+     fhir:index 120 ;
+     fhir:CodeSystem.concept.code [ fhir:value "23451007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Adrenal gland" ]
+  ], [
+     fhir:index 121 ;
+     fhir:CodeSystem.concept.code [ fhir:value "57034009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aortic arch" ]
+  ], [
+     fhir:index 122 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12738006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brain" ]
+  ], [
+     fhir:index 123 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69105007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Carotid Artery" ]
+  ], [
+     fhir:index 124 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113305005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cerebellum" ]
+  ], [
+     fhir:index 125 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11279006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Circle of Willis" ]
+  ], [
+     fhir:index 126 ;
+     fhir:CodeSystem.concept.code [ fhir:value "41801008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coronary artery" ]
+  ], [
+     fhir:index 127 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128320002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cranial venous system" ]
+  ], [
+     fhir:index 128 ;
+     fhir:CodeSystem.concept.code [ fhir:value "299716001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iliac and/or femoral artery" ]
+  ], [
+     fhir:index 129 ;
+     fhir:CodeSystem.concept.code [ fhir:value "64033007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-renal" ]
+  ], [
+     fhir:index 130 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10200004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Liver" ]
+  ], [
+     fhir:index 131 ;
+     fhir:CodeSystem.concept.code [ fhir:value "111002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parathyroid" ]
+  ], [
+     fhir:index 132 ;
+     fhir:CodeSystem.concept.code [ fhir:value "81040000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary artery" ]
+  ], [
+     fhir:index 133 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2841007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Renal artery" ]
+  ], [
+     fhir:index 134 ;
+     fhir:CodeSystem.concept.code [ fhir:value "78961009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spleen" ]
+  ], [
+     fhir:index 135 ;
+     fhir:CodeSystem.concept.code [ fhir:value "40689003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Testis" ]
+  ], [
+     fhir:index 136 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113262008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thoracic aorta" ]
+  ], [
+     fhir:index 137 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9875009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thymus" ]
+  ], [
+     fhir:index 138 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69748006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thyroid" ]
+  ], [
+     fhir:index 139 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35039007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Uterus" ]
+  ], [
+     fhir:index 140 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110612005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anus, rectum and sigmoid colon" ]
+  ], [
+     fhir:index 141 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110837003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bladder and urethra" ]
+  ], [
+     fhir:index 142 ;
+     fhir:CodeSystem.concept.code [ fhir:value "71252005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cervix" ]
+  ], [
+     fhir:index 143 ;
+     fhir:CodeSystem.concept.code [ fhir:value "84301002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "External auditory canal" ]
+  ], [
+     fhir:index 144 ;
+     fhir:CodeSystem.concept.code [ fhir:value "26893007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inguinal region" ]
+  ], [
+     fhir:index 145 ;
+     fhir:CodeSystem.concept.code [ fhir:value "818987002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-abdominopelvic" ]
+  ], [
+     fhir:index 146 ;
+     fhir:CodeSystem.concept.code [ fhir:value "816989007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-pelvic" ]
+  ], [
+     fhir:index 147 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43799004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-thoracic" ]
+  ], [
+     fhir:index 148 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39352004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Joint" ]
+  ], [
+     fhir:index 149 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91747007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lumen of blood vessel" ]
+  ], [
+     fhir:index 150 ;
+     fhir:CodeSystem.concept.code [ fhir:value "360955006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasopharynx" ]
+  ], [
+     fhir:index 151 ;
+     fhir:CodeSystem.concept.code [ fhir:value "54066008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharynx" ]
+  ], [
+     fhir:index 152 ;
+     fhir:CodeSystem.concept.code [ fhir:value "312535008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharynx and larynx" ]
+  ], [
+     fhir:index 153 ;
+     fhir:CodeSystem.concept.code [ fhir:value "60184004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sigmoid colon" ]
+  ], [
+     fhir:index 154 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110726009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trachea and bronchus" ]
+  ], [
+     fhir:index 155 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128585006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anomalous pulmonary vein" ]
+  ], [
+     fhir:index 156 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128553008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Antecubital vein" ]
+  ], [
+     fhir:index 157 ;
+     fhir:CodeSystem.concept.code [ fhir:value "194996006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anterior cardiac vein" ]
+  ], [
+     fhir:index 158 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8012006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anterior communicating artery" ]
+  ], [
+     fhir:index 159 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17388009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anterior spinal artery" ]
+  ], [
+     fhir:index 160 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68053000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anterior tibial artery" ]
+  ], [
+     fhir:index 161 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15825003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aorta" ]
+  ], [
+     fhir:index 162 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128551005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aortic fistula" ]
+  ], [
+     fhir:index 163 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128564006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Apex of left ventricle" ]
+  ], [
+     fhir:index 164 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128565007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Apex of right ventricle" ]
+  ], [
+     fhir:index 165 ;
+     fhir:CodeSystem.concept.code [ fhir:value "51114001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-arterial" ]
+  ], [
+     fhir:index 166 ;
+     fhir:CodeSystem.concept.code [ fhir:value "54247002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ascending aorta" ]
+  ], [
+     fhir:index 167 ;
+     fhir:CodeSystem.concept.code [ fhir:value "67937003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Axillary Artery" ]
+  ], [
+     fhir:index 168 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68705008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Axillary vein" ]
+  ], [
+     fhir:index 169 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72107004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Azygos vein" ]
+  ], [
+     fhir:index 170 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128981007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Baffle" ]
+  ], [
+     fhir:index 171 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59011009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Basilar artery" ]
+  ], [
+     fhir:index 172 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91830000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Body conduit" ]
+  ], [
+     fhir:index 173 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128548003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Boyd's perforating vein" ]
+  ], [
+     fhir:index 174 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17137000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brachial artery" ]
+  ], [
+     fhir:index 175 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20115005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brachial vein" ]
+  ], [
+     fhir:index 176 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20699002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cephalic vein" ]
+  ], [
+     fhir:index 177 ;
+     fhir:CodeSystem.concept.code [ fhir:value "88556005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cerebral artery" ]
+  ], [
+     fhir:index 178 ;
+     fhir:CodeSystem.concept.code [ fhir:value "253276007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common atrium" ]
+  ], [
+     fhir:index 179 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32062004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common carotid artery" ]
+  ], [
+     fhir:index 180 ;
+     fhir:CodeSystem.concept.code [ fhir:value "181347005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common Femoral Artery" ]
+  ], [
+     fhir:index 181 ;
+     fhir:CodeSystem.concept.code [ fhir:value "73634005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common iliac artery" ]
+  ], [
+     fhir:index 182 ;
+     fhir:CodeSystem.concept.code [ fhir:value "46027005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common iliac vein" ]
+  ], [
+     fhir:index 183 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45503006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Common ventricle" ]
+  ], [
+     fhir:index 184 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128555001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congenital coronary artery fistula to left atrium" ]
+  ], [
+     fhir:index 185 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128556000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congenital coronary artery fistula to left ventricle" ]
+  ], [
+     fhir:index 186 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128557009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congenital coronary artery fistula to right atrium" ]
+  ], [
+     fhir:index 187 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128558004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congenital coronary artery fistula to right ventricle" ]
+  ], [
+     fhir:index 188 ;
+     fhir:CodeSystem.concept.code [ fhir:value "111289009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary arteriovenous fistula" ]
+  ], [
+     fhir:index 189 ;
+     fhir:CodeSystem.concept.code [ fhir:value "90219004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coronary sinus" ]
+  ], [
+     fhir:index 190 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32672002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Descending thoracic aorta" ]
+  ], [
+     fhir:index 191 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128554002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dodd's perforating vein" ]
+  ], [
+     fhir:index 192 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22286001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "External carotid artery" ]
+  ], [
+     fhir:index 193 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113269004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "External iliac artery" ]
+  ], [
+     fhir:index 194 ;
+     fhir:CodeSystem.concept.code [ fhir:value "63507001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "External iliac vein" ]
+  ], [
+     fhir:index 195 ;
+     fhir:CodeSystem.concept.code [ fhir:value "23074001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Facial artery" ]
+  ], [
+     fhir:index 196 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7657000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Femoral artery" ]
+  ], [
+     fhir:index 197 ;
+     fhir:CodeSystem.concept.code [ fhir:value "83419000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Femoral vein" ]
+  ], [
+     fhir:index 198 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110568007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gastric vein" ]
+  ], [
+     fhir:index 199 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128559007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Genicular artery" ]
+  ], [
+     fhir:index 200 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5928000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Great cardiac vein" ]
+  ], [
+     fhir:index 201 ;
+     fhir:CodeSystem.concept.code [ fhir:value "60734001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Great saphenous vein" ]
+  ], [
+     fhir:index 202 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76015000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatic artery" ]
+  ], [
+     fhir:index 203 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8993003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatic vein" ]
+  ], [
+     fhir:index 204 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128560002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hunterian perforating vein" ]
+  ], [
+     fhir:index 205 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10293006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iliac artery" ]
+  ], [
+     fhir:index 206 ;
+     fhir:CodeSystem.concept.code [ fhir:value "244411005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Iliac vein" ]
+  ], [
+     fhir:index 207 ;
+     fhir:CodeSystem.concept.code [ fhir:value "195416006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inferior cardiac vein" ]
+  ], [
+     fhir:index 208 ;
+     fhir:CodeSystem.concept.code [ fhir:value "51249003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inferior left pulmonary vein" ]
+  ], [
+     fhir:index 209 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33795007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inferior mesenteric artery" ]
+  ], [
+     fhir:index 210 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113273001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inferior right pulmonary vein" ]
+  ], [
+     fhir:index 211 ;
+     fhir:CodeSystem.concept.code [ fhir:value "64131007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Inferior vena cava" ]
+  ], [
+     fhir:index 212 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12691009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Innominate artery" ]
+  ], [
+     fhir:index 213 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8887007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Innominate vein" ]
+  ], [
+     fhir:index 214 ;
+     fhir:CodeSystem.concept.code [ fhir:value "86117002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Internal carotid artery" ]
+  ], [
+     fhir:index 215 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12123001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Internal jugular vein" ]
+  ], [
+     fhir:index 216 ;
+     fhir:CodeSystem.concept.code [ fhir:value "90024005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Internal iliac artery" ]
+  ], [
+     fhir:index 217 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69327007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Internal mammary artery" ]
+  ], [
+     fhir:index 218 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128563000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Juxtaposed atrial appendage" ]
+  ], [
+     fhir:index 219 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59749000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lacrimal artery" ]
+  ], [
+     fhir:index 220 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128979005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lacrimal artery of right eye" ]
+  ], [
+     fhir:index 221 ;
+     fhir:CodeSystem.concept.code [ fhir:value "82471001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left atrium" ]
+  ], [
+     fhir:index 222 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33626005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left auricular appendage" ]
+  ], [
+     fhir:index 223 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113270003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left femoral artery" ]
+  ], [
+     fhir:index 224 ;
+     fhir:CodeSystem.concept.code [ fhir:value "50408007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left pulmonary artery" ]
+  ], [
+     fhir:index 225 ;
+     fhir:CodeSystem.concept.code [ fhir:value "87878005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left ventricle" ]
+  ], [
+     fhir:index 226 ;
+     fhir:CodeSystem.concept.code [ fhir:value "70238003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left ventricle inflow tract" ]
+  ], [
+     fhir:index 227 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13418002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left ventricle outflow tract" ]
+  ], [
+     fhir:index 228 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113264009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lingual artery" ]
+  ], [
+     fhir:index 229 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34635009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lumbar artery" ]
+  ], [
+     fhir:index 230 ;
+     fhir:CodeSystem.concept.code [ fhir:value "86570000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mesenteric artery" ]
+  ], [
+     fhir:index 231 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128583004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mesenteric vein" ]
+  ], [
+     fhir:index 232 ;
+     fhir:CodeSystem.concept.code [ fhir:value "31145008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Occipital artery" ]
+  ], [
+     fhir:index 233 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32114007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Occipital vein" ]
+  ], [
+     fhir:index 234 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53549008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic artery" ]
+  ], [
+     fhir:index 235 ;
+     fhir:CodeSystem.concept.code [ fhir:value "83330001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Patent ductus arteriosus" ]
+  ], [
+     fhir:index 236 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8821006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peroneal artery" ]
+  ], [
+     fhir:index 237 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43899006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Popliteal artery" ]
+  ], [
+     fhir:index 238 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32764006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Portal vein" ]
+  ], [
+     fhir:index 239 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43119007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Posterior communication artery" ]
+  ], [
+     fhir:index 240 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128569001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Posterior medial tributary" ]
+  ], [
+     fhir:index 241 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13363002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Posterior tibial artery" ]
+  ], [
+     fhir:index 242 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14944004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Primitive aorta" ]
+  ], [
+     fhir:index 243 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91707000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Primitive pulmonary artery" ]
+  ], [
+     fhir:index 244 ;
+     fhir:CodeSystem.concept.code [ fhir:value "31677005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Profunda Femoris Artery" ]
+  ], [
+     fhir:index 245 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128584005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary artery conduit" ]
+  ], [
+     fhir:index 246 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128586007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary chamber of cor triatriatum" ]
+  ], [
+     fhir:index 247 ;
+     fhir:CodeSystem.concept.code [ fhir:value "122972007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary vein" ]
+  ], [
+     fhir:index 248 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128566008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary vein confluence" ]
+  ], [
+     fhir:index 249 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128567004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary venous atrium" ]
+  ], [
+     fhir:index 250 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45631007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radial artery" ]
+  ], [
+     fhir:index 251 ;
+     fhir:CodeSystem.concept.code [ fhir:value "56400007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Renal vein" ]
+  ], [
+     fhir:index 252 ;
+     fhir:CodeSystem.concept.code [ fhir:value "73829009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right atrium" ]
+  ], [
+     fhir:index 253 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68300000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right auricular appendage" ]
+  ], [
+     fhir:index 254 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69833005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right femoral artery" ]
+  ], [
+     fhir:index 255 ;
+     fhir:CodeSystem.concept.code [ fhir:value "78480002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right pulmonary artery" ]
+  ], [
+     fhir:index 256 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53085002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right ventricle" ]
+  ], [
+     fhir:index 257 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8017000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right ventricle inflow" ]
+  ], [
+     fhir:index 258 ;
+     fhir:CodeSystem.concept.code [ fhir:value "44627009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right ventricle outflow tract" ]
+  ], [
+     fhir:index 259 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128587003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saphenofemoral junction" ]
+  ], [
+     fhir:index 260 ;
+     fhir:CodeSystem.concept.code [ fhir:value "362072009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saphenous vein" ]
+  ], [
+     fhir:index 261 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22083002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Splenic artery" ]
+  ], [
+     fhir:index 262 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35819009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Splenic vein" ]
+  ], [
+     fhir:index 263 ;
+     fhir:CodeSystem.concept.code [ fhir:value "36765005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Subclavian artery" ]
+  ], [
+     fhir:index 264 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9454009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Subclavian vein" ]
+  ], [
+     fhir:index 265 ;
+     fhir:CodeSystem.concept.code [ fhir:value "181349008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superficial Femoral Artery" ]
+  ], [
+     fhir:index 266 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15672000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superficial temporal artery" ]
+  ], [
+     fhir:index 267 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43863001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superior left pulmonary vein" ]
+  ], [
+     fhir:index 268 ;
+     fhir:CodeSystem.concept.code [ fhir:value "42258001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superior mesenteric artery" ]
+  ], [
+     fhir:index 269 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8629005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superior right pulmonary vein" ]
+  ], [
+     fhir:index 270 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72021004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superior thyroid artery" ]
+  ], [
+     fhir:index 271 ;
+     fhir:CodeSystem.concept.code [ fhir:value "48345005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Superior vena cava" ]
+  ], [
+     fhir:index 272 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128589000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Systemic collateral artery to lung" ]
+  ], [
+     fhir:index 273 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128568009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Systemic venous atrium" ]
+  ], [
+     fhir:index 274 ;
+     fhir:CodeSystem.concept.code [ fhir:value "61959006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Truncus arteriosus communis" ]
+  ], [
+     fhir:index 275 ;
+     fhir:CodeSystem.concept.code [ fhir:value "57850000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Truncus coeliacus" ]
+  ], [
+     fhir:index 276 ;
+     fhir:CodeSystem.concept.code [ fhir:value "44984001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ulnar artery" ]
+  ], [
+     fhir:index 277 ;
+     fhir:CodeSystem.concept.code [ fhir:value "50536004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Umbilical artery" ]
+  ], [
+     fhir:index 278 ;
+     fhir:CodeSystem.concept.code [ fhir:value "284639000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Umbilical vein" ]
+  ], [
+     fhir:index 279 ;
+     fhir:CodeSystem.concept.code [ fhir:value "29092000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-venous" ]
+  ], [
+     fhir:index 280 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35532006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vena cava" ]
+  ], [
+     fhir:index 281 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34340008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Venous network" ]
+  ], [
+     fhir:index 282 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85234005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vertebral artery" ]
+  ], [
+     fhir:index 283 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59652004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atrium" ]
+  ], [
+     fhir:index 284 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91470000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Axilla" ]
+  ], [
+     fhir:index 285 ;
+     fhir:CodeSystem.concept.code [ fhir:value "77568009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Back" ]
+  ], [
+     fhir:index 286 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34411009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Broad ligament" ]
+  ], [
+     fhir:index 287 ;
+     fhir:CodeSystem.concept.code [ fhir:value "46862004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gluteal region" ]
+  ], [
+     fhir:index 288 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2334006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Calyx" ]
+  ], [
+     fhir:index 289 ;
+     fhir:CodeSystem.concept.code [ fhir:value "60819002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cheek" ]
+  ], [
+     fhir:index 290 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28726007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cornea" ]
+  ], [
+     fhir:index 291 ;
+     fhir:CodeSystem.concept.code [ fhir:value "117590005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ear" ]
+  ], [
+     fhir:index 292 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53342003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-nasal" ]
+  ], [
+     fhir:index 293 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18962004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-nasopharyngeal" ]
+  ], [
+     fhir:index 294 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76784001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vagina" ]
+  ], [
+     fhir:index 295 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59820001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-vascular" ]
+  ], [
+     fhir:index 296 ;
+     fhir:CodeSystem.concept.code [ fhir:value "48367006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endo-vesical" ]
+  ], [
+     fhir:index 297 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27947004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Epigastric region" ]
+  ], [
+     fhir:index 298 ;
+     fhir:CodeSystem.concept.code [ fhir:value "80243003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eyelid" ]
+  ], [
+     fhir:index 299 ;
+     fhir:CodeSystem.concept.code [ fhir:value "89545001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Face" ]
+  ], [
+     fhir:index 300 ;
+     fhir:CodeSystem.concept.code [ fhir:value "58602004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Flank" ]
+  ], [
+     fhir:index 301 ;
+     fhir:CodeSystem.concept.code [ fhir:value "79361005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fontanel of skull" ]
+  ], [
+     fhir:index 302 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11708003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Suprapubic region" ]
+  ], [
+     fhir:index 303 ;
+     fhir:CodeSystem.concept.code [ fhir:value "170887008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submental" ]
+  ], [
+     fhir:index 304 ;
+     fhir:CodeSystem.concept.code [ fhir:value "81502006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hypopharynx" ]
+  ], [
+     fhir:index 305 ;
+     fhir:CodeSystem.concept.code [ fhir:value "131183008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-articular" ]
+  ], [
+     fhir:index 306 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1101003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intracranial" ]
+  ], [
+     fhir:index 307 ;
+     fhir:CodeSystem.concept.code [ fhir:value "133945003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left hypochondriac region" ]
+  ], [
+     fhir:index 308 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85119005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left inguinal region" ]
+  ], [
+     fhir:index 309 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68505006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left lower quadrant of abdomen" ]
+  ], [
+     fhir:index 310 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1017210004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left lumbar region" ]
+  ], [
+     fhir:index 311 ;
+     fhir:CodeSystem.concept.code [ fhir:value "86367003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left upper quadrant of abdomen" ]
+  ], [
+     fhir:index 312 ;
+     fhir:CodeSystem.concept.code [ fhir:value "19100000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lower inner quadrant of breast" ]
+  ], [
+     fhir:index 313 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33564002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lower outer quadrant of breast" ]
+  ], [
+     fhir:index 314 ;
+     fhir:CodeSystem.concept.code [ fhir:value "52612000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lumbar region" ]
+  ], [
+     fhir:index 315 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39607008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lung" ]
+  ], [
+     fhir:index 316 ;
+     fhir:CodeSystem.concept.code [ fhir:value "123851003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mouth" ]
+  ], [
+     fhir:index 317 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45206002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nose" ]
+  ], [
+     fhir:index 318 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113346000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Omental bursa" ]
+  ], [
+     fhir:index 319 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27398004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Omentum" ]
+  ], [
+     fhir:index 320 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15497006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ovary" ]
+  ], [
+     fhir:index 321 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91691001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parasternal" ]
+  ], [
+     fhir:index 322 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18911002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Penis" ]
+  ], [
+     fhir:index 323 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38864007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Perineum" ]
+  ], [
+     fhir:index 324 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32361000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Popliteal fossa" ]
+  ], [
+     fhir:index 325 ;
+     fhir:CodeSystem.concept.code [ fhir:value "25990002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Renal pelvis" ]
+  ], [
+     fhir:index 326 ;
+     fhir:CodeSystem.concept.code [ fhir:value "82849001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Retroperitoneum" ]
+  ], [
+     fhir:index 327 ;
+     fhir:CodeSystem.concept.code [ fhir:value "133946002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right hypochondriac region" ]
+  ], [
+     fhir:index 328 ;
+     fhir:CodeSystem.concept.code [ fhir:value "37117007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right inguinal region" ]
+  ], [
+     fhir:index 329 ;
+     fhir:CodeSystem.concept.code [ fhir:value "48544008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right lower quadrant of abdomen" ]
+  ], [
+     fhir:index 330 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1017211000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right lumbar region" ]
+  ], [
+     fhir:index 331 ;
+     fhir:CodeSystem.concept.code [ fhir:value "50519007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Right upper quadrant of abdomen" ]
+  ], [
+     fhir:index 332 ;
+     fhir:CodeSystem.concept.code [ fhir:value "41695006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Scalp" ]
+  ], [
+     fhir:index 333 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18619003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sclera" ]
+  ], [
+     fhir:index 334 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20233005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Scrotum" ]
+  ], [
+     fhir:index 335 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2748008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spinal cord" ]
+  ], [
+     fhir:index 336 ;
+     fhir:CodeSystem.concept.code [ fhir:value "19695001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Subcostal" ]
+  ], [
+     fhir:index 337 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5713008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submandibular area" ]
+  ], [
+     fhir:index 338 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5076001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Subxiphoid" ]
+  ], [
+     fhir:index 339 ;
+     fhir:CodeSystem.concept.code [ fhir:value "77621008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Supraclavicular region of neck" ]
+  ], [
+     fhir:index 340 ;
+     fhir:CodeSystem.concept.code [ fhir:value "26493002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Suprasternal notch" ]
+  ], [
+     fhir:index 341 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21974007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tongue" ]
+  ], [
+     fhir:index 342 ;
+     fhir:CodeSystem.concept.code [ fhir:value "90290004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Umbilical region" ]
+  ], [
+     fhir:index 343 ;
+     fhir:CodeSystem.concept.code [ fhir:value "77831004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper inner quadrant of breast" ]
+  ], [
+     fhir:index 344 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76365002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Upper outer quadrant of breast" ]
+  ], [
+     fhir:index 345 ;
+     fhir:CodeSystem.concept.code [ fhir:value "312288001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vascular graft" ]
+  ], [
+     fhir:index 346 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21814001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ventricle" ]
+  ], [
+     fhir:index 347 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45292006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vulva" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

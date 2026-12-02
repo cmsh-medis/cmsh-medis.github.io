@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-order-input-authorization-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-order-input-authorization-hl7v2</b></p><a name="cs-order-input-authorization-hl7v2"> </a><a name="hccs-order-input-authorization-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-input-authorization-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">EL<a name="cs-order-input-authorization-hl7v2-EL"> </a></td><td>Electronic</td></tr><tr><td style="white-space:nowrap">EM<a name="cs-order-input-authorization-hl7v2-EM"> </a></td><td>E-mail</td></tr><tr><td style="white-space:nowrap">FX<a name="cs-order-input-authorization-hl7v2-FX"> </a></td><td>Fax</td></tr><tr><td style="white-space:nowrap">IP<a name="cs-order-input-authorization-hl7v2-IP"> </a></td><td>In Person</td></tr><tr><td style="white-space:nowrap">MA<a name="cs-order-input-authorization-hl7v2-MA"> </a></td><td>Mail</td></tr><tr><td style="white-space:nowrap">PA<a name="cs-order-input-authorization-hl7v2-PA"> </a></td><td>Paper</td></tr><tr><td style="white-space:nowrap">PH<a name="cs-order-input-authorization-hl7v2-PH"> </a></td><td>Phone</td></tr><tr><td style="white-space:nowrap">RE<a name="cs-order-input-authorization-hl7v2-RE"> </a></td><td>Reflexive (Automated system)</td></tr><tr><td style="white-space:nowrap">VC<a name="cs-order-input-authorization-hl7v2-VC"> </a></td><td>Video-conference</td></tr><tr><td style="white-space:nowrap">VO<a name="cs-order-input-authorization-hl7v2-VO"> </a></td><td>Voice</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-input-authorization-hl7v2"/>
+  <name value="CosmosHOrderInputAuthorizationHl7v2CS"/>
+  <title value="オーダ入力形態区分：v2 Authorization Mode"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0483&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0483 ( Authorization Mode)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0483/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="10"/>
+  <concept>
+    <code value="EL"/>
+    <display value="Electronic"/>
+  </concept>
+  <concept>
+    <code value="EM"/>
+    <display value="E-mail"/>
+  </concept>
+  <concept>
+    <code value="FX"/>
+    <display value="Fax"/>
+  </concept>
+  <concept>
+    <code value="IP"/>
+    <display value="In Person"/>
+  </concept>
+  <concept>
+    <code value="MA"/>
+    <display value="Mail"/>
+  </concept>
+  <concept>
+    <code value="PA"/>
+    <display value="Paper"/>
+  </concept>
+  <concept>
+    <code value="PH"/>
+    <display value="Phone"/>
+  </concept>
+  <concept>
+    <code value="RE"/>
+    <display value="Reflexive (Automated system)"/>
+  </concept>
+  <concept>
+    <code value="VC"/>
+    <display value="Video-conference"/>
+  </concept>
+  <concept>
+    <code value="VO"/>
+    <display value="Voice"/>
+  </concept>
+</CodeSystem>

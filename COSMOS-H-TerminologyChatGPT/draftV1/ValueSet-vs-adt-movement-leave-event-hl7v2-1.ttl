@@ -1,0 +1,75 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "vs-adt-movement-leave-event-hl7v2-1"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-adt-movement-leave-event-hl7v2-1</b></p><a name=\"vs-adt-movement-leave-event-hl7v2-1\"> </a><a name=\"hcvs-adt-movement-leave-event-hl7v2-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A01\">A01</a></td><td style=\"color: #cccccc\">ADT/ACK - Admit/visit notification</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A02\">A02</a></td><td style=\"color: #cccccc\">ADT/ACK - Transfer a patient</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A03\">A03</a></td><td style=\"color: #cccccc\">ADT/ACK -  Discharge/end visit</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A11\">A11</a></td><td style=\"color: #cccccc\">ADT/ACK -  Cancel admit/visit notification</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A12\">A12</a></td><td style=\"color: #cccccc\">ADT/ACK -  Cancel transfer</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A13\">A13</a></td><td style=\"color: #cccccc\">ADT/ACK -  Cancel discharge/end visit</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A21\">A21</a></td><td style=\"color: #cccccc\">ADT/ACK -  Patient goes on a \"leave of absence\"</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A22\">A22</a></td><td style=\"color: #cccccc\">ADT/ACK -  Patient returns from a \"leave of absence\"</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A52\">A52</a></td><td style=\"color: #cccccc\">ADT/ACK - Cancel leave of absence for a patient</td></tr><tr><td><a href=\"CodeSystem-cs-adt-movement-leave-event-hl7v2.html#cs-adt-movement-leave-event-hl7v2-A53\">A53</a></td><td style=\"color: #cccccc\">ADT/ACK - Cancel patient returns from a leave of absence</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHAdtMovementLeaveEventHl7v2VS1"] ;
+  fhir:ValueSet.title [ fhir:value "入退院・病床移動・外泊のイベント"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。"] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A01" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A02" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A03" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A11" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A12" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A13" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A21" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A22" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A52" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "A53" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

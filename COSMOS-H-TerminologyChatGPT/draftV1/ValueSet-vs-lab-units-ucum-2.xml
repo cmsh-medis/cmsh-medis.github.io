@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="vs-lab-units-ucum-2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ValueSet vs-lab-units-ucum-2</b></p><a name="vs-lab-units-ucum-2"> </a><a name="hcvs-lab-units-ucum-2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><ul><li>Include these codes as defined in <a href="CodeSystem-cs-lab-units-ucum.html"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-km">km</a></td><td style="color: #cccccc">km</td></tr><tr><td><a href="CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-m">m</a></td><td style="color: #cccccc">m</td></tr><tr><td><a href="CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-mm">mm</a></td><td style="color: #cccccc">mm</td></tr><tr><td><a href="CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-nm">nm</a></td><td style="color: #cccccc">nm</td></tr><tr><td><a href="CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-um">um</a></td><td style="color: #cccccc">um</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-2"/>
+  <name value="CosmosHLabUnitsUcumVS2"/>
+  <title value="Common UCUM Codes for Distance"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="https://hl7.org/fhir/R4/valueset-distance-units.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"/>
+      <concept>
+        <code value="km"/>
+      </concept>
+      <concept>
+        <code value="m"/>
+      </concept>
+      <concept>
+        <code value="mm"/>
+      </concept>
+      <concept>
+        <code value="nm"/>
+      </concept>
+      <concept>
+        <code value="um"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

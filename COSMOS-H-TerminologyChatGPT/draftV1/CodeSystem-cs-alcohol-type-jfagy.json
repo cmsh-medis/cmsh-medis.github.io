@@ -1,0 +1,200 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-alcohol-type-jfagy",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-alcohol-type-jfagy</b></p><a name=\"cs-alcohol-type-jfagy\"> </a><a name=\"hccs-alcohol-type-jfagy\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>子概念あり</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>元の階層番号</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy</code> defines the following codes in a Grouped By hierarchy:</p><table class=\"codes\"><tr><td><b>Lvl</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td>1</td><td style=\"white-space:nowrap\">J9FH13000000<a name=\"cs-alcohol-type-jfagy-J9FH13000000\"> </a></td><td>アルコール飲料</td><td>true</td><td>1.9.3</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13110000<a name=\"cs-alcohol-type-jfagy-J9FH13110000\"> </a></td><td>ビール</td><td>true</td><td>1.9.3.1</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13120000<a name=\"cs-alcohol-type-jfagy-J9FH13120000\"> </a></td><td>果実酒</td><td>true</td><td>1.9.3.2</td></tr><tr><td>3</td><td style=\"white-space:nowrap\">\u00a0\u00a0\u00a0\u00a0J9FH13121100<a name=\"cs-alcohol-type-jfagy-J9FH13121100\"> </a></td><td>ぶどう酒</td><td/><td>1.9.3.2.1</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13130000<a name=\"cs-alcohol-type-jfagy-J9FH13130000\"> </a></td><td>清酒</td><td/><td>1.9.3.3</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13140000<a name=\"cs-alcohol-type-jfagy-J9FH13140000\"> </a></td><td>濁酒</td><td/><td>1.9.3.4</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13150000<a name=\"cs-alcohol-type-jfagy-J9FH13150000\"> </a></td><td>焼酎</td><td/><td>1.9.3.5</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13160000<a name=\"cs-alcohol-type-jfagy-J9FH13160000\"> </a></td><td>ウイスキー</td><td/><td>1.9.3.6</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13170000<a name=\"cs-alcohol-type-jfagy-J9FH13170000\"> </a></td><td>ブランデー</td><td/><td>1.9.3.7</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13180000<a name=\"cs-alcohol-type-jfagy-J9FH13180000\"> </a></td><td>ジン</td><td/><td>1.9.3.8</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13190000<a name=\"cs-alcohol-type-jfagy-J9FH13190000\"> </a></td><td>ラム</td><td/><td>1.9.3.9</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13210000<a name=\"cs-alcohol-type-jfagy-J9FH13210000\"> </a></td><td>ウオッカ</td><td/><td>1.9.3.10</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13220000<a name=\"cs-alcohol-type-jfagy-J9FH13220000\"> </a></td><td>エチルアルコール</td><td/><td>1.9.3.11</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13230000<a name=\"cs-alcohol-type-jfagy-J9FH13230000\"> </a></td><td>みりん</td><td/><td>1.9.3.12</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13240000<a name=\"cs-alcohol-type-jfagy-J9FH13240000\"> </a></td><td>合成清酒</td><td/><td>1.9.3.13</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13250000<a name=\"cs-alcohol-type-jfagy-J9FH13250000\"> </a></td><td>白酒</td><td/><td>1.9.3.14</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13260000<a name=\"cs-alcohol-type-jfagy-J9FH13260000\"> </a></td><td>リキュール</td><td/><td>1.9.3.15</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13980000<a name=\"cs-alcohol-type-jfagy-J9FH13980000\"> </a></td><td>アルコール飲料（その他）</td><td/><td>1.9.3.16</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">\u00a0\u00a0J9FH13990000<a name=\"cs-alcohol-type-jfagy-J9FH13990000\"> </a></td><td>アルコール飲料（詳細不明）</td><td/><td>1.9.3.17</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy",
+  "name" : "CosmosHAlcoholTypeJfagyCS",
+  "title" : "飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_JfagyFoodAllergen_CS\n\n出典の版・時点：2026.9.25\n\n収載範囲：JFAGY食品分類の酒類配下からビール酵母を除く19コードを収載。食品全体のコード表は収載しない。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright 東京大学大学院医学系研究科医療情報学分野, 一般社団法人日本医療情報学会\n\n備考情報：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "hierarchyMeaning" : "grouped-by",
+  "content" : "complete",
+  "count" : 19,
+  "property" : [{
+    "code" : "source-7",
+    "description" : "子概念あり",
+    "type" : "string"
+  },
+  {
+    "code" : "source-8",
+    "description" : "元の階層番号",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "J9FH13000000",
+    "display" : "アルコール飲料",
+    "property" : [{
+      "code" : "source-7",
+      "valueString" : "true"
+    },
+    {
+      "code" : "source-8",
+      "valueString" : "1.9.3"
+    }],
+    "concept" : [{
+      "code" : "J9FH13110000",
+      "display" : "ビール",
+      "property" : [{
+        "code" : "source-7",
+        "valueString" : "true"
+      },
+      {
+        "code" : "source-8",
+        "valueString" : "1.9.3.1"
+      }]
+    },
+    {
+      "code" : "J9FH13120000",
+      "display" : "果実酒",
+      "property" : [{
+        "code" : "source-7",
+        "valueString" : "true"
+      },
+      {
+        "code" : "source-8",
+        "valueString" : "1.9.3.2"
+      }],
+      "concept" : [{
+        "code" : "J9FH13121100",
+        "display" : "ぶどう酒",
+        "property" : [{
+          "code" : "source-8",
+          "valueString" : "1.9.3.2.1"
+        }]
+      }]
+    },
+    {
+      "code" : "J9FH13130000",
+      "display" : "清酒",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.3"
+      }]
+    },
+    {
+      "code" : "J9FH13140000",
+      "display" : "濁酒",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.4"
+      }]
+    },
+    {
+      "code" : "J9FH13150000",
+      "display" : "焼酎",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.5"
+      }]
+    },
+    {
+      "code" : "J9FH13160000",
+      "display" : "ウイスキー",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.6"
+      }]
+    },
+    {
+      "code" : "J9FH13170000",
+      "display" : "ブランデー",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.7"
+      }]
+    },
+    {
+      "code" : "J9FH13180000",
+      "display" : "ジン",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.8"
+      }]
+    },
+    {
+      "code" : "J9FH13190000",
+      "display" : "ラム",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.9"
+      }]
+    },
+    {
+      "code" : "J9FH13210000",
+      "display" : "ウオッカ",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.10"
+      }]
+    },
+    {
+      "code" : "J9FH13220000",
+      "display" : "エチルアルコール",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.11"
+      }]
+    },
+    {
+      "code" : "J9FH13230000",
+      "display" : "みりん",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.12"
+      }]
+    },
+    {
+      "code" : "J9FH13240000",
+      "display" : "合成清酒",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.13"
+      }]
+    },
+    {
+      "code" : "J9FH13250000",
+      "display" : "白酒",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.14"
+      }]
+    },
+    {
+      "code" : "J9FH13260000",
+      "display" : "リキュール",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.15"
+      }]
+    },
+    {
+      "code" : "J9FH13980000",
+      "display" : "アルコール飲料（その他）",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.16"
+      }]
+    },
+    {
+      "code" : "J9FH13990000",
+      "display" : "アルコール飲料（詳細不明）",
+      "property" : [{
+        "code" : "source-8",
+        "valueString" : "1.9.3.17"
+      }]
+    }]
+  }]
+}

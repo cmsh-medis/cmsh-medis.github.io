@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-scheduling-filler-status-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-scheduling-filler-status-hl7v2</b></p><a name="cs-scheduling-filler-status-hl7v2"> </a><a name="hccs-scheduling-filler-status-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">Blocked<a name="cs-scheduling-filler-status-hl7v2-Blocked"> </a></td><td>Blocked</td></tr><tr><td style="white-space:nowrap">Booked<a name="cs-scheduling-filler-status-hl7v2-Booked"> </a></td><td>Booked</td></tr><tr><td style="white-space:nowrap">Cancelled<a name="cs-scheduling-filler-status-hl7v2-Cancelled"> </a></td><td>Cancelled</td></tr><tr><td style="white-space:nowrap">Complete<a name="cs-scheduling-filler-status-hl7v2-Complete"> </a></td><td>Complete</td></tr><tr><td style="white-space:nowrap">DC<a name="cs-scheduling-filler-status-hl7v2-DC"> </a></td><td>Discontinued</td></tr><tr><td style="white-space:nowrap">Deleted<a name="cs-scheduling-filler-status-hl7v2-Deleted"> </a></td><td>Deleted</td></tr><tr><td style="white-space:nowrap">Discontinued<a name="cs-scheduling-filler-status-hl7v2-Discontinued"> </a></td><td>Discontinued</td></tr><tr><td style="white-space:nowrap">Noshow<a name="cs-scheduling-filler-status-hl7v2-Noshow"> </a></td><td>Noshow</td></tr><tr><td style="white-space:nowrap">Overbook<a name="cs-scheduling-filler-status-hl7v2-Overbook"> </a></td><td>Overbook</td></tr><tr><td style="white-space:nowrap">Pending<a name="cs-scheduling-filler-status-hl7v2-Pending"> </a></td><td>Pending</td></tr><tr><td style="white-space:nowrap">Started<a name="cs-scheduling-filler-status-hl7v2-Started"> </a></td><td>Started</td></tr><tr><td style="white-space:nowrap">Waitlist<a name="cs-scheduling-filler-status-hl7v2-Waitlist"> </a></td><td>Waitlist</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2"/>
+  <name value="CosmosHSchedulingFillerStatusHl7v2CS"/>
+  <title value="スケジューリング・事前準備状態：v2 Filler Status Codes"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0278&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0278 ( Filler Status Codes)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0278/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="12"/>
+  <concept>
+    <code value="Blocked"/>
+    <display value="Blocked"/>
+  </concept>
+  <concept>
+    <code value="Booked"/>
+    <display value="Booked"/>
+  </concept>
+  <concept>
+    <code value="Cancelled"/>
+    <display value="Cancelled"/>
+  </concept>
+  <concept>
+    <code value="Complete"/>
+    <display value="Complete"/>
+  </concept>
+  <concept>
+    <code value="DC"/>
+    <display value="Discontinued"/>
+  </concept>
+  <concept>
+    <code value="Deleted"/>
+    <display value="Deleted"/>
+  </concept>
+  <concept>
+    <code value="Discontinued"/>
+    <display value="Discontinued"/>
+  </concept>
+  <concept>
+    <code value="Noshow"/>
+    <display value="Noshow"/>
+  </concept>
+  <concept>
+    <code value="Overbook"/>
+    <display value="Overbook"/>
+  </concept>
+  <concept>
+    <code value="Pending"/>
+    <display value="Pending"/>
+  </concept>
+  <concept>
+    <code value="Started"/>
+    <display value="Started"/>
+  </concept>
+  <concept>
+    <code value="Waitlist"/>
+    <display value="Waitlist"/>
+  </concept>
+</CodeSystem>

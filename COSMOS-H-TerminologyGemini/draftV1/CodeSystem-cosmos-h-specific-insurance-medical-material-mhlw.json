@@ -1,0 +1,240 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-specific-insurance-medical-material-mhlw",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-specific-insurance-medical-material-mhlw</b></p><a name=\"cosmos-h-specific-insurance-medical-material-mhlw\"> </a><a name=\"hccosmos-h-specific-insurance-medical-material-mhlw\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>機能区分番号</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-specific-insurance-medical-material-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">710010001<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010001\"> </a></td><td>血管造影用カテーテル（一般用）</td><td>1</td><td>1</td><td>001</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010005<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010005\"> </a></td><td>マイクロカテーテル（選択的血管造影・塞栓術用）</td><td>2</td><td>1</td><td>003</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010025<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010025\"> </a></td><td>中心静脈用カテーテル（標準型・シングルルーメン）</td><td>3</td><td>1</td><td>021</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010027<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010027\"> </a></td><td>中心静脈用カテーテル（マルチルーメン）</td><td>4</td><td>1</td><td>021</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010075<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010075\"> </a></td><td>経皮的冠動脈ステント（薬剤溶出型）</td><td>5</td><td>1</td><td>130</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010102<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010102\"> </a></td><td>植込み型心臓ペースメーカー（デュアルチャンバ・MRI対応型）</td><td>6</td><td>1</td><td>112</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010150<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010150\"> </a></td><td>人工股関節用材料（寛骨臼コンポーネント・セメントレス）</td><td>7</td><td>1</td><td>057</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010165<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010165\"> </a></td><td>人工膝関節用材料（大腿骨コンポーネント）</td><td>8</td><td>1</td><td>058</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010210<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010210\"> </a></td><td>髄内釘（大腿骨・脛骨用）</td><td>9</td><td>1</td><td>060</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr><tr><td style=\"white-space:nowrap\">710010280<a name=\"cosmos-h-specific-insurance-medical-material-mhlw-710010280\"> </a></td><td>ダイアライザー（血液透析器・II型）</td><td>10</td><td>1</td><td>040</td><td>特定保険医療材料マスター（レセプト電算9桁コード）</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-specific-insurance-medical-material-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHSpecificInsuranceMedicalMaterialMhlwCS",
+  "title" : "特定器材（厚生労働省 診療報酬情報提供サービス 特定保険医療材料マスター / MEDIS 医療機器データベース）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省 特定保険医療材料およびその材料価格（材料価格基準）およびレセプト電算処理システム特定器材マスター（9桁コード）に準拠した特定器材コードマスタ（※全品目は厚労省特定器材マスターCSVと連携して運用）\n出典（原資料記載）: 厚生労働省 診療報酬情報提供サービス 特定器材マスター（レセプト電算処理システム） / 特定保険医療材料価格基準",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 10,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "機能区分番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "710010001",
+    "display" : "血管造影用カテーテル（一般用）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "001"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010005",
+    "display" : "マイクロカテーテル（選択的血管造影・塞栓術用）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "003"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010025",
+    "display" : "中心静脈用カテーテル（標準型・シングルルーメン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "021"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010027",
+    "display" : "中心静脈用カテーテル（マルチルーメン）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "021"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010075",
+    "display" : "経皮的冠動脈ステント（薬剤溶出型）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "130"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010102",
+    "display" : "植込み型心臓ペースメーカー（デュアルチャンバ・MRI対応型）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "112"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010150",
+    "display" : "人工股関節用材料（寛骨臼コンポーネント・セメントレス）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "057"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010165",
+    "display" : "人工膝関節用材料（大腿骨コンポーネント）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "058"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010210",
+    "display" : "髄内釘（大腿骨・脛骨用）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "060"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  },
+  {
+    "code" : "710010280",
+    "display" : "ダイアライザー（血液透析器・II型）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "040"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "特定保険医療材料マスター（レセプト電算9桁コード）"
+    }]
+  }]
+}

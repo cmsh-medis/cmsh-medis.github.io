@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-modality-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-modality-hl7v2</b></p><a name="cs-modality-hl7v2"> </a><a name="hccs-modality-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style="white-space:nowrap">AS<a name="cs-modality-hl7v2-AS"> </a></td><td>Angioscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">BS<a name="cs-modality-hl7v2-BS"> </a></td><td>Biomagnetic imaging</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">CD<a name="cs-modality-hl7v2-CD"> </a></td><td>Color flow Doppler</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">CP<a name="cs-modality-hl7v2-CP"> </a></td><td>Colposcopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">CR<a name="cs-modality-hl7v2-CR"> </a></td><td>Computed radiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">CS<a name="cs-modality-hl7v2-CS"> </a></td><td>Cystoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">CT<a name="cs-modality-hl7v2-CT"> </a></td><td>Computed tomography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">DD<a name="cs-modality-hl7v2-DD"> </a></td><td>Duplex Doppler</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">DG<a name="cs-modality-hl7v2-DG"> </a></td><td>Diapanography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">DM<a name="cs-modality-hl7v2-DM"> </a></td><td>Digital microscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">EC<a name="cs-modality-hl7v2-EC"> </a></td><td>Echocardiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">ES<a name="cs-modality-hl7v2-ES"> </a></td><td>Endoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">FA<a name="cs-modality-hl7v2-FA"> </a></td><td>Fluorescein angiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">FS<a name="cs-modality-hl7v2-FS"> </a></td><td>Fundoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">LP<a name="cs-modality-hl7v2-LP"> </a></td><td>Laparoscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">LS<a name="cs-modality-hl7v2-LS"> </a></td><td>Laser surface scan</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">MA<a name="cs-modality-hl7v2-MA"> </a></td><td>Magnetic resonance angiography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">MS<a name="cs-modality-hl7v2-MS"> </a></td><td>Magnetic resonance spectroscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">NM<a name="cs-modality-hl7v2-NM"> </a></td><td>Nuclear Medicine (radioisotope study)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">OT<a name="cs-modality-hl7v2-OT"> </a></td><td>Other</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">PT<a name="cs-modality-hl7v2-PT"> </a></td><td>Positron emission tomography (PET)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">RF<a name="cs-modality-hl7v2-RF"> </a></td><td>Radio fluoroscopy</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">ST<a name="cs-modality-hl7v2-ST"> </a></td><td>Single photon emission computed tomography (SPECT)</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">TG<a name="cs-modality-hl7v2-TG"> </a></td><td>Thermography</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">US<a name="cs-modality-hl7v2-US"> </a></td><td>Ultrasound</td><td>deprecated</td><td>2015-09</td></tr><tr><td style="white-space:nowrap">XA<a name="cs-modality-hl7v2-XA"> </a></td><td>X-ray Angiography</td><td>deprecated</td><td>2015-09</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2"/>
+  <name value="CosmosHModalityHl7v2CS"/>
+  <title value="モダリティ区分：v2 Modality"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：v2 Modality&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0259&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0259 ( Modality)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0259/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="26"/>
+  <property>
+    <code value="source-7"/>
+    <description value="属性:status"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-8"/>
+    <description value="属性:deprecationDate"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="AS"/>
+    <display value="Angioscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="BS"/>
+    <display value="Biomagnetic imaging"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CD"/>
+    <display value="Color flow Doppler"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CP"/>
+    <display value="Colposcopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CR"/>
+    <display value="Computed radiography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CS"/>
+    <display value="Cystoscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CT"/>
+    <display value="Computed tomography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DD"/>
+    <display value="Duplex Doppler"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DG"/>
+    <display value="Diapanography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DM"/>
+    <display value="Digital microscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="EC"/>
+    <display value="Echocardiography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ES"/>
+    <display value="Endoscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="FA"/>
+    <display value="Fluorescein angiography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="FS"/>
+    <display value="Fundoscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="LP"/>
+    <display value="Laparoscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="LS"/>
+    <display value="Laser surface scan"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MA"/>
+    <display value="Magnetic resonance angiography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MS"/>
+    <display value="Magnetic resonance spectroscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="NM"/>
+    <display value="Nuclear Medicine (radioisotope study)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="OT"/>
+    <display value="Other"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PT"/>
+    <display value="Positron emission tomography (PET)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RF"/>
+    <display value="Radio fluoroscopy"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ST"/>
+    <display value="Single photon emission computed tomography (SPECT)"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="TG"/>
+    <display value="Thermography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="US"/>
+    <display value="Ultrasound"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="XA"/>
+    <display value="X-ray Angiography"/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="deprecated"/>
+    </property>
+    <property>
+      <code value="source-8"/>
+      <valueString value="2015-09"/>
+    </property>
+  </concept>
+</CodeSystem>

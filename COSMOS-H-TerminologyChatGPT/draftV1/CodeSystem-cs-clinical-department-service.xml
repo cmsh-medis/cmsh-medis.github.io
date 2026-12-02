@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-clinical-department-service"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-clinical-department-service</b></p><a name="cs-clinical-department-service"> </a><a name="hccs-clinical-department-service"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-department-service</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">CAR<a name="cs-clinical-department-service-CAR"> </a></td><td>Cardiac Service</td></tr><tr><td style="white-space:nowrap">MED<a name="cs-clinical-department-service-MED"> </a></td><td>Medical Service</td></tr><tr><td style="white-space:nowrap">PUL<a name="cs-clinical-department-service-PUL"> </a></td><td>Pulmonary Service</td></tr><tr><td style="white-space:nowrap">SUR<a name="cs-clinical-department-service-SUR"> </a></td><td>Surgical Service</td></tr><tr><td style="white-space:nowrap">URO<a name="cs-clinical-department-service-URO"> </a></td><td>Urology Service</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-department-service"/>
+  <name value="CosmosHClinicalDepartmentServiceCS"/>
+  <title value="診療部門：v2 Hospital service"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：Hospital Serviceの標準分類。施設内の実組織コードは別途必要。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0069&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0069 ( Hospital service)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0069/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：Hospital Serviceの標準分類。施設内の実組織コードは別途必要。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="CAR"/>
+    <display value="Cardiac Service"/>
+  </concept>
+  <concept>
+    <code value="MED"/>
+    <display value="Medical Service"/>
+  </concept>
+  <concept>
+    <code value="PUL"/>
+    <display value="Pulmonary Service"/>
+  </concept>
+  <concept>
+    <code value="SUR"/>
+    <display value="Surgical Service"/>
+  </concept>
+  <concept>
+    <code value="URO"/>
+    <display value="Urology Service"/>
+  </concept>
+</CodeSystem>

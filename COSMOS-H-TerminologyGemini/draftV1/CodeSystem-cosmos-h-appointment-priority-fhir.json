@@ -1,0 +1,120 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-appointment-priority-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-appointment-priority-fhir</b></p><a name=\"cosmos-h-appointment-priority-fhir\"> </a><a name=\"hccosmos-h-appointment-priority-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-priority-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">routine<a name=\"cosmos-h-appointment-priority-fhir-routine\"> </a></td><td>通常予約（定期）</td><td>1</td><td>1</td><td>Routine</td><td>通常の外来・検査予約（HL7 FHIR RequestPriority: routine）</td></tr><tr><td style=\"white-space:nowrap\">urgent<a name=\"cosmos-h-appointment-priority-fhir-urgent\"> </a></td><td>優先予約（準緊急）</td><td>2</td><td>1</td><td>Urgent</td><td>早期受診・早期検査が必要（HL7 FHIR RequestPriority: urgent）</td></tr><tr><td style=\"white-space:nowrap\">asap<a name=\"cosmos-h-appointment-priority-fhir-asap\"> </a></td><td>可及的速やか（ASAP）</td><td>3</td><td>1</td><td>As soon as possible</td><td>最短枠での予約確保が必要（HL7 FHIR RequestPriority: asap）</td></tr><tr><td style=\"white-space:nowrap\">stat<a name=\"cosmos-h-appointment-priority-fhir-stat\"> </a></td><td>至急・緊急（STAT）</td><td>4</td><td>1</td><td>Stat / Immediate</td><td>即時対応・当日緊急枠（HL7 FHIR RequestPriority: stat）</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-priority-fhir",
+  "version" : "0.1.0",
+  "name" : "CosmosHAppointmentPriorityFhirCS",
+  "title" : "予約優先度（HL7 FHIR RequestPriority / HL7 V2.5 表0027・TQ1）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 FHIR R4 RequestPriority（v3-ActPriority）に準拠した予約優先度コードマスタ\n出典（原資料記載）: HL7 FHIR R4 ValueSet RequestPriority (http://hl7.org/fhir/request-priority)",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 4,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "routine",
+    "display" : "通常予約（定期）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Routine"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "通常の外来・検査予約（HL7 FHIR RequestPriority: routine）"
+    }]
+  },
+  {
+    "code" : "urgent",
+    "display" : "優先予約（準緊急）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Urgent"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "早期受診・早期検査が必要（HL7 FHIR RequestPriority: urgent）"
+    }]
+  },
+  {
+    "code" : "asap",
+    "display" : "可及的速やか（ASAP）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "As soon as possible"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "最短枠での予約確保が必要（HL7 FHIR RequestPriority: asap）"
+    }]
+  },
+  {
+    "code" : "stat",
+    "display" : "至急・緊急（STAT）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Stat / Immediate"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "即時対応・当日緊急枠（HL7 FHIR RequestPriority: stat）"
+    }]
+  }]
+}

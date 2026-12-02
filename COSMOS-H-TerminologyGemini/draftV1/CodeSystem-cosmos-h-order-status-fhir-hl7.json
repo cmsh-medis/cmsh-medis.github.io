@@ -1,0 +1,180 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-order-status-fhir-hl7",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-order-status-fhir-hl7</b></p><a name=\"cosmos-h-order-status-fhir-hl7\"> </a><a name=\"hccosmos-h-order-status-fhir-hl7\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-status-fhir-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">draft<a name=\"cosmos-h-order-status-fhir-hl7-draft\"> </a></td><td>下書き・仮保存</td><td>1</td><td>1</td><td>Draft</td><td>HL7 FHIR RequestStatus (draft)</td></tr><tr><td style=\"white-space:nowrap\">active<a name=\"cosmos-h-order-status-fhir-hl7-active\"> </a></td><td>有効・依頼中（実施待ち）</td><td>2</td><td>1</td><td>Active</td><td>HL7 FHIR RequestStatus (active) / HL7 V2.5 表0038 (IP/SC)</td></tr><tr><td style=\"white-space:nowrap\">on-hold<a name=\"cosmos-h-order-status-fhir-hl7-on-hold\"> </a></td><td>保留・一時停止中</td><td>3</td><td>1</td><td>On Hold</td><td>HL7 FHIR RequestStatus (on-hold) / HL7 V2.5 表0038 (HD)</td></tr><tr><td style=\"white-space:nowrap\">revoked<a name=\"cosmos-h-order-status-fhir-hl7-revoked\"> </a></td><td>取消・中止済み</td><td>4</td><td>1</td><td>Revoked / Cancelled</td><td>HL7 FHIR RequestStatus (revoked) / HL7 V2.5 表0038 (CA/DC)</td></tr><tr><td style=\"white-space:nowrap\">completed<a name=\"cosmos-h-order-status-fhir-hl7-completed\"> </a></td><td>実施完了</td><td>5</td><td>1</td><td>Completed</td><td>HL7 FHIR RequestStatus (completed) / HL7 V2.5 表0038 (CM)</td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cosmos-h-order-status-fhir-hl7-entered-in-error\"> </a></td><td>誤入力取消</td><td>6</td><td>1</td><td>Entered in Error</td><td>HL7 FHIR RequestStatus (entered-in-error) / HL7 V2.5 表0038 (ER)</td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"cosmos-h-order-status-fhir-hl7-unknown\"> </a></td><td>不明</td><td>7</td><td>1</td><td>Unknown</td><td>HL7 FHIR RequestStatus (unknown)</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-status-fhir-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHOrderStatusFhirHl7CS",
+  "title" : "オーダステータス（HL7 FHIR RequestStatus / HL7 V2.5 表0038 Order Status）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 FHIR R4 RequestStatus および HL7 V2.5 表0038（ORC-5 オーダ状態）に準拠したオーダステータスコードマスタ\n出典（原資料記載）: HL7 FHIR R4 ValueSet RequestStatus (http://hl7.org/fhir/request-status) / HL7 V2.5 表0038",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 7,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "draft",
+    "display" : "下書き・仮保存",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Draft"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (draft)"
+    }]
+  },
+  {
+    "code" : "active",
+    "display" : "有効・依頼中（実施待ち）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Active"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (active) / HL7 V2.5 表0038 (IP/SC)"
+    }]
+  },
+  {
+    "code" : "on-hold",
+    "display" : "保留・一時停止中",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "On Hold"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (on-hold) / HL7 V2.5 表0038 (HD)"
+    }]
+  },
+  {
+    "code" : "revoked",
+    "display" : "取消・中止済み",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Revoked / Cancelled"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (revoked) / HL7 V2.5 表0038 (CA/DC)"
+    }]
+  },
+  {
+    "code" : "completed",
+    "display" : "実施完了",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Completed"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (completed) / HL7 V2.5 表0038 (CM)"
+    }]
+  },
+  {
+    "code" : "entered-in-error",
+    "display" : "誤入力取消",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Entered in Error"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (entered-in-error) / HL7 V2.5 表0038 (ER)"
+    }]
+  },
+  {
+    "code" : "unknown",
+    "display" : "不明",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "HL7 FHIR RequestStatus (unknown)"
+    }]
+  }]
+}

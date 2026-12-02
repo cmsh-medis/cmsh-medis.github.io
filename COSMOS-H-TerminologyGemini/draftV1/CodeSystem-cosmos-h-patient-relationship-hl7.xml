@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-patient-relationship-hl7"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-patient-relationship-hl7</b></p><a name="cosmos-h-patient-relationship-hl7"> </a><a name="hccosmos-h-patient-relationship-hl7"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">SEL<a name="cosmos-h-patient-relationship-hl7-SEL"> </a></td><td>本人</td><td>1</td><td>1</td><td>Self</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">SPO<a name="cosmos-h-patient-relationship-hl7-SPO"> </a></td><td>配偶者</td><td>2</td><td>1</td><td>Spouse</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">PAR<a name="cosmos-h-patient-relationship-hl7-PAR"> </a></td><td>親（父母）</td><td>3</td><td>1</td><td>Parent</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">FTH<a name="cosmos-h-patient-relationship-hl7-FTH"> </a></td><td>父</td><td>4</td><td>1</td><td>Father</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">MTH<a name="cosmos-h-patient-relationship-hl7-MTH"> </a></td><td>母</td><td>5</td><td>1</td><td>Mother</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">CHD<a name="cosmos-h-patient-relationship-hl7-CHD"> </a></td><td>子</td><td>6</td><td>1</td><td>Child</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">SIB<a name="cosmos-h-patient-relationship-hl7-SIB"> </a></td><td>兄弟姉妹</td><td>7</td><td>1</td><td>Sibling</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">BRO<a name="cosmos-h-patient-relationship-hl7-BRO"> </a></td><td>兄弟</td><td>8</td><td>1</td><td>Brother</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">SIS<a name="cosmos-h-patient-relationship-hl7-SIS"> </a></td><td>姉妹</td><td>9</td><td>1</td><td>Sister</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">GRP<a name="cosmos-h-patient-relationship-hl7-GRP"> </a></td><td>祖父母</td><td>10</td><td>1</td><td>Grandparent</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">GRD<a name="cosmos-h-patient-relationship-hl7-GRD"> </a></td><td>孫</td><td>11</td><td>1</td><td>Grandchild</td><td>HL7 V2.5 表0063 / FHIR RoleCode</td></tr><tr><td style="white-space:nowrap">DOM<a name="cosmos-h-patient-relationship-hl7-DOM"> </a></td><td>事実婚・同居パートナー</td><td>12</td><td>1</td><td>Domestic partner</td><td>HL7 V2.5 表0063 / FHIR Relationship</td></tr><tr><td style="white-space:nowrap">GRD_L<a name="cosmos-h-patient-relationship-hl7-GRD_L"> </a></td><td>法定後見人・保護者</td><td>13</td><td>1</td><td>Guardian</td><td>HL7 V2.5 表0063 (GRD) / FHIR Guardian</td></tr><tr><td style="white-space:nowrap">EMC<a name="cosmos-h-patient-relationship-hl7-EMC"> </a></td><td>緊急連絡先</td><td>14</td><td>1</td><td>Emergency Contact</td><td>HL7 V2.5 表0063 / FHIR ContactRelationship (C)</td></tr><tr><td style="white-space:nowrap">ECON<a name="cosmos-h-patient-relationship-hl7-ECON"> </a></td><td>緊急連絡先（FHIR標準）</td><td>15</td><td>1</td><td>Emergency contact person</td><td>HL7 FHIR v2-0131 (C) / v3-RoleCode (ECON)</td></tr><tr><td style="white-space:nowrap">NOK<a name="cosmos-h-patient-relationship-hl7-NOK"> </a></td><td>近親者・親族</td><td>16</td><td>1</td><td>Next of kin</td><td>HL7 V2.5 表0063 (N) / FHIR v2-0131 (N)</td></tr><tr><td style="white-space:nowrap">FRD<a name="cosmos-h-patient-relationship-hl7-FRD"> </a></td><td>友人・知人</td><td>17</td><td>1</td><td>Friend</td><td>HL7 V2.5 表0063 (F) / FHIR v2-0131 (F)</td></tr><tr><td style="white-space:nowrap">O<a name="cosmos-h-patient-relationship-hl7-O"> </a></td><td>その他</td><td>18</td><td>1</td><td>Other</td><td>HL7 V2.5 表0063 / FHIR v2-0131 (O)</td></tr><tr><td style="white-space:nowrap">U<a name="cosmos-h-patient-relationship-hl7-U"> </a></td><td>不明</td><td>19</td><td>1</td><td>Unknown</td><td>HL7 V2.5 表0063 / FHIR v2-0131 (U)</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHPatientRelationshipHl7CS"/>
+  <title value="本人との続柄（HL7 V2.5 表0063 / HL7 FHIR Patient Contact Relationship）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="HL7 V2.5 表0063（Relationship）および HL7 FHIR R4 Patient Contact Relationship に準拠した続柄コードマスタ&#xA;出典（原資料記載）: HL7 V2.5 表0063 (Relationship) / HL7 FHIR R4 ValueSet Patient Contact Relationship (http://hl7.org/fhir/ValueSet/patient-contactrelationship)"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="19"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="SEL"/>
+    <display value="本人"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Self"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SPO"/>
+    <display value="配偶者"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Spouse"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PAR"/>
+    <display value="親（父母）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Parent"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="FTH"/>
+    <display value="父"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Father"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MTH"/>
+    <display value="母"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Mother"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CHD"/>
+    <display value="子"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Child"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SIB"/>
+    <display value="兄弟姉妹"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Sibling"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="BRO"/>
+    <display value="兄弟"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Brother"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SIS"/>
+    <display value="姉妹"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Sister"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="GRP"/>
+    <display value="祖父母"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Grandparent"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="GRD"/>
+    <display value="孫"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Grandchild"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR RoleCode"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DOM"/>
+    <display value="事実婚・同居パートナー"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Domestic partner"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR Relationship"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="GRD_L"/>
+    <display value="法定後見人・保護者"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Guardian"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 (GRD) / FHIR Guardian"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="EMC"/>
+    <display value="緊急連絡先"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Emergency Contact"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR ContactRelationship (C)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ECON"/>
+    <display value="緊急連絡先（FHIR標準）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Emergency contact person"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 FHIR v2-0131 (C) / v3-RoleCode (ECON)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="NOK"/>
+    <display value="近親者・親族"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Next of kin"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 (N) / FHIR v2-0131 (N)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="FRD"/>
+    <display value="友人・知人"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Friend"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 (F) / FHIR v2-0131 (F)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="O"/>
+    <display value="その他"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="18"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Other"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR v2-0131 (O)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="U"/>
+    <display value="不明"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="19"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Unknown"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0063 / FHIR v2-0131 (U)"/>
+    </property>
+  </concept>
+</CodeSystem>

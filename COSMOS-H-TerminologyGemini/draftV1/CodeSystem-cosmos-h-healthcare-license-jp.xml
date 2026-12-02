@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-healthcare-license-jp"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-healthcare-license-jp</b></p><a name="cosmos-h-healthcare-license-jp"> </a><a name="hccosmos-h-healthcare-license-jp"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>根拠法令</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">MD<a name="cosmos-h-healthcare-license-jp-MD"> </a></td><td>医師</td><td>1</td><td>1</td><td>Physician / Medical Doctor</td><td>医師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">DDS<a name="cosmos-h-healthcare-license-jp-DDS"> </a></td><td>歯科医師</td><td>2</td><td>1</td><td>Dentist</td><td>歯科医師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">RPH<a name="cosmos-h-healthcare-license-jp-RPH"> </a></td><td>薬剤師</td><td>3</td><td>1</td><td>Pharmacist</td><td>薬剤師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">RN<a name="cosmos-h-healthcare-license-jp-RN"> </a></td><td>看護師</td><td>4</td><td>1</td><td>Registered Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">PHN<a name="cosmos-h-healthcare-license-jp-PHN"> </a></td><td>保健師</td><td>5</td><td>1</td><td>Public Health Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">MW<a name="cosmos-h-healthcare-license-jp-MW"> </a></td><td>助産師</td><td>6</td><td>1</td><td>Midwife</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">LPN<a name="cosmos-h-healthcare-license-jp-LPN"> </a></td><td>准看護師</td><td>7</td><td>1</td><td>Licensed Practical Nurse</td><td>保健師助産師看護師法</td><td>厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分</td></tr><tr><td style="white-space:nowrap">MT<a name="cosmos-h-healthcare-license-jp-MT"> </a></td><td>臨床検査技師</td><td>8</td><td>1</td><td>Medical Technologist</td><td>臨床検査技師等に関する法律</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">RT<a name="cosmos-h-healthcare-license-jp-RT"> </a></td><td>診療放射線技師</td><td>9</td><td>1</td><td>Radiological Technologist</td><td>診療放射線技師法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">PT<a name="cosmos-h-healthcare-license-jp-PT"> </a></td><td>理学療法士</td><td>10</td><td>1</td><td>Physical Therapist</td><td>理学療法士及び作業療法士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">OT<a name="cosmos-h-healthcare-license-jp-OT"> </a></td><td>作業療法士</td><td>11</td><td>1</td><td>Occupational Therapist</td><td>理学療法士及び作業療法士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">ST<a name="cosmos-h-healthcare-license-jp-ST"> </a></td><td>言語聴覚士</td><td>12</td><td>1</td><td>Speech-Language-Hearing Therapist</td><td>言語聴覚士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">CE<a name="cosmos-h-healthcare-license-jp-CE"> </a></td><td>臨床工学技士</td><td>13</td><td>1</td><td>Clinical Engineer</td><td>臨床工学技士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">RD<a name="cosmos-h-healthcare-license-jp-RD"> </a></td><td>管理栄養士</td><td>14</td><td>1</td><td>Registered Dietitian</td><td>栄養士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">DH<a name="cosmos-h-healthcare-license-jp-DH"> </a></td><td>歯科衛生士</td><td>15</td><td>1</td><td>Dental Hygienist</td><td>歯科衛生士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">DT<a name="cosmos-h-healthcare-license-jp-DT"> </a></td><td>歯科歯科技工士</td><td>16</td><td>1</td><td>Dental Technician</td><td>歯科技工士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">OPT<a name="cosmos-h-healthcare-license-jp-OPT"> </a></td><td>視能訓練士</td><td>17</td><td>1</td><td>Orthoptist</td><td>視能訓練士法</td><td>厚生労働省 医療従事者資格区分</td></tr><tr><td style="white-space:nowrap">CP<a name="cosmos-h-healthcare-license-jp-CP"> </a></td><td>公認心理師</td><td>18</td><td>1</td><td>Certified Public Psychologist</td><td>公認心理師法</td><td>厚生労働省 医療従事者資格区分</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHHealthcareLicenseJpCS"/>
+  <title value="医療資格・免許（厚生労働省 医療従事者資格 / HL7 FHIR JP Core Practitioner）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="日本の医療関係資格法および HL7 FHIR JP Core Practitioner 資格情報に準拠した医療資格・免許コードマスタ&#xA;出典（原資料記載）: 厚生労働省 医療従事者免許制度 / HL7 FHIR JP Core Practitioner (qualification.code)"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="18"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="根拠法令"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="MD"/>
+    <display value="医師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Physician / Medical Doctor"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="医師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DDS"/>
+    <display value="歯科医師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Dentist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="歯科医師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RPH"/>
+    <display value="薬剤師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Pharmacist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="薬剤師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RN"/>
+    <display value="看護師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Registered Nurse"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="保健師助産師看護師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PHN"/>
+    <display value="保健師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Public Health Nurse"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="保健師助産師看護師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MW"/>
+    <display value="助産師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Midwife"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="保健師助産師看護師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="LPN"/>
+    <display value="准看護師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Licensed Practical Nurse"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="保健師助産師看護師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者・FHIR JP Core Practitioner資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="MT"/>
+    <display value="臨床検査技師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Medical Technologist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="臨床検査技師等に関する法律"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RT"/>
+    <display value="診療放射線技師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Radiological Technologist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="診療放射線技師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PT"/>
+    <display value="理学療法士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Physical Therapist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="理学療法士及び作業療法士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="OT"/>
+    <display value="作業療法士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Occupational Therapist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="理学療法士及び作業療法士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ST"/>
+    <display value="言語聴覚士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Speech-Language-Hearing Therapist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="言語聴覚士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CE"/>
+    <display value="臨床工学技士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Clinical Engineer"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="臨床工学技士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RD"/>
+    <display value="管理栄養士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Registered Dietitian"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="栄養士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DH"/>
+    <display value="歯科衛生士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Dental Hygienist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="歯科衛生士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DT"/>
+    <display value="歯科歯科技工士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Dental Technician"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="歯科技工士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="OPT"/>
+    <display value="視能訓練士"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Orthoptist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="視能訓練士法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="CP"/>
+    <display value="公認心理師"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="18"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Certified Public Psychologist"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="公認心理師法"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 医療従事者資格区分"/>
+    </property>
+  </concept>
+</CodeSystem>

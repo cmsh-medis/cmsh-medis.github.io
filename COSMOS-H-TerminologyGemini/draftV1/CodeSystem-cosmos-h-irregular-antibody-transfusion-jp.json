@@ -1,0 +1,400 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-irregular-antibody-transfusion-jp",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-irregular-antibody-transfusion-jp</b></p><a name=\"cosmos-h-irregular-antibody-transfusion-jp\"> </a><a name=\"hccosmos-h-irregular-antibody-transfusion-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-irregular-antibody-transfusion-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">NEG<a name=\"cosmos-h-irregular-antibody-transfusion-jp-NEG\"> </a></td><td>不規則抗体陰性（スクリーニング陰性）</td><td>1</td><td>1</td><td>Negative</td><td>不規則抗体スクリーニング陰性</td></tr><tr><td style=\"white-space:nowrap\">POS_UNID<a name=\"cosmos-h-irregular-antibody-transfusion-jp-POS_UNID\"> </a></td><td>不規則抗体陽性（同定中・未同定）</td><td>2</td><td>1</td><td>Positive (Unidentified)</td><td>不規則抗体陽性・特異性同定中</td></tr><tr><td style=\"white-space:nowrap\">ANTI_E<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_E\"> </a></td><td>抗E抗体</td><td>3</td><td>1</td><td>Anti-E</td><td>Rh血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_e<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_e\"> </a></td><td>抗e抗体</td><td>4</td><td>1</td><td>Anti-e</td><td>Rh血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_C<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_C\"> </a></td><td>抗C抗体</td><td>5</td><td>1</td><td>Anti-C</td><td>Rh血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_c<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_c\"> </a></td><td>抗c抗体</td><td>6</td><td>1</td><td>Anti-c</td><td>Rh血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_CW<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_CW\"> </a></td><td>抗Cw抗体</td><td>7</td><td>1</td><td>Anti-Cw</td><td>Rh血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_DIA<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_DIA\"> </a></td><td>抗Dia抗体</td><td>8</td><td>1</td><td>Anti-Dia</td><td>Diego血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_JKA<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_JKA\"> </a></td><td>抗Jka抗体</td><td>9</td><td>1</td><td>Anti-Jka</td><td>Kidd血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_JKB<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_JKB\"> </a></td><td>抗Jkb抗体</td><td>10</td><td>1</td><td>Anti-Jkb</td><td>Kidd血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_FYA<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_FYA\"> </a></td><td>抗Fya抗体</td><td>11</td><td>1</td><td>Anti-Fya</td><td>Duffy血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_FYB<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_FYB\"> </a></td><td>抗Fyb抗体</td><td>12</td><td>1</td><td>Anti-Fyb</td><td>Duffy血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_K<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_K\"> </a></td><td>抗K抗体</td><td>13</td><td>1</td><td>Anti-K</td><td>Kell血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_M<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_M\"> </a></td><td>抗M抗体</td><td>14</td><td>1</td><td>Anti-M</td><td>MNS血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_P1<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_P1\"> </a></td><td>抗P1抗体</td><td>15</td><td>1</td><td>Anti-P1</td><td>P1PK血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_LEA<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_LEA\"> </a></td><td>抗Lea抗体</td><td>16</td><td>1</td><td>Anti-Lea</td><td>Lewis血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">ANTI_LEB<a name=\"cosmos-h-irregular-antibody-transfusion-jp-ANTI_LEB\"> </a></td><td>抗Leb抗体</td><td>17</td><td>1</td><td>Anti-Leb</td><td>Lewis血液型系不規則抗体</td></tr><tr><td style=\"white-space:nowrap\">OTHER<a name=\"cosmos-h-irregular-antibody-transfusion-jp-OTHER\"> </a></td><td>その他の不規則抗体</td><td>18</td><td>1</td><td>Other irregular antibody</td><td>その他同定済み不規則抗体</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-irregular-antibody-transfusion-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHIrregularAntibodyTransfusionJpCS",
+  "title" : "不規則抗体（輸血業務に関するガイドライン / JAHIS 臨床検査データ交換規約）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "輸血適合血選択および臨床検査連携に準拠した不規則抗体コードマスタ\n出典（原資料記載）: 輸血業務に関するガイドライン / JAHIS 臨床検査データ交換規約",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 18,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "NEG",
+    "display" : "不規則抗体陰性（スクリーニング陰性）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Negative"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "不規則抗体スクリーニング陰性"
+    }]
+  },
+  {
+    "code" : "POS_UNID",
+    "display" : "不規則抗体陽性（同定中・未同定）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Positive (Unidentified)"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "不規則抗体陽性・特異性同定中"
+    }]
+  },
+  {
+    "code" : "ANTI_E",
+    "display" : "抗E抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-E"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Rh血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_e",
+    "display" : "抗e抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-e"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Rh血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_C",
+    "display" : "抗C抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-C"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Rh血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_c",
+    "display" : "抗c抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-c"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Rh血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_CW",
+    "display" : "抗Cw抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Cw"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Rh血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_DIA",
+    "display" : "抗Dia抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Dia"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Diego血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_JKA",
+    "display" : "抗Jka抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Jka"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Kidd血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_JKB",
+    "display" : "抗Jkb抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Jkb"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Kidd血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_FYA",
+    "display" : "抗Fya抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Fya"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Duffy血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_FYB",
+    "display" : "抗Fyb抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Fyb"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Duffy血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_K",
+    "display" : "抗K抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-K"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Kell血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_M",
+    "display" : "抗M抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "14"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-M"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "MNS血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_P1",
+    "display" : "抗P1抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "15"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-P1"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "P1PK血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_LEA",
+    "display" : "抗Lea抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "16"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Lea"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Lewis血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "ANTI_LEB",
+    "display" : "抗Leb抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "17"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Anti-Leb"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Lewis血液型系不規則抗体"
+    }]
+  },
+  {
+    "code" : "OTHER",
+    "display" : "その他の不規則抗体",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "18"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Other irregular antibody"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "その他同定済み不規則抗体"
+    }]
+  }]
+}

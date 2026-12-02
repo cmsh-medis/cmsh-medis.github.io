@@ -1,0 +1,269 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-test-minor-category-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-test-minor-category-hl7v2</b></p><a name=\"cs-test-minor-category-hl7v2\"> </a><a name=\"hccs-test-minor-category-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style=\"white-space:nowrap\">AU<a name=\"cs-test-minor-category-hl7v2-AU\"> </a></td><td>Audiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BG<a name=\"cs-test-minor-category-hl7v2-BG\"> </a></td><td>Blood Gases</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">BLB<a name=\"cs-test-minor-category-hl7v2-BLB\"> </a></td><td>Blood Bank</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CG<a name=\"cs-test-minor-category-hl7v2-CG\"> </a></td><td>Cytogenetics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CH<a name=\"cs-test-minor-category-hl7v2-CH\"> </a></td><td>Chemistry</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-test-minor-category-hl7v2-CP\"> </a></td><td>Cytopathology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cs-test-minor-category-hl7v2-CT\"> </a></td><td>CAT Scan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CTH<a name=\"cs-test-minor-category-hl7v2-CTH\"> </a></td><td>Cardiac Catheterization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CUS<a name=\"cs-test-minor-category-hl7v2-CUS\"> </a></td><td>Cardiac Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EC<a name=\"cs-test-minor-category-hl7v2-EC\"> </a></td><td>Electrocardiac (e.g., EKG,  EEC, Holter)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">EN<a name=\"cs-test-minor-category-hl7v2-EN\"> </a></td><td>Electroneuro (EEG, EMG,EP,PSG)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">GE<a name=\"cs-test-minor-category-hl7v2-GE\"> </a></td><td>Genetics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">HM<a name=\"cs-test-minor-category-hl7v2-HM\"> </a></td><td>Hematology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">ICU<a name=\"cs-test-minor-category-hl7v2-ICU\"> </a></td><td>Bedside ICU Monitoring</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">IMG<a name=\"cs-test-minor-category-hl7v2-IMG\"> </a></td><td>Diagnostic Imaging</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">IMM<a name=\"cs-test-minor-category-hl7v2-IMM\"> </a></td><td>Immunology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">LAB<a name=\"cs-test-minor-category-hl7v2-LAB\"> </a></td><td>Laboratory</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MB<a name=\"cs-test-minor-category-hl7v2-MB\"> </a></td><td>Microbiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MCB<a name=\"cs-test-minor-category-hl7v2-MCB\"> </a></td><td>Mycobacteriology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">MYC<a name=\"cs-test-minor-category-hl7v2-MYC\"> </a></td><td>Mycology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NMR<a name=\"cs-test-minor-category-hl7v2-NMR\"> </a></td><td>Nuclear Magnetic Resonance</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NMS<a name=\"cs-test-minor-category-hl7v2-NMS\"> </a></td><td>Nuclear Medicine Scan</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">NRS<a name=\"cs-test-minor-category-hl7v2-NRS\"> </a></td><td>Nursing Service Measures</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OSL<a name=\"cs-test-minor-category-hl7v2-OSL\"> </a></td><td>Outside Lab</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cs-test-minor-category-hl7v2-OT\"> </a></td><td>Occupational Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OTH<a name=\"cs-test-minor-category-hl7v2-OTH\"> </a></td><td>Other</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">OUS<a name=\"cs-test-minor-category-hl7v2-OUS\"> </a></td><td>OB Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PAR<a name=\"cs-test-minor-category-hl7v2-PAR\"> </a></td><td>Parasitology</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">PAT<a name=\"cs-test-minor-category-hl7v2-PAT\"> </a></td><td>Pathology (gross &amp; histopath, not surgical)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">PF<a name=\"cs-test-minor-category-hl7v2-PF\"> </a></td><td>Pulmonary Function</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHR<a name=\"cs-test-minor-category-hl7v2-PHR\"> </a></td><td>Pharmacy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PHY<a name=\"cs-test-minor-category-hl7v2-PHY\"> </a></td><td>Physician (Hx. Dx, admission note, etc.)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cs-test-minor-category-hl7v2-PT\"> </a></td><td>Physical Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RAD<a name=\"cs-test-minor-category-hl7v2-RAD\"> </a></td><td>Radiology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RC<a name=\"cs-test-minor-category-hl7v2-RC\"> </a></td><td>Respiratory Care (therapy)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RT<a name=\"cs-test-minor-category-hl7v2-RT\"> </a></td><td>Radiation Therapy</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RUS<a name=\"cs-test-minor-category-hl7v2-RUS\"> </a></td><td>Radiology Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RX<a name=\"cs-test-minor-category-hl7v2-RX\"> </a></td><td>Radiograph</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SP<a name=\"cs-test-minor-category-hl7v2-SP\"> </a></td><td>Surgical Pathology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">SR<a name=\"cs-test-minor-category-hl7v2-SR\"> </a></td><td>Serology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">TX<a name=\"cs-test-minor-category-hl7v2-TX\"> </a></td><td>Toxicology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">URN<a name=\"cs-test-minor-category-hl7v2-URN\"> </a></td><td>Urinalysis</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">VR<a name=\"cs-test-minor-category-hl7v2-VR\"> </a></td><td>Virology</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">VUS<a name=\"cs-test-minor-category-hl7v2-VUS\"> </a></td><td>Vascular Ultrasound</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">XRC<a name=\"cs-test-minor-category-hl7v2-XRC\"> </a></td><td>Cineradiograph</td><td/><td/></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTestMinorCategoryHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "検査種別（小区分）：v2 DIAGNOSTIC SERVICE SECTION ID"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0074\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0074 ( DIAGNOSTIC SERVICE SECTION ID)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0074/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：Diagnostic Service Section ID。大分類との親子関係はこの表だけでは定義されない。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "45"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:status" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-8" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:deprecationDate" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Audiology" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Blood Gases" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BLB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Blood Bank" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cytogenetics" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chemistry" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cytopathology" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CAT Scan" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiac Catheterization" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiac Ultrasound" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Electrocardiac (e.g., EKG,  EEC, Holter)" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Electroneuro (EEG, EMG,EP,PSG)" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Genetics" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hematology" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ICU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bedside ICU Monitoring" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IMG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Diagnostic Imaging" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IMM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Immunology" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Laboratory" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Microbiology" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MCB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacteriology" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MYC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycology" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuclear Magnetic Resonance" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NMS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuclear Medicine Scan" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NRS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nursing Service Measures" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OSL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Outside Lab" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Occupational Therapy" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OB Ultrasound" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parasitology" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pathology (gross & histopath, not surgical)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pulmonary Function" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharmacy" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PHY" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Physician (Hx. Dx, admission note, etc.)" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Physical Therapy" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiology" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Respiratory Care (therapy)" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiation Therapy" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiology Ultrasound" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiograph" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Surgical Pathology" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serology" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Toxicology" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "URN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Urinalysis" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Virology" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vascular Ultrasound" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XRC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cineradiograph" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

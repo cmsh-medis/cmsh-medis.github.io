@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-examination-major-category-jahis-hl7"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-examination-major-category-jahis-hl7</b></p><a name="cosmos-h-examination-major-category-jahis-hl7"> </a><a name="hccosmos-h-examination-major-category-jahis-hl7"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-major-category-jahis-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">LAB<a name="cosmos-h-examination-major-category-jahis-hl7-LAB"> </a></td><td>検体検査</td><td>1</td><td>1</td><td>Laboratory Test</td><td>JLAC10・11 / JAHIS 臨床検査データ交換規約 / HL7 FHIR DiagnosticServiceSection (LAB)</td></tr><tr><td style="white-space:nowrap">PHY<a name="cosmos-h-examination-major-category-jahis-hl7-PHY"> </a></td><td>生理機能検査</td><td>2</td><td>1</td><td>Physiological Function Test</td><td>JAHIS 生理検査データ交換規約 / 心電図・超音波・脳波・呼吸機能等</td></tr><tr><td style="white-space:nowrap">RAD<a name="cosmos-h-examination-major-category-jahis-hl7-RAD"> </a></td><td>放射線・画像診断検査</td><td>3</td><td>1</td><td>Radiology / Diagnostic Imaging</td><td>JAHIS 放射線データ交換規約 / DICOM / HL7 FHIR (RAD)</td></tr><tr><td style="white-space:nowrap">END<a name="cosmos-h-examination-major-category-jahis-hl7-END"> </a></td><td>内視鏡検査</td><td>4</td><td>1</td><td>Endoscopy</td><td>JAHIS 内視鏡データ交換規約 / 上部・下部消化管・気管支鏡等</td></tr><tr><td style="white-space:nowrap">PAT<a name="cosmos-h-examination-major-category-jahis-hl7-PAT"> </a></td><td>病理診断・細胞診検査</td><td>5</td><td>1</td><td>Pathology / Cytology</td><td>JAHIS 病理データ交換規約 / HL7 FHIR (PAT)</td></tr><tr><td style="white-space:nowrap">BTR<a name="cosmos-h-examination-major-category-jahis-hl7-BTR"> </a></td><td>輸血関連検査</td><td>6</td><td>1</td><td>Transfusion Medicine Test</td><td>血液型・不規則抗体・交差適合試験（HL7 FHIR BLB）</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-major-category-jahis-hl7"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHExaminationMajorCategoryJahisHl7CS"/>
+  <title value="検査種別（大区分）（JAHIS 各種検査データ交換規約 / HL7 V2.5 表0074 Diagnostic Service Section ID）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="JAHIS 検査データ交換規約および HL7 V2.5 表0074（OBR-24 診断サービス部門ID）に準拠した検査種別（大区分）コードマスタ&#xA;出典（原資料記載）: JAHIS 臨床検査・放射線・生理・内視鏡・病理データ交換規約 / HL7 V2.5 表0074 / HL7 FHIR DiagnosticServiceSection"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="6"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="LAB"/>
+    <display value="検体検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Laboratory Test"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JLAC10・11 / JAHIS 臨床検査データ交換規約 / HL7 FHIR DiagnosticServiceSection (LAB)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PHY"/>
+    <display value="生理機能検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Physiological Function Test"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 生理検査データ交換規約 / 心電図・超音波・脳波・呼吸機能等"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="RAD"/>
+    <display value="放射線・画像診断検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Radiology / Diagnostic Imaging"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 放射線データ交換規約 / DICOM / HL7 FHIR (RAD)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="END"/>
+    <display value="内視鏡検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Endoscopy"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 内視鏡データ交換規約 / 上部・下部消化管・気管支鏡等"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PAT"/>
+    <display value="病理診断・細胞診検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Pathology / Cytology"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="JAHIS 病理データ交換規約 / HL7 FHIR (PAT)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="BTR"/>
+    <display value="輸血関連検査"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Transfusion Medicine Test"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="血液型・不規則抗体・交差適合試験（HL7 FHIR BLB）"/>
+    </property>
+  </concept>
+</CodeSystem>

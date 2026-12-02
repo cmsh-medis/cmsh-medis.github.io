@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-gender-fhir"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-gender-fhir</b></p><a name="cs-gender-fhir"> </a><a name="hccs-gender-fhir"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">male<a name="cs-gender-fhir-male"> </a></td><td>Male</td><td>Male.</td></tr><tr><td style="white-space:nowrap">female<a name="cs-gender-fhir-female"> </a></td><td>Female</td><td>Female.</td></tr><tr><td style="white-space:nowrap">other<a name="cs-gender-fhir-other"> </a></td><td>Other</td><td>Other.</td></tr><tr><td style="white-space:nowrap">unknown<a name="cs-gender-fhir-unknown"> </a></td><td>Unknown</td><td>Unknown.</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir"/>
+  <name value="CosmosHGenderFhirCS"/>
+  <title value="性別：AdministrativeGender"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/administrative-gender&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The gender of a person used for administrative purposes.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-administrative-gender.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="male"/>
+    <display value="Male"/>
+    <definition value="Male."/>
+  </concept>
+  <concept>
+    <code value="female"/>
+    <display value="Female"/>
+    <definition value="Female."/>
+  </concept>
+  <concept>
+    <code value="other"/>
+    <display value="Other"/>
+    <definition value="Other."/>
+  </concept>
+  <concept>
+    <code value="unknown"/>
+    <display value="Unknown"/>
+    <definition value="Unknown."/>
+  </concept>
+</CodeSystem>

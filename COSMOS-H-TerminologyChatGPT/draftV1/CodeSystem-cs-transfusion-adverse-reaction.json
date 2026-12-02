@@ -1,0 +1,101 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-transfusion-adverse-reaction",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-transfusion-adverse-reaction</b></p><a name=\"cs-transfusion-adverse-reaction\"> </a><a name=\"hccs-transfusion-adverse-reaction\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">ABOINC<a name=\"cs-transfusion-adverse-reaction-ABOINC\"> </a></td><td>ABO Incompatible Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">ACUTHEHTR<a name=\"cs-transfusion-adverse-reaction-ACUTHEHTR\"> </a></td><td>Acute Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">ALLERGIC1<a name=\"cs-transfusion-adverse-reaction-ALLERGIC1\"> </a></td><td>Allergic Reaction - First</td></tr><tr><td style=\"white-space:nowrap\">ALLERGIC2<a name=\"cs-transfusion-adverse-reaction-ALLERGIC2\"> </a></td><td>Allergic Reaction - Recurrent</td></tr><tr><td style=\"white-space:nowrap\">ALLERGICR<a name=\"cs-transfusion-adverse-reaction-ALLERGICR\"> </a></td><td>Allergic Reaction - Repeating</td></tr><tr><td style=\"white-space:nowrap\">ANAPHYLAC<a name=\"cs-transfusion-adverse-reaction-ANAPHYLAC\"> </a></td><td>Anaphylactic Reaction</td></tr><tr><td style=\"white-space:nowrap\">BACTCONTAM<a name=\"cs-transfusion-adverse-reaction-BACTCONTAM\"> </a></td><td>Reaction to Bacterial Contamination</td></tr><tr><td style=\"white-space:nowrap\">DELAYEDHTR<a name=\"cs-transfusion-adverse-reaction-DELAYEDHTR\"> </a></td><td>Delayed Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">DELAYEDSTR<a name=\"cs-transfusion-adverse-reaction-DELAYEDSTR\"> </a></td><td>Delayed Serological Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">GVHD<a name=\"cs-transfusion-adverse-reaction-GVHD\"> </a></td><td>Graft vs Host Disease - Transfusion - Associated</td></tr><tr><td style=\"white-space:nowrap\">HYPOTENS<a name=\"cs-transfusion-adverse-reaction-HYPOTENS\"> </a></td><td>Non-hemolytic Hypotensive Reaction</td></tr><tr><td style=\"white-space:nowrap\">NONHTR1<a name=\"cs-transfusion-adverse-reaction-NONHTR1\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - First</td></tr><tr><td style=\"white-space:nowrap\">NONHTR2<a name=\"cs-transfusion-adverse-reaction-NONHTR2\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - Recurrent</td></tr><tr><td style=\"white-space:nowrap\">NONHTRREC<a name=\"cs-transfusion-adverse-reaction-NONHTRREC\"> </a></td><td>Non-Hemolytic Fever Chill Transfusion Reaction - Repeating</td></tr><tr><td style=\"white-space:nowrap\">NONIMMUNE<a name=\"cs-transfusion-adverse-reaction-NONIMMUNE\"> </a></td><td>Non-Immune Hemolysis</td></tr><tr><td style=\"white-space:nowrap\">NONSPEC<a name=\"cs-transfusion-adverse-reaction-NONSPEC\"> </a></td><td>Non-Specific, Non-Hemolytic Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">NORXN<a name=\"cs-transfusion-adverse-reaction-NORXN\"> </a></td><td>No Evidence of Transfusion Reaction</td></tr><tr><td style=\"white-space:nowrap\">PTP<a name=\"cs-transfusion-adverse-reaction-PTP\"> </a></td><td>Posttransfusion Purpura</td></tr><tr><td style=\"white-space:nowrap\">VOLOVER<a name=\"cs-transfusion-adverse-reaction-VOLOVER\"> </a></td><td>Symptoms most likely due to volume overload</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction",
+  "name" : "CosmosHTransfusionAdverseReactionCS",
+  "title" : "輸血副作用：v2 Transfusion Adverse Reaction",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：v2 Transfusion Adverse Reaction\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0514\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0514 ( Transfusion Adverse Reaction)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0514/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 19,
+  "concept" : [{
+    "code" : "ABOINC",
+    "display" : "ABO Incompatible Transfusion Reaction"
+  },
+  {
+    "code" : "ACUTHEHTR",
+    "display" : "Acute Hemolytic Transfusion Reaction"
+  },
+  {
+    "code" : "ALLERGIC1",
+    "display" : "Allergic Reaction - First"
+  },
+  {
+    "code" : "ALLERGIC2",
+    "display" : "Allergic Reaction - Recurrent"
+  },
+  {
+    "code" : "ALLERGICR",
+    "display" : "Allergic Reaction - Repeating"
+  },
+  {
+    "code" : "ANAPHYLAC",
+    "display" : "Anaphylactic Reaction"
+  },
+  {
+    "code" : "BACTCONTAM",
+    "display" : "Reaction to Bacterial Contamination"
+  },
+  {
+    "code" : "DELAYEDHTR",
+    "display" : "Delayed Hemolytic Transfusion Reaction"
+  },
+  {
+    "code" : "DELAYEDSTR",
+    "display" : "Delayed Serological Transfusion Reaction"
+  },
+  {
+    "code" : "GVHD",
+    "display" : "Graft vs Host Disease - Transfusion - Associated"
+  },
+  {
+    "code" : "HYPOTENS",
+    "display" : "Non-hemolytic Hypotensive Reaction"
+  },
+  {
+    "code" : "NONHTR1",
+    "display" : "Non-Hemolytic Fever Chill Transfusion Reaction - First"
+  },
+  {
+    "code" : "NONHTR2",
+    "display" : "Non-Hemolytic Fever Chill Transfusion Reaction - Recurrent"
+  },
+  {
+    "code" : "NONHTRREC",
+    "display" : "Non-Hemolytic Fever Chill Transfusion Reaction - Repeating"
+  },
+  {
+    "code" : "NONIMMUNE",
+    "display" : "Non-Immune Hemolysis"
+  },
+  {
+    "code" : "NONSPEC",
+    "display" : "Non-Specific, Non-Hemolytic Transfusion Reaction"
+  },
+  {
+    "code" : "NORXN",
+    "display" : "No Evidence of Transfusion Reaction"
+  },
+  {
+    "code" : "PTP",
+    "display" : "Posttransfusion Purpura"
+  },
+  {
+    "code" : "VOLOVER",
+    "display" : "Symptoms most likely due to volume overload"
+  }]
+}

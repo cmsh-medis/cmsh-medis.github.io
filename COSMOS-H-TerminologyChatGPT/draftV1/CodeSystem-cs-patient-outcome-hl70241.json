@@ -1,0 +1,53 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-patient-outcome-hl70241",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-patient-outcome-hl70241</b></p><a name=\"cs-patient-outcome-hl70241\"> </a><a name=\"hccs-patient-outcome-hl70241\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-outcome-hl70241</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">D<a name=\"cs-patient-outcome-hl70241-D\"> </a></td><td>死亡</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"cs-patient-outcome-hl70241-R\"> </a></td><td>回復</td></tr><tr><td style=\"white-space:nowrap\">N<a name=\"cs-patient-outcome-hl70241-N\"> </a></td><td>回復せず／変わらない</td></tr><tr><td style=\"white-space:nowrap\">W<a name=\"cs-patient-outcome-hl70241-W\"> </a></td><td>悪化</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"cs-patient-outcome-hl70241-S\"> </a></td><td>後遺症</td></tr><tr><td style=\"white-space:nowrap\">F<a name=\"cs-patient-outcome-hl70241-F\"> </a></td><td>完全に回復した</td></tr><tr><td style=\"white-space:nowrap\">U<a name=\"cs-patient-outcome-hl70241-U\"> </a></td><td>未知</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-outcome-hl70241",
+  "name" : "CosmosHPatientOutcomeHl70241CS",
+  "title" : "転帰区分：JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/HL70241\n\n出典の版・時点：1.0.0\n\n収載範囲：HL7表0241-Patient Outcome コードシステム\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright HL7 Japan (出典：HL7-0241)\n\n備考情報：原出典のコード・表示名を保持。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 7,
+  "concept" : [{
+    "code" : "D",
+    "display" : "死亡"
+  },
+  {
+    "code" : "R",
+    "display" : "回復"
+  },
+  {
+    "code" : "N",
+    "display" : "回復せず／変わらない"
+  },
+  {
+    "code" : "W",
+    "display" : "悪化"
+  },
+  {
+    "code" : "S",
+    "display" : "後遺症"
+  },
+  {
+    "code" : "F",
+    "display" : "完全に回復した"
+  },
+  {
+    "code" : "U",
+    "display" : "未知"
+  }]
+}

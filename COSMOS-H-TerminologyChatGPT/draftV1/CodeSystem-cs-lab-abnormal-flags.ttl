@@ -1,0 +1,612 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-lab-abnormal-flags"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-lab-abnormal-flags</b></p><a name=\"cs-lab-abnormal-flags\"> </a><a name=\"hccs-lab-abnormal-flags\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:notSelectable</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>子概念あり</td></tr><tr><td>source-10</td><td>source-10</td><td>string</td><td>属性:status</td></tr><tr><td>source-11</td><td>source-11</td><td>string</td><td>属性:deprecationDate</td></tr><tr><td>source-12</td><td>source-12</td><td>string</td><td>属性:child</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags</code> defines the following codes in a Grouped By hierarchy:</p><table class=\"codes\"><tr><td><b>Lvl</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>source-7</b></td><td><b>source-8</b></td><td><b>source-10</b></td><td><b>source-11</b></td><td><b>source-12</b></td></tr><tr><td>1</td><td style=\"white-space:nowrap\">_GeneticObservationInterpretation<a name=\"cs-lab-abnormal-flags-_GeneticObservationInterpretation\"> </a></td><td>GeneticObservationInterpretation</td><td><div><p>Codes that specify interpretation of genetic analysis, such as \"positive\", \"negative\", \"carrier\", \"responsive\", etc.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  CAR<a name=\"cs-lab-abnormal-flags-CAR\"> </a></td><td>Carrier</td><td><div><p>The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  Carrier<a name=\"cs-lab-abnormal-flags-Carrier\"> </a></td><td>Carrier</td><td><div><p>The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.</p>\n<pre><code>                          Deprecation Comment: \n                       This code is currently the same string as the print name for this concept and is inconsistent with the conventions being used for the other codes in the coding system, as it is a full word with initial capitalization, rather than an all upper case mnemonic.  The recommendation from OO is to deprecate the code \"Carrier\" and to add \"CAR\" as the new active code representation for this concept.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2013-07-28</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">_ObservationInterpretationChange<a name=\"cs-lab-abnormal-flags-_ObservationInterpretationChange\"> </a></td><td>ObservationInterpretationChange</td><td><div><p>Interpretations of change of quantity and/or severity. At most one of B or W and one of U or D allowed.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  B<a name=\"cs-lab-abnormal-flags-B\"> </a></td><td>Better</td><td><div><p>The current result or observation value has improved compared to the previous result or observation value (the change is significant as defined in the respective test procedure).</p>\n<pre><code>                    [Note: This can be applied to quantitative or qualitative observations.]\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  D<a name=\"cs-lab-abnormal-flags-D\"> </a></td><td>Significant change down</td><td><div><p>The current result has decreased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure).</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  U<a name=\"cs-lab-abnormal-flags-U\"> </a></td><td>Significant change up</td><td><div><p>The current result has increased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure).</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  W<a name=\"cs-lab-abnormal-flags-W\"> </a></td><td>Worse</td><td><div><p>The current result or observation value has degraded compared to the previous result or observation value (the change is significant as defined in the respective test procedure).</p>\n<pre><code>                    [Note: This can be applied to quantitative or qualitative observations.]\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">_ObservationInterpretationExceptions<a name=\"cs-lab-abnormal-flags-_ObservationInterpretationExceptions\"> </a></td><td>ObservationInterpretationExceptions</td><td><div><p>Technical exceptions resulting in the inability to provide an interpretation. At most one allowed. Does not imply normality or severity.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  &lt;<a name=\"cs-lab-abnormal-flags-.60\"> </a></td><td>Off scale low</td><td><div><p>The result is below the minimum detection limit (the test procedure or equipment is the limiting factor).</p>\n<pre><code>                    Synonyms: Below analytical limit, low off scale.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  &gt;<a name=\"cs-lab-abnormal-flags-.62\"> </a></td><td>Off scale high</td><td><div><p>The result is above the maximum quantifiable limit (the test procedure or equipment is the limiting factor).</p>\n<pre><code>                    Synonyms: Above analytical limit, high off scale.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  AC<a name=\"cs-lab-abnormal-flags-AC\"> </a></td><td>Anti-complementary substances present</td><td><div><p>A valid result cannot be obtained for the specified component / analyte due to the presence of anti-complementary substances in the sample.</p>\n<pre><code>                          Deprecation Comment: \n                       This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2016-11-10</td><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  IE<a name=\"cs-lab-abnormal-flags-IE\"> </a></td><td>Insufficient evidence</td><td><div><p>There is insufficient evidence that the species in question is a good target for therapy with the drug.  A categorical interpretation is not possible.</p>\n<pre><code>                    [Note: A MIC with \"IE\" and/or a comment may be reported (without an accompanying S, I or R-categorization).]\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  QCF<a name=\"cs-lab-abnormal-flags-QCF\"> </a></td><td>Quality control failure</td><td><div><p>A result cannot be considered valid for the specified component / analyte or organism due to failure in the quality control testing component.</p>\n<pre><code>                          Deprecation Comment: \n                       This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2016-11-10</td><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  TOX<a name=\"cs-lab-abnormal-flags-TOX\"> </a></td><td>Cytotoxic substance present</td><td><div><p>A valid result cannot be obtained for the specified organism or cell line due to the presence of cytotoxic substances in the sample or culture.</p>\n<pre><code>                          Deprecation Comment: \n                       This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2016-11-10</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">_ObservationInterpretationNormality<a name=\"cs-lab-abnormal-flags-_ObservationInterpretationNormality\"> </a></td><td>ObservationInterpretationNormality</td><td><div><p>Interpretation of normality or degree of abnormality (including critical or \"alert\" level). Concepts in this category are mutually exclusive, i.e., at most one is allowed.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  A<a name=\"cs-lab-abnormal-flags-A\"> </a></td><td>Abnormal</td><td><div><p>The result or observation value is outside the reference range or expected norm (as defined for the respective test procedure).</p>\n<pre><code>                    [Note: Typically applies to non-numeric results.]\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    AA<a name=\"cs-lab-abnormal-flags-AA\"> </a></td><td>Critical abnormal</td><td><div><p>The result or observation value is outside a reference range or expected norm at a level at which immediate action should be considered for patient safety (as defined for the respective test procedure).</p>\n<pre><code>                    [Note: Typically applies to non-numeric results.  Analogous to critical/panic limits for numeric results.]\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>4</td><td style=\"white-space:nowrap\">      HH<a name=\"cs-lab-abnormal-flags-HH\"> </a></td><td>Critical high</td><td><div><p>The result for a quantitative observation is above a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).</p>\n<pre><code>                    Synonym: Above upper panic limits.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>4</td><td style=\"white-space:nowrap\">      LL<a name=\"cs-lab-abnormal-flags-LL\"> </a></td><td>Critical low</td><td><div><p>The result for a quantitative observation is below a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).</p>\n<pre><code>                    Synonym: Below lower panic limits.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    H<a name=\"cs-lab-abnormal-flags-H\"> </a></td><td>High</td><td><div><p>The result for a quantitative observation is above the upper limit of the reference range (as defined for the respective test procedure).</p>\n<pre><code>                    Synonym: Above high normal\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>4</td><td style=\"white-space:nowrap\">      H&gt;<a name=\"cs-lab-abnormal-flags-H.62\"> </a></td><td>Significantly high</td><td><div><p>A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician.[Note: This level is situated between 'H' and 'HH'.]</p>\n<pre><code>                       Deprecation Comment: The code 'H&gt;' is being deprecated in order to align with the use of the code 'HU' for \"Very high\" in V2 Table 0078 \"Interpretation Codes\".\n\n                    [Note: The use of code 'H&gt;' is non-preferred, as this code is deprecated and on track to be retired; use code 'HU' instead.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2015-03-23</td><td>HH</td></tr><tr><td>4</td><td style=\"white-space:nowrap\">      HU<a name=\"cs-lab-abnormal-flags-HU\"> </a></td><td>Significantly high</td><td><div><p>A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician.</p>\n</div></td><td/><td/><td/><td/><td>HH</td></tr><tr><td>3</td><td style=\"white-space:nowrap\">    L<a name=\"cs-lab-abnormal-flags-L\"> </a></td><td>Low</td><td><div><p>The result for a quantitative observation is below the lower limit of the reference range (as defined for the respective test procedure).</p>\n<pre><code>                    Synonym: Below low normal\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>4</td><td style=\"white-space:nowrap\">      L&lt;<a name=\"cs-lab-abnormal-flags-L.60\"> </a></td><td>Significantly low</td><td><div><p>A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician.[Note: This level is situated between 'L' and 'LL'.]</p>\n<pre><code>                       Deprecation Comment: The code 'L&lt;' is being deprecated in order to align with the use of the code 'LU' for \"Very low\" in V2 Table 0078 \"Interpretation Codes\".\n\n                    [Note: The use of code 'L&lt;' is non-preferred, as this code is deprecated and on track to be retired; use code 'LU' instead.\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2015-03-23</td><td>LL</td></tr><tr><td>4</td><td style=\"white-space:nowrap\">      LU<a name=\"cs-lab-abnormal-flags-LU\"> </a></td><td>Significantly low</td><td><div><p>A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician.</p>\n</div></td><td/><td/><td/><td/><td>LL</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  N<a name=\"cs-lab-abnormal-flags-N\"> </a></td><td>Normal</td><td><div><p>The result or observation value is within the reference range or expected norm (as defined for the respective test procedure).</p>\n<pre><code>                    [Note: Applies to numeric or non-numeric results.]\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">_ObservationInterpretationSusceptibility<a name=\"cs-lab-abnormal-flags-_ObservationInterpretationSusceptibility\"> </a></td><td>ObservationInterpretationSusceptibility</td><td><div><p>Interpretations of anti-microbial susceptibility testing results (microbiology). At most one allowed.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td>IE</td></tr><tr><td>2</td><td style=\"white-space:nowrap\">  I<a name=\"cs-lab-abnormal-flags-I\"> </a></td><td>Intermediate</td><td><div><p>Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with uncertain therapeutic effect. Reference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\nProjects: ISO 20776-1, ISO 20776-2</p>\n<pre><code>                    [Note 1: Bacterial strains are categorized as intermediate by applying the appropriate breakpoints in a defined phenotypic test system.]\n\n                    [Note 2: This class of susceptibility implies that an infection due to the isolate can be appropriately treated in body sites where the drugs are physiologically concentrated or when a high dosage of drug can be used.]\n\n                    [Note 3: This class also indicates a \"buffer zone,\" to prevent small, uncontrolled, technical factors from causing major discrepancies in interpretations.]\n\n                    [Note 4: These breakpoints can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  MS<a name=\"cs-lab-abnormal-flags-MS\"> </a></td><td>moderately susceptible</td><td><div><p>The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.</p>\n<pre><code>                          Deprecation Comment: \n                       This antimicrobial susceptibility test interpretation concept is recommended by OO to be deprecated as it is no longer recommended for use in susceptibility testing by CLSI (reference CLSI document M100-S22; Vol. 32 No.3; CLSI Performance Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement. Jan 2012).\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2013-07-28</td><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  NCL<a name=\"cs-lab-abnormal-flags-NCL\"> </a></td><td>No CLSI defined breakpoint</td><td><div><p>Use when not enough clinical trial data published by the Clinical and Laboratory Standards Institutes (CLSI) is available to establish the breakpoints for susceptible / intermediate and resistant.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  NS<a name=\"cs-lab-abnormal-flags-NS\"> </a></td><td>Non-susceptible</td><td><div><p>A category used for isolates for which only a susceptible interpretive criterion has been designated because of the absence or rare occurrence of resistant strains. Isolates that have MICs above or zone diameters below the value indicated for the susceptible breakpoint should be reported as non-susceptible.</p>\n<pre><code>                    NOTE 1: An isolate that is interpreted as non-susceptible does not necessarily mean that the isolate has a resistance mechanism. It is possible that isolates with MICs above the susceptible breakpoint that lack resistance mechanisms may be encountered within the wild-type distribution subsequent to the time the susceptible-only breakpoint is set. \n\n                    NOTE 2: For strains yielding results in the \"nonsusceptible\" category, organism identification and antimicrobial susceptibility test results should be confirmed.\n\n                    Synonym: decreased susceptibility.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  R<a name=\"cs-lab-abnormal-flags-R\"> </a></td><td>Resistant</td><td><div><p>Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic failure.\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)<br/>\nProjects: ISO 20776-1, ISO 20776-2</p>\n<pre><code>                    [Note 1: Bacterial strains are categorized as resistant by applying the appropriate breakpoints in a defined phenotypic test system.]\n\n                    [Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    SYN-R<a name=\"cs-lab-abnormal-flags-SYN-R\"> </a></td><td>Synergy - resistant</td><td><div><p>A category for isolates where the bacteria (e.g. enterococci) are not susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent).  This is predictive that this combination therapy will not be effective.</p>\n<pre><code>                       Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\n\n                    \n                       Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  S<a name=\"cs-lab-abnormal-flags-S\"> </a></td><td>Susceptible</td><td><div><p>Bacterial strain inhibited by in vitro concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic success.\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\nSynonym (earlier term): Sensitive Projects: ISO 20776-1, ISO 20776-2</p>\n<pre><code>                    [Note 1: Bacterial strains are categorized as susceptible by applying the appropriate breakpoints in a defined phenotypic system.]\n\n                    [Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    SDD<a name=\"cs-lab-abnormal-flags-SDD\"> </a></td><td>Susceptible-dose dependent</td><td><div><p>A category that includes isolates with antimicrobial agent minimum inhibitory concentrations (MICs) that approach usually attainable blood and tissue levels and for which response rates may be lower than for susceptible isolates.</p>\n<pre><code>                    Reference: CLSI document M44-A2 2009 \"Method for antifungal disk diffusion susceptibility testing of yeasts; approved guideline - second edition\" - page 2.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    SYN-S<a name=\"cs-lab-abnormal-flags-SYN-S\"> </a></td><td>Synergy - susceptible</td><td><div><p>A category for isolates where the bacteria (e.g. enterococci) are susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent).  This is predictive that this combination therapy will be effective.</p>\n<pre><code>                       Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\n\n                    \n                       Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  VS<a name=\"cs-lab-abnormal-flags-VS\"> </a></td><td>very susceptible</td><td><div><p>The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.</p>\n<pre><code>                          Deprecation Comment: \n                       This antimicrobial susceptibility test interpretation concept is recommended by OO to be deprecated as it is no longer recommended for use in susceptibility testing by CLSI (reference CLSI document M100-S22; Vol. 32 No.3; CLSI Performance Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement. Jan 2012).\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2013-07-28</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">EX<a name=\"cs-lab-abnormal-flags-EX\"> </a></td><td>outside threshold</td><td><div><p>The observation/test result is interpreted as being outside the inclusion range for a particular protocol within which the result is being reported.</p>\n<pre><code>                    Example: A positive result on a Hepatitis screening test.\n                       Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.\n</code></pre>\n<p>These concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\".  However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.\nMembers of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held.</p>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  HX<a name=\"cs-lab-abnormal-flags-HX\"> </a></td><td>above high threshold</td><td><div><p>The observation/test result is interpreted as being outside the inclusion range for a particular protocol within which the result is being reported.</p>\n<pre><code>                    Example: A positive result on a Hepatitis screening test.\n                       Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.  These concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\". However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.  Members of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  LX<a name=\"cs-lab-abnormal-flags-LX\"> </a></td><td>below low threshold</td><td><div><p>The numeric observation/test result is interpreted as being below the low threshold value for a particular protocol within which the result is being reported.</p>\n<pre><code>                    Example: A Total White Blood Cell Count falling below a protocol-defined threshold value of 3000/mm^3\n                       Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.  These concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\".  However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.  Members of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held.\n</code></pre>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">HM<a name=\"cs-lab-abnormal-flags-HM\"> </a></td><td>Hold for Medical Review</td><td><div><p>Hold for Medical Review</p>\n<pre><code>                       Usage Note: This code is not intended for use in V3 artifacts.  It is included in the code system to maintain alignment with the V2 Table 0078 \"Interpretation Codes.\"\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2016-11-10</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">ObservationInterpretationDetection<a name=\"cs-lab-abnormal-flags-ObservationInterpretationDetection\"> </a></td><td>ObservationInterpretationDetection</td><td><div><p>Interpretations of the presence or absence of a component / analyte or organism in a test or of a sign in a clinical observation. In keeping with laboratory data processing practice, these concepts provide a categorical interpretation of the \"meaning\" of the quantitative value for the same observation.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  IND<a name=\"cs-lab-abnormal-flags-IND\"> </a></td><td>Indeterminate</td><td><div><p>The specified component / analyte, organism or clinical sign could neither be declared positive / negative nor detected / not detected by the performed test or procedure.</p>\n<pre><code>                       Usage Note: For example, if the specimen was degraded, poorly processed, or was missing the required anatomic structures, then \"indeterminate\" (i.e. \"cannot be determined\") is the appropriate response, not \"equivocal\".\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    E<a name=\"cs-lab-abnormal-flags-E\"> </a></td><td>Equivocal</td><td><div><p>The test or procedure was successfully performed, but the results are borderline and can neither be declared positive / negative nor detected / not detected according to the current established criteria.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  NEG<a name=\"cs-lab-abnormal-flags-NEG\"> </a></td><td>Negative</td><td><div><p>An absence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.</p>\n<pre><code>                    [Note: Negative does not necessarily imply the complete absence of the specified item.]\n</code></pre>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    ND<a name=\"cs-lab-abnormal-flags-ND\"> </a></td><td>Not detected</td><td><div><p>The presence of the specified component / analyte, organism or clinical sign could not be determined within the limit of detection of the performed test or procedure.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  POS<a name=\"cs-lab-abnormal-flags-POS\"> </a></td><td>Positive</td><td><div><p>A presence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.</p>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    DET<a name=\"cs-lab-abnormal-flags-DET\"> </a></td><td>Detected</td><td><div><p>The measurement of the specified component / analyte, organism or clinical sign above the limit of detection of the performed test or procedure.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">ObservationInterpretationExpectation<a name=\"cs-lab-abnormal-flags-ObservationInterpretationExpectation\"> </a></td><td>ObservationInterpretationExpectation</td><td><div><p>Interpretation of the observed result taking into account additional information (contraindicators) about the patient's situation. Concepts in this category are mutually exclusive, i.e., at most one is allowed.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  EXP<a name=\"cs-lab-abnormal-flags-EXP\"> </a></td><td>Expected</td><td><div><p>This result has been evaluated in light of known contraindicators.  Once those contraindicators have been taken into account the result is determined to be \"Expected\"  (e.g., presence of drugs in a patient that is taking prescription medication for pain management).</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  UNE<a name=\"cs-lab-abnormal-flags-UNE\"> </a></td><td>Unexpected</td><td><div><p>This result has been evaluated in light of known contraindicators.  Once those contraindicators have been taken into account the result is determined to be \"Unexpected\" (e.g., presence of non-prescribed drugs in a patient that is taking prescription medication for pain management).</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">OBX<a name=\"cs-lab-abnormal-flags-OBX\"> </a></td><td>Interpretation qualifiers in separate OBX segments</td><td><div><p>Interpretation qualifiers in separate OBX segments</p>\n<pre><code>                       Usage Note: This code is not intended for use in V3 artifacts.  It is included in the code system to maintain alignment with the V2 Table 0078 \"Interpretation Codes.\"\n</code></pre>\n</div></td><td/><td/><td>deprecated</td><td>2016-11-10</td><td/></tr><tr><td>1</td><td style=\"white-space:nowrap\">ReactivityObservationInterpretation<a name=\"cs-lab-abnormal-flags-ReactivityObservationInterpretation\"> </a></td><td>ReactivityObservationInterpretation</td><td><div><p>Interpretations of the presence and level of reactivity of the specified component / analyte with the reagent in the performed laboratory test.</p>\n</div></td><td>True</td><td>true</td><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  NR<a name=\"cs-lab-abnormal-flags-NR\"> </a></td><td>Non-reactive</td><td><div><p>An absence finding used to indicate that the specified component / analyte did not react measurably with the reagent.</p>\n</div></td><td/><td/><td/><td/><td/></tr><tr><td>2</td><td style=\"white-space:nowrap\">  RR<a name=\"cs-lab-abnormal-flags-RR\"> </a></td><td>Reactive</td><td><div><p>A presence finding used to indicate that the specified component / analyte reacted with the reagent above the reliably measurable limit of the performed test.</p>\n</div></td><td/><td>true</td><td/><td/><td/></tr><tr><td>3</td><td style=\"white-space:nowrap\">    WR<a name=\"cs-lab-abnormal-flags-WR\"> </a></td><td>Weakly reactive</td><td><div><p>A weighted presence finding used to indicate that the specified component / analyte reacted with the reagent, but below the reliably measurable limit of the performed test.</p>\n</div></td><td/><td/><td/><td/><td/></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHLabAbnormalFlagsCS"] ;
+  fhir:CodeSystem.title [ fhir:value "検体検査結果異常値マーク：v3 Code System ObservationInterpretation"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\n\n出典の版・時点：2018-08-12\n\n収載範囲：One or more codes providing a rough qualitative interpretation of the observation, such as \"normal\" / \"abnormal\", \"low\" / \"high\", \"better\" / \"worse\", \"resistant\" /  \"susceptible\", \"expected\" / \"not expected\". The value set is intended to be for ANY use where coded representation of an interpretation is needed.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v3/ObservationInterpretation/cs.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n日本語名称: https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.hierarchyMeaning [ fhir:value "grouped-by"] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "57"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:notSelectable" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-8" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "子概念あり" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-10" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:status" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-11" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:deprecationDate" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-12" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:child" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "_GeneticObservationInterpretation" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "GeneticObservationInterpretation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Codes that specify interpretation of genetic analysis, such as \"positive\", \"negative\", \"carrier\", \"responsive\", etc." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "CAR" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Carrier" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "Carrier" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Carrier" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.\n\n                        \n                           \n                              Deprecation Comment: \n                           This code is currently the same string as the print name for this concept and is inconsistent with the conventions being used for the other codes in the coding system, as it is a full word with initial capitalization, rather than an all upper case mnemonic.  The recommendation from OO is to deprecate the code \"Carrier\" and to add \"CAR\" as the new active code representation for this concept." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2013-07-28" ]
+       ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "_ObservationInterpretationChange" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationChange" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretations of change of quantity and/or severity. At most one of B or W and one of U or D allowed." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "B" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Better" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The current result or observation value has improved compared to the previous result or observation value (the change is significant as defined in the respective test procedure).\n\n                        [Note: This can be applied to quantitative or qualitative observations.]" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "D" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Significant change down" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The current result has decreased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure)." ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.code [ fhir:value "U" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Significant change up" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The current result has increased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure)." ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.code [ fhir:value "W" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Worse" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The current result or observation value has degraded compared to the previous result or observation value (the change is significant as defined in the respective test procedure).\n\n                        [Note: This can be applied to quantitative or qualitative observations.]" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "_ObservationInterpretationExceptions" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationExceptions" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Technical exceptions resulting in the inability to provide an interpretation. At most one allowed. Does not imply normality or severity." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "<" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Off scale low" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The result is below the minimum detection limit (the test procedure or equipment is the limiting factor).\n\n                        Synonyms: Below analytical limit, low off scale." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value ">" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Off scale high" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The result is above the maximum quantifiable limit (the test procedure or equipment is the limiting factor).\n\n                        Synonyms: Above analytical limit, high off scale." ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.code [ fhir:value "AC" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Anti-complementary substances present" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A valid result cannot be obtained for the specified component / analyte due to the presence of anti-complementary substances in the sample.\n\n                        \n                           \n                              Deprecation Comment: \n                           This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2016-11-10" ]
+       ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.code [ fhir:value "IE" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Insufficient evidence" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "There is insufficient evidence that the species in question is a good target for therapy with the drug.  A categorical interpretation is not possible.\n\n                        [Note: A MIC with \"IE\" and/or a comment may be reported (without an accompanying S, I or R-categorization).]" ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.code [ fhir:value "QCF" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Quality control failure" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A result cannot be considered valid for the specified component / analyte or organism due to failure in the quality control testing component.\n\n                        \n                           \n                              Deprecation Comment: \n                           This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2016-11-10" ]
+       ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.code [ fhir:value "TOX" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Cytotoxic substance present" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A valid result cannot be obtained for the specified organism or cell line due to the presence of cytotoxic substances in the sample or culture.\n\n                        \n                           \n                              Deprecation Comment: \n                           This code is being deprecated to match the status in V2 Table 0078 \"Interpretation Codes." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2016-11-10" ]
+       ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "_ObservationInterpretationNormality" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationNormality" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretation of normality or degree of abnormality (including critical or \"alert\" level). Concepts in this category are mutually exclusive, i.e., at most one is allowed." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "A" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Abnormal" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The result or observation value is outside the reference range or expected norm (as defined for the respective test procedure).\n\n                        [Note: Typically applies to non-numeric results.]" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "AA" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Critical abnormal" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The result or observation value is outside a reference range or expected norm at a level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\n\n                        [Note: Typically applies to non-numeric results.  Analogous to critical/panic limits for numeric results.]" ] ;
+         fhir:CodeSystem.concept.property [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+           fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+         ] ;
+         fhir:CodeSystem.concept.concept [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.code [ fhir:value "HH" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Critical high" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "The result for a quantitative observation is above a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\n\n                        Synonym: Above upper panic limits." ]
+         ], [
+           fhir:index 1 ;
+           fhir:CodeSystem.concept.code [ fhir:value "LL" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Critical low" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "The result for a quantitative observation is below a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\n\n                        Synonym: Below lower panic limits." ]
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "H" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "High" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The result for a quantitative observation is above the upper limit of the reference range (as defined for the respective test procedure).\n\n                        Synonym: Above high normal" ] ;
+         fhir:CodeSystem.concept.property [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+           fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+         ] ;
+         fhir:CodeSystem.concept.concept [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.code [ fhir:value "H>" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Significantly high" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician.[Note: This level is situated between 'H' and 'HH'.]\n\n                        \n                           Deprecation Comment: The code 'H>' is being deprecated in order to align with the use of the code 'HU' for \"Very high\" in V2 Table 0078 \"Interpretation Codes\".\n\n                        [Note: The use of code 'H>' is non-preferred, as this code is deprecated and on track to be retired; use code 'HU' instead." ] ;
+           fhir:CodeSystem.concept.property [
+             fhir:index 0 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+           ], [
+             fhir:index 1 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-03-23" ]
+           ], [
+             fhir:index 2 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-12" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "HH" ]
+           ]
+         ], [
+           fhir:index 1 ;
+           fhir:CodeSystem.concept.code [ fhir:value "HU" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Significantly high" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician." ] ;
+           fhir:CodeSystem.concept.property [
+             fhir:index 0 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-12" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "HH" ]
+           ]
+         ]
+       ], [
+         fhir:index 2 ;
+         fhir:CodeSystem.concept.code [ fhir:value "L" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Low" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The result for a quantitative observation is below the lower limit of the reference range (as defined for the respective test procedure).\n\n                        Synonym: Below low normal" ] ;
+         fhir:CodeSystem.concept.property [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+           fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+         ] ;
+         fhir:CodeSystem.concept.concept [
+           fhir:index 0 ;
+           fhir:CodeSystem.concept.code [ fhir:value "L<" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Significantly low" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician.[Note: This level is situated between 'L' and 'LL'.]\n\n                        \n                           Deprecation Comment: The code 'L<' is being deprecated in order to align with the use of the code 'LU' for \"Very low\" in V2 Table 0078 \"Interpretation Codes\".\n\n                        [Note: The use of code 'L<' is non-preferred, as this code is deprecated and on track to be retired; use code 'LU' instead." ] ;
+           fhir:CodeSystem.concept.property [
+             fhir:index 0 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+           ], [
+             fhir:index 1 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "2015-03-23" ]
+           ], [
+             fhir:index 2 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-12" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "LL" ]
+           ]
+         ], [
+           fhir:index 1 ;
+           fhir:CodeSystem.concept.code [ fhir:value "LU" ] ;
+           fhir:CodeSystem.concept.display [ fhir:value "Significantly low" ] ;
+           fhir:CodeSystem.concept.definition [ fhir:value "A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician." ] ;
+           fhir:CodeSystem.concept.property [
+             fhir:index 0 ;
+             fhir:CodeSystem.concept.property.code [ fhir:value "source-12" ] ;
+             fhir:CodeSystem.concept.property.valueString [ fhir:value "LL" ]
+           ]
+         ]
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "N" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Normal" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The result or observation value is within the reference range or expected norm (as defined for the respective test procedure).\n\n                        [Note: Applies to numeric or non-numeric results.]" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "_ObservationInterpretationSusceptibility" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationSusceptibility" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretations of anti-microbial susceptibility testing results (microbiology). At most one allowed." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-12" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "IE" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "I" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Intermediate" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with uncertain therapeutic effect. Reference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\nProjects: ISO 20776-1, ISO 20776-2\n\n                        [Note 1: Bacterial strains are categorized as intermediate by applying the appropriate breakpoints in a defined phenotypic test system.]\n\n                        [Note 2: This class of susceptibility implies that an infection due to the isolate can be appropriately treated in body sites where the drugs are physiologically concentrated or when a high dosage of drug can be used.]\n\n                        [Note 3: This class also indicates a \"buffer zone,\" to prevent small, uncontrolled, technical factors from causing major discrepancies in interpretations.]\n\n                        [Note 4: These breakpoints can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "MS" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "moderately susceptible" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.\n\n                        \n                           \n                              Deprecation Comment: \n                           This antimicrobial susceptibility test interpretation concept is recommended by OO to be deprecated as it is no longer recommended for use in susceptibility testing by CLSI (reference CLSI document M100-S22; Vol. 32 No.3; CLSI Performance Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement. Jan 2012)." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2013-07-28" ]
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.code [ fhir:value "NCL" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "No CLSI defined breakpoint" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Use when not enough clinical trial data published by the Clinical and Laboratory Standards Institutes (CLSI) is available to establish the breakpoints for susceptible / intermediate and resistant." ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.code [ fhir:value "NS" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Non-susceptible" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A category used for isolates for which only a susceptible interpretive criterion has been designated because of the absence or rare occurrence of resistant strains. Isolates that have MICs above or zone diameters below the value indicated for the susceptible breakpoint should be reported as non-susceptible.\n\n                        NOTE 1: An isolate that is interpreted as non-susceptible does not necessarily mean that the isolate has a resistance mechanism. It is possible that isolates with MICs above the susceptible breakpoint that lack resistance mechanisms may be encountered within the wild-type distribution subsequent to the time the susceptible-only breakpoint is set. \n\n                        NOTE 2: For strains yielding results in the \"nonsusceptible\" category, organism identification and antimicrobial susceptibility test results should be confirmed.\n\n                        Synonym: decreased susceptibility." ]
+     ], [
+       fhir:index 4 ;
+       fhir:CodeSystem.concept.code [ fhir:value "R" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Resistant" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic failure.\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)  \nProjects: ISO 20776-1, ISO 20776-2\n\n                        [Note 1: Bacterial strains are categorized as resistant by applying the appropriate breakpoints in a defined phenotypic test system.]\n\n                        [Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "SYN-R" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Synergy - resistant" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "A category for isolates where the bacteria (e.g. enterococci) are not susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent).  This is predictive that this combination therapy will not be effective. \n\n                        \n                           Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\n\n                        \n                           Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found." ]
+       ]
+     ], [
+       fhir:index 5 ;
+       fhir:CodeSystem.concept.code [ fhir:value "S" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Susceptible" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Bacterial strain inhibited by in vitro concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic success.\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\nSynonym (earlier term): Sensitive Projects: ISO 20776-1, ISO 20776-2\n\n                        [Note 1: Bacterial strains are categorized as susceptible by applying the appropriate breakpoints in a defined phenotypic system.]\n\n                        [Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).]" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "SDD" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Susceptible-dose dependent" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "A category that includes isolates with antimicrobial agent minimum inhibitory concentrations (MICs) that approach usually attainable blood and tissue levels and for which response rates may be lower than for susceptible isolates.\n\n                        Reference: CLSI document M44-A2 2009 \"Method for antifungal disk diffusion susceptibility testing of yeasts; approved guideline - second edition\" - page 2." ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "SYN-S" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Synergy - susceptible" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "A category for isolates where the bacteria (e.g. enterococci) are susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent).  This is predictive that this combination therapy will be effective. \n\n                        \n                           Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\n\n                        \n                           Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found." ]
+       ]
+     ], [
+       fhir:index 6 ;
+       fhir:CodeSystem.concept.code [ fhir:value "VS" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "very susceptible" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The patient is considered as carrier based on the testing results. A carrier is an individual who carries an altered form of a gene which can lead to having a child or offspring in future generations with a genetic disorder.\n\n                        \n                           \n                              Deprecation Comment: \n                           This antimicrobial susceptibility test interpretation concept is recommended by OO to be deprecated as it is no longer recommended for use in susceptibility testing by CLSI (reference CLSI document M100-S22; Vol. 32 No.3; CLSI Performance Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement. Jan 2012)." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+       ], [
+         fhir:index 1 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "2013-07-28" ]
+       ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "outside threshold" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The observation/test result is interpreted as being outside the inclusion range for a particular protocol within which the result is being reported.\n\n\n                        Example: A positive result on a Hepatitis screening test.\n                           Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.\nThese concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\".  However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.\nMembers of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "HX" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "above high threshold" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The observation/test result is interpreted as being outside the inclusion range for a particular protocol within which the result is being reported.\n\n\n                        Example: A positive result on a Hepatitis screening test.\n                           Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.  These concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\". However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.  Members of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "LX" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "below low threshold" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The numeric observation/test result is interpreted as being below the low threshold value for a particular protocol within which the result is being reported.\n\n                        Example: A Total White Blood Cell Count falling below a protocol-defined threshold value of 3000/mm^3\n                           Open Issue: EX, HX, LX: These three concepts do not seem to meet a clear need in the vocabulary, and their use in observation interpretation appears likely to be covered by other existing concepts (e.g., A, H, L).  The only apparent significant difference is their reference to use in protocols for exclusion of study subjects.  These concepts/codes were proposed by RCRIM for use in the CTLaboratory message.  They were submitted and approved in the November 2005 Harmonization cycle in proposal \"030103C_VOCAB_RCRIM_l_quade_RCRIM Obs Interp_20051028154455\".  However, this proposal was not fully implemented in the vocabulary.  The proposal recommended creation of the x_ClinicalResearchExclusion domain in ObservationInterpretation with a value set including those three concepts/codes, but there is no subdomain of that name or equivalent with a binding to either of the value sets that contain these concepts/codes.  Members of the OO WG have recently attempted to contact members of RCRIM regarding these concepts, both by email and at the recent WGM in Atlanta, without response.  It is felt by OO that the best course of action to take at this time is to add this comprehensive Open Issue rather than deprecate these three concepts at this time, until further discussion is held." ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hold for Medical Review" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Hold for Medical Review\n\n                        \n                           Usage Note: This code is not intended for use in V3 artifacts.  It is included in the code system to maintain alignment with the V2 Table 0078 \"Interpretation Codes.\"" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2016-11-10" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ObservationInterpretationDetection" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationDetection" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretations of the presence or absence of a component / analyte or organism in a test or of a sign in a clinical observation. In keeping with laboratory data processing practice, these concepts provide a categorical interpretation of the \"meaning\" of the quantitative value for the same observation." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "IND" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Indeterminate" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "The specified component / analyte, organism or clinical sign could neither be declared positive / negative nor detected / not detected by the performed test or procedure.\n\n                        \n                           Usage Note: For example, if the specimen was degraded, poorly processed, or was missing the required anatomic structures, then \"indeterminate\" (i.e. \"cannot be determined\") is the appropriate response, not \"equivocal\"." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "E" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Equivocal" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The test or procedure was successfully performed, but the results are borderline and can neither be declared positive / negative nor detected / not detected according to the current established criteria." ]
+       ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "NEG" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Negative" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "An absence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.\n\n                        [Note: Negative does not necessarily imply the complete absence of the specified item.]" ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "ND" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Not detected" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The presence of the specified component / analyte, organism or clinical sign could not be determined within the limit of detection of the performed test or procedure." ]
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.code [ fhir:value "POS" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Positive" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A presence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "DET" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Detected" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "The measurement of the specified component / analyte, organism or clinical sign above the limit of detection of the performed test or procedure." ]
+       ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ObservationInterpretationExpectation" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ObservationInterpretationExpectation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretation of the observed result taking into account additional information (contraindicators) about the patient's situation. Concepts in this category are mutually exclusive, i.e., at most one is allowed." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "EXP" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Expected" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "This result has been evaluated in light of known contraindicators.  Once those contraindicators have been taken into account the result is determined to be \"Expected\"  (e.g., presence of drugs in a patient that is taking prescription medication for pain management)." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "UNE" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Unexpected" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "This result has been evaluated in light of known contraindicators.  Once those contraindicators have been taken into account the result is determined to be \"Unexpected\" (e.g., presence of non-prescribed drugs in a patient that is taking prescription medication for pain management)." ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OBX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Interpretation qualifiers in separate OBX segments" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretation qualifiers in separate OBX segments\n\n                        \n                           Usage Note: This code is not intended for use in V3 artifacts.  It is included in the code system to maintain alignment with the V2 Table 0078 \"Interpretation Codes.\"" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-10" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-11" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2016-11-10" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ReactivityObservationInterpretation" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ReactivityObservationInterpretation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Interpretations of the presence and level of reactivity of the specified component / analyte with the reagent in the performed laboratory test." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "True" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+     ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.code [ fhir:value "NR" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Non-reactive" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "An absence finding used to indicate that the specified component / analyte did not react measurably with the reagent." ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "RR" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Reactive" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "A presence finding used to indicate that the specified component / analyte reacted with the reagent above the reliably measurable limit of the performed test." ] ;
+       fhir:CodeSystem.concept.property [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+         fhir:CodeSystem.concept.property.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index 0 ;
+         fhir:CodeSystem.concept.code [ fhir:value "WR" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Weakly reactive" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "A weighted presence finding used to indicate that the specified component / analyte reacted with the reagent, but below the reliably measurable limit of the performed test." ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

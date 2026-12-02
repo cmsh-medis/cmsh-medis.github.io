@@ -1,0 +1,371 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-target-microorganism-janis"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-target-microorganism-janis</b></p><a name=\"cosmos-h-target-microorganism-janis\"> </a><a name=\"hccosmos-h-target-microorganism-janis\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>学名・英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>感染対策・備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">MRSA<a name=\"cosmos-h-target-microorganism-janis-MRSA\"> </a></td><td>メチシリン耐性黄色ブドウ球菌（MRSA）</td><td>1</td><td>1</td><td>Methicillin-resistant Staphylococcus aureus</td><td>接触予防策対象・JANIS重点監視菌</td></tr><tr><td style=\"white-space:nowrap\">MSSA<a name=\"cosmos-h-target-microorganism-janis-MSSA\"> </a></td><td>メチシリン感性黄色ブドウ球菌（MSSA）</td><td>2</td><td>1</td><td>Methicillin-susceptible Staphylococcus aureus</td><td>主要グラム陽性球菌</td></tr><tr><td style=\"white-space:nowrap\">SPNE<a name=\"cosmos-h-target-microorganism-janis-SPNE\"> </a></td><td>肺炎球菌（Streptococcus pneumoniae）</td><td>3</td><td>1</td><td>Streptococcus pneumoniae</td><td>市中肺炎・髄膜炎起炎菌（PRSP含む）</td></tr><tr><td style=\"white-space:nowrap\">ECOL<a name=\"cosmos-h-target-microorganism-janis-ECOL\"> </a></td><td>大腸菌（Escherichia coli）</td><td>4</td><td>1</td><td>Escherichia coli</td><td>尿路感染症・敗血症起炎菌（ESBL産生菌含む）</td></tr><tr><td style=\"white-space:nowrap\">KPNE<a name=\"cosmos-h-target-microorganism-janis-KPNE\"> </a></td><td>肺炎桿菌（Klebsiella pneumoniae）</td><td>5</td><td>1</td><td>Klebsiella pneumoniae</td><td>院内肺炎・尿路感染症起炎菌（ESBL/CRE含む）</td></tr><tr><td style=\"white-space:nowrap\">PAER<a name=\"cosmos-h-target-microorganism-janis-PAER\"> </a></td><td>緑膿菌（Pseudomonas aeruginosa）</td><td>6</td><td>1</td><td>Pseudomonas aeruginosa</td><td>日和見感染症・MDRP監視対象菌</td></tr><tr><td style=\"white-space:nowrap\">ABAU<a name=\"cosmos-h-target-microorganism-janis-ABAU\"> </a></td><td>アシネトバクター属（Acinetobacter baumannii等）</td><td>7</td><td>1</td><td>Acinetobacter baumannii</td><td>MDRA監視対象菌</td></tr><tr><td style=\"white-space:nowrap\">CRE<a name=\"cosmos-h-target-microorganism-janis-CRE\"> </a></td><td>カルバペネム耐性腸内細菌目細菌（CRE）</td><td>8</td><td>1</td><td>Carbapenem-resistant Enterobacterales</td><td>感染症法5類全数把握・厳重感染対策対象</td></tr><tr><td style=\"white-space:nowrap\">VRE<a name=\"cosmos-h-target-microorganism-janis-VRE\"> </a></td><td>バンコマイシン耐性腸球菌（VRE）</td><td>9</td><td>1</td><td>Vancomycin-resistant Enterococci</td><td>感染症法5類全数把握・接触予防策対象</td></tr><tr><td style=\"white-space:nowrap\">CDIF<a name=\"cosmos-h-target-microorganism-janis-CDIF\"> </a></td><td>クロストリジオイデス・ディフィシル（Clostridioides difficile）</td><td>10</td><td>1</td><td>Clostridioides difficile</td><td>抗菌薬関連下痢症・偽膜性腸炎（接触予防策対象）</td></tr><tr><td style=\"white-space:nowrap\">MTUB<a name=\"cosmos-h-target-microorganism-janis-MTUB\"> </a></td><td>結核菌（Mycobacterium tuberculosis）</td><td>11</td><td>1</td><td>Mycobacterium tuberculosis</td><td>空気予防策対象・感染症法2類</td></tr><tr><td style=\"white-space:nowrap\">CAND<a name=\"cosmos-h-target-microorganism-janis-CAND\"> </a></td><td>カンジダ属（Candida albicans等）</td><td>12</td><td>1</td><td>Candida species</td><td>深在性真菌症・カテーテル関連血流感染</td></tr><tr><td style=\"white-space:nowrap\">ASPE<a name=\"cosmos-h-target-microorganism-janis-ASPE\"> </a></td><td>アスペルギルス属（Aspergillus fumigatus等）</td><td>13</td><td>1</td><td>Aspergillus species</td><td>侵襲性肺アスペルギルス症等</td></tr><tr><td style=\"white-space:nowrap\">MYCO<a name=\"cosmos-h-target-microorganism-janis-MYCO\"> </a></td><td>肺炎マイコプラズマ（Mycoplasma pneumoniae）</td><td>14</td><td>1</td><td>Mycoplasma pneumoniae</td><td>非定型肺炎起炎菌</td></tr><tr><td style=\"white-space:nowrap\">LEGI<a name=\"cosmos-h-target-microorganism-janis-LEGI\"> </a></td><td>レジオネラ属（Legionella pneumophila等）</td><td>15</td><td>1</td><td>Legionella pneumophila</td><td>レジオネラ肺炎起炎菌・感染症法4類</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTargetMicroorganismJanisCS"] ;
+  fhir:CodeSystem.title [ fhir:value "目的菌種（厚生労働省 JANIS 院内感染対策サーベイランス 菌名コード / SNOMED CT / JAHIS）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "厚生労働省 院内感染対策サーベイランス事業（JANIS）菌名コードおよび感染症診療・AST（抗菌薬適正使用支援）に準拠した目的菌種コードマスタ\n出典（原資料記載）: 厚生労働省 院内感染対策サーベイランス事業 (JANIS) 検査部門菌名コード / SNOMED CT / JAHIS 細菌検査データ交換規約"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "15"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "学名・英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "感染対策・備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MRSA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "メチシリン耐性黄色ブドウ球菌（MRSA）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Methicillin-resistant Staphylococcus aureus" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "接触予防策対象・JANIS重点監視菌" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MSSA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "メチシリン感性黄色ブドウ球菌（MSSA）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Methicillin-susceptible Staphylococcus aureus" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "主要グラム陽性球菌" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SPNE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "肺炎球菌（Streptococcus pneumoniae）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Streptococcus pneumoniae" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "市中肺炎・髄膜炎起炎菌（PRSP含む）" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ECOL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "大腸菌（Escherichia coli）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Escherichia coli" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "尿路感染症・敗血症起炎菌（ESBL産生菌含む）" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KPNE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "肺炎桿菌（Klebsiella pneumoniae）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Klebsiella pneumoniae" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "院内肺炎・尿路感染症起炎菌（ESBL/CRE含む）" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PAER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "緑膿菌（Pseudomonas aeruginosa）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Pseudomonas aeruginosa" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "日和見感染症・MDRP監視対象菌" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ABAU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "アシネトバクター属（Acinetobacter baumannii等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Acinetobacter baumannii" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "MDRA監視対象菌" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CRE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "カルバペネム耐性腸内細菌目細菌（CRE）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Carbapenem-resistant Enterobacterales" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "感染症法5類全数把握・厳重感染対策対象" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VRE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "バンコマイシン耐性腸球菌（VRE）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Vancomycin-resistant Enterococci" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "感染症法5類全数把握・接触予防策対象" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CDIF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "クロストリジオイデス・ディフィシル（Clostridioides difficile）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Clostridioides difficile" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "抗菌薬関連下痢症・偽膜性腸炎（接触予防策対象）" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MTUB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "結核菌（Mycobacterium tuberculosis）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Mycobacterium tuberculosis" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "空気予防策対象・感染症法2類" ]
+     ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CAND" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "カンジダ属（Candida albicans等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "12" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Candida species" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "深在性真菌症・カテーテル関連血流感染" ]
+     ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ASPE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "アスペルギルス属（Aspergillus fumigatus等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "13" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Aspergillus species" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "侵襲性肺アスペルギルス症等" ]
+     ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MYCO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "肺炎マイコプラズマ（Mycoplasma pneumoniae）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "14" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Mycoplasma pneumoniae" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "非定型肺炎起炎菌" ]
+     ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LEGI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "レジオネラ属（Legionella pneumophila等）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "15" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Legionella pneumophila" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "レジオネラ肺炎起炎菌・感染症法4類" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

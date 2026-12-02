@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-alcohol-use-status-mhlw"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-alcohol-use-status-mhlw</b></p><a name="cosmos-h-alcohol-use-status-mhlw"> </a><a name="hccosmos-h-alcohol-use-status-mhlw"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>SNOMED_CTコード</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">1<a name="cosmos-h-alcohol-use-status-mhlw-1"> </a></td><td>毎日</td><td>1</td><td>1</td><td>Daily drinker</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（飲酒頻度） / SNOMED CT Current drinker</td></tr><tr><td style="white-space:nowrap">2<a name="cosmos-h-alcohol-use-status-mhlw-2"> </a></td><td>週5〜6日</td><td>2</td><td>1</td><td>5-6 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style="white-space:nowrap">3<a name="cosmos-h-alcohol-use-status-mhlw-3"> </a></td><td>週3〜4日</td><td>3</td><td>1</td><td>3-4 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style="white-space:nowrap">4<a name="cosmos-h-alcohol-use-status-mhlw-4"> </a></td><td>週1〜2日</td><td>4</td><td>1</td><td>1-2 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style="white-space:nowrap">5<a name="cosmos-h-alcohol-use-status-mhlw-5"> </a></td><td>月に1〜3日</td><td>5</td><td>1</td><td>1-3 days a month</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style="white-space:nowrap">6<a name="cosmos-h-alcohol-use-status-mhlw-6"> </a></td><td>月に1日未満</td><td>6</td><td>1</td><td>Less than once a month</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style="white-space:nowrap">7<a name="cosmos-h-alcohol-use-status-mhlw-7"> </a></td><td>飲まない（飲めない）</td><td>7</td><td>1</td><td>Non-drinker</td><td>105542008</td><td>厚生労働省 特定健診質問票 問18 / SNOMED CT Current non-drinker</td></tr><tr><td style="white-space:nowrap">8<a name="cosmos-h-alcohol-use-status-mhlw-8"> </a></td><td>以前は飲んでいたが、やめた（過去飲酒）</td><td>8</td><td>1</td><td>Ex-drinker</td><td>82581004</td><td>厚生労働省 特定健診質問票 問18 / SNOMED CT Ex-drinker</td></tr><tr><td style="white-space:nowrap">9<a name="cosmos-h-alcohol-use-status-mhlw-9"> </a></td><td>不明</td><td>9</td><td>1</td><td>Unknown</td><td>261665006</td><td>医療情報システム拡張コード（SNOMED CT Unknown）</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHAlcoholUseStatusMhlwCS"/>
+  <title value="飲酒（厚生労働省 特定健康診査標準質問票）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="厚生労働省 特定健康診査・特定保健指導 標準的な質問票（飲酒頻度）準拠した飲酒状況コードマスタ&#xA;出典（原資料記載）: 厚生労働省 特定健康診査・特定保健指導 標準的な質問票"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="9"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="SNOMED_CTコード"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="1"/>
+    <display value="毎日"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Daily drinker"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（飲酒頻度） / SNOMED CT Current drinker"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="週5〜6日"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="5-6 days a week"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（令和6年度改定）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="週3〜4日"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="3-4 days a week"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（令和6年度改定）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="週1〜2日"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="1-2 days a week"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（令和6年度改定）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="月に1〜3日"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="1-3 days a month"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（令和6年度改定）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="6"/>
+    <display value="月に1日未満"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Less than once a month"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="219006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18（令和6年度改定）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="7"/>
+    <display value="飲まない（飲めない）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Non-drinker"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="105542008"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18 / SNOMED CT Current non-drinker"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="8"/>
+    <display value="以前は飲んでいたが、やめた（過去飲酒）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Ex-drinker"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="82581004"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="厚生労働省 特定健診質問票 問18 / SNOMED CT Ex-drinker"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="9"/>
+    <display value="不明"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Unknown"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="261665006"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="医療情報システム拡張コード（SNOMED CT Unknown）"/>
+    </property>
+  </concept>
+</CodeSystem>

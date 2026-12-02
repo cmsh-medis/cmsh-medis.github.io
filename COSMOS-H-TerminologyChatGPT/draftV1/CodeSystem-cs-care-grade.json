@@ -1,0 +1,85 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-care-grade",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-care-grade</b></p><a name=\"cs-care-grade\"> </a><a name=\"hccs-care-grade\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">01<a name=\"cs-care-grade-01\"> </a></td><td>非該当</td></tr><tr><td style=\"white-space:nowrap\">06<a name=\"cs-care-grade-06\"> </a></td><td>事業対象者</td></tr><tr><td style=\"white-space:nowrap\">09<a name=\"cs-care-grade-09\"> </a></td><td>みなし非該当</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"cs-care-grade-11\"> </a></td><td>経過的要介護</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"cs-care-grade-12\"> </a></td><td>要支援１</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"cs-care-grade-13\"> </a></td><td>要支援２</td></tr><tr><td style=\"white-space:nowrap\">19<a name=\"cs-care-grade-19\"> </a></td><td>みなし要支援</td></tr><tr><td style=\"white-space:nowrap\">21<a name=\"cs-care-grade-21\"> </a></td><td>要介護１</td></tr><tr><td style=\"white-space:nowrap\">22<a name=\"cs-care-grade-22\"> </a></td><td>要介護２</td></tr><tr><td style=\"white-space:nowrap\">23<a name=\"cs-care-grade-23\"> </a></td><td>要介護３</td></tr><tr><td style=\"white-space:nowrap\">24<a name=\"cs-care-grade-24\"> </a></td><td>要介護４</td></tr><tr><td style=\"white-space:nowrap\">25<a name=\"cs-care-grade-25\"> </a></td><td>要介護５</td></tr><tr><td style=\"white-space:nowrap\">31<a name=\"cs-care-grade-31\"> </a></td><td>再調査</td></tr><tr><td style=\"white-space:nowrap\">88<a name=\"cs-care-grade-88\"> </a></td><td>取消</td></tr><tr><td style=\"white-space:nowrap\">99<a name=\"cs-care-grade-99\"> </a></td><td>なし</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade",
+  "name" : "CosmosHCareGradeCS",
+  "title" : "要介護度：要介護状態区分コード（035）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026-03-24\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d12bde7e-a950-493b-987c-0f8d4bbd1b6b/e3e34c7d/20260324_laws_notice_text_01.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 15,
+  "concept" : [{
+    "code" : "01",
+    "display" : "非該当"
+  },
+  {
+    "code" : "06",
+    "display" : "事業対象者"
+  },
+  {
+    "code" : "09",
+    "display" : "みなし非該当"
+  },
+  {
+    "code" : "11",
+    "display" : "経過的要介護"
+  },
+  {
+    "code" : "12",
+    "display" : "要支援１"
+  },
+  {
+    "code" : "13",
+    "display" : "要支援２"
+  },
+  {
+    "code" : "19",
+    "display" : "みなし要支援"
+  },
+  {
+    "code" : "21",
+    "display" : "要介護１"
+  },
+  {
+    "code" : "22",
+    "display" : "要介護２"
+  },
+  {
+    "code" : "23",
+    "display" : "要介護３"
+  },
+  {
+    "code" : "24",
+    "display" : "要介護４"
+  },
+  {
+    "code" : "25",
+    "display" : "要介護５"
+  },
+  {
+    "code" : "31",
+    "display" : "再調査"
+  },
+  {
+    "code" : "88",
+    "display" : "取消"
+  },
+  {
+    "code" : "99",
+    "display" : "なし"
+  }]
+}

@@ -1,0 +1,1064 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <title>CosmosHCommonTerminologyDraftSample : Experimental Content Report</title>
+  <link href="fhir.css" rel="stylesheet"/>
+  <meta charset="utf-8"/>
+  <style>
+    span.flip  { background-color: #4CAF50; color: white; border: solid 1px #a6d8a8; padding: 2px }
+    span.toggle  { background-color: #e6f2ff; color: black; border: solid 1px #0056b3; padding: 2px; font-size: 10px }
+    span.toggle  { font-size: 10px }
+  </style>
+</head>
+<body style="margin: 20px; background-color: #ffffff">
+ <h1>Experimental Content Report for CosmosHCommonTerminologyDraftSample</h1>
+ <p>Generated Wed Dec 02 15:37:01 JST 2026, FHIR version 4.0.1 for cosmos-h.common.terminology#0.1.0 (canonical = <a href="https://example.org/fhir/cosmos-h/common-terminology">https://example.org/fhir/cosmos-h/common-terminology</a> (<a href="https://example.org/fhir/cosmos-h/common-terminology/history.html">history</a>))</p>
+<p>94 of the 95 resources in this IG are marked as experimental:</p>
+<table class="grid">
+  <tr>
+    <th>Resource</th>
+    <th>Name</th>
+    <th>URL</th>
+    <th>Status</th>
+    <th>Example</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-abo-loinc.html">CodeSystem/cs-abo-loinc</a>
+    </td>
+    <td>ABO血液型：ABO血液型（LOINC LL2419-1）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-admission-discharge-event-hl7v2.html">CodeSystem/cs-admission-discharge-event-hl7v2</a>
+    </td>
+    <td>入退院区分：v2 EVENT TYPE CODE</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-admission-status-fhir.html">CodeSystem/cs-admission-status-fhir</a>
+    </td>
+    <td>入院・病床移動・外泊・退院ステータス：EncounterStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-admit-route-dpc.html">CodeSystem/cs-admit-route-dpc</a>
+    </td>
+    <td>入院経路：DPC 入院経路</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admit-route-dpc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-admit-source-fhir.html">CodeSystem/cs-admit-source-fhir</a>
+    </td>
+    <td>入院経路：Admit source</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admit-source-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-adt-movement-leave-event-hl7v2.html">CodeSystem/cs-adt-movement-leave-event-hl7v2</a>
+    </td>
+    <td>入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-alcohol-hl7yn.html">CodeSystem/cs-alcohol-hl7yn</a>
+    </td>
+    <td>飲酒：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-alcohol-type-jfagy.html">CodeSystem/cs-alcohol-type-jfagy</a>
+    </td>
+    <td>飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-alive-deceased-jmix.html">CodeSystem/cs-alive-deceased-jmix</a>
+    </td>
+    <td>生存/死亡：J-MIX 死亡区分表</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alive-deceased-jmix</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-ambulance-hl7yn.html">CodeSystem/cs-ambulance-hl7yn</a>
+    </td>
+    <td>救急搬送有無：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-ambulance-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-appointment-priority-hl7v2.html">CodeSystem/cs-appointment-priority-hl7v2</a>
+    </td>
+    <td>予約優先度：v2 Visit priority code</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-priority-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-appointment-status.html">CodeSystem/cs-appointment-status</a>
+    </td>
+    <td>予約ステータス：AppointmentStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-bed-status-hl7v2.html">CodeSystem/cs-bed-status-hl7v2</a>
+    </td>
+    <td>病床空き状況：v2 BED STATUS</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-bed-status-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-bone-marrow-transplant-history-hl7yn.html">CodeSystem/cs-bone-marrow-transplant-history-hl7yn</a>
+    </td>
+    <td>骨髄移植：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-bone-marrow-transplant-history-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-breastfeeding-hl7yn.html">CodeSystem/cs-breastfeeding-hl7yn</a>
+    </td>
+    <td>授乳婦：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-breastfeeding-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-care-delivery-form-hl7v2.html">CodeSystem/cs-care-delivery-form-hl7v2</a>
+    </td>
+    <td>診療提供形態：v2 Visit user code</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-delivery-form-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-care-eligibility-hl7yn.html">CodeSystem/cs-care-eligibility-hl7yn</a>
+    </td>
+    <td>要介護該当可否：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-eligibility-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-care-grade.html">CodeSystem/cs-care-grade</a>
+    </td>
+    <td>要介護度：要介護状態区分コード（035）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-care-transition-destination-fhir.html">CodeSystem/cs-care-transition-destination-fhir</a>
+    </td>
+    <td>退院後の診療移行先区分：Discharge disposition</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-clinical-department-service.html">CodeSystem/cs-clinical-department-service</a>
+    </td>
+    <td>診療部門：v2 Hospital service</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-department-service</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-clinical-specialty-eprescription.html">CodeSystem/cs-clinical-specialty-eprescription</a>
+    </td>
+    <td>診療科：MHLW 厚労省電子処方CDA規格別表10 診療科コード</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-clinical-specialty-ssmix.html">CodeSystem/cs-clinical-specialty-ssmix</a>
+    </td>
+    <td>診療科：JP Core Department SS-MIX CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-ssmix</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-consciousness-jcs.html">CodeSystem/cs-consciousness-jcs</a>
+    </td>
+    <td>意識レベル：Japan Coma Scale（JCS）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-discharge-destination-dpc.html">CodeSystem/cs-discharge-destination-dpc</a>
+    </td>
+    <td>退院先区分：DPC 退院先</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-dpc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-discharge-destination-fhir.html">CodeSystem/cs-discharge-destination-fhir</a>
+    </td>
+    <td>退院先区分：Discharge disposition</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-discharge-disposition-fhir.html">CodeSystem/cs-discharge-disposition-fhir</a>
+    </td>
+    <td>退院時転帰（退院理由）：Discharge disposition</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-disposition-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-discharge-outcome-dpc.html">CodeSystem/cs-discharge-outcome-dpc</a>
+    </td>
+    <td>退院時転帰（退院理由）：DPC 退院時転帰</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-outcome-dpc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-first-repeat-visit-jmix.html">CodeSystem/cs-first-repeat-visit-jmix</a>
+    </td>
+    <td>初再診区分：J-MIX 初再診区分表</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-first-repeat-visit-jmix</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-gender-fhir.html">CodeSystem/cs-gender-fhir</a>
+    </td>
+    <td>性別：AdministrativeGender</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-gender-hl7v2.html">CodeSystem/cs-gender-hl7v2</a>
+    </td>
+    <td>性別：v2 SEX</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-gender-jmix.html">CodeSystem/cs-gender-jmix</a>
+    </td>
+    <td>性別：J-MIX 性別区分表</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-jmix</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-gender-receipt.html">CodeSystem/cs-gender-receipt</a>
+    </td>
+    <td>性別：診療報酬請求 性別</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-receipt</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-implant-site-snomed.html">CodeSystem/cs-implant-site-snomed</a>
+    </td>
+    <td>インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-implant-type-jmdn.html">CodeSystem/cs-implant-type-jmdn</a>
+    </td>
+    <td>インプラント：医療機器一般的名称（JMDN）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-infection-lab-jlac10.html">CodeSystem/cs-infection-lab-jlac10</a>
+    </td>
+    <td>感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC10感染症検査項目セット</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac10</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-infection-lab-jlac11.html">CodeSystem/cs-infection-lab-jlac11</a>
+    </td>
+    <td>感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC11感染症検査項目セット</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac11</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-inpatient-outpatient-jmix.html">CodeSystem/cs-inpatient-outpatient-jmix</a>
+    </td>
+    <td>入外区分：J-MIX 入外区分表</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-inpatient-outpatient-jmix</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-insurance-eprescription.html">CodeSystem/cs-insurance-eprescription</a>
+    </td>
+    <td>保険種別：MHLW 厚労省電子処方CDA規格別表11 保険種別コード</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-insurance-eprescription</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-irregular-antibody-screen-loinc.html">CodeSystem/cs-irregular-antibody-screen-loinc</a>
+    </td>
+    <td>不規則抗体：LOINC LL360-9 陽性／陰性</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-irregular-antibody-screen-loinc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-lab-abnormal-flags.html">CodeSystem/cs-lab-abnormal-flags</a>
+    </td>
+    <td>検体検査結果異常値マーク：v3 Code System ObservationInterpretation</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-lab-reception-task-status-fhir.html">CodeSystem/cs-lab-reception-task-status-fhir</a>
+    </td>
+    <td>検査受付状態：TaskStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-reception-task-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-lab-result-value-type-hl70125.html">CodeSystem/cs-lab-result-value-type-hl70125</a>
+    </td>
+    <td>検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-lab-units-ucum.html">CodeSystem/cs-lab-units-ucum</a>
+    </td>
+    <td>検体検査結果単位：The Unified Code for Units of Measure (UCUM)</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-language-bcp47.html">CodeSystem/cs-language-bcp47</a>
+    </td>
+    <td>使用言語：urn:ietf:bcp:47 Lanuage CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-medical-license-jpcore.html">CodeSystem/cs-medical-license-jpcore</a>
+    </td>
+    <td>資格・免許：JP Core MedicalLicenseCertificate CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-license-jpcore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-medical-profession-jpcore.html">CodeSystem/cs-medical-profession-jpcore</a>
+    </td>
+    <td>資格・免許：JP Core Practitioner Role CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-mental-disability-grade.html">CodeSystem/cs-mental-disability-grade</a>
+    </td>
+    <td>精神障害者障害等級：精神障害者保健福祉手帳 障害等級</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-mental-disability-grade</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-modality-dicom-jpcore.html">CodeSystem/cs-modality-dicom-jpcore</a>
+    </td>
+    <td>モダリティ区分：JP Core Radiology Modality（DICOM）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-modality-hl7v2.html">CodeSystem/cs-modality-hl7v2</a>
+    </td>
+    <td>モダリティ区分：v2 Modality</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-nationality-iso-alpha2.html">CodeSystem/cs-nationality-iso-alpha2</a>
+    </td>
+    <td>国籍：iso3166-part1-2</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-nationality-iso-alpha3.html">CodeSystem/cs-nationality-iso-alpha3</a>
+    </td>
+    <td>国籍：iso3166-part1-3</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-nationality-iso-numeric.html">CodeSystem/cs-nationality-iso-numeric</a>
+    </td>
+    <td>国籍：iso3166-part1-N</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-numeric</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-control-hl7v2.html">CodeSystem/cs-order-control-hl7v2</a>
+    </td>
+    <td>オーダ処理区分：v2 ORDER CONTROL</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-input-authorization-hl7v2.html">CodeSystem/cs-order-input-authorization-hl7v2</a>
+    </td>
+    <td>オーダ入力形態区分：v2 Authorization Mode</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-input-authorization-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-priority-fhir.html">CodeSystem/cs-order-priority-fhir</a>
+    </td>
+    <td>オーダ優先度：RequestPriority</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-priority-hl7v2.html">CodeSystem/cs-order-priority-hl7v2</a>
+    </td>
+    <td>オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-status-fhir.html">CodeSystem/cs-order-status-fhir</a>
+    </td>
+    <td>オーダステータス：RequestStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-order-status-hl7v2.html">CodeSystem/cs-order-status-hl7v2</a>
+    </td>
+    <td>オーダステータス：v2 ORDER STATUS</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-patient-class-hl7v2.html">CodeSystem/cs-patient-class-hl7v2</a>
+    </td>
+    <td>入外区分：v2 PATIENT CLASS</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-class-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-patient-outcome-hl70241.html">CodeSystem/cs-patient-outcome-hl70241</a>
+    </td>
+    <td>転帰区分：JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-outcome-hl70241</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-physical-disability-grade.html">CodeSystem/cs-physical-disability-grade</a>
+    </td>
+    <td>身体障害者障害等級：身体障害者障害程度等級</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-physical-disability-grade</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-prefecture-jpcore.html">CodeSystem/cs-prefecture-jpcore</a>
+    </td>
+    <td>都道府県：JP Core PrefectureNumber CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-prefecture-jpcore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-radiation-exposure-history-hl7yn.html">CodeSystem/cs-radiation-exposure-history-hl7yn</a>
+    </td>
+    <td>被爆歴：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-radiation-exposure-history-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-radiotherapy-history-hl7yn.html">CodeSystem/cs-radiotherapy-history-hl7yn</a>
+    </td>
+    <td>放射線治療歴：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-radiotherapy-history-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-reception-status-fhir.html">CodeSystem/cs-reception-status-fhir</a>
+    </td>
+    <td>診療受付状態：AppointmentStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-relationship-hl7v2.html">CodeSystem/cs-relationship-hl7v2</a>
+    </td>
+    <td>本人との続柄：v2 Relationship</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-rhd-loinc.html">CodeSystem/cs-rhd-loinc</a>
+    </td>
+    <td>RhD血液型：LOINC LL360-9 陽性／陰性</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-rhd-loinc</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-scheduling-filler-status-hl7v2.html">CodeSystem/cs-scheduling-filler-status-hl7v2</a>
+    </td>
+    <td>スケジューリング・事前準備状態：v2 Filler Status Codes</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-smoking-history-hl7yn.html">CodeSystem/cs-smoking-history-hl7yn</a>
+    </td>
+    <td>喫煙歴：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-history-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-smoking-snomed-uscore.html">CodeSystem/cs-smoking-snomed-uscore</a>
+    </td>
+    <td>喫煙歴：US Core Smoking Status</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-specified-material-receipt.html">CodeSystem/cs-specified-material-receipt</a>
+    </td>
+    <td>特定器材：特定器材マスター（レセプト電算処理）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-specified-material-receipt</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-target-microorganism-jpcore.html">CodeSystem/cs-target-microorganism-jpcore</a>
+    </td>
+    <td>目的菌種：JP Core Microbiology InfectiousAgent CodeSystem</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-test-execution-status-fhir.html">CodeSystem/cs-test-execution-status-fhir</a>
+    </td>
+    <td>検査実施状態：EventStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-execution-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-test-major-category-fhir.html">CodeSystem/cs-test-major-category-fhir</a>
+    </td>
+    <td>検査種別（大区分）：Observation Category Codes</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-major-category-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-test-minor-category-hl7v2.html">CodeSystem/cs-test-minor-category-hl7v2</a>
+    </td>
+    <td>検査種別（小区分）：v2 DIAGNOSTIC SERVICE SECTION ID</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-test-report-status-fhir.html">CodeSystem/cs-test-report-status-fhir</a>
+    </td>
+    <td>検査報告状態：DiagnosticReportStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-test-report-status-hl7v2.html">CodeSystem/cs-test-report-status-hl7v2</a>
+    </td>
+    <td>検査報告状態：v2 RESULT STATUS - OBR</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-transfusion-adverse-reaction.html">CodeSystem/cs-transfusion-adverse-reaction</a>
+    </td>
+    <td>輸血副作用：v2 Transfusion Adverse Reaction</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-transfusion-history-hl7yn.html">CodeSystem/cs-transfusion-history-hl7yn</a>
+    </td>
+    <td>輸血歴：v2 Y/N Indicator</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-history-hl7yn</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-cs-visit-status-fhir.html">CodeSystem/cs-visit-status-fhir</a>
+    </td>
+    <td>来院状態：EncounterStatus</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-visit-status-fhir</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-admission-discharge-event-hl7v2-1.html">ValueSet/vs-admission-discharge-event-hl7v2-1</a>
+    </td>
+    <td>入院・退院・取消のADTイベント</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-adt-movement-leave-event-hl7v2-1.html">ValueSet/vs-adt-movement-leave-event-hl7v2-1</a>
+    </td>
+    <td>入退院・病床移動・外泊のイベント</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-alcohol-type-jfagy-1.html">ValueSet/vs-alcohol-type-jfagy-1</a>
+    </td>
+    <td>飲酒の種類（抽出案）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-gender-hl7v2-1.html">ValueSet/vs-gender-hl7v2-1</a>
+    </td>
+    <td>J-MIX性別区分表のM/F</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-implant-type-jmdn-1.html">ValueSet/vs-implant-type-jmdn-1</a>
+    </td>
+    <td>インプラント関連名称（抽出案）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-1.html">ValueSet/vs-lab-units-ucum-1</a>
+    </td>
+    <td>UnitsOfTime</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-2.html">ValueSet/vs-lab-units-ucum-2</a>
+    </td>
+    <td>Common UCUM Codes for Distance</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-2</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-3.html">ValueSet/vs-lab-units-ucum-3</a>
+    </td>
+    <td>Body Temperature Units</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-3</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-4.html">ValueSet/vs-lab-units-ucum-4</a>
+    </td>
+    <td>Body Length Units</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-4</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-5.html">ValueSet/vs-lab-units-ucum-5</a>
+    </td>
+    <td>Common UCUM Codes for Duration</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-5</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-6.html">ValueSet/vs-lab-units-ucum-6</a>
+    </td>
+    <td>Common UCUM Codes for Age</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-6</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-7.html">ValueSet/vs-lab-units-ucum-7</a>
+    </td>
+    <td>Body Weight Units</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-7</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-lab-units-ucum-8.html">ValueSet/vs-lab-units-ucum-8</a>
+    </td>
+    <td>Vital Signs Units</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-vs-reception-status-fhir-1.html">ValueSet/vs-reception-status-fhir-1</a>
+    </td>
+    <td>受付に関係する状態（抽出案）</td>
+    <td>
+      <code>https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+</table>
+<p>
+  <i>Note: only the content of this IG is checked; content in dependencies is not.</i>
+</p>
+</body>
+</html>

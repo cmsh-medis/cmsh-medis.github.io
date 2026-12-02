@@ -1,0 +1,400 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-active-antimicrobial-agent-atc",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-active-antimicrobial-agent-atc</b></p><a name=\"cosmos-h-active-antimicrobial-agent-atc\"> </a><a name=\"hccosmos-h-active-antimicrobial-agent-atc\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>系統・AST区分</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">J01CA04<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01CA04\"> </a></td><td>アモキシシリン（AMPC）</td><td>1</td><td>1</td><td>Amoxicillin</td><td>ペニシリン系（経口）</td></tr><tr><td style=\"white-space:nowrap\">J01CR01<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01CR01\"> </a></td><td>アンピシリン・スルバクタム（ABPC/SBT）</td><td>2</td><td>1</td><td>Ampicillin/Sulbactam</td><td>β-ラクタマーゼ阻害薬配合ペニシリン系</td></tr><tr><td style=\"white-space:nowrap\">J01CR05<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01CR05\"> </a></td><td>ピペラシリン・タゾバクタム（PIPC/TAZ）</td><td>3</td><td>1</td><td>Piperacillin/Tazobactam</td><td>広域ペニシリン系（抗緑膿菌活性あり）</td></tr><tr><td style=\"white-space:nowrap\">J01DB04<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DB04\"> </a></td><td>セファゾリン（CEZ）</td><td>4</td><td>1</td><td>Cefazolin</td><td>第1世代セフェム系（周術期予防抗菌薬・MSSA第一選択）</td></tr><tr><td style=\"white-space:nowrap\">J01DC01<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DC01\"> </a></td><td>セフォチアム（CTM）</td><td>5</td><td>1</td><td>Cefotiam</td><td>第2世代セフェム系</td></tr><tr><td style=\"white-space:nowrap\">J01DC07<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DC07\"> </a></td><td>セフメタゾール（CMZ）</td><td>6</td><td>1</td><td>Cefmetazole</td><td>セファマイシン系（ESBL産生菌軽症例等）</td></tr><tr><td style=\"white-space:nowrap\">J01DD04<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DD04\"> </a></td><td>セフトリアキソン（CTRX）</td><td>7</td><td>1</td><td>Ceftriaxone</td><td>第3世代セフェム系</td></tr><tr><td style=\"white-space:nowrap\">J01DE01<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DE01\"> </a></td><td>セフェピム（CFPM）</td><td>8</td><td>1</td><td>Cefepime</td><td>第4世代セフェム系（発熱性好中球減少症等）</td></tr><tr><td style=\"white-space:nowrap\">J01DH02<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01DH02\"> </a></td><td>メロペネム（MEPM）</td><td>9</td><td>1</td><td>Meropenem</td><td>カルバペネム系（特定抗菌薬・届出対象）</td></tr><tr><td style=\"white-space:nowrap\">J01XA01<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01XA01\"> </a></td><td>バンコマイシン（VCM）</td><td>10</td><td>1</td><td>Vancomycin</td><td>グリコペプチド系（抗MRSA薬・TDM対象）</td></tr><tr><td style=\"white-space:nowrap\">J01XX08<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01XX08\"> </a></td><td>リネゾリド（LZD）</td><td>11</td><td>1</td><td>Linezolid</td><td>オキサゾリジノン系（抗MRSA薬・VRE対象）</td></tr><tr><td style=\"white-space:nowrap\">J01XX09<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01XX09\"> </a></td><td>ダプトマイシン（DAP）</td><td>12</td><td>1</td><td>Daptomycin</td><td>リポペプチド系（抗MRSA薬）</td></tr><tr><td style=\"white-space:nowrap\">J01MA02<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01MA02\"> </a></td><td>シプロフロキサシン（CPFX）</td><td>13</td><td>1</td><td>Ciprofloxacin</td><td>ニューキノロン系</td></tr><tr><td style=\"white-space:nowrap\">J01MA12<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01MA12\"> </a></td><td>レボフロキサシン（LVFX）</td><td>14</td><td>1</td><td>Levofloxacin</td><td>ニューキノロン系</td></tr><tr><td style=\"white-space:nowrap\">J01FA10<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01FA10\"> </a></td><td>アジスロマイシン（AZM）</td><td>15</td><td>1</td><td>Azithromycin</td><td>マクロライド系</td></tr><tr><td style=\"white-space:nowrap\">J01EE01<a name=\"cosmos-h-active-antimicrobial-agent-atc-J01EE01\"> </a></td><td>スルファメトキサゾール・トリメトプリム（ST合剤）</td><td>16</td><td>1</td><td>Sulfamethoxazole/Trimethoprim</td><td>ニューモシスチス肺炎予防・治療等</td></tr><tr><td style=\"white-space:nowrap\">J02AC03<a name=\"cosmos-h-active-antimicrobial-agent-atc-J02AC03\"> </a></td><td>ボリコナゾール（VRCZ）</td><td>17</td><td>1</td><td>Voriconazole</td><td>トリアゾール系抗真菌薬（TDM対象）</td></tr><tr><td style=\"white-space:nowrap\">J02AX04<a name=\"cosmos-h-active-antimicrobial-agent-atc-J02AX04\"> </a></td><td>ミカファンギン（MCFG）</td><td>18</td><td>1</td><td>Micafungin</td><td>キャンディン系抗真菌薬</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc",
+  "version" : "0.1.0",
+  "name" : "CosmosHActiveAntimicrobialAgentAtcCS",
+  "title" : "使用中抗菌剤（WHO ATC分類 J01・J02 / 厚生労働省 JANIS・抗菌薬適正使用支援 AST / HOT基準番号）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "WHO ATC薬効分類（J01抗菌薬・J02抗真菌薬）および細菌検査依頼時の使用中抗菌剤情報・AST監視に準拠したコードマスタ\n出典（原資料記載）: WHO ATC Classification (J01/J02) / 厚生労働省 JANIS / JAHIS 細菌検査データ交換規約",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 18,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "系統・AST区分",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "J01CA04",
+    "display" : "アモキシシリン（AMPC）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Amoxicillin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "ペニシリン系（経口）"
+    }]
+  },
+  {
+    "code" : "J01CR01",
+    "display" : "アンピシリン・スルバクタム（ABPC/SBT）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Ampicillin/Sulbactam"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "β-ラクタマーゼ阻害薬配合ペニシリン系"
+    }]
+  },
+  {
+    "code" : "J01CR05",
+    "display" : "ピペラシリン・タゾバクタム（PIPC/TAZ）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Piperacillin/Tazobactam"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "広域ペニシリン系（抗緑膿菌活性あり）"
+    }]
+  },
+  {
+    "code" : "J01DB04",
+    "display" : "セファゾリン（CEZ）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cefazolin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "第1世代セフェム系（周術期予防抗菌薬・MSSA第一選択）"
+    }]
+  },
+  {
+    "code" : "J01DC01",
+    "display" : "セフォチアム（CTM）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cefotiam"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "第2世代セフェム系"
+    }]
+  },
+  {
+    "code" : "J01DC07",
+    "display" : "セフメタゾール（CMZ）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cefmetazole"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "セファマイシン系（ESBL産生菌軽症例等）"
+    }]
+  },
+  {
+    "code" : "J01DD04",
+    "display" : "セフトリアキソン（CTRX）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Ceftriaxone"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "第3世代セフェム系"
+    }]
+  },
+  {
+    "code" : "J01DE01",
+    "display" : "セフェピム（CFPM）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Cefepime"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "第4世代セフェム系（発熱性好中球減少症等）"
+    }]
+  },
+  {
+    "code" : "J01DH02",
+    "display" : "メロペネム（MEPM）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Meropenem"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "カルバペネム系（特定抗菌薬・届出対象）"
+    }]
+  },
+  {
+    "code" : "J01XA01",
+    "display" : "バンコマイシン（VCM）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Vancomycin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "グリコペプチド系（抗MRSA薬・TDM対象）"
+    }]
+  },
+  {
+    "code" : "J01XX08",
+    "display" : "リネゾリド（LZD）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Linezolid"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "オキサゾリジノン系（抗MRSA薬・VRE対象）"
+    }]
+  },
+  {
+    "code" : "J01XX09",
+    "display" : "ダプトマイシン（DAP）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Daptomycin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "リポペプチド系（抗MRSA薬）"
+    }]
+  },
+  {
+    "code" : "J01MA02",
+    "display" : "シプロフロキサシン（CPFX）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Ciprofloxacin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "ニューキノロン系"
+    }]
+  },
+  {
+    "code" : "J01MA12",
+    "display" : "レボフロキサシン（LVFX）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "14"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Levofloxacin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "ニューキノロン系"
+    }]
+  },
+  {
+    "code" : "J01FA10",
+    "display" : "アジスロマイシン（AZM）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "15"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Azithromycin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "マクロライド系"
+    }]
+  },
+  {
+    "code" : "J01EE01",
+    "display" : "スルファメトキサゾール・トリメトプリム（ST合剤）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "16"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Sulfamethoxazole/Trimethoprim"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "ニューモシスチス肺炎予防・治療等"
+    }]
+  },
+  {
+    "code" : "J02AC03",
+    "display" : "ボリコナゾール（VRCZ）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "17"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Voriconazole"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "トリアゾール系抗真菌薬（TDM対象）"
+    }]
+  },
+  {
+    "code" : "J02AX04",
+    "display" : "ミカファンギン（MCFG）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "18"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Micafungin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "キャンディン系抗真菌薬"
+    }]
+  }]
+}

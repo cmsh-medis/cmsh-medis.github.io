@@ -1,0 +1,21 @@
+{
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ImplementationGuide/cosmos-h.common.terminology",
+  "name" : "CosmosHCommonTerminologyDraftSample",
+  "title" : "COSMOS-H 共通領域 Terminology Draft Sample",
+  "description" : "COSMOS-H Common Terminology Draft Sample",
+  "ig-date" : "2026-12-02",
+  "status" : "draft",
+  "package-id" : "cosmos-h.common.terminology",
+  "ig-ver" : "0.1.0",
+  "date" : "Wed, 02 Dec, 2026 15:35:00 +0900",
+  "dateISO8601" : "2026-12-02T15:35:00+09:00",
+  "errs" : 32,
+  "warnings" : 200,
+  "hints" : 47,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1969637304
+}

@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-prefecture-jis-x0401"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-prefecture-jis-x0401</b></p><a name="cosmos-h-prefecture-jis-x0401"> </a><a name="hccosmos-h-prefecture-jis-x0401"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>カナ名称</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>略称</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>地方区分</td></tr><tr><td>column-h</td><td>column-h</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td><td><b>column-h</b></td></tr><tr><td style="white-space:nowrap">01<a name="cosmos-h-prefecture-jis-x0401-01"> </a></td><td>北海道</td><td>1</td><td>1</td><td>ホッカイドウ</td><td>北海道</td><td>北海道</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">02<a name="cosmos-h-prefecture-jis-x0401-02"> </a></td><td>青森県</td><td>2</td><td>1</td><td>アオモリケン</td><td>青森</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">03<a name="cosmos-h-prefecture-jis-x0401-03"> </a></td><td>岩手県</td><td>3</td><td>1</td><td>イワテケン</td><td>岩手</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">04<a name="cosmos-h-prefecture-jis-x0401-04"> </a></td><td>宮城県</td><td>4</td><td>1</td><td>ミヤギケン</td><td>宮城</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">05<a name="cosmos-h-prefecture-jis-x0401-05"> </a></td><td>秋田県</td><td>5</td><td>1</td><td>アキタケン</td><td>秋田</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">06<a name="cosmos-h-prefecture-jis-x0401-06"> </a></td><td>山形県</td><td>6</td><td>1</td><td>ヤマガタケン</td><td>山形</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">07<a name="cosmos-h-prefecture-jis-x0401-07"> </a></td><td>福島県</td><td>7</td><td>1</td><td>フクシマケン</td><td>福島</td><td>東北</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">08<a name="cosmos-h-prefecture-jis-x0401-08"> </a></td><td>茨城県</td><td>8</td><td>1</td><td>イバラキケン</td><td>茨城</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">09<a name="cosmos-h-prefecture-jis-x0401-09"> </a></td><td>栃木県</td><td>9</td><td>1</td><td>トチギケン</td><td>栃木</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">10<a name="cosmos-h-prefecture-jis-x0401-10"> </a></td><td>群馬県</td><td>10</td><td>1</td><td>グンマケン</td><td>群馬</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">11<a name="cosmos-h-prefecture-jis-x0401-11"> </a></td><td>埼玉県</td><td>11</td><td>1</td><td>サイタマケン</td><td>埼玉</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">12<a name="cosmos-h-prefecture-jis-x0401-12"> </a></td><td>千葉県</td><td>12</td><td>1</td><td>チバケン</td><td>千葉</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">13<a name="cosmos-h-prefecture-jis-x0401-13"> </a></td><td>東京都</td><td>13</td><td>1</td><td>トウキョウト</td><td>東京</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">14<a name="cosmos-h-prefecture-jis-x0401-14"> </a></td><td>神奈川県</td><td>14</td><td>1</td><td>カナガワケン</td><td>神奈川</td><td>関東</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">15<a name="cosmos-h-prefecture-jis-x0401-15"> </a></td><td>新潟県</td><td>15</td><td>1</td><td>ニイガタケン</td><td>新潟</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">16<a name="cosmos-h-prefecture-jis-x0401-16"> </a></td><td>富山県</td><td>16</td><td>1</td><td>トヤマケン</td><td>富山</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">17<a name="cosmos-h-prefecture-jis-x0401-17"> </a></td><td>石川県</td><td>17</td><td>1</td><td>イシカワケン</td><td>石川</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">18<a name="cosmos-h-prefecture-jis-x0401-18"> </a></td><td>福井県</td><td>18</td><td>1</td><td>フクイケン</td><td>福井</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">19<a name="cosmos-h-prefecture-jis-x0401-19"> </a></td><td>山梨県</td><td>19</td><td>1</td><td>ヤマナシケン</td><td>山梨</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">20<a name="cosmos-h-prefecture-jis-x0401-20"> </a></td><td>長野県</td><td>20</td><td>1</td><td>ナガノケン</td><td>長野</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">21<a name="cosmos-h-prefecture-jis-x0401-21"> </a></td><td>岐阜県</td><td>21</td><td>1</td><td>ギフケン</td><td>岐阜</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">22<a name="cosmos-h-prefecture-jis-x0401-22"> </a></td><td>静岡県</td><td>22</td><td>1</td><td>シズオカケン</td><td>静岡</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">23<a name="cosmos-h-prefecture-jis-x0401-23"> </a></td><td>愛知県</td><td>23</td><td>1</td><td>アイチケン</td><td>愛知</td><td>中部</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">24<a name="cosmos-h-prefecture-jis-x0401-24"> </a></td><td>三重県</td><td>24</td><td>1</td><td>ミエケン</td><td>三重</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">25<a name="cosmos-h-prefecture-jis-x0401-25"> </a></td><td>滋賀県</td><td>25</td><td>1</td><td>シガケン</td><td>滋賀</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">26<a name="cosmos-h-prefecture-jis-x0401-26"> </a></td><td>京都府</td><td>26</td><td>1</td><td>キョウトフ</td><td>京都</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">27<a name="cosmos-h-prefecture-jis-x0401-27"> </a></td><td>大阪府</td><td>27</td><td>1</td><td>オオサカフ</td><td>大阪</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">28<a name="cosmos-h-prefecture-jis-x0401-28"> </a></td><td>兵庫県</td><td>28</td><td>1</td><td>ヒョウゴケン</td><td>兵庫</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">29<a name="cosmos-h-prefecture-jis-x0401-29"> </a></td><td>奈良県</td><td>29</td><td>1</td><td>ナラケン</td><td>奈良</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">30<a name="cosmos-h-prefecture-jis-x0401-30"> </a></td><td>和歌山県</td><td>30</td><td>1</td><td>ワカヤマケン</td><td>和歌山</td><td>近畿</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">31<a name="cosmos-h-prefecture-jis-x0401-31"> </a></td><td>鳥取県</td><td>31</td><td>1</td><td>トットリケン</td><td>鳥取</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">32<a name="cosmos-h-prefecture-jis-x0401-32"> </a></td><td>島根県</td><td>32</td><td>1</td><td>シマネケン</td><td>島根</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">33<a name="cosmos-h-prefecture-jis-x0401-33"> </a></td><td>岡山県</td><td>33</td><td>1</td><td>オカヤマケン</td><td>岡山</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">34<a name="cosmos-h-prefecture-jis-x0401-34"> </a></td><td>広島県</td><td>34</td><td>1</td><td>ヒロシマケン</td><td>広島</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">35<a name="cosmos-h-prefecture-jis-x0401-35"> </a></td><td>山口県</td><td>35</td><td>1</td><td>ヤマグチケン</td><td>山口</td><td>中国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">36<a name="cosmos-h-prefecture-jis-x0401-36"> </a></td><td>徳島県</td><td>36</td><td>1</td><td>トクシマケン</td><td>徳島</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">37<a name="cosmos-h-prefecture-jis-x0401-37"> </a></td><td>香川県</td><td>37</td><td>1</td><td>カガワケン</td><td>香川</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">38<a name="cosmos-h-prefecture-jis-x0401-38"> </a></td><td>愛媛県</td><td>38</td><td>1</td><td>エヒメケン</td><td>愛媛</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">39<a name="cosmos-h-prefecture-jis-x0401-39"> </a></td><td>高知県</td><td>39</td><td>1</td><td>コウチケン</td><td>高知</td><td>四国</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">40<a name="cosmos-h-prefecture-jis-x0401-40"> </a></td><td>福岡県</td><td>40</td><td>1</td><td>フクオカケン</td><td>福岡</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">41<a name="cosmos-h-prefecture-jis-x0401-41"> </a></td><td>佐賀県</td><td>41</td><td>1</td><td>サガケン</td><td>佐賀</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">42<a name="cosmos-h-prefecture-jis-x0401-42"> </a></td><td>長崎県</td><td>42</td><td>1</td><td>ナガサキケン</td><td>長崎</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">43<a name="cosmos-h-prefecture-jis-x0401-43"> </a></td><td>熊本県</td><td>43</td><td>1</td><td>クマモトケン</td><td>熊本</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">44<a name="cosmos-h-prefecture-jis-x0401-44"> </a></td><td>大分県</td><td>44</td><td>1</td><td>オオイタケン</td><td>大分</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">45<a name="cosmos-h-prefecture-jis-x0401-45"> </a></td><td>宮崎県</td><td>45</td><td>1</td><td>ミヤザキケン</td><td>宮崎</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">46<a name="cosmos-h-prefecture-jis-x0401-46"> </a></td><td>鹿児島県</td><td>46</td><td>1</td><td>カゴシマケン</td><td>鹿児島</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr><tr><td style="white-space:nowrap">47<a name="cosmos-h-prefecture-jis-x0401-47"> </a></td><td>沖縄県</td><td>47</td><td>1</td><td>オキナワケン</td><td>沖縄</td><td>九州・沖縄</td><td>JIS X 0401 / レセプト電算都道府県コード共通</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHPrefectureJisX0401CS"/>
+  <title value="都道府県（JIS X 0401 / 厚生労働省レセプト電算 / FHIR JP Core）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="JIS X 0401（都道府県コード）および厚生労働省レセプト電算処理システム・FHIR JP Core に準拠した都道府県コードマスタ&#xA;出典（原資料記載）: JIS X 0401（都道府県コード）/ 厚生労働省 レセプト電算処理システム 都道府県コード / HL7 FHIR JP Core"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="47"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="カナ名称"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="略称"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="地方区分"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-h"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="01"/>
+    <display value="北海道"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ホッカイドウ"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="北海道"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="北海道"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="02"/>
+    <display value="青森県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="アオモリケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="青森"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="03"/>
+    <display value="岩手県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="イワテケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="岩手"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="04"/>
+    <display value="宮城県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ミヤギケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="宮城"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="05"/>
+    <display value="秋田県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="アキタケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="秋田"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="06"/>
+    <display value="山形県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ヤマガタケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="山形"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="07"/>
+    <display value="福島県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="フクシマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="福島"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="東北"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="08"/>
+    <display value="茨城県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="イバラキケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="茨城"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="09"/>
+    <display value="栃木県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="トチギケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="栃木"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="10"/>
+    <display value="群馬県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="グンマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="群馬"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="11"/>
+    <display value="埼玉県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="サイタマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="埼玉"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="12"/>
+    <display value="千葉県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="チバケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="千葉"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="13"/>
+    <display value="東京都"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="トウキョウト"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="東京"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="14"/>
+    <display value="神奈川県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="カナガワケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="神奈川"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="関東"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="15"/>
+    <display value="新潟県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ニイガタケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="新潟"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="16"/>
+    <display value="富山県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="トヤマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="富山"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="17"/>
+    <display value="石川県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="イシカワケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="石川"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="18"/>
+    <display value="福井県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="18"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="フクイケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="福井"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="19"/>
+    <display value="山梨県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="19"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ヤマナシケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="山梨"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="20"/>
+    <display value="長野県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="20"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ナガノケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="長野"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="21"/>
+    <display value="岐阜県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="21"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ギフケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="岐阜"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="22"/>
+    <display value="静岡県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="22"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="シズオカケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="静岡"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="23"/>
+    <display value="愛知県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="23"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="アイチケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="愛知"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中部"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="24"/>
+    <display value="三重県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="24"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ミエケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="三重"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="25"/>
+    <display value="滋賀県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="25"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="シガケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="滋賀"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="26"/>
+    <display value="京都府"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="26"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="キョウトフ"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="京都"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="27"/>
+    <display value="大阪府"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="27"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="オオサカフ"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="大阪"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="28"/>
+    <display value="兵庫県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="28"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ヒョウゴケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="兵庫"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="29"/>
+    <display value="奈良県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="29"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ナラケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="奈良"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="30"/>
+    <display value="和歌山県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="30"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ワカヤマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="和歌山"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="近畿"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="31"/>
+    <display value="鳥取県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="31"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="トットリケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="鳥取"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="32"/>
+    <display value="島根県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="32"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="シマネケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="島根"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="33"/>
+    <display value="岡山県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="33"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="オカヤマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="岡山"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="34"/>
+    <display value="広島県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="34"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ヒロシマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="広島"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="35"/>
+    <display value="山口県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="35"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ヤマグチケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="山口"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="中国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="36"/>
+    <display value="徳島県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="36"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="トクシマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="徳島"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="四国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="37"/>
+    <display value="香川県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="37"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="カガワケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="香川"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="四国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="38"/>
+    <display value="愛媛県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="38"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="エヒメケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="愛媛"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="四国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="39"/>
+    <display value="高知県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="39"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="コウチケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="高知"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="四国"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="40"/>
+    <display value="福岡県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="40"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="フクオカケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="福岡"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="41"/>
+    <display value="佐賀県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="41"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="サガケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="佐賀"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="42"/>
+    <display value="長崎県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="42"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ナガサキケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="長崎"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="43"/>
+    <display value="熊本県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="43"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="クマモトケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="熊本"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="44"/>
+    <display value="大分県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="44"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="オオイタケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="大分"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="45"/>
+    <display value="宮崎県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="45"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="ミヤザキケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="宮崎"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="46"/>
+    <display value="鹿児島県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="46"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="カゴシマケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="鹿児島"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="47"/>
+    <display value="沖縄県"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="47"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="オキナワケン"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="沖縄"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="九州・沖縄"/>
+    </property>
+    <property>
+      <code value="column-h"/>
+      <valueString value="JIS X 0401 / レセプト電算都道府県コード共通"/>
+    </property>
+  </concept>
+</CodeSystem>

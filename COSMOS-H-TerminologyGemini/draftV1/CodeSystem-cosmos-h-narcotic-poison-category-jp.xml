@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-narcotic-poison-category-jp"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-narcotic-poison-category-jp</b></p><a name="cosmos-h-narcotic-poison-category-jp"> </a><a name="hccosmos-h-narcotic-poison-category-jp"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>根拠法令・備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">0<a name="cosmos-h-narcotic-poison-category-jp-0"> </a></td><td>普通薬（規制区分なし）</td><td>1</td><td>1</td><td>Ordinary Drug</td><td>規制区分なし</td></tr><tr><td style="white-space:nowrap">1<a name="cosmos-h-narcotic-poison-category-jp-1"> </a></td><td>麻薬</td><td>2</td><td>1</td><td>Narcotic</td><td>麻薬及び向精神薬取締法（処方箋施用者免許番号等必須）</td></tr><tr><td style="white-space:nowrap">2<a name="cosmos-h-narcotic-poison-category-jp-2"> </a></td><td>毒薬</td><td>3</td><td>1</td><td>Poison</td><td>医薬品医療機器等法 第44条第1項（黒地に白枠白字表記）</td></tr><tr><td style="white-space:nowrap">3<a name="cosmos-h-narcotic-poison-category-jp-3"> </a></td><td>劇薬</td><td>4</td><td>1</td><td>Deleterious Drug</td><td>医薬品医療機器等法 第44条第2項（白地に赤枠赤字表記）</td></tr><tr><td style="white-space:nowrap">4<a name="cosmos-h-narcotic-poison-category-jp-4"> </a></td><td>向精神薬（第1種・第2種・第3種）</td><td>5</td><td>1</td><td>Psychotropic Drug</td><td>麻薬及び向精神薬取締法（投与日数制限対象）</td></tr><tr><td style="white-space:nowrap">5<a name="cosmos-h-narcotic-poison-category-jp-5"> </a></td><td>覚せい剤原料</td><td>6</td><td>1</td><td>Stimulant Raw Material</td><td>覚醒剤取締法（セレギリン等）</td></tr><tr><td style="white-space:nowrap">6<a name="cosmos-h-narcotic-poison-category-jp-6"> </a></td><td>習慣性医薬品</td><td>7</td><td>1</td><td>Habit-forming Drug</td><td>医薬品医療機器等法 第50条第11号</td></tr><tr><td style="white-space:nowrap">7<a name="cosmos-h-narcotic-poison-category-jp-7"> </a></td><td>特定生物由来製品</td><td>8</td><td>1</td><td>Specified Biological Product</td><td>医薬品医療機器等法 第2条第11項（記録20年保存対象）</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHNarcoticPoisonCategoryJpCS"/>
+  <title value="麻毒区分（医薬品医療機器等法・麻薬及び向精神薬取締法・覚醒剤取締法 / JAHIS 処方データ交換規約）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="薬機法および麻薬及び向精神薬取締法・覚醒剤取締法に基づく規制医薬品（麻薬・毒薬・劇薬・向精神薬・覚せい剤原料等）コードマスタ&#xA;出典（原資料記載）: 医薬品医療機器等法 / 麻薬及び向精神薬取締法 / 覚醒剤取締法 / JAHIS 処方・注射データ交換規約"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="8"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="根拠法令・備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="0"/>
+    <display value="普通薬（規制区分なし）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Ordinary Drug"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="規制区分なし"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="1"/>
+    <display value="麻薬"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Narcotic"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="麻薬及び向精神薬取締法（処方箋施用者免許番号等必須）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="毒薬"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Poison"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="医薬品医療機器等法 第44条第1項（黒地に白枠白字表記）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="劇薬"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Deleterious Drug"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="医薬品医療機器等法 第44条第2項（白地に赤枠赤字表記）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="向精神薬（第1種・第2種・第3種）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Psychotropic Drug"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="麻薬及び向精神薬取締法（投与日数制限対象）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="覚せい剤原料"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Stimulant Raw Material"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="覚醒剤取締法（セレギリン等）"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="6"/>
+    <display value="習慣性医薬品"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Habit-forming Drug"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="医薬品医療機器等法 第50条第11号"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="7"/>
+    <display value="特定生物由来製品"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Specified Biological Product"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="医薬品医療機器等法 第2条第11項（記録20年保存対象）"/>
+    </property>
+  </concept>
+</CodeSystem>

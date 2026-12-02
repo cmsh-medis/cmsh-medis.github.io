@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-order-priority-hl7-fhir"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-order-priority-hl7-fhir</b></p><a name="cosmos-h-order-priority-hl7-fhir"> </a><a name="hccosmos-h-order-priority-hl7-fhir"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>FHIR対応コード</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style="white-space:nowrap">R<a name="cosmos-h-order-priority-hl7-fhir-R"> </a></td><td>通常・定期（Routine）</td><td>1</td><td>1</td><td>Routine</td><td>routine</td><td>HL7 V2.5 表0027 (R) / FHIR RequestPriority (routine)</td></tr><tr><td style="white-space:nowrap">S<a name="cosmos-h-order-priority-hl7-fhir-S"> </a></td><td>至急・緊急（Stat / Immediate）</td><td>2</td><td>1</td><td>Stat / Immediate</td><td>stat</td><td>HL7 V2.5 表0027 (S) / FHIR RequestPriority (stat)</td></tr><tr><td style="white-space:nowrap">A<a name="cosmos-h-order-priority-hl7-fhir-A"> </a></td><td>可及的速やか（ASAP）</td><td>3</td><td>1</td><td>As soon as possible</td><td>asap</td><td>HL7 V2.5 表0027 (A) / FHIR RequestPriority (asap)</td></tr><tr><td style="white-space:nowrap">P<a name="cosmos-h-order-priority-hl7-fhir-P"> </a></td><td>術前（Preoperative）</td><td>4</td><td>1</td><td>Preoperative</td><td>urgent</td><td>HL7 V2.5 表0027 (P)</td></tr><tr><td style="white-space:nowrap">T<a name="cosmos-h-order-priority-hl7-fhir-T"> </a></td><td>時間指定（Timing critical）</td><td>5</td><td>1</td><td>Timing critical</td><td>urgent</td><td>HL7 V2.5 表0027 (T) / 負荷試験・採血時間指定等</td></tr><tr><td style="white-space:nowrap">C<a name="cosmos-h-order-priority-hl7-fhir-C"> </a></td><td>コールバック・結果電話連絡（Callback）</td><td>6</td><td>1</td><td>Callback</td><td>urgent</td><td>HL7 V2.5 表0027 (C)</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHOrderPriorityHl7FhirCS"/>
+  <title value="オーダ優先度（HL7 V2.5 表0027 Priority / HL7 FHIR RequestPriority / JAHIS）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="HL7 V2.5 表0027（TQ-6 優先度）および HL7 FHIR RequestPriority に準拠したオーダ優先度コードマスタ&#xA;出典（原資料記載）: HL7 V2.5 表0027 (Priority) / HL7 FHIR R4 ValueSet RequestPriority / JAHIS 検査オーダデータ交換規約"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="6"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="FHIR対応コード"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-g"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="R"/>
+    <display value="通常・定期（Routine）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Routine"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="routine"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (R) / FHIR RequestPriority (routine)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="S"/>
+    <display value="至急・緊急（Stat / Immediate）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Stat / Immediate"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="stat"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (S) / FHIR RequestPriority (stat)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="A"/>
+    <display value="可及的速やか（ASAP）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="As soon as possible"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="asap"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (A) / FHIR RequestPriority (asap)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="P"/>
+    <display value="術前（Preoperative）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Preoperative"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="urgent"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (P)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="T"/>
+    <display value="時間指定（Timing critical）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Timing critical"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="urgent"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (T) / 負荷試験・採血時間指定等"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="C"/>
+    <display value="コールバック・結果電話連絡（Callback）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Callback"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="urgent"/>
+    </property>
+    <property>
+      <code value="column-g"/>
+      <valueString value="HL7 V2.5 表0027 (C)"/>
+    </property>
+  </concept>
+</CodeSystem>

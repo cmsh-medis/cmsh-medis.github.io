@@ -1,0 +1,97 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-care-transition-destination-fhir"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-care-transition-destination-fhir</b></p><a name=\"cs-care-transition-destination-fhir\"> </a><a name=\"hccs-care-transition-destination-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">home<a name=\"cs-care-transition-destination-fhir-home\"> </a></td><td>Home</td><td>The patient was dicharged and has indicated that they are going to return home afterwards.</td></tr><tr><td style=\"white-space:nowrap\">alt-home<a name=\"cs-care-transition-destination-fhir-alt-home\"> </a></td><td>Alternative home</td><td>The patient was discharged and has indicated that they are going to return home afterwards, but not the patient's home - e.g. a family member's home.</td></tr><tr><td style=\"white-space:nowrap\">other-hcf<a name=\"cs-care-transition-destination-fhir-other-hcf\"> </a></td><td>Other healthcare facility</td><td>The patient was transferred to another healthcare facility.</td></tr><tr><td style=\"white-space:nowrap\">hosp<a name=\"cs-care-transition-destination-fhir-hosp\"> </a></td><td>Hospice</td><td>The patient has been discharged into palliative care.</td></tr><tr><td style=\"white-space:nowrap\">long<a name=\"cs-care-transition-destination-fhir-long\"> </a></td><td>Long-term care</td><td>The patient has been discharged into long-term care where is likely to be monitored through an ongoing episode-of-care.</td></tr><tr><td style=\"white-space:nowrap\">aadvice<a name=\"cs-care-transition-destination-fhir-aadvice\"> </a></td><td>Left against advice</td><td>The patient self discharged against medical advice.</td></tr><tr><td style=\"white-space:nowrap\">exp<a name=\"cs-care-transition-destination-fhir-exp\"> </a></td><td>Expired</td><td>The patient has deceased during this encounter.</td></tr><tr><td style=\"white-space:nowrap\">psy<a name=\"cs-care-transition-destination-fhir-psy\"> </a></td><td>Psychiatric hospital</td><td>The patient has been transferred to a psychiatric facility.</td></tr><tr><td style=\"white-space:nowrap\">rehab<a name=\"cs-care-transition-destination-fhir-rehab\"> </a></td><td>Rehabilitation</td><td>The patient was discharged and is to receive post acute care rehabilitation services.</td></tr><tr><td style=\"white-space:nowrap\">snf<a name=\"cs-care-transition-destination-fhir-snf\"> </a></td><td>Skilled nursing facility</td><td>The patient has been discharged to a skilled nursing facility for the patient to receive additional care.</td></tr><tr><td style=\"white-space:nowrap\">oth<a name=\"cs-care-transition-destination-fhir-oth\"> </a></td><td>Other</td><td>The discharge disposition has not otherwise defined.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHCareTransitionDestinationFhirCS"] ;
+  fhir:CodeSystem.title [ fhir:value "退院後の診療移行先区分：Discharge disposition"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：退院後の継続診療・療養移行先区分。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition\n\n出典の版・時点：1.0.1\n\n収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://terminology.hl7.org/CodeSystem-discharge-disposition.html\n配布元: https://terminology.hl7.org/package.tgz\n\n権利表示・利用条件：This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license\n\n備考情報：退院後の継続診療・療養移行先区分。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "11"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "home" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Home" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient was dicharged and has indicated that they are going to return home afterwards." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "alt-home" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alternative home" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient was discharged and has indicated that they are going to return home afterwards, but not the patient's home - e.g. a family member's home." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "other-hcf" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other healthcare facility" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient was transferred to another healthcare facility." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "hosp" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hospice" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been discharged into palliative care." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "long" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Long-term care" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been discharged into long-term care where is likely to be monitored through an ongoing episode-of-care." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "aadvice" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Left against advice" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient self discharged against medical advice." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "exp" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Expired" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has deceased during this encounter." ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "psy" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Psychiatric hospital" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been transferred to a psychiatric facility." ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "rehab" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rehabilitation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient was discharged and is to receive post acute care rehabilitation services." ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "snf" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Skilled nursing facility" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been discharged to a skilled nursing facility for the patient to receive additional care." ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "oth" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The discharge disposition has not otherwise defined." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

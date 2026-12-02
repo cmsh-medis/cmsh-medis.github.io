@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>モダリティ区分：JP Core Radiology Modality（DICOM） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.26"}
+    h3,h4,h5,h6{--heading-prefix:"2.26"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>モダリティ区分：JP Core Radiology Modality（DICOM）</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: モダリティ区分：JP Core Radiology Modality（DICOM）
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHModalityDicomJpcoreCS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。</p>
+
+<p>コード体系URI：http://dicom.nema.org/resources/ontology/DCM</p>
+
+<p>出典の版・時点：1.0.0</p>
+
+<p>収載範囲：JP Core Radiology Modality ValueSetの全明示コード</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz</p>
+
+<p>権利表示・利用条件：引用先の公開条件・利用条件を参照。</p>
+
+<p>備考情報：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul><li>This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)</li></ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-modality-dicom-jpcore"> </a><a name="hccs-modality-dicom-jpcore"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">AR<a name="cs-modality-dicom-jpcore-AR"> </a></td>
+<td>Autorefraction</td></tr>
+<tr><td style="white-space:nowrap">AU<a name="cs-modality-dicom-jpcore-AU"> </a></td>
+<td>Basic Voice Audio</td></tr>
+<tr><td style="white-space:nowrap">BDUS<a name="cs-modality-dicom-jpcore-BDUS"> </a></td>
+<td>Ultrasound Bone Densitometry</td></tr>
+<tr><td style="white-space:nowrap">BI<a name="cs-modality-dicom-jpcore-BI"> </a></td>
+<td>Biomagnetic Imaging</td></tr>
+<tr><td style="white-space:nowrap">BMD<a name="cs-modality-dicom-jpcore-BMD"> </a></td>
+<td>Bone Mineral Densitometry</td></tr>
+<tr><td style="white-space:nowrap">CR<a name="cs-modality-dicom-jpcore-CR"> </a></td>
+<td>Computed Radiography</td></tr>
+<tr><td style="white-space:nowrap">CT<a name="cs-modality-dicom-jpcore-CT"> </a></td>
+<td>Computed Tomography</td></tr>
+<tr><td style="white-space:nowrap">DG<a name="cs-modality-dicom-jpcore-DG"> </a></td>
+<td>Diaphanography</td></tr>
+<tr><td style="white-space:nowrap">DX<a name="cs-modality-dicom-jpcore-DX"> </a></td>
+<td>Digital Radiography</td></tr>
+<tr><td style="white-space:nowrap">ECG<a name="cs-modality-dicom-jpcore-ECG"> </a></td>
+<td>Electrocardiography</td></tr>
+<tr><td style="white-space:nowrap">EPS<a name="cs-modality-dicom-jpcore-EPS"> </a></td>
+<td>Cardiac Electrophysiology</td></tr>
+<tr><td style="white-space:nowrap">ES<a name="cs-modality-dicom-jpcore-ES"> </a></td>
+<td>Endoscopy</td></tr>
+<tr><td style="white-space:nowrap">GM<a name="cs-modality-dicom-jpcore-GM"> </a></td>
+<td>General Microscopy</td></tr>
+<tr><td style="white-space:nowrap">HC<a name="cs-modality-dicom-jpcore-HC"> </a></td>
+<td>Hard Copy</td></tr>
+<tr><td style="white-space:nowrap">HD<a name="cs-modality-dicom-jpcore-HD"> </a></td>
+<td>Hemodynamic Waveform</td></tr>
+<tr><td style="white-space:nowrap">IO<a name="cs-modality-dicom-jpcore-IO"> </a></td>
+<td>Intra-oral Radiography</td></tr>
+<tr><td style="white-space:nowrap">IVOCT<a name="cs-modality-dicom-jpcore-IVOCT"> </a></td>
+<td>Intravascular Optical Coherence Tomography</td></tr>
+<tr><td style="white-space:nowrap">IVUS<a name="cs-modality-dicom-jpcore-IVUS"> </a></td>
+<td>Intravascular Ultrasound</td></tr>
+<tr><td style="white-space:nowrap">KER<a name="cs-modality-dicom-jpcore-KER"> </a></td>
+<td>Keratometry</td></tr>
+<tr><td style="white-space:nowrap">KO<a name="cs-modality-dicom-jpcore-KO"> </a></td>
+<td>Key Object Selection</td></tr>
+<tr><td style="white-space:nowrap">LEN<a name="cs-modality-dicom-jpcore-LEN"> </a></td>
+<td>Lensometry</td></tr>
+<tr><td style="white-space:nowrap">LS<a name="cs-modality-dicom-jpcore-LS"> </a></td>
+<td>Laser Scan</td></tr>
+<tr><td style="white-space:nowrap">MG<a name="cs-modality-dicom-jpcore-MG"> </a></td>
+<td>Mammography</td></tr>
+<tr><td style="white-space:nowrap">MR<a name="cs-modality-dicom-jpcore-MR"> </a></td>
+<td>Magnetic Resonance</td></tr>
+<tr><td style="white-space:nowrap">NM<a name="cs-modality-dicom-jpcore-NM"> </a></td>
+<td>Nuclear Medicine</td></tr>
+<tr><td style="white-space:nowrap">OAM<a name="cs-modality-dicom-jpcore-OAM"> </a></td>
+<td>Ophthalmic Axial Measurements</td></tr>
+<tr><td style="white-space:nowrap">OCT<a name="cs-modality-dicom-jpcore-OCT"> </a></td>
+<td>Optical Coherence Tomography</td></tr>
+<tr><td style="white-space:nowrap">OP<a name="cs-modality-dicom-jpcore-OP"> </a></td>
+<td>Ophthalmic Photography</td></tr>
+<tr><td style="white-space:nowrap">OPM<a name="cs-modality-dicom-jpcore-OPM"> </a></td>
+<td>Ophthalmic Mapping</td></tr>
+<tr><td style="white-space:nowrap">OPT<a name="cs-modality-dicom-jpcore-OPT"> </a></td>
+<td>Ophthalmic Tomography</td></tr>
+<tr><td style="white-space:nowrap">OPV<a name="cs-modality-dicom-jpcore-OPV"> </a></td>
+<td>Ophthalmic Visual Field</td></tr>
+<tr><td style="white-space:nowrap">OSS<a name="cs-modality-dicom-jpcore-OSS"> </a></td>
+<td>Optical Surface Scanner</td></tr>
+<tr><td style="white-space:nowrap">OT<a name="cs-modality-dicom-jpcore-OT"> </a></td>
+<td>Other</td></tr>
+<tr><td style="white-space:nowrap">PR<a name="cs-modality-dicom-jpcore-PR"> </a></td>
+<td>Presentation State</td></tr>
+<tr><td style="white-space:nowrap">PT<a name="cs-modality-dicom-jpcore-PT"> </a></td>
+<td>Positron emission tomography</td></tr>
+<tr><td style="white-space:nowrap">PX<a name="cs-modality-dicom-jpcore-PX"> </a></td>
+<td>Panoramic X-Ray</td></tr>
+<tr><td style="white-space:nowrap">REG<a name="cs-modality-dicom-jpcore-REG"> </a></td>
+<td>Registration</td></tr>
+<tr><td style="white-space:nowrap">RF<a name="cs-modality-dicom-jpcore-RF"> </a></td>
+<td>Radiofluoroscopy</td></tr>
+<tr><td style="white-space:nowrap">RG<a name="cs-modality-dicom-jpcore-RG"> </a></td>
+<td>Radiographic imaging</td></tr>
+<tr><td style="white-space:nowrap">RTDOSE<a name="cs-modality-dicom-jpcore-RTDOSE"> </a></td>
+<td>RT Dose</td></tr>
+<tr><td style="white-space:nowrap">RTIMAGE<a name="cs-modality-dicom-jpcore-RTIMAGE"> </a></td>
+<td>RT Image</td></tr>
+<tr><td style="white-space:nowrap">RTPLAN<a name="cs-modality-dicom-jpcore-RTPLAN"> </a></td>
+<td>RT Plan</td></tr>
+<tr><td style="white-space:nowrap">RTRECORD<a name="cs-modality-dicom-jpcore-RTRECORD"> </a></td>
+<td>RT Treatment Record</td></tr>
+<tr><td style="white-space:nowrap">RTSTRUCT<a name="cs-modality-dicom-jpcore-RTSTRUCT"> </a></td>
+<td>RT Structure Set</td></tr>
+<tr><td style="white-space:nowrap">SEG<a name="cs-modality-dicom-jpcore-SEG"> </a></td>
+<td>Segmentation</td></tr>
+<tr><td style="white-space:nowrap">SM<a name="cs-modality-dicom-jpcore-SM"> </a></td>
+<td>Slide Microscopy</td></tr>
+<tr><td style="white-space:nowrap">SMR<a name="cs-modality-dicom-jpcore-SMR"> </a></td>
+<td>Stereometric Relationship</td></tr>
+<tr><td style="white-space:nowrap">SR<a name="cs-modality-dicom-jpcore-SR"> </a></td>
+<td>Structured Report Document</td></tr>
+<tr><td style="white-space:nowrap">SRF<a name="cs-modality-dicom-jpcore-SRF"> </a></td>
+<td>Subjective Refraction</td></tr>
+<tr><td style="white-space:nowrap">TG<a name="cs-modality-dicom-jpcore-TG"> </a></td>
+<td>Thermography</td></tr>
+<tr><td style="white-space:nowrap">US<a name="cs-modality-dicom-jpcore-US"> </a></td>
+<td>Ultrasound</td></tr>
+<tr><td style="white-space:nowrap">VA<a name="cs-modality-dicom-jpcore-VA"> </a></td>
+<td>Visual Acuity</td></tr>
+<tr><td style="white-space:nowrap">XA<a name="cs-modality-dicom-jpcore-XA"> </a></td>
+<td>X-Ray Angiography</td></tr>
+<tr><td style="white-space:nowrap">XC<a name="cs-modality-dicom-jpcore-XC"> </a></td>
+<td>External-camera Photography</td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

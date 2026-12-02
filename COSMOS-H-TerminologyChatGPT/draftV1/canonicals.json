@@ -1,0 +1,571 @@
+[{
+  "id" : "cs-abo-loinc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc",
+  "name" : "CosmosHAboLoincCS"
+},
+{
+  "id" : "cs-admission-discharge-event-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2",
+  "name" : "CosmosHAdmissionDischargeEventHl7v2CS"
+},
+{
+  "id" : "cs-admission-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir",
+  "name" : "CosmosHAdmissionStatusFhirCS"
+},
+{
+  "id" : "cs-admit-route-dpc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admit-route-dpc",
+  "name" : "CosmosHAdmitRouteDpcCS"
+},
+{
+  "id" : "cs-admit-source-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admit-source-fhir",
+  "name" : "CosmosHAdmitSourceFhirCS"
+},
+{
+  "id" : "cs-adt-movement-leave-event-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2",
+  "name" : "CosmosHAdtMovementLeaveEventHl7v2CS"
+},
+{
+  "id" : "cs-alcohol-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-hl7yn",
+  "name" : "CosmosHAlcoholHl7ynCS"
+},
+{
+  "id" : "cs-alcohol-type-jfagy",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy",
+  "name" : "CosmosHAlcoholTypeJfagyCS"
+},
+{
+  "id" : "cs-alive-deceased-jmix",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alive-deceased-jmix",
+  "name" : "CosmosHAliveDeceasedJmixCS"
+},
+{
+  "id" : "cs-ambulance-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-ambulance-hl7yn",
+  "name" : "CosmosHAmbulanceHl7ynCS"
+},
+{
+  "id" : "cs-appointment-priority-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-priority-hl7v2",
+  "name" : "CosmosHAppointmentPriorityHl7v2CS"
+},
+{
+  "id" : "cs-appointment-status",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status",
+  "name" : "CosmosHAppointmentStatusCS"
+},
+{
+  "id" : "cs-bed-status-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-bed-status-hl7v2",
+  "name" : "CosmosHBedStatusHl7v2CS"
+},
+{
+  "id" : "cs-bone-marrow-transplant-history-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-bone-marrow-transplant-history-hl7yn",
+  "name" : "CosmosHBoneMarrowTransplantHistoryHl7ynCS"
+},
+{
+  "id" : "cs-breastfeeding-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-breastfeeding-hl7yn",
+  "name" : "CosmosHBreastfeedingHl7ynCS"
+},
+{
+  "id" : "cs-care-delivery-form-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-delivery-form-hl7v2",
+  "name" : "CosmosHCareDeliveryFormHl7v2CS"
+},
+{
+  "id" : "cs-care-eligibility-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-eligibility-hl7yn",
+  "name" : "CosmosHCareEligibilityHl7ynCS"
+},
+{
+  "id" : "cs-care-grade",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade",
+  "name" : "CosmosHCareGradeCS"
+},
+{
+  "id" : "cs-care-transition-destination-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir",
+  "name" : "CosmosHCareTransitionDestinationFhirCS"
+},
+{
+  "id" : "cs-clinical-department-service",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-department-service",
+  "name" : "CosmosHClinicalDepartmentServiceCS"
+},
+{
+  "id" : "cs-clinical-specialty-eprescription",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription",
+  "name" : "CosmosHClinicalSpecialtyEprescriptionCS"
+},
+{
+  "id" : "cs-clinical-specialty-ssmix",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-ssmix",
+  "name" : "CosmosHClinicalSpecialtySsmixCS"
+},
+{
+  "id" : "cs-consciousness-jcs",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs",
+  "name" : "CosmosHConsciousnessJcsCS"
+},
+{
+  "id" : "cs-discharge-destination-dpc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-dpc",
+  "name" : "CosmosHDischargeDestinationDpcCS"
+},
+{
+  "id" : "cs-discharge-destination-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-fhir",
+  "name" : "CosmosHDischargeDestinationFhirCS"
+},
+{
+  "id" : "cs-discharge-disposition-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-disposition-fhir",
+  "name" : "CosmosHDischargeDispositionFhirCS"
+},
+{
+  "id" : "cs-discharge-outcome-dpc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-outcome-dpc",
+  "name" : "CosmosHDischargeOutcomeDpcCS"
+},
+{
+  "id" : "cs-first-repeat-visit-jmix",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-first-repeat-visit-jmix",
+  "name" : "CosmosHFirstRepeatVisitJmixCS"
+},
+{
+  "id" : "cs-gender-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir",
+  "name" : "CosmosHGenderFhirCS"
+},
+{
+  "id" : "cs-gender-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-hl7v2",
+  "name" : "CosmosHGenderHl7v2CS"
+},
+{
+  "id" : "cs-gender-jmix",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-jmix",
+  "name" : "CosmosHGenderJmixCS"
+},
+{
+  "id" : "cs-gender-receipt",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-receipt",
+  "name" : "CosmosHGenderReceiptCS"
+},
+{
+  "id" : "cs-implant-site-snomed",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed",
+  "name" : "CosmosHImplantSiteSnomedCS"
+},
+{
+  "id" : "cs-implant-type-jmdn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn",
+  "name" : "CosmosHImplantTypeJmdnCS"
+},
+{
+  "id" : "cs-infection-lab-jlac10",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac10",
+  "name" : "CosmosHInfectionLabJlac10CS"
+},
+{
+  "id" : "cs-infection-lab-jlac11",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac11",
+  "name" : "CosmosHInfectionLabJlac11CS"
+},
+{
+  "id" : "cs-inpatient-outpatient-jmix",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-inpatient-outpatient-jmix",
+  "name" : "CosmosHInpatientOutpatientJmixCS"
+},
+{
+  "id" : "cs-insurance-eprescription",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-insurance-eprescription",
+  "name" : "CosmosHInsuranceEprescriptionCS"
+},
+{
+  "id" : "cs-irregular-antibody-screen-loinc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-irregular-antibody-screen-loinc",
+  "name" : "CosmosHIrregularAntibodyScreenLoincCS"
+},
+{
+  "id" : "cs-lab-abnormal-flags",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags",
+  "name" : "CosmosHLabAbnormalFlagsCS"
+},
+{
+  "id" : "cs-lab-reception-task-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-reception-task-status-fhir",
+  "name" : "CosmosHLabReceptionTaskStatusFhirCS"
+},
+{
+  "id" : "cs-lab-result-value-type-hl70125",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125",
+  "name" : "CosmosHLabResultValueTypeHl70125CS"
+},
+{
+  "id" : "cs-lab-units-ucum",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum",
+  "name" : "CosmosHLabUnitsUcumCS"
+},
+{
+  "id" : "cs-language-bcp47",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47",
+  "name" : "CosmosHLanguageBcp47CS"
+},
+{
+  "id" : "cs-medical-license-jpcore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-license-jpcore",
+  "name" : "CosmosHMedicalLicenseJpcoreCS"
+},
+{
+  "id" : "cs-medical-profession-jpcore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore",
+  "name" : "CosmosHMedicalProfessionJpcoreCS"
+},
+{
+  "id" : "cs-mental-disability-grade",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-mental-disability-grade",
+  "name" : "CosmosHMentalDisabilityGradeCS"
+},
+{
+  "id" : "cs-modality-dicom-jpcore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore",
+  "name" : "CosmosHModalityDicomJpcoreCS"
+},
+{
+  "id" : "cs-modality-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2",
+  "name" : "CosmosHModalityHl7v2CS"
+},
+{
+  "id" : "cs-nationality-iso-alpha2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha2",
+  "name" : "CosmosHNationalityIsoAlpha2CS"
+},
+{
+  "id" : "cs-nationality-iso-alpha3",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-alpha3",
+  "name" : "CosmosHNationalityIsoAlpha3CS"
+},
+{
+  "id" : "cs-nationality-iso-numeric",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-numeric",
+  "name" : "CosmosHNationalityIsoNumericCS"
+},
+{
+  "id" : "cs-order-control-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2",
+  "name" : "CosmosHOrderControlHl7v2CS"
+},
+{
+  "id" : "cs-order-input-authorization-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-input-authorization-hl7v2",
+  "name" : "CosmosHOrderInputAuthorizationHl7v2CS"
+},
+{
+  "id" : "cs-order-priority-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-fhir",
+  "name" : "CosmosHOrderPriorityFhirCS"
+},
+{
+  "id" : "cs-order-priority-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2",
+  "name" : "CosmosHOrderPriorityHl7v2CS"
+},
+{
+  "id" : "cs-order-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-fhir",
+  "name" : "CosmosHOrderStatusFhirCS"
+},
+{
+  "id" : "cs-order-status-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-status-hl7v2",
+  "name" : "CosmosHOrderStatusHl7v2CS"
+},
+{
+  "id" : "cs-patient-class-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-class-hl7v2",
+  "name" : "CosmosHPatientClassHl7v2CS"
+},
+{
+  "id" : "cs-patient-outcome-hl70241",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-patient-outcome-hl70241",
+  "name" : "CosmosHPatientOutcomeHl70241CS"
+},
+{
+  "id" : "cs-physical-disability-grade",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-physical-disability-grade",
+  "name" : "CosmosHPhysicalDisabilityGradeCS"
+},
+{
+  "id" : "cs-prefecture-jpcore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-prefecture-jpcore",
+  "name" : "CosmosHPrefectureJpcoreCS"
+},
+{
+  "id" : "cs-radiation-exposure-history-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-radiation-exposure-history-hl7yn",
+  "name" : "CosmosHRadiationExposureHistoryHl7ynCS"
+},
+{
+  "id" : "cs-radiotherapy-history-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-radiotherapy-history-hl7yn",
+  "name" : "CosmosHRadiotherapyHistoryHl7ynCS"
+},
+{
+  "id" : "cs-reception-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir",
+  "name" : "CosmosHReceptionStatusFhirCS"
+},
+{
+  "id" : "cs-relationship-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2",
+  "name" : "CosmosHRelationshipHl7v2CS"
+},
+{
+  "id" : "cs-rhd-loinc",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-rhd-loinc",
+  "name" : "CosmosHRhdLoincCS"
+},
+{
+  "id" : "cs-scheduling-filler-status-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2",
+  "name" : "CosmosHSchedulingFillerStatusHl7v2CS"
+},
+{
+  "id" : "cs-smoking-history-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-history-hl7yn",
+  "name" : "CosmosHSmokingHistoryHl7ynCS"
+},
+{
+  "id" : "cs-smoking-snomed-uscore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore",
+  "name" : "CosmosHSmokingSnomedUscoreCS"
+},
+{
+  "id" : "cs-specified-material-receipt",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-specified-material-receipt",
+  "name" : "CosmosHSpecifiedMaterialReceiptCS"
+},
+{
+  "id" : "cs-target-microorganism-jpcore",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore",
+  "name" : "CosmosHTargetMicroorganismJpcoreCS"
+},
+{
+  "id" : "cs-test-execution-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-execution-status-fhir",
+  "name" : "CosmosHTestExecutionStatusFhirCS"
+},
+{
+  "id" : "cs-test-major-category-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-major-category-fhir",
+  "name" : "CosmosHTestMajorCategoryFhirCS"
+},
+{
+  "id" : "cs-test-minor-category-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-minor-category-hl7v2",
+  "name" : "CosmosHTestMinorCategoryHl7v2CS"
+},
+{
+  "id" : "cs-test-report-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir",
+  "name" : "CosmosHTestReportStatusFhirCS"
+},
+{
+  "id" : "cs-test-report-status-hl7v2",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2",
+  "name" : "CosmosHTestReportStatusHl7v2CS"
+},
+{
+  "id" : "cs-transfusion-adverse-reaction",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction",
+  "name" : "CosmosHTransfusionAdverseReactionCS"
+},
+{
+  "id" : "cs-transfusion-history-hl7yn",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-history-hl7yn",
+  "name" : "CosmosHTransfusionHistoryHl7ynCS"
+},
+{
+  "id" : "cs-visit-status-fhir",
+  "type" : "CodeSystem",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-visit-status-fhir",
+  "name" : "CosmosHVisitStatusFhirCS"
+},
+{
+  "id" : "cosmos-h.common.terminology",
+  "type" : "ImplementationGuide",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ImplementationGuide/cosmos-h.common.terminology",
+  "version" : "0.1.0",
+  "name" : "CosmosHCommonTerminologyDraftSample"
+},
+{
+  "id" : "vs-admission-discharge-event-hl7v2-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1",
+  "name" : "CosmosHAdmissionDischargeEventHl7v2VS1"
+},
+{
+  "id" : "vs-adt-movement-leave-event-hl7v2-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1",
+  "name" : "CosmosHAdtMovementLeaveEventHl7v2VS1"
+},
+{
+  "id" : "vs-alcohol-type-jfagy-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1",
+  "name" : "CosmosHAlcoholTypeJfagyVS1"
+},
+{
+  "id" : "vs-gender-hl7v2-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1",
+  "name" : "CosmosHGenderHl7v2VS1"
+},
+{
+  "id" : "vs-implant-type-jmdn-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1",
+  "name" : "CosmosHImplantTypeJmdnVS1"
+},
+{
+  "id" : "vs-lab-units-ucum-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-1",
+  "name" : "CosmosHLabUnitsUcumVS1"
+},
+{
+  "id" : "vs-lab-units-ucum-2",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-2",
+  "name" : "CosmosHLabUnitsUcumVS2"
+},
+{
+  "id" : "vs-lab-units-ucum-3",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-3",
+  "name" : "CosmosHLabUnitsUcumVS3"
+},
+{
+  "id" : "vs-lab-units-ucum-4",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-4",
+  "name" : "CosmosHLabUnitsUcumVS4"
+},
+{
+  "id" : "vs-lab-units-ucum-5",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-5",
+  "name" : "CosmosHLabUnitsUcumVS5"
+},
+{
+  "id" : "vs-lab-units-ucum-6",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-6",
+  "name" : "CosmosHLabUnitsUcumVS6"
+},
+{
+  "id" : "vs-lab-units-ucum-7",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-7",
+  "name" : "CosmosHLabUnitsUcumVS7"
+},
+{
+  "id" : "vs-lab-units-ucum-8",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8",
+  "name" : "CosmosHLabUnitsUcumVS8"
+},
+{
+  "id" : "vs-reception-status-fhir-1",
+  "type" : "ValueSet",
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1",
+  "name" : "CosmosHReceptionStatusFhirVS1"
+}]

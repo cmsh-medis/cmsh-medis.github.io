@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-examination-execution-status-ihe-fhir"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-examination-execution-status-ihe-fhir</b></p><a name="cosmos-h-examination-execution-status-ihe-fhir"> </a><a name="hccosmos-h-examination-execution-status-ihe-fhir"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-execution-status-ihe-fhir</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">SCHEDULED<a name="cosmos-h-examination-execution-status-ihe-fhir-SCHEDULED"> </a></td><td>実施予定（未実施）</td><td>1</td><td>1</td><td>Scheduled</td><td>IHE MPPS / HL7 FHIR ProcedureStatus (preparation)</td></tr><tr><td style="white-space:nowrap">IN_PROGRESS<a name="cosmos-h-examination-execution-status-ihe-fhir-IN_PROGRESS"> </a></td><td>検査実施中（測定中・撮像中）</td><td>2</td><td>1</td><td>In Progress</td><td>IHE MPPS In Progress / HL7 FHIR ProcedureStatus (in-progress)</td></tr><tr><td style="white-space:nowrap">ON_HOLD<a name="cosmos-h-examination-execution-status-ihe-fhir-ON_HOLD"> </a></td><td>一時中断</td><td>3</td><td>1</td><td>On Hold</td><td>HL7 FHIR ProcedureStatus (on-hold)</td></tr><tr><td style="white-space:nowrap">COMPLETED<a name="cosmos-h-examination-execution-status-ihe-fhir-COMPLETED"> </a></td><td>検査実施完了（撮像・測定完了）</td><td>4</td><td>1</td><td>Completed</td><td>IHE MPPS Completed / HL7 FHIR ProcedureStatus (completed)</td></tr><tr><td style="white-space:nowrap">DISCONTINUED<a name="cosmos-h-examination-execution-status-ihe-fhir-DISCONTINUED"> </a></td><td>検査中止（途中中止・実施不可）</td><td>5</td><td>1</td><td>Discontinued / Stopped</td><td>IHE MPPS Discontinued / HL7 FHIR ProcedureStatus (stopped)</td></tr><tr><td style="white-space:nowrap">NOT_DONE<a name="cosmos-h-examination-execution-status-ihe-fhir-NOT_DONE"> </a></td><td>未実施終了（患者拒否・状態不良等）</td><td>6</td><td>1</td><td>Not Done</td><td>HL7 FHIR ProcedureStatus (not-done)</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-examination-execution-status-ihe-fhir"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHExaminationExecutionStatusIheFhirCS"/>
+  <title value="検査実施状態（IHE MPPS / DICOM Modality Performed Procedure Step / HL7 FHIR ProcedureStatus）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="DICOM/IHE MPPS（Modality Performed Procedure Step）および HL7 FHIR ProcedureStatus に準拠した検査実施状態コードマスタ&#xA;出典（原資料記載）: DICOM PS3.4 MPPS / IHE Radiology Scheduled Workflow / HL7 FHIR R4 ValueSet ProcedureStatus"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="6"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="SCHEDULED"/>
+    <display value="実施予定（未実施）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Scheduled"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="IHE MPPS / HL7 FHIR ProcedureStatus (preparation)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IN_PROGRESS"/>
+    <display value="検査実施中（測定中・撮像中）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="In Progress"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="IHE MPPS In Progress / HL7 FHIR ProcedureStatus (in-progress)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ON_HOLD"/>
+    <display value="一時中断"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="On Hold"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 FHIR ProcedureStatus (on-hold)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="COMPLETED"/>
+    <display value="検査実施完了（撮像・測定完了）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Completed"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="IHE MPPS Completed / HL7 FHIR ProcedureStatus (completed)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="DISCONTINUED"/>
+    <display value="検査中止（途中中止・実施不可）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Discontinued / Stopped"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="IHE MPPS Discontinued / HL7 FHIR ProcedureStatus (stopped)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="NOT_DONE"/>
+    <display value="未実施終了（患者拒否・状態不良等）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Not Done"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 FHIR ProcedureStatus (not-done)"/>
+    </property>
+  </concept>
+</CodeSystem>

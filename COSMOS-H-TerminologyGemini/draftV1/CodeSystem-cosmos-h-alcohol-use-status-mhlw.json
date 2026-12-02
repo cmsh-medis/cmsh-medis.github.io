@@ -1,0 +1,261 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-alcohol-use-status-mhlw",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-alcohol-use-status-mhlw</b></p><a name=\"cosmos-h-alcohol-use-status-mhlw\"> </a><a name=\"hccosmos-h-alcohol-use-status-mhlw\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>SNOMED_CTコード</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-alcohol-use-status-mhlw-1\"> </a></td><td>毎日</td><td>1</td><td>1</td><td>Daily drinker</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（飲酒頻度） / SNOMED CT Current drinker</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-alcohol-use-status-mhlw-2\"> </a></td><td>週5〜6日</td><td>2</td><td>1</td><td>5-6 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cosmos-h-alcohol-use-status-mhlw-3\"> </a></td><td>週3〜4日</td><td>3</td><td>1</td><td>3-4 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"cosmos-h-alcohol-use-status-mhlw-4\"> </a></td><td>週1〜2日</td><td>4</td><td>1</td><td>1-2 days a week</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"cosmos-h-alcohol-use-status-mhlw-5\"> </a></td><td>月に1〜3日</td><td>5</td><td>1</td><td>1-3 days a month</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"cosmos-h-alcohol-use-status-mhlw-6\"> </a></td><td>月に1日未満</td><td>6</td><td>1</td><td>Less than once a month</td><td>219006</td><td>厚生労働省 特定健診質問票 問18（令和6年度改定）</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"cosmos-h-alcohol-use-status-mhlw-7\"> </a></td><td>飲まない（飲めない）</td><td>7</td><td>1</td><td>Non-drinker</td><td>105542008</td><td>厚生労働省 特定健診質問票 問18 / SNOMED CT Current non-drinker</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"cosmos-h-alcohol-use-status-mhlw-8\"> </a></td><td>以前は飲んでいたが、やめた（過去飲酒）</td><td>8</td><td>1</td><td>Ex-drinker</td><td>82581004</td><td>厚生労働省 特定健診質問票 問18 / SNOMED CT Ex-drinker</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"cosmos-h-alcohol-use-status-mhlw-9\"> </a></td><td>不明</td><td>9</td><td>1</td><td>Unknown</td><td>261665006</td><td>医療情報システム拡張コード（SNOMED CT Unknown）</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw",
+  "version" : "0.1.0",
+  "name" : "CosmosHAlcoholUseStatusMhlwCS",
+  "title" : "飲酒（厚生労働省 特定健康診査標準質問票）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "厚生労働省 特定健康診査・特定保健指導 標準的な質問票（飲酒頻度）準拠した飲酒状況コードマスタ\n出典（原資料記載）: 厚生労働省 特定健康診査・特定保健指導 標準的な質問票",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 9,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "SNOMED_CTコード",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "1",
+    "display" : "毎日",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Daily drinker"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（飲酒頻度） / SNOMED CT Current drinker"
+    }]
+  },
+  {
+    "code" : "2",
+    "display" : "週5〜6日",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "5-6 days a week"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（令和6年度改定）"
+    }]
+  },
+  {
+    "code" : "3",
+    "display" : "週3〜4日",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "3-4 days a week"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（令和6年度改定）"
+    }]
+  },
+  {
+    "code" : "4",
+    "display" : "週1〜2日",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "1-2 days a week"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（令和6年度改定）"
+    }]
+  },
+  {
+    "code" : "5",
+    "display" : "月に1〜3日",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "1-3 days a month"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（令和6年度改定）"
+    }]
+  },
+  {
+    "code" : "6",
+    "display" : "月に1日未満",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Less than once a month"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "219006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18（令和6年度改定）"
+    }]
+  },
+  {
+    "code" : "7",
+    "display" : "飲まない（飲めない）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Non-drinker"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "105542008"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18 / SNOMED CT Current non-drinker"
+    }]
+  },
+  {
+    "code" : "8",
+    "display" : "以前は飲んでいたが、やめた（過去飲酒）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Ex-drinker"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "82581004"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "厚生労働省 特定健診質問票 問18 / SNOMED CT Ex-drinker"
+    }]
+  },
+  {
+    "code" : "9",
+    "display" : "不明",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "261665006"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "医療情報システム拡張コード（SNOMED CT Unknown）"
+    }]
+  }]
+}

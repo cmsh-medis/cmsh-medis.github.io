@@ -1,0 +1,765 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-language-bcp47",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-language-bcp47</b></p><a name=\"cosmos-h-language-bcp47\"> </a><a name=\"hccosmos-h-language-bcp47\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>ISO639-2(3文字)</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>英語表記</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">ja<a name=\"cosmos-h-language-bcp47-ja\"> </a></td><td>日本語</td><td>1</td><td>1</td><td>jpn</td><td>Japanese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">en<a name=\"cosmos-h-language-bcp47-en\"> </a></td><td>英語</td><td>2</td><td>1</td><td>eng</td><td>English</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">zh<a name=\"cosmos-h-language-bcp47-zh\"> </a></td><td>中国語</td><td>3</td><td>1</td><td>zho</td><td>Chinese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">zh-Hans<a name=\"cosmos-h-language-bcp47-zh-Hans\"> </a></td><td>中国語（簡体字）</td><td>4</td><td>1</td><td>zho</td><td>Chinese (Simplified)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">zh-Hant<a name=\"cosmos-h-language-bcp47-zh-Hant\"> </a></td><td>中国語（繁体字）</td><td>5</td><td>1</td><td>zho</td><td>Chinese (Traditional)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ko<a name=\"cosmos-h-language-bcp47-ko\"> </a></td><td>韓国語</td><td>6</td><td>1</td><td>kor</td><td>Korean</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">vi<a name=\"cosmos-h-language-bcp47-vi\"> </a></td><td>ベトナム語</td><td>7</td><td>1</td><td>vie</td><td>Vietnamese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">tl<a name=\"cosmos-h-language-bcp47-tl\"> </a></td><td>タガログ語（フィリピン語）</td><td>8</td><td>1</td><td>tgl</td><td>Tagalog</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">pt<a name=\"cosmos-h-language-bcp47-pt\"> </a></td><td>ポルトガル語</td><td>9</td><td>1</td><td>por</td><td>Portuguese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">es<a name=\"cosmos-h-language-bcp47-es\"> </a></td><td>スペイン語</td><td>10</td><td>1</td><td>spa</td><td>Spanish</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ne<a name=\"cosmos-h-language-bcp47-ne\"> </a></td><td>ネパール語</td><td>11</td><td>1</td><td>nep</td><td>Nepali</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">id<a name=\"cosmos-h-language-bcp47-id\"> </a></td><td>インドネシア語</td><td>12</td><td>1</td><td>ind</td><td>Indonesian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">th<a name=\"cosmos-h-language-bcp47-th\"> </a></td><td>タイ語</td><td>13</td><td>1</td><td>tha</td><td>Thai</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">hi<a name=\"cosmos-h-language-bcp47-hi\"> </a></td><td>ヒンディー語</td><td>14</td><td>1</td><td>hin</td><td>Hindi</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">my<a name=\"cosmos-h-language-bcp47-my\"> </a></td><td>ビルマ語（ミャンマー語）</td><td>15</td><td>1</td><td>mya</td><td>Burmese</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">fr<a name=\"cosmos-h-language-bcp47-fr\"> </a></td><td>フランス語</td><td>16</td><td>1</td><td>fra</td><td>French</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">de<a name=\"cosmos-h-language-bcp47-de\"> </a></td><td>ドイツ語</td><td>17</td><td>1</td><td>deu</td><td>German</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ru<a name=\"cosmos-h-language-bcp47-ru\"> </a></td><td>ロシア語</td><td>18</td><td>1</td><td>rus</td><td>Russian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ar<a name=\"cosmos-h-language-bcp47-ar\"> </a></td><td>アラビア語</td><td>19</td><td>1</td><td>ara</td><td>Arabic</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">it<a name=\"cosmos-h-language-bcp47-it\"> </a></td><td>イタリア語</td><td>20</td><td>1</td><td>ita</td><td>Italian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ms<a name=\"cosmos-h-language-bcp47-ms\"> </a></td><td>マレー語</td><td>21</td><td>1</td><td>msa</td><td>Malay</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">km<a name=\"cosmos-h-language-bcp47-km\"> </a></td><td>クメール語</td><td>22</td><td>1</td><td>khm</td><td>Central Khmer</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">mn<a name=\"cosmos-h-language-bcp47-mn\"> </a></td><td>モンゴル語</td><td>23</td><td>1</td><td>mon</td><td>Mongolian</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">bn<a name=\"cosmos-h-language-bcp47-bn\"> </a></td><td>ベンガル語</td><td>24</td><td>1</td><td>ben</td><td>Bengali</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">si<a name=\"cosmos-h-language-bcp47-si\"> </a></td><td>シンハラ語</td><td>25</td><td>1</td><td>sin</td><td>Sinhala</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ur<a name=\"cosmos-h-language-bcp47-ur\"> </a></td><td>ウルドゥー語</td><td>26</td><td>1</td><td>urd</td><td>Urdu</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">tr<a name=\"cosmos-h-language-bcp47-tr\"> </a></td><td>トルコ語</td><td>27</td><td>1</td><td>tur</td><td>Turkish</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">ja-JP<a name=\"cosmos-h-language-bcp47-ja-JP\"> </a></td><td>日本語（日本）</td><td>28</td><td>1</td><td>jpn</td><td>Japanese (Japan)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">en-US<a name=\"cosmos-h-language-bcp47-en-US\"> </a></td><td>英語（米国）</td><td>29</td><td>1</td><td>eng</td><td>English (United States)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr><tr><td style=\"white-space:nowrap\">en-GB<a name=\"cosmos-h-language-bcp47-en-GB\"> </a></td><td>英語（英国）</td><td>30</td><td>1</td><td>eng</td><td>English (United Kingdom)</td><td>IETF BCP 47 / ISO 639-1 準拠</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47",
+  "version" : "0.1.0",
+  "name" : "CosmosHLanguageBcp47CS",
+  "title" : "使用言語（BCP 47 / ISO 639-1 / HL7 FHIR）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "IETF BCP 47（ISO 639-1）および HL7 FHIR R4 CommonLanguages に準拠した使用言語コードマスタ\n出典（原資料記載）: IETF BCP 47 (urn:ietf:bcp:47) / ISO 639-1 / JIS X 0412 / HL7 FHIR ValueSet CommonLanguages",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 30,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "ISO639-2(3文字)",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "ja",
+    "display" : "日本語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "jpn"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Japanese"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "en",
+    "display" : "英語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "eng"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "English"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "zh",
+    "display" : "中国語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "zho"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Chinese"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "zh-Hans",
+    "display" : "中国語（簡体字）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "zho"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Chinese (Simplified)"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "zh-Hant",
+    "display" : "中国語（繁体字）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "zho"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Chinese (Traditional)"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ko",
+    "display" : "韓国語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "6"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "kor"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Korean"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "vi",
+    "display" : "ベトナム語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "7"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "vie"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Vietnamese"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "tl",
+    "display" : "タガログ語（フィリピン語）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "8"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "tgl"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Tagalog"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "pt",
+    "display" : "ポルトガル語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "9"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "por"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Portuguese"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "es",
+    "display" : "スペイン語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "10"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "spa"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Spanish"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ne",
+    "display" : "ネパール語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "11"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "nep"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Nepali"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "id",
+    "display" : "インドネシア語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "12"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ind"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Indonesian"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "th",
+    "display" : "タイ語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "13"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "tha"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Thai"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "hi",
+    "display" : "ヒンディー語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "14"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "hin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Hindi"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "my",
+    "display" : "ビルマ語（ミャンマー語）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "15"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "mya"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Burmese"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "fr",
+    "display" : "フランス語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "16"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "fra"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "French"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "de",
+    "display" : "ドイツ語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "17"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "deu"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "German"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ru",
+    "display" : "ロシア語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "18"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "rus"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Russian"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ar",
+    "display" : "アラビア語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "19"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ara"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Arabic"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "it",
+    "display" : "イタリア語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "20"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ita"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Italian"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ms",
+    "display" : "マレー語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "21"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "msa"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Malay"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "km",
+    "display" : "クメール語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "22"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "khm"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Central Khmer"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "mn",
+    "display" : "モンゴル語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "23"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "mon"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Mongolian"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "bn",
+    "display" : "ベンガル語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "24"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "ben"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Bengali"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "si",
+    "display" : "シンハラ語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "25"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "sin"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Sinhala"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ur",
+    "display" : "ウルドゥー語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "26"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "urd"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Urdu"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "tr",
+    "display" : "トルコ語",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "27"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "tur"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Turkish"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "ja-JP",
+    "display" : "日本語（日本）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "28"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "jpn"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "Japanese (Japan)"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "en-US",
+    "display" : "英語（米国）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "29"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "eng"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "English (United States)"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  },
+  {
+    "code" : "en-GB",
+    "display" : "英語（英国）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "30"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "eng"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "English (United Kingdom)"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "IETF BCP 47 / ISO 639-1 準拠"
+    }]
+  }]
+}

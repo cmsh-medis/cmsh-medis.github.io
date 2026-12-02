@@ -1,0 +1,82 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-consciousness-jcs"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-consciousness-jcs</b></p><a name=\"cs-consciousness-jcs\"> </a><a name=\"hccs-consciousness-jcs\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">0<a name=\"cs-consciousness-jcs-0\"> </a></td><td>意識障害なし</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cs-consciousness-jcs-1\"> </a></td><td>清明とはいえない</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cs-consciousness-jcs-2\"> </a></td><td>見当識障害あり</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cs-consciousness-jcs-3\"> </a></td><td>名前、生年月日が言えない</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"cs-consciousness-jcs-10\"> </a></td><td>呼びかけで容易に開眼する</td></tr><tr><td style=\"white-space:nowrap\">20<a name=\"cs-consciousness-jcs-20\"> </a></td><td>痛み刺激で開眼する</td></tr><tr><td style=\"white-space:nowrap\">30<a name=\"cs-consciousness-jcs-30\"> </a></td><td>かろうじて開眼する</td></tr><tr><td style=\"white-space:nowrap\">100<a name=\"cs-consciousness-jcs-100\"> </a></td><td>払いのける動作をする</td></tr><tr><td style=\"white-space:nowrap\">200<a name=\"cs-consciousness-jcs-200\"> </a></td><td>手足を少し動かしたり顔をしかめたりする（除脳硬直を含む）</td></tr><tr><td style=\"white-space:nowrap\">300<a name=\"cs-consciousness-jcs-300\"> </a></td><td>まったく動かない</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHConsciousnessJcsCS"] ;
+  fhir:CodeSystem.title [ fhir:value "意識レベル：Japan Coma Scale（JCS）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026年度・2026-03-25版\n\n収載範囲：JCS数値本体10値。付記R/I/Aの組合せ文字列は未列挙。\n\n引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "10"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "0" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "意識障害なし" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "清明とはいえない" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "見当識障害あり" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "名前、生年月日が言えない" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "呼びかけで容易に開眼する" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "痛み刺激で開眼する" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "かろうじて開眼する" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "払いのける動作をする" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "手足を少し動かしたり顔をしかめたりする（除脳硬直を含む）" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "まったく動かない" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

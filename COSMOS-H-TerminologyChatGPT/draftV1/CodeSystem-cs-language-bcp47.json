@@ -1,0 +1,253 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-language-bcp47",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-language-bcp47</b></p><a name=\"cs-language-bcp47\"> </a><a name=\"hccs-language-bcp47\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">ar<a name=\"cs-language-bcp47-ar\"> </a></td><td>Arabic</td></tr><tr><td style=\"white-space:nowrap\">bn<a name=\"cs-language-bcp47-bn\"> </a></td><td>Bengali</td></tr><tr><td style=\"white-space:nowrap\">cs<a name=\"cs-language-bcp47-cs\"> </a></td><td>Czech</td></tr><tr><td style=\"white-space:nowrap\">da<a name=\"cs-language-bcp47-da\"> </a></td><td>Danish</td></tr><tr><td style=\"white-space:nowrap\">de<a name=\"cs-language-bcp47-de\"> </a></td><td>German</td></tr><tr><td style=\"white-space:nowrap\">de-AT<a name=\"cs-language-bcp47-de-AT\"> </a></td><td>German (Austria)</td></tr><tr><td style=\"white-space:nowrap\">de-CH<a name=\"cs-language-bcp47-de-CH\"> </a></td><td>German (Switzerland)</td></tr><tr><td style=\"white-space:nowrap\">de-DE<a name=\"cs-language-bcp47-de-DE\"> </a></td><td>German (Germany)</td></tr><tr><td style=\"white-space:nowrap\">el<a name=\"cs-language-bcp47-el\"> </a></td><td>Greek</td></tr><tr><td style=\"white-space:nowrap\">en<a name=\"cs-language-bcp47-en\"> </a></td><td>English</td></tr><tr><td style=\"white-space:nowrap\">en-AU<a name=\"cs-language-bcp47-en-AU\"> </a></td><td>English (Australia)</td></tr><tr><td style=\"white-space:nowrap\">en-CA<a name=\"cs-language-bcp47-en-CA\"> </a></td><td>English (Canada)</td></tr><tr><td style=\"white-space:nowrap\">en-GB<a name=\"cs-language-bcp47-en-GB\"> </a></td><td>English (Great Britain)</td></tr><tr><td style=\"white-space:nowrap\">en-IN<a name=\"cs-language-bcp47-en-IN\"> </a></td><td>English (India)</td></tr><tr><td style=\"white-space:nowrap\">en-NZ<a name=\"cs-language-bcp47-en-NZ\"> </a></td><td>English (New Zeland)</td></tr><tr><td style=\"white-space:nowrap\">en-SG<a name=\"cs-language-bcp47-en-SG\"> </a></td><td>English (Singapore)</td></tr><tr><td style=\"white-space:nowrap\">en-US<a name=\"cs-language-bcp47-en-US\"> </a></td><td>English (United States)</td></tr><tr><td style=\"white-space:nowrap\">es<a name=\"cs-language-bcp47-es\"> </a></td><td>Spanish</td></tr><tr><td style=\"white-space:nowrap\">es-AR<a name=\"cs-language-bcp47-es-AR\"> </a></td><td>Spanish (Argentina)</td></tr><tr><td style=\"white-space:nowrap\">es-ES<a name=\"cs-language-bcp47-es-ES\"> </a></td><td>Spanish (Spain)</td></tr><tr><td style=\"white-space:nowrap\">es-UY<a name=\"cs-language-bcp47-es-UY\"> </a></td><td>Spanish (Uruguay)</td></tr><tr><td style=\"white-space:nowrap\">fi<a name=\"cs-language-bcp47-fi\"> </a></td><td>Finnish</td></tr><tr><td style=\"white-space:nowrap\">fr<a name=\"cs-language-bcp47-fr\"> </a></td><td>French</td></tr><tr><td style=\"white-space:nowrap\">fr-BE<a name=\"cs-language-bcp47-fr-BE\"> </a></td><td>French (Belgium)</td></tr><tr><td style=\"white-space:nowrap\">fr-CH<a name=\"cs-language-bcp47-fr-CH\"> </a></td><td>French (Switzerland)</td></tr><tr><td style=\"white-space:nowrap\">fr-FR<a name=\"cs-language-bcp47-fr-FR\"> </a></td><td>French (France)</td></tr><tr><td style=\"white-space:nowrap\">fy<a name=\"cs-language-bcp47-fy\"> </a></td><td>Frysian</td></tr><tr><td style=\"white-space:nowrap\">fy-NL<a name=\"cs-language-bcp47-fy-NL\"> </a></td><td>Frysian (Netherlands)</td></tr><tr><td style=\"white-space:nowrap\">hi<a name=\"cs-language-bcp47-hi\"> </a></td><td>Hindi</td></tr><tr><td style=\"white-space:nowrap\">hr<a name=\"cs-language-bcp47-hr\"> </a></td><td>Croatian</td></tr><tr><td style=\"white-space:nowrap\">it<a name=\"cs-language-bcp47-it\"> </a></td><td>Italian</td></tr><tr><td style=\"white-space:nowrap\">it-CH<a name=\"cs-language-bcp47-it-CH\"> </a></td><td>Italian (Switzerland)</td></tr><tr><td style=\"white-space:nowrap\">it-IT<a name=\"cs-language-bcp47-it-IT\"> </a></td><td>Italian (Italy)</td></tr><tr><td style=\"white-space:nowrap\">ja<a name=\"cs-language-bcp47-ja\"> </a></td><td>Japanese</td></tr><tr><td style=\"white-space:nowrap\">ja-JP<a name=\"cs-language-bcp47-ja-JP\"> </a></td><td>Japanese(Japan)</td></tr><tr><td style=\"white-space:nowrap\">ko<a name=\"cs-language-bcp47-ko\"> </a></td><td>Korean</td></tr><tr><td style=\"white-space:nowrap\">nl<a name=\"cs-language-bcp47-nl\"> </a></td><td>Dutch</td></tr><tr><td style=\"white-space:nowrap\">nl-BE<a name=\"cs-language-bcp47-nl-BE\"> </a></td><td>Dutch (Belgium)</td></tr><tr><td style=\"white-space:nowrap\">nl-NL<a name=\"cs-language-bcp47-nl-NL\"> </a></td><td>Dutch (Netherlands)</td></tr><tr><td style=\"white-space:nowrap\">no<a name=\"cs-language-bcp47-no\"> </a></td><td>Norwegian</td></tr><tr><td style=\"white-space:nowrap\">no-NO<a name=\"cs-language-bcp47-no-NO\"> </a></td><td>Norwegian (Norway)</td></tr><tr><td style=\"white-space:nowrap\">pa<a name=\"cs-language-bcp47-pa\"> </a></td><td>Punjabi</td></tr><tr><td style=\"white-space:nowrap\">pl<a name=\"cs-language-bcp47-pl\"> </a></td><td>Polish</td></tr><tr><td style=\"white-space:nowrap\">pt<a name=\"cs-language-bcp47-pt\"> </a></td><td>Portuguese</td></tr><tr><td style=\"white-space:nowrap\">pt-BR<a name=\"cs-language-bcp47-pt-BR\"> </a></td><td>Portuguese (Brazil)</td></tr><tr><td style=\"white-space:nowrap\">ru<a name=\"cs-language-bcp47-ru\"> </a></td><td>Russian</td></tr><tr><td style=\"white-space:nowrap\">ru-RU<a name=\"cs-language-bcp47-ru-RU\"> </a></td><td>Russian (Russia)</td></tr><tr><td style=\"white-space:nowrap\">sr<a name=\"cs-language-bcp47-sr\"> </a></td><td>Serbian</td></tr><tr><td style=\"white-space:nowrap\">sr-RS<a name=\"cs-language-bcp47-sr-RS\"> </a></td><td>Serbian (Serbia)</td></tr><tr><td style=\"white-space:nowrap\">sv<a name=\"cs-language-bcp47-sv\"> </a></td><td>Swedish</td></tr><tr><td style=\"white-space:nowrap\">sv-SE<a name=\"cs-language-bcp47-sv-SE\"> </a></td><td>Swedish (Sweden)</td></tr><tr><td style=\"white-space:nowrap\">te<a name=\"cs-language-bcp47-te\"> </a></td><td>Telegu</td></tr><tr><td style=\"white-space:nowrap\">zh<a name=\"cs-language-bcp47-zh\"> </a></td><td>Chinese</td></tr><tr><td style=\"white-space:nowrap\">zh-CN<a name=\"cs-language-bcp47-zh-CN\"> </a></td><td>Chinese (China)</td></tr><tr><td style=\"white-space:nowrap\">zh-HK<a name=\"cs-language-bcp47-zh-HK\"> </a></td><td>Chinese (Hong Kong)</td></tr><tr><td style=\"white-space:nowrap\">zh-SG<a name=\"cs-language-bcp47-zh-SG\"> </a></td><td>Chinese (Singapore)</td></tr><tr><td style=\"white-space:nowrap\">zh-TW<a name=\"cs-language-bcp47-zh-TW\"> </a></td><td>Chinese (Taiwan)</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47",
+  "name" : "CosmosHLanguageBcp47CS",
+  "title" : "使用言語：urn:ietf:bcp:47 Lanuage CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。\n\nコード体系URI：urn:ietf:bcp:47\n\n出典の版・時点：2.0.1\n\n収載範囲：urn:ietf:bcp:47 Lanuage CodeSystem\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会\n\n備考情報：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 57,
+  "concept" : [{
+    "code" : "ar",
+    "display" : "Arabic"
+  },
+  {
+    "code" : "bn",
+    "display" : "Bengali"
+  },
+  {
+    "code" : "cs",
+    "display" : "Czech"
+  },
+  {
+    "code" : "da",
+    "display" : "Danish"
+  },
+  {
+    "code" : "de",
+    "display" : "German"
+  },
+  {
+    "code" : "de-AT",
+    "display" : "German (Austria)"
+  },
+  {
+    "code" : "de-CH",
+    "display" : "German (Switzerland)"
+  },
+  {
+    "code" : "de-DE",
+    "display" : "German (Germany)"
+  },
+  {
+    "code" : "el",
+    "display" : "Greek"
+  },
+  {
+    "code" : "en",
+    "display" : "English"
+  },
+  {
+    "code" : "en-AU",
+    "display" : "English (Australia)"
+  },
+  {
+    "code" : "en-CA",
+    "display" : "English (Canada)"
+  },
+  {
+    "code" : "en-GB",
+    "display" : "English (Great Britain)"
+  },
+  {
+    "code" : "en-IN",
+    "display" : "English (India)"
+  },
+  {
+    "code" : "en-NZ",
+    "display" : "English (New Zeland)"
+  },
+  {
+    "code" : "en-SG",
+    "display" : "English (Singapore)"
+  },
+  {
+    "code" : "en-US",
+    "display" : "English (United States)"
+  },
+  {
+    "code" : "es",
+    "display" : "Spanish"
+  },
+  {
+    "code" : "es-AR",
+    "display" : "Spanish (Argentina)"
+  },
+  {
+    "code" : "es-ES",
+    "display" : "Spanish (Spain)"
+  },
+  {
+    "code" : "es-UY",
+    "display" : "Spanish (Uruguay)"
+  },
+  {
+    "code" : "fi",
+    "display" : "Finnish"
+  },
+  {
+    "code" : "fr",
+    "display" : "French"
+  },
+  {
+    "code" : "fr-BE",
+    "display" : "French (Belgium)"
+  },
+  {
+    "code" : "fr-CH",
+    "display" : "French (Switzerland)"
+  },
+  {
+    "code" : "fr-FR",
+    "display" : "French (France)"
+  },
+  {
+    "code" : "fy",
+    "display" : "Frysian"
+  },
+  {
+    "code" : "fy-NL",
+    "display" : "Frysian (Netherlands)"
+  },
+  {
+    "code" : "hi",
+    "display" : "Hindi"
+  },
+  {
+    "code" : "hr",
+    "display" : "Croatian"
+  },
+  {
+    "code" : "it",
+    "display" : "Italian"
+  },
+  {
+    "code" : "it-CH",
+    "display" : "Italian (Switzerland)"
+  },
+  {
+    "code" : "it-IT",
+    "display" : "Italian (Italy)"
+  },
+  {
+    "code" : "ja",
+    "display" : "Japanese"
+  },
+  {
+    "code" : "ja-JP",
+    "display" : "Japanese(Japan)"
+  },
+  {
+    "code" : "ko",
+    "display" : "Korean"
+  },
+  {
+    "code" : "nl",
+    "display" : "Dutch"
+  },
+  {
+    "code" : "nl-BE",
+    "display" : "Dutch (Belgium)"
+  },
+  {
+    "code" : "nl-NL",
+    "display" : "Dutch (Netherlands)"
+  },
+  {
+    "code" : "no",
+    "display" : "Norwegian"
+  },
+  {
+    "code" : "no-NO",
+    "display" : "Norwegian (Norway)"
+  },
+  {
+    "code" : "pa",
+    "display" : "Punjabi"
+  },
+  {
+    "code" : "pl",
+    "display" : "Polish"
+  },
+  {
+    "code" : "pt",
+    "display" : "Portuguese"
+  },
+  {
+    "code" : "pt-BR",
+    "display" : "Portuguese (Brazil)"
+  },
+  {
+    "code" : "ru",
+    "display" : "Russian"
+  },
+  {
+    "code" : "ru-RU",
+    "display" : "Russian (Russia)"
+  },
+  {
+    "code" : "sr",
+    "display" : "Serbian"
+  },
+  {
+    "code" : "sr-RS",
+    "display" : "Serbian (Serbia)"
+  },
+  {
+    "code" : "sv",
+    "display" : "Swedish"
+  },
+  {
+    "code" : "sv-SE",
+    "display" : "Swedish (Sweden)"
+  },
+  {
+    "code" : "te",
+    "display" : "Telegu"
+  },
+  {
+    "code" : "zh",
+    "display" : "Chinese"
+  },
+  {
+    "code" : "zh-CN",
+    "display" : "Chinese (China)"
+  },
+  {
+    "code" : "zh-HK",
+    "display" : "Chinese (Hong Kong)"
+  },
+  {
+    "code" : "zh-SG",
+    "display" : "Chinese (Singapore)"
+  },
+  {
+    "code" : "zh-TW",
+    "display" : "Chinese (Taiwan)"
+  }]
+}

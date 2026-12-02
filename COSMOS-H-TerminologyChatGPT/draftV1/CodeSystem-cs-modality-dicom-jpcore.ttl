@@ -1,0 +1,258 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-modality-dicom-jpcore"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-modality-dicom-jpcore</b></p><a name=\"cs-modality-dicom-jpcore\"> </a><a name=\"hccs-modality-dicom-jpcore\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AR<a name=\"cs-modality-dicom-jpcore-AR\"> </a></td><td>Autorefraction</td></tr><tr><td style=\"white-space:nowrap\">AU<a name=\"cs-modality-dicom-jpcore-AU\"> </a></td><td>Basic Voice Audio</td></tr><tr><td style=\"white-space:nowrap\">BDUS<a name=\"cs-modality-dicom-jpcore-BDUS\"> </a></td><td>Ultrasound Bone Densitometry</td></tr><tr><td style=\"white-space:nowrap\">BI<a name=\"cs-modality-dicom-jpcore-BI\"> </a></td><td>Biomagnetic Imaging</td></tr><tr><td style=\"white-space:nowrap\">BMD<a name=\"cs-modality-dicom-jpcore-BMD\"> </a></td><td>Bone Mineral Densitometry</td></tr><tr><td style=\"white-space:nowrap\">CR<a name=\"cs-modality-dicom-jpcore-CR\"> </a></td><td>Computed Radiography</td></tr><tr><td style=\"white-space:nowrap\">CT<a name=\"cs-modality-dicom-jpcore-CT\"> </a></td><td>Computed Tomography</td></tr><tr><td style=\"white-space:nowrap\">DG<a name=\"cs-modality-dicom-jpcore-DG\"> </a></td><td>Diaphanography</td></tr><tr><td style=\"white-space:nowrap\">DX<a name=\"cs-modality-dicom-jpcore-DX\"> </a></td><td>Digital Radiography</td></tr><tr><td style=\"white-space:nowrap\">ECG<a name=\"cs-modality-dicom-jpcore-ECG\"> </a></td><td>Electrocardiography</td></tr><tr><td style=\"white-space:nowrap\">EPS<a name=\"cs-modality-dicom-jpcore-EPS\"> </a></td><td>Cardiac Electrophysiology</td></tr><tr><td style=\"white-space:nowrap\">ES<a name=\"cs-modality-dicom-jpcore-ES\"> </a></td><td>Endoscopy</td></tr><tr><td style=\"white-space:nowrap\">GM<a name=\"cs-modality-dicom-jpcore-GM\"> </a></td><td>General Microscopy</td></tr><tr><td style=\"white-space:nowrap\">HC<a name=\"cs-modality-dicom-jpcore-HC\"> </a></td><td>Hard Copy</td></tr><tr><td style=\"white-space:nowrap\">HD<a name=\"cs-modality-dicom-jpcore-HD\"> </a></td><td>Hemodynamic Waveform</td></tr><tr><td style=\"white-space:nowrap\">IO<a name=\"cs-modality-dicom-jpcore-IO\"> </a></td><td>Intra-oral Radiography</td></tr><tr><td style=\"white-space:nowrap\">IVOCT<a name=\"cs-modality-dicom-jpcore-IVOCT\"> </a></td><td>Intravascular Optical Coherence Tomography</td></tr><tr><td style=\"white-space:nowrap\">IVUS<a name=\"cs-modality-dicom-jpcore-IVUS\"> </a></td><td>Intravascular Ultrasound</td></tr><tr><td style=\"white-space:nowrap\">KER<a name=\"cs-modality-dicom-jpcore-KER\"> </a></td><td>Keratometry</td></tr><tr><td style=\"white-space:nowrap\">KO<a name=\"cs-modality-dicom-jpcore-KO\"> </a></td><td>Key Object Selection</td></tr><tr><td style=\"white-space:nowrap\">LEN<a name=\"cs-modality-dicom-jpcore-LEN\"> </a></td><td>Lensometry</td></tr><tr><td style=\"white-space:nowrap\">LS<a name=\"cs-modality-dicom-jpcore-LS\"> </a></td><td>Laser Scan</td></tr><tr><td style=\"white-space:nowrap\">MG<a name=\"cs-modality-dicom-jpcore-MG\"> </a></td><td>Mammography</td></tr><tr><td style=\"white-space:nowrap\">MR<a name=\"cs-modality-dicom-jpcore-MR\"> </a></td><td>Magnetic Resonance</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cs-modality-dicom-jpcore-NM\"> </a></td><td>Nuclear Medicine</td></tr><tr><td style=\"white-space:nowrap\">OAM<a name=\"cs-modality-dicom-jpcore-OAM\"> </a></td><td>Ophthalmic Axial Measurements</td></tr><tr><td style=\"white-space:nowrap\">OCT<a name=\"cs-modality-dicom-jpcore-OCT\"> </a></td><td>Optical Coherence Tomography</td></tr><tr><td style=\"white-space:nowrap\">OP<a name=\"cs-modality-dicom-jpcore-OP\"> </a></td><td>Ophthalmic Photography</td></tr><tr><td style=\"white-space:nowrap\">OPM<a name=\"cs-modality-dicom-jpcore-OPM\"> </a></td><td>Ophthalmic Mapping</td></tr><tr><td style=\"white-space:nowrap\">OPT<a name=\"cs-modality-dicom-jpcore-OPT\"> </a></td><td>Ophthalmic Tomography</td></tr><tr><td style=\"white-space:nowrap\">OPV<a name=\"cs-modality-dicom-jpcore-OPV\"> </a></td><td>Ophthalmic Visual Field</td></tr><tr><td style=\"white-space:nowrap\">OSS<a name=\"cs-modality-dicom-jpcore-OSS\"> </a></td><td>Optical Surface Scanner</td></tr><tr><td style=\"white-space:nowrap\">OT<a name=\"cs-modality-dicom-jpcore-OT\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">PR<a name=\"cs-modality-dicom-jpcore-PR\"> </a></td><td>Presentation State</td></tr><tr><td style=\"white-space:nowrap\">PT<a name=\"cs-modality-dicom-jpcore-PT\"> </a></td><td>Positron emission tomography</td></tr><tr><td style=\"white-space:nowrap\">PX<a name=\"cs-modality-dicom-jpcore-PX\"> </a></td><td>Panoramic X-Ray</td></tr><tr><td style=\"white-space:nowrap\">REG<a name=\"cs-modality-dicom-jpcore-REG\"> </a></td><td>Registration</td></tr><tr><td style=\"white-space:nowrap\">RF<a name=\"cs-modality-dicom-jpcore-RF\"> </a></td><td>Radiofluoroscopy</td></tr><tr><td style=\"white-space:nowrap\">RG<a name=\"cs-modality-dicom-jpcore-RG\"> </a></td><td>Radiographic imaging</td></tr><tr><td style=\"white-space:nowrap\">RTDOSE<a name=\"cs-modality-dicom-jpcore-RTDOSE\"> </a></td><td>RT Dose</td></tr><tr><td style=\"white-space:nowrap\">RTIMAGE<a name=\"cs-modality-dicom-jpcore-RTIMAGE\"> </a></td><td>RT Image</td></tr><tr><td style=\"white-space:nowrap\">RTPLAN<a name=\"cs-modality-dicom-jpcore-RTPLAN\"> </a></td><td>RT Plan</td></tr><tr><td style=\"white-space:nowrap\">RTRECORD<a name=\"cs-modality-dicom-jpcore-RTRECORD\"> </a></td><td>RT Treatment Record</td></tr><tr><td style=\"white-space:nowrap\">RTSTRUCT<a name=\"cs-modality-dicom-jpcore-RTSTRUCT\"> </a></td><td>RT Structure Set</td></tr><tr><td style=\"white-space:nowrap\">SEG<a name=\"cs-modality-dicom-jpcore-SEG\"> </a></td><td>Segmentation</td></tr><tr><td style=\"white-space:nowrap\">SM<a name=\"cs-modality-dicom-jpcore-SM\"> </a></td><td>Slide Microscopy</td></tr><tr><td style=\"white-space:nowrap\">SMR<a name=\"cs-modality-dicom-jpcore-SMR\"> </a></td><td>Stereometric Relationship</td></tr><tr><td style=\"white-space:nowrap\">SR<a name=\"cs-modality-dicom-jpcore-SR\"> </a></td><td>Structured Report Document</td></tr><tr><td style=\"white-space:nowrap\">SRF<a name=\"cs-modality-dicom-jpcore-SRF\"> </a></td><td>Subjective Refraction</td></tr><tr><td style=\"white-space:nowrap\">TG<a name=\"cs-modality-dicom-jpcore-TG\"> </a></td><td>Thermography</td></tr><tr><td style=\"white-space:nowrap\">US<a name=\"cs-modality-dicom-jpcore-US\"> </a></td><td>Ultrasound</td></tr><tr><td style=\"white-space:nowrap\">VA<a name=\"cs-modality-dicom-jpcore-VA\"> </a></td><td>Visual Acuity</td></tr><tr><td style=\"white-space:nowrap\">XA<a name=\"cs-modality-dicom-jpcore-XA\"> </a></td><td>X-Ray Angiography</td></tr><tr><td style=\"white-space:nowrap\">XC<a name=\"cs-modality-dicom-jpcore-XC\"> </a></td><td>External-camera Photography</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHModalityDicomJpcoreCS"] ;
+  fhir:CodeSystem.title [ fhir:value "モダリティ区分：JP Core Radiology Modality（DICOM）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。\n\nコード体系URI：http://dicom.nema.org/resources/ontology/DCM\n\n出典の版・時点：1.0.0\n\n収載範囲：JP Core Radiology Modality ValueSetの全明示コード\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "54"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Autorefraction" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AU" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Basic Voice Audio" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BDUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ultrasound Bone Densitometry" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Biomagnetic Imaging" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BMD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bone Mineral Densitometry" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Computed Radiography" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Computed Tomography" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Diaphanography" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Digital Radiography" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ECG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Electrocardiography" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EPS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiac Electrophysiology" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ES" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Endoscopy" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "General Microscopy" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hard Copy" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hemodynamic Waveform" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intra-oral Radiography" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IVOCT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intravascular Optical Coherence Tomography" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IVUS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Intravascular Ultrasound" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Keratometry" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "KO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Key Object Selection" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lensometry" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Laser Scan" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mammography" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Magnetic Resonance" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuclear Medicine" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic Axial Measurements" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OCT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Optical Coherence Tomography" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic Photography" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic Mapping" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic Tomography" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophthalmic Visual Field" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OSS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Optical Surface Scanner" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Presentation State" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Positron emission tomography" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Panoramic X-Ray" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "REG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Registration" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiofluoroscopy" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiographic imaging" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTDOSE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RT Dose" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTIMAGE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RT Image" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTPLAN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RT Plan" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTRECORD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RT Treatment Record" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RTSTRUCT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RT Structure Set" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SEG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Segmentation" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Slide Microscopy" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SMR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Stereometric Relationship" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Structured Report Document" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SRF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Subjective Refraction" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thermography" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "US" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ultrasound" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Visual Acuity" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "X-Ray Angiography" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "External-camera Photography" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

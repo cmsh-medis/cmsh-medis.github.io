@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-order-control-hl7v2"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-order-control-hl7v2</b></p><a name="cs-order-control-hl7v2"> </a><a name="hccs-order-control-hl7v2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">AF<a name="cs-order-control-hl7v2-AF"> </a></td><td>Order/service refill request approval</td></tr><tr><td style="white-space:nowrap">CA<a name="cs-order-control-hl7v2-CA"> </a></td><td>Cancel order/service request</td></tr><tr><td style="white-space:nowrap">CH<a name="cs-order-control-hl7v2-CH"> </a></td><td>Child order/service</td></tr><tr><td style="white-space:nowrap">CN<a name="cs-order-control-hl7v2-CN"> </a></td><td>Combined result</td></tr><tr><td style="white-space:nowrap">CP<a name="cs-order-control-hl7v2-CP"> </a></td><td>Cancel process step</td></tr><tr><td style="white-space:nowrap">CR<a name="cs-order-control-hl7v2-CR"> </a></td><td>Canceled as requested</td></tr><tr><td style="white-space:nowrap">DC<a name="cs-order-control-hl7v2-DC"> </a></td><td>Discontinue order/service request</td></tr><tr><td style="white-space:nowrap">DE<a name="cs-order-control-hl7v2-DE"> </a></td><td>Data errors</td></tr><tr><td style="white-space:nowrap">DF<a name="cs-order-control-hl7v2-DF"> </a></td><td>Order/service refill request denied</td></tr><tr><td style="white-space:nowrap">DR<a name="cs-order-control-hl7v2-DR"> </a></td><td>Discontinued as requested</td></tr><tr><td style="white-space:nowrap">FU<a name="cs-order-control-hl7v2-FU"> </a></td><td>Order/service refilled, unsolicited</td></tr><tr><td style="white-space:nowrap">HD<a name="cs-order-control-hl7v2-HD"> </a></td><td>Hold order request</td></tr><tr><td style="white-space:nowrap">HR<a name="cs-order-control-hl7v2-HR"> </a></td><td>On hold as requested</td></tr><tr><td style="white-space:nowrap">LI<a name="cs-order-control-hl7v2-LI"> </a></td><td>Link order/service to patient care problem or goal</td></tr><tr><td style="white-space:nowrap">MC<a name="cs-order-control-hl7v2-MC"> </a></td><td>Miscellaneous Charge - not associated with an order</td></tr><tr><td style="white-space:nowrap">NA<a name="cs-order-control-hl7v2-NA"> </a></td><td>Number assigned</td></tr><tr><td style="white-space:nowrap">NR<a name="cs-order-control-hl7v2-NR"> </a></td><td>Notification Received</td></tr><tr><td style="white-space:nowrap">NW<a name="cs-order-control-hl7v2-NW"> </a></td><td>New order/service</td></tr><tr><td style="white-space:nowrap">OC<a name="cs-order-control-hl7v2-OC"> </a></td><td>Order/service canceled</td></tr><tr><td style="white-space:nowrap">OD<a name="cs-order-control-hl7v2-OD"> </a></td><td>Order/service discontinued</td></tr><tr><td style="white-space:nowrap">OE<a name="cs-order-control-hl7v2-OE"> </a></td><td>Order/service released</td></tr><tr><td style="white-space:nowrap">OF<a name="cs-order-control-hl7v2-OF"> </a></td><td>Order/service refilled as requested</td></tr><tr><td style="white-space:nowrap">OH<a name="cs-order-control-hl7v2-OH"> </a></td><td>Order/service held</td></tr><tr><td style="white-space:nowrap">OK<a name="cs-order-control-hl7v2-OK"> </a></td><td>Order/service accepted &amp; OK</td></tr><tr><td style="white-space:nowrap">OP<a name="cs-order-control-hl7v2-OP"> </a></td><td>Notification of order for outside dispense</td></tr><tr><td style="white-space:nowrap">OR<a name="cs-order-control-hl7v2-OR"> </a></td><td>Released as requested</td></tr><tr><td style="white-space:nowrap">PA<a name="cs-order-control-hl7v2-PA"> </a></td><td>Parent order/service</td></tr><tr><td style="white-space:nowrap">PR<a name="cs-order-control-hl7v2-PR"> </a></td><td>Previous Results with new order/service</td></tr><tr><td style="white-space:nowrap">PY<a name="cs-order-control-hl7v2-PY"> </a></td><td>Notification of replacement order for outside dispense</td></tr><tr><td style="white-space:nowrap">RA<a name="cs-order-control-hl7v2-RA"> </a></td><td>Recommendation Accepted</td></tr><tr><td style="white-space:nowrap">RC<a name="cs-order-control-hl7v2-RC"> </a></td><td>Recommended Change</td></tr><tr><td style="white-space:nowrap">RD<a name="cs-order-control-hl7v2-RD"> </a></td><td>Recommendation Declined</td></tr><tr><td style="white-space:nowrap">RE<a name="cs-order-control-hl7v2-RE"> </a></td><td>Observations/Performed Service to follow</td></tr><tr><td style="white-space:nowrap">RF<a name="cs-order-control-hl7v2-RF"> </a></td><td>Refill order/service request</td></tr><tr><td style="white-space:nowrap">RL<a name="cs-order-control-hl7v2-RL"> </a></td><td>Release previous hold</td></tr><tr><td style="white-space:nowrap">RO<a name="cs-order-control-hl7v2-RO"> </a></td><td>Replacement order</td></tr><tr><td style="white-space:nowrap">RP<a name="cs-order-control-hl7v2-RP"> </a></td><td>Order/service replace request</td></tr><tr><td style="white-space:nowrap">RQ<a name="cs-order-control-hl7v2-RQ"> </a></td><td>Replaced as requested</td></tr><tr><td style="white-space:nowrap">RR<a name="cs-order-control-hl7v2-RR"> </a></td><td>Request received</td></tr><tr><td style="white-space:nowrap">RU<a name="cs-order-control-hl7v2-RU"> </a></td><td>Replaced unsolicited</td></tr><tr><td style="white-space:nowrap">SC<a name="cs-order-control-hl7v2-SC"> </a></td><td>Status changed</td></tr><tr><td style="white-space:nowrap">SN<a name="cs-order-control-hl7v2-SN"> </a></td><td>Send order/service number</td></tr><tr><td style="white-space:nowrap">SQ<a name="cs-order-control-hl7v2-SQ"> </a></td><td>Supplemented as requested</td></tr><tr><td style="white-space:nowrap">SR<a name="cs-order-control-hl7v2-SR"> </a></td><td>Response to send order/service status request</td></tr><tr><td style="white-space:nowrap">SS<a name="cs-order-control-hl7v2-SS"> </a></td><td>Send order/service status request</td></tr><tr><td style="white-space:nowrap">SU<a name="cs-order-control-hl7v2-SU"> </a></td><td>Supplement this order</td></tr><tr><td style="white-space:nowrap">UA<a name="cs-order-control-hl7v2-UA"> </a></td><td>Unable to accept order/service</td></tr><tr><td style="white-space:nowrap">UC<a name="cs-order-control-hl7v2-UC"> </a></td><td>Unable to cancel</td></tr><tr><td style="white-space:nowrap">UD<a name="cs-order-control-hl7v2-UD"> </a></td><td>Unable to discontinue</td></tr><tr><td style="white-space:nowrap">UF<a name="cs-order-control-hl7v2-UF"> </a></td><td>Unable to refill</td></tr><tr><td style="white-space:nowrap">UH<a name="cs-order-control-hl7v2-UH"> </a></td><td>Unable to put on hold</td></tr><tr><td style="white-space:nowrap">UM<a name="cs-order-control-hl7v2-UM"> </a></td><td>Unable to replace</td></tr><tr><td style="white-space:nowrap">UN<a name="cs-order-control-hl7v2-UN"> </a></td><td>Unlink order/service from patient care problem or goal</td></tr><tr><td style="white-space:nowrap">UR<a name="cs-order-control-hl7v2-UR"> </a></td><td>Unable to release</td></tr><tr><td style="white-space:nowrap">UX<a name="cs-order-control-hl7v2-UX"> </a></td><td>Unable to change</td></tr><tr><td style="white-space:nowrap">XO<a name="cs-order-control-hl7v2-XO"> </a></td><td>Change order/service request</td></tr><tr><td style="white-space:nowrap">XR<a name="cs-order-control-hl7v2-XR"> </a></td><td>Changed as requested</td></tr><tr><td style="white-space:nowrap">XX<a name="cs-order-control-hl7v2-XX"> </a></td><td>Order/service changed, unsol.</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-control-hl7v2"/>
+  <name value="CosmosHOrderControlHl7v2CS"/>
+  <title value="オーダ処理区分：v2 ORDER CONTROL"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：v2 ORDER CONTROL&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0119&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0119 ( ORDER CONTROL)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0119/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="58"/>
+  <concept>
+    <code value="AF"/>
+    <display value="Order/service refill request approval"/>
+  </concept>
+  <concept>
+    <code value="CA"/>
+    <display value="Cancel order/service request"/>
+  </concept>
+  <concept>
+    <code value="CH"/>
+    <display value="Child order/service"/>
+  </concept>
+  <concept>
+    <code value="CN"/>
+    <display value="Combined result"/>
+  </concept>
+  <concept>
+    <code value="CP"/>
+    <display value="Cancel process step"/>
+  </concept>
+  <concept>
+    <code value="CR"/>
+    <display value="Canceled as requested"/>
+  </concept>
+  <concept>
+    <code value="DC"/>
+    <display value="Discontinue order/service request"/>
+  </concept>
+  <concept>
+    <code value="DE"/>
+    <display value="Data errors"/>
+  </concept>
+  <concept>
+    <code value="DF"/>
+    <display value="Order/service refill request denied"/>
+  </concept>
+  <concept>
+    <code value="DR"/>
+    <display value="Discontinued as requested"/>
+  </concept>
+  <concept>
+    <code value="FU"/>
+    <display value="Order/service refilled, unsolicited"/>
+  </concept>
+  <concept>
+    <code value="HD"/>
+    <display value="Hold order request"/>
+  </concept>
+  <concept>
+    <code value="HR"/>
+    <display value="On hold as requested"/>
+  </concept>
+  <concept>
+    <code value="LI"/>
+    <display value="Link order/service to patient care problem or goal"/>
+  </concept>
+  <concept>
+    <code value="MC"/>
+    <display value="Miscellaneous Charge - not associated with an order"/>
+  </concept>
+  <concept>
+    <code value="NA"/>
+    <display value="Number assigned"/>
+  </concept>
+  <concept>
+    <code value="NR"/>
+    <display value="Notification Received"/>
+  </concept>
+  <concept>
+    <code value="NW"/>
+    <display value="New order/service"/>
+  </concept>
+  <concept>
+    <code value="OC"/>
+    <display value="Order/service canceled"/>
+  </concept>
+  <concept>
+    <code value="OD"/>
+    <display value="Order/service discontinued"/>
+  </concept>
+  <concept>
+    <code value="OE"/>
+    <display value="Order/service released"/>
+  </concept>
+  <concept>
+    <code value="OF"/>
+    <display value="Order/service refilled as requested"/>
+  </concept>
+  <concept>
+    <code value="OH"/>
+    <display value="Order/service held"/>
+  </concept>
+  <concept>
+    <code value="OK"/>
+    <display value="Order/service accepted &amp; OK"/>
+  </concept>
+  <concept>
+    <code value="OP"/>
+    <display value="Notification of order for outside dispense"/>
+  </concept>
+  <concept>
+    <code value="OR"/>
+    <display value="Released as requested"/>
+  </concept>
+  <concept>
+    <code value="PA"/>
+    <display value="Parent order/service"/>
+  </concept>
+  <concept>
+    <code value="PR"/>
+    <display value="Previous Results with new order/service"/>
+  </concept>
+  <concept>
+    <code value="PY"/>
+    <display value="Notification of replacement order for outside dispense"/>
+  </concept>
+  <concept>
+    <code value="RA"/>
+    <display value="Recommendation Accepted"/>
+  </concept>
+  <concept>
+    <code value="RC"/>
+    <display value="Recommended Change"/>
+  </concept>
+  <concept>
+    <code value="RD"/>
+    <display value="Recommendation Declined"/>
+  </concept>
+  <concept>
+    <code value="RE"/>
+    <display value="Observations/Performed Service to follow"/>
+  </concept>
+  <concept>
+    <code value="RF"/>
+    <display value="Refill order/service request"/>
+  </concept>
+  <concept>
+    <code value="RL"/>
+    <display value="Release previous hold"/>
+  </concept>
+  <concept>
+    <code value="RO"/>
+    <display value="Replacement order"/>
+  </concept>
+  <concept>
+    <code value="RP"/>
+    <display value="Order/service replace request"/>
+  </concept>
+  <concept>
+    <code value="RQ"/>
+    <display value="Replaced as requested"/>
+  </concept>
+  <concept>
+    <code value="RR"/>
+    <display value="Request received"/>
+  </concept>
+  <concept>
+    <code value="RU"/>
+    <display value="Replaced unsolicited"/>
+  </concept>
+  <concept>
+    <code value="SC"/>
+    <display value="Status changed"/>
+  </concept>
+  <concept>
+    <code value="SN"/>
+    <display value="Send order/service number"/>
+  </concept>
+  <concept>
+    <code value="SQ"/>
+    <display value="Supplemented as requested"/>
+  </concept>
+  <concept>
+    <code value="SR"/>
+    <display value="Response to send order/service status request"/>
+  </concept>
+  <concept>
+    <code value="SS"/>
+    <display value="Send order/service status request"/>
+  </concept>
+  <concept>
+    <code value="SU"/>
+    <display value="Supplement this order"/>
+  </concept>
+  <concept>
+    <code value="UA"/>
+    <display value="Unable to accept order/service"/>
+  </concept>
+  <concept>
+    <code value="UC"/>
+    <display value="Unable to cancel"/>
+  </concept>
+  <concept>
+    <code value="UD"/>
+    <display value="Unable to discontinue"/>
+  </concept>
+  <concept>
+    <code value="UF"/>
+    <display value="Unable to refill"/>
+  </concept>
+  <concept>
+    <code value="UH"/>
+    <display value="Unable to put on hold"/>
+  </concept>
+  <concept>
+    <code value="UM"/>
+    <display value="Unable to replace"/>
+  </concept>
+  <concept>
+    <code value="UN"/>
+    <display value="Unlink order/service from patient care problem or goal"/>
+  </concept>
+  <concept>
+    <code value="UR"/>
+    <display value="Unable to release"/>
+  </concept>
+  <concept>
+    <code value="UX"/>
+    <display value="Unable to change"/>
+  </concept>
+  <concept>
+    <code value="XO"/>
+    <display value="Change order/service request"/>
+  </concept>
+  <concept>
+    <code value="XR"/>
+    <display value="Changed as requested"/>
+  </concept>
+  <concept>
+    <code value="XX"/>
+    <display value="Order/service changed, unsol."/>
+  </concept>
+</CodeSystem>

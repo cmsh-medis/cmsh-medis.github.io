@@ -1,0 +1,194 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-clinical-specialty-eprescription"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-clinical-specialty-eprescription</b></p><a name=\"cs-clinical-specialty-eprescription\"> </a><a name=\"hccs-clinical-specialty-eprescription\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">01<a name=\"cs-clinical-specialty-eprescription-01\"> </a></td><td>内科</td></tr><tr><td style=\"white-space:nowrap\">02<a name=\"cs-clinical-specialty-eprescription-02\"> </a></td><td>精神科</td></tr><tr><td style=\"white-space:nowrap\">03<a name=\"cs-clinical-specialty-eprescription-03\"> </a></td><td>神経科</td></tr><tr><td style=\"white-space:nowrap\">04<a name=\"cs-clinical-specialty-eprescription-04\"> </a></td><td>神経内科</td></tr><tr><td style=\"white-space:nowrap\">05<a name=\"cs-clinical-specialty-eprescription-05\"> </a></td><td>呼吸器科</td></tr><tr><td style=\"white-space:nowrap\">06<a name=\"cs-clinical-specialty-eprescription-06\"> </a></td><td>消化器科</td></tr><tr><td style=\"white-space:nowrap\">07<a name=\"cs-clinical-specialty-eprescription-07\"> </a></td><td>胃腸科</td></tr><tr><td style=\"white-space:nowrap\">08<a name=\"cs-clinical-specialty-eprescription-08\"> </a></td><td>循環器科</td></tr><tr><td style=\"white-space:nowrap\">09<a name=\"cs-clinical-specialty-eprescription-09\"> </a></td><td>小児科</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"cs-clinical-specialty-eprescription-10\"> </a></td><td>外科</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"cs-clinical-specialty-eprescription-11\"> </a></td><td>整形外科</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"cs-clinical-specialty-eprescription-12\"> </a></td><td>形成外科</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"cs-clinical-specialty-eprescription-13\"> </a></td><td>美容外科</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"cs-clinical-specialty-eprescription-14\"> </a></td><td>脳神経外科</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"cs-clinical-specialty-eprescription-15\"> </a></td><td>呼吸器外科</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"cs-clinical-specialty-eprescription-16\"> </a></td><td>心臓血管外科</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"cs-clinical-specialty-eprescription-17\"> </a></td><td>小児外科</td></tr><tr><td style=\"white-space:nowrap\">18<a name=\"cs-clinical-specialty-eprescription-18\"> </a></td><td>皮膚泌尿器科</td></tr><tr><td style=\"white-space:nowrap\">19<a name=\"cs-clinical-specialty-eprescription-19\"> </a></td><td>皮膚科</td></tr><tr><td style=\"white-space:nowrap\">20<a name=\"cs-clinical-specialty-eprescription-20\"> </a></td><td>泌尿器科</td></tr><tr><td style=\"white-space:nowrap\">21<a name=\"cs-clinical-specialty-eprescription-21\"> </a></td><td>性病科</td></tr><tr><td style=\"white-space:nowrap\">22<a name=\"cs-clinical-specialty-eprescription-22\"> </a></td><td>肛門科</td></tr><tr><td style=\"white-space:nowrap\">23<a name=\"cs-clinical-specialty-eprescription-23\"> </a></td><td>産婦人科</td></tr><tr><td style=\"white-space:nowrap\">24<a name=\"cs-clinical-specialty-eprescription-24\"> </a></td><td>産科</td></tr><tr><td style=\"white-space:nowrap\">25<a name=\"cs-clinical-specialty-eprescription-25\"> </a></td><td>婦人科</td></tr><tr><td style=\"white-space:nowrap\">26<a name=\"cs-clinical-specialty-eprescription-26\"> </a></td><td>眼科</td></tr><tr><td style=\"white-space:nowrap\">27<a name=\"cs-clinical-specialty-eprescription-27\"> </a></td><td>耳鼻咽喉科</td></tr><tr><td style=\"white-space:nowrap\">28<a name=\"cs-clinical-specialty-eprescription-28\"> </a></td><td>気管食道科</td></tr><tr><td style=\"white-space:nowrap\">30<a name=\"cs-clinical-specialty-eprescription-30\"> </a></td><td>放射線科</td></tr><tr><td style=\"white-space:nowrap\">31<a name=\"cs-clinical-specialty-eprescription-31\"> </a></td><td>麻酔科</td></tr><tr><td style=\"white-space:nowrap\">33<a name=\"cs-clinical-specialty-eprescription-33\"> </a></td><td>心療内科</td></tr><tr><td style=\"white-space:nowrap\">34<a name=\"cs-clinical-specialty-eprescription-34\"> </a></td><td>アレルギー科</td></tr><tr><td style=\"white-space:nowrap\">35<a name=\"cs-clinical-specialty-eprescription-35\"> </a></td><td>リウマチ科</td></tr><tr><td style=\"white-space:nowrap\">36<a name=\"cs-clinical-specialty-eprescription-36\"> </a></td><td>リハビリテーション科</td></tr><tr><td style=\"white-space:nowrap\">37<a name=\"cs-clinical-specialty-eprescription-37\"> </a></td><td>病理診断科</td></tr><tr><td style=\"white-space:nowrap\">38<a name=\"cs-clinical-specialty-eprescription-38\"> </a></td><td>臨床検査科</td></tr><tr><td style=\"white-space:nowrap\">39<a name=\"cs-clinical-specialty-eprescription-39\"> </a></td><td>救急科</td></tr><tr><td style=\"white-space:nowrap\">90<a name=\"cs-clinical-specialty-eprescription-90\"> </a></td><td>歯科</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHClinicalSpecialtyEprescriptionCS"] ;
+  fhir:CodeSystem.title [ fhir:value "診療科：MHLW 厚労省電子処方CDA規格別表10 診療科コード"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：MHLW 厚労省電子処方CDA規格別表10 診療科コード\n\nコード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/MedicationRequestDepartment\n\n出典の版・時点：1.1.1\n\n収載範囲：厚労省電子処方CDA規格別表10 診療科コード\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "38"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "内科" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "精神科" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "神経科" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "神経内科" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "呼吸器科" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "消化器科" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "胃腸科" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "循環器科" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "小児科" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "外科" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "整形外科" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "形成外科" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "美容外科" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "脳神経外科" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "呼吸器外科" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "心臓血管外科" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "小児外科" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "皮膚泌尿器科" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "皮膚科" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "泌尿器科" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "性病科" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "肛門科" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "産婦人科" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "産科" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "婦人科" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "眼科" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "耳鼻咽喉科" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "気管食道科" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "放射線科" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "麻酔科" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "心療内科" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "アレルギー科" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "リウマチ科" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "リハビリテーション科" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "病理診断科" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "臨床検査科" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "救急科" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "90" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "歯科" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

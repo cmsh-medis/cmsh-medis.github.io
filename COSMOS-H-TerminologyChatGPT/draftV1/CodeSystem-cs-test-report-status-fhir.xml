@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-test-report-status-fhir"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-test-report-status-fhir</b></p><a name="cs-test-report-status-fhir"> </a><a name="hccs-test-report-status-fhir"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>子概念あり</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir</code> defines the following codes in a Grouped By hierarchy:</p><table class="codes"><tr><td><b>Lvl</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>source-7</b></td></tr><tr><td>1</td><td style="white-space:nowrap">registered<a name="cs-test-report-status-fhir-registered"> </a></td><td>Registered</td><td>The existence of the report is registered, but there is nothing yet available.</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">partial<a name="cs-test-report-status-fhir-partial"> </a></td><td>Partial</td><td>This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified.</td><td>true</td></tr><tr><td>2</td><td style="white-space:nowrap">  preliminary<a name="cs-test-report-status-fhir-preliminary"> </a></td><td>Preliminary</td><td>Verified early results are available, but not all  results are final.</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">final<a name="cs-test-report-status-fhir-final"> </a></td><td>Final</td><td>The report is complete and verified by an authorized person.</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">amended<a name="cs-test-report-status-fhir-amended"> </a></td><td>Amended</td><td>Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued.</td><td>true</td></tr><tr><td>2</td><td style="white-space:nowrap">  corrected<a name="cs-test-report-status-fhir-corrected"> </a></td><td>Corrected</td><td>Subsequent to being final, the report has been modified  to correct an error in the report or referenced results.</td><td/></tr><tr><td>2</td><td style="white-space:nowrap">  appended<a name="cs-test-report-status-fhir-appended"> </a></td><td>Appended</td><td>Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged.</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">cancelled<a name="cs-test-report-status-fhir-cancelled"> </a></td><td>Cancelled</td><td>The report is unavailable because the measurement was not started or not completed (also sometimes called &quot;aborted&quot;).</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">entered-in-error<a name="cs-test-report-status-fhir-entered-in-error"> </a></td><td>Entered in Error</td><td>The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.).</td><td/></tr><tr><td>1</td><td style="white-space:nowrap">unknown<a name="cs-test-report-status-fhir-unknown"> </a></td><td>Unknown</td><td>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</td><td/></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-fhir"/>
+  <name value="CosmosHTestReportStatusFhirCS"/>
+  <title value="検査報告状態：DiagnosticReportStatus"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：DiagnosticReportStatus&#xA;&#xA;コード体系URI：http://hl7.org/fhir/diagnostic-report-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The status of the diagnostic report.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-diagnostic-report-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <hierarchyMeaning value="grouped-by"/>
+  <content value="complete"/>
+  <count value="10"/>
+  <property>
+    <code value="source-7"/>
+    <description value="子概念あり"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="registered"/>
+    <display value="Registered"/>
+    <definition value="The existence of the report is registered, but there is nothing yet available."/>
+  </concept>
+  <concept>
+    <code value="partial"/>
+    <display value="Partial"/>
+    <definition value="This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified."/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="true"/>
+    </property>
+    <concept>
+      <code value="preliminary"/>
+      <display value="Preliminary"/>
+      <definition value="Verified early results are available, but not all  results are final."/>
+    </concept>
+  </concept>
+  <concept>
+    <code value="final"/>
+    <display value="Final"/>
+    <definition value="The report is complete and verified by an authorized person."/>
+  </concept>
+  <concept>
+    <code value="amended"/>
+    <display value="Amended"/>
+    <definition value="Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued."/>
+    <property>
+      <code value="source-7"/>
+      <valueString value="true"/>
+    </property>
+    <concept>
+      <code value="corrected"/>
+      <display value="Corrected"/>
+      <definition value="Subsequent to being final, the report has been modified  to correct an error in the report or referenced results."/>
+    </concept>
+    <concept>
+      <code value="appended"/>
+      <display value="Appended"/>
+      <definition value="Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged."/>
+    </concept>
+  </concept>
+  <concept>
+    <code value="cancelled"/>
+    <display value="Cancelled"/>
+    <definition value="The report is unavailable because the measurement was not started or not completed (also sometimes called &quot;aborted&quot;)."/>
+  </concept>
+  <concept>
+    <code value="entered-in-error"/>
+    <display value="Entered in Error"/>
+    <definition value="The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.)."/>
+  </concept>
+  <concept>
+    <code value="unknown"/>
+    <display value="Unknown"/>
+    <definition value="The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which."/>
+  </concept>
+</CodeSystem>

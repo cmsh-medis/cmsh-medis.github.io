@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>モダリティ区分：v2 Modality - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.27"}
+    h3,h4,h5,h6{--heading-prefix:"2.27"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">COSMOS-H 共通領域 Terminology Draft Sample</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - Draft
+
+
+
+  <img alt="Japan flag" src="assets/images/jpn.svg" height="16" title="Japan"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">概要</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>モダリティ区分：v2 Modality</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">COSMOS-H 共通領域 Terminology Draft Sample - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://example.org/fhir/cosmos-h/common-terminology/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">CodeSystem: モダリティ区分：v2 Modality
+(Experimental)
+  </h2>
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text"><button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2|"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          Draft
+          
+            as of 2026-12-02
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">CosmosHModalityHl7v2CS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<p>
+<p>説明自由文：v2 Modality</p>
+
+<p>コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0259</p>
+
+<p>出典の版・時点：2.9</p>
+
+<p>収載範囲：FHIR Value set/code system definition for HL7 v2 table 0259 ( Modality)
+content=complete。再帰的に全階層を展開。</p>
+
+<p>引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0259/index.html
+配布元: https://hl7.org/fhir/R4/definitions.json.zip</p>
+
+<p>権利表示・利用条件：引用先の公開条件・利用条件を参照。</p>
+
+<p>備考情報：原出典のコード・表示名を保持。</p>
+
+</p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>
+  This Code system is referenced in the content logical definition of the following value sets:
+  </p>
+
+  
+<ul><li>This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)</li></ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" data-fhir="generated"><p class="res-header-id"></p><a name="cs-modality-hl7v2"> </a><a name="hccs-modality-hl7v2"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p>
+<table class="grid" data-fhir="generated"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr>
+<tr><td>source-7</td>
+<td>source-7</td>
+<td>string</td>
+<td>属性:status</td></tr>
+<tr><td>source-8</td>
+<td>source-8</td>
+<td>string</td>
+<td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-hl7v2</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr>
+<tr><td style="white-space:nowrap">AS<a name="cs-modality-hl7v2-AS"> </a></td>
+<td>Angioscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">BS<a name="cs-modality-hl7v2-BS"> </a></td>
+<td>Biomagnetic imaging</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">CD<a name="cs-modality-hl7v2-CD"> </a></td>
+<td>Color flow Doppler</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">CP<a name="cs-modality-hl7v2-CP"> </a></td>
+<td>Colposcopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">CR<a name="cs-modality-hl7v2-CR"> </a></td>
+<td>Computed radiography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">CS<a name="cs-modality-hl7v2-CS"> </a></td>
+<td>Cystoscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">CT<a name="cs-modality-hl7v2-CT"> </a></td>
+<td>Computed tomography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">DD<a name="cs-modality-hl7v2-DD"> </a></td>
+<td>Duplex Doppler</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">DG<a name="cs-modality-hl7v2-DG"> </a></td>
+<td>Diapanography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">DM<a name="cs-modality-hl7v2-DM"> </a></td>
+<td>Digital microscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">EC<a name="cs-modality-hl7v2-EC"> </a></td>
+<td>Echocardiography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">ES<a name="cs-modality-hl7v2-ES"> </a></td>
+<td>Endoscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">FA<a name="cs-modality-hl7v2-FA"> </a></td>
+<td>Fluorescein angiography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">FS<a name="cs-modality-hl7v2-FS"> </a></td>
+<td>Fundoscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">LP<a name="cs-modality-hl7v2-LP"> </a></td>
+<td>Laparoscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">LS<a name="cs-modality-hl7v2-LS"> </a></td>
+<td>Laser surface scan</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">MA<a name="cs-modality-hl7v2-MA"> </a></td>
+<td>Magnetic resonance angiography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">MS<a name="cs-modality-hl7v2-MS"> </a></td>
+<td>Magnetic resonance spectroscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">NM<a name="cs-modality-hl7v2-NM"> </a></td>
+<td>Nuclear Medicine (radioisotope study)</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">OT<a name="cs-modality-hl7v2-OT"> </a></td>
+<td>Other</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">PT<a name="cs-modality-hl7v2-PT"> </a></td>
+<td>Positron emission tomography (PET)</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">RF<a name="cs-modality-hl7v2-RF"> </a></td>
+<td>Radio fluoroscopy</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">ST<a name="cs-modality-hl7v2-ST"> </a></td>
+<td>Single photon emission computed tomography (SPECT)</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">TG<a name="cs-modality-hl7v2-TG"> </a></td>
+<td>Thermography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">US<a name="cs-modality-hl7v2-US"> </a></td>
+<td>Ultrasound</td>
+<td>deprecated</td>
+<td>2015-09</td></tr>
+<tr><td style="white-space:nowrap">XA<a name="cs-modality-hl7v2-XA"> </a></td>
+<td>X-ray Angiography</td>
+<td>deprecated</td>
+<td>2015-09</td></tr></table></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="">COSMOS-H (Draft Sample)</a>.  Package cosmos-h.common.terminology#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 15:35+0900">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

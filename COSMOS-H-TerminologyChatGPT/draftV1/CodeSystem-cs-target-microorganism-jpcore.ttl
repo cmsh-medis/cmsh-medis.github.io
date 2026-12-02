@@ -1,0 +1,2258 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-target-microorganism-jpcore"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-target-microorganism-jpcore</b></p><a name=\"cs-target-microorganism-jpcore\"> </a><a name=\"hccs-target-microorganism-jpcore\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1011<a name=\"cs-target-microorganism-jpcore-1011\"> </a></td><td>Gram-positive cocci</td></tr><tr><td style=\"white-space:nowrap\">1012<a name=\"cs-target-microorganism-jpcore-1012\"> </a></td><td>Gram-positive bacilli</td></tr><tr><td style=\"white-space:nowrap\">1013<a name=\"cs-target-microorganism-jpcore-1013\"> </a></td><td>Gram-negative cocci</td></tr><tr><td style=\"white-space:nowrap\">1014<a name=\"cs-target-microorganism-jpcore-1014\"> </a></td><td>Gram-negative bacilli</td></tr><tr><td style=\"white-space:nowrap\">1015<a name=\"cs-target-microorganism-jpcore-1015\"> </a></td><td>Yeasts</td></tr><tr><td style=\"white-space:nowrap\">1100<a name=\"cs-target-microorganism-jpcore-1100\"> </a></td><td>Streptococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1101<a name=\"cs-target-microorganism-jpcore-1101\"> </a></td><td>α-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1102<a name=\"cs-target-microorganism-jpcore-1102\"> </a></td><td>β-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1103<a name=\"cs-target-microorganism-jpcore-1103\"> </a></td><td>γ-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1111<a name=\"cs-target-microorganism-jpcore-1111\"> </a></td><td>Streptococcus pyogenes</td></tr><tr><td style=\"white-space:nowrap\">1114<a name=\"cs-target-microorganism-jpcore-1114\"> </a></td><td>Streptococcus agalactiae</td></tr><tr><td style=\"white-space:nowrap\">1117<a name=\"cs-target-microorganism-jpcore-1117\"> </a></td><td>C群β-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1120<a name=\"cs-target-microorganism-jpcore-1120\"> </a></td><td>F群β-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1123<a name=\"cs-target-microorganism-jpcore-1123\"> </a></td><td>G群β-Streptococcus</td></tr><tr><td style=\"white-space:nowrap\">1131<a name=\"cs-target-microorganism-jpcore-1131\"> </a></td><td>Streptococcus pneumoniae</td></tr><tr><td style=\"white-space:nowrap\">1141<a name=\"cs-target-microorganism-jpcore-1141\"> </a></td><td>Streptococcus mutans</td></tr><tr><td style=\"white-space:nowrap\">1142<a name=\"cs-target-microorganism-jpcore-1142\"> </a></td><td>Streptococcus sanguis</td></tr><tr><td style=\"white-space:nowrap\">1143<a name=\"cs-target-microorganism-jpcore-1143\"> </a></td><td>Streptococcus mitis</td></tr><tr><td style=\"white-space:nowrap\">1144<a name=\"cs-target-microorganism-jpcore-1144\"> </a></td><td>Streptococcus anginosus</td></tr><tr><td style=\"white-space:nowrap\">1145<a name=\"cs-target-microorganism-jpcore-1145\"> </a></td><td>Streptococcus intermedius</td></tr><tr><td style=\"white-space:nowrap\">1146<a name=\"cs-target-microorganism-jpcore-1146\"> </a></td><td>Streptococcus bovis</td></tr><tr><td style=\"white-space:nowrap\">1147<a name=\"cs-target-microorganism-jpcore-1147\"> </a></td><td>Streptococcus salivarius</td></tr><tr><td style=\"white-space:nowrap\">1148<a name=\"cs-target-microorganism-jpcore-1148\"> </a></td><td>Streptococcus equinus</td></tr><tr><td style=\"white-space:nowrap\">1149<a name=\"cs-target-microorganism-jpcore-1149\"> </a></td><td>Streptococcus uberis</td></tr><tr><td style=\"white-space:nowrap\">1150<a name=\"cs-target-microorganism-jpcore-1150\"> </a></td><td>Streptococcus constellatus subsp. constellatus</td></tr><tr><td style=\"white-space:nowrap\">1151<a name=\"cs-target-microorganism-jpcore-1151\"> </a></td><td>Streptococcus acidominimus</td></tr><tr><td style=\"white-space:nowrap\">1152<a name=\"cs-target-microorganism-jpcore-1152\"> </a></td><td>Streptococcus suis</td></tr><tr><td style=\"white-space:nowrap\">1153<a name=\"cs-target-microorganism-jpcore-1153\"> </a></td><td>Streptococcus dysgalactiae subsp. equisimilis</td></tr><tr><td style=\"white-space:nowrap\">1200<a name=\"cs-target-microorganism-jpcore-1200\"> </a></td><td>Enterococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1201<a name=\"cs-target-microorganism-jpcore-1201\"> </a></td><td>Enterococcus faecalis</td></tr><tr><td style=\"white-space:nowrap\">1202<a name=\"cs-target-microorganism-jpcore-1202\"> </a></td><td>Enterococcus faecalis (VRE)</td></tr><tr><td style=\"white-space:nowrap\">1205<a name=\"cs-target-microorganism-jpcore-1205\"> </a></td><td>Enterococcus faecium</td></tr><tr><td style=\"white-space:nowrap\">1206<a name=\"cs-target-microorganism-jpcore-1206\"> </a></td><td>Enterococcus faecium (VRE)</td></tr><tr><td style=\"white-space:nowrap\">1209<a name=\"cs-target-microorganism-jpcore-1209\"> </a></td><td>Enterococcus avium</td></tr><tr><td style=\"white-space:nowrap\">1210<a name=\"cs-target-microorganism-jpcore-1210\"> </a></td><td>Enterococcus avium (VRE)</td></tr><tr><td style=\"white-space:nowrap\">1213<a name=\"cs-target-microorganism-jpcore-1213\"> </a></td><td>Enterococcus durans</td></tr><tr><td style=\"white-space:nowrap\">1214<a name=\"cs-target-microorganism-jpcore-1214\"> </a></td><td>Enterococcus gallinarum</td></tr><tr><td style=\"white-space:nowrap\">1215<a name=\"cs-target-microorganism-jpcore-1215\"> </a></td><td>Enterococcus casseliflavus</td></tr><tr><td style=\"white-space:nowrap\">1216<a name=\"cs-target-microorganism-jpcore-1216\"> </a></td><td>Enterococcus casseliflavus/gallinarum</td></tr><tr><td style=\"white-space:nowrap\">1217<a name=\"cs-target-microorganism-jpcore-1217\"> </a></td><td>Enterococcus hirae</td></tr><tr><td style=\"white-space:nowrap\">1300<a name=\"cs-target-microorganism-jpcore-1300\"> </a></td><td>Staphylococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1301<a name=\"cs-target-microorganism-jpcore-1301\"> </a></td><td>Staphylococcus aureus subsp. aureus</td></tr><tr><td style=\"white-space:nowrap\">1303<a name=\"cs-target-microorganism-jpcore-1303\"> </a></td><td>Staphylococcus aureus (MRSA)</td></tr><tr><td style=\"white-space:nowrap\">1304<a name=\"cs-target-microorganism-jpcore-1304\"> </a></td><td>Staphylococcus aureus (MSSA)</td></tr><tr><td style=\"white-space:nowrap\">1305<a name=\"cs-target-microorganism-jpcore-1305\"> </a></td><td>Staphylococcus aureus (MSSA) (β非産生)</td></tr><tr><td style=\"white-space:nowrap\">1306<a name=\"cs-target-microorganism-jpcore-1306\"> </a></td><td>Staphylococcus aureus (MSSA) (β産生)</td></tr><tr><td style=\"white-space:nowrap\">1311<a name=\"cs-target-microorganism-jpcore-1311\"> </a></td><td>Staphylococcus ,coagulase negative (CNS)</td></tr><tr><td style=\"white-space:nowrap\">1312<a name=\"cs-target-microorganism-jpcore-1312\"> </a></td><td>Staphylococcus epidermidis</td></tr><tr><td style=\"white-space:nowrap\">1313<a name=\"cs-target-microorganism-jpcore-1313\"> </a></td><td>Staphylococcus saprophyticus subsp. saprophyticus</td></tr><tr><td style=\"white-space:nowrap\">1314<a name=\"cs-target-microorganism-jpcore-1314\"> </a></td><td>Staphylococcus hominis subsp. hominis</td></tr><tr><td style=\"white-space:nowrap\">1315<a name=\"cs-target-microorganism-jpcore-1315\"> </a></td><td>Staphylococcus warneri</td></tr><tr><td style=\"white-space:nowrap\">1316<a name=\"cs-target-microorganism-jpcore-1316\"> </a></td><td>Staphylococcus lentus</td></tr><tr><td style=\"white-space:nowrap\">1317<a name=\"cs-target-microorganism-jpcore-1317\"> </a></td><td>Staphylococcus auricularis</td></tr><tr><td style=\"white-space:nowrap\">1318<a name=\"cs-target-microorganism-jpcore-1318\"> </a></td><td>Staphylococcus simulans</td></tr><tr><td style=\"white-space:nowrap\">1319<a name=\"cs-target-microorganism-jpcore-1319\"> </a></td><td>Staphylococcus cohnii subsp. cohnii</td></tr><tr><td style=\"white-space:nowrap\">1320<a name=\"cs-target-microorganism-jpcore-1320\"> </a></td><td>Staphylococcus xylosus</td></tr><tr><td style=\"white-space:nowrap\">1321<a name=\"cs-target-microorganism-jpcore-1321\"> </a></td><td>Staphylococcus sciuri subsp. sciuri</td></tr><tr><td style=\"white-space:nowrap\">1322<a name=\"cs-target-microorganism-jpcore-1322\"> </a></td><td>Staphylococcus intermedius</td></tr><tr><td style=\"white-space:nowrap\">1323<a name=\"cs-target-microorganism-jpcore-1323\"> </a></td><td>Staphylococcus hyicus</td></tr><tr><td style=\"white-space:nowrap\">1324<a name=\"cs-target-microorganism-jpcore-1324\"> </a></td><td>Staphylococcus haemolyticus</td></tr><tr><td style=\"white-space:nowrap\">1325<a name=\"cs-target-microorganism-jpcore-1325\"> </a></td><td>Staphylococcus capitis subsp. capitis</td></tr><tr><td style=\"white-space:nowrap\">1326<a name=\"cs-target-microorganism-jpcore-1326\"> </a></td><td>Staphylococcus lugdunensis</td></tr><tr><td style=\"white-space:nowrap\">1327<a name=\"cs-target-microorganism-jpcore-1327\"> </a></td><td>Staphylococcus pseudintermedius</td></tr><tr><td style=\"white-space:nowrap\">1328<a name=\"cs-target-microorganism-jpcore-1328\"> </a></td><td>Staphylococcus schleiferi</td></tr><tr><td style=\"white-space:nowrap\">1400<a name=\"cs-target-microorganism-jpcore-1400\"> </a></td><td>Micrococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1500<a name=\"cs-target-microorganism-jpcore-1500\"> </a></td><td>Lactococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1501<a name=\"cs-target-microorganism-jpcore-1501\"> </a></td><td>Lactococcus lactis subsp. lactis</td></tr><tr><td style=\"white-space:nowrap\">1600<a name=\"cs-target-microorganism-jpcore-1600\"> </a></td><td>Aerococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">1800<a name=\"cs-target-microorganism-jpcore-1800\"> </a></td><td>Neisseria sp.</td></tr><tr><td style=\"white-space:nowrap\">1801<a name=\"cs-target-microorganism-jpcore-1801\"> </a></td><td>Neisseria gonorrhoeae</td></tr><tr><td style=\"white-space:nowrap\">1802<a name=\"cs-target-microorganism-jpcore-1802\"> </a></td><td>Neisseria gonorrhoeae (β非産生)</td></tr><tr><td style=\"white-space:nowrap\">1803<a name=\"cs-target-microorganism-jpcore-1803\"> </a></td><td>Neisseria gonorrhoeae (β産生)</td></tr><tr><td style=\"white-space:nowrap\">1805<a name=\"cs-target-microorganism-jpcore-1805\"> </a></td><td>Neisseria meningitidis</td></tr><tr><td style=\"white-space:nowrap\">1850<a name=\"cs-target-microorganism-jpcore-1850\"> </a></td><td>Moraxella (Branhamella) sp.</td></tr><tr><td style=\"white-space:nowrap\">1851<a name=\"cs-target-microorganism-jpcore-1851\"> </a></td><td>Moraxella (Branhamella) catarrhalis</td></tr><tr><td style=\"white-space:nowrap\">2000<a name=\"cs-target-microorganism-jpcore-2000\"> </a></td><td>Escherichia sp.</td></tr><tr><td style=\"white-space:nowrap\">2001<a name=\"cs-target-microorganism-jpcore-2001\"> </a></td><td>Escherichia coli</td></tr><tr><td style=\"white-space:nowrap\">2002<a name=\"cs-target-microorganism-jpcore-2002\"> </a></td><td>Escherichia coli ,pathogenic</td></tr><tr><td style=\"white-space:nowrap\">2003<a name=\"cs-target-microorganism-jpcore-2003\"> </a></td><td>Escherichia coli ,enterohemorrhagic (EHEC)</td></tr><tr><td style=\"white-space:nowrap\">2004<a name=\"cs-target-microorganism-jpcore-2004\"> </a></td><td>Escherichia coli ,enteroinvasive (EIEC)</td></tr><tr><td style=\"white-space:nowrap\">2005<a name=\"cs-target-microorganism-jpcore-2005\"> </a></td><td>Escherichia coli ,enteropathogenic (EPEC)</td></tr><tr><td style=\"white-space:nowrap\">2006<a name=\"cs-target-microorganism-jpcore-2006\"> </a></td><td>Escherichia coli ,enterotoxin-producing (ETEC)</td></tr><tr><td style=\"white-space:nowrap\">2007<a name=\"cs-target-microorganism-jpcore-2007\"> </a></td><td>Escherichia coli ,enteroaggregative (EAEC)</td></tr><tr><td style=\"white-space:nowrap\">2011<a name=\"cs-target-microorganism-jpcore-2011\"> </a></td><td>Escherichia hermannii</td></tr><tr><td style=\"white-space:nowrap\">2012<a name=\"cs-target-microorganism-jpcore-2012\"> </a></td><td>Escherichia vulneris</td></tr><tr><td style=\"white-space:nowrap\">2013<a name=\"cs-target-microorganism-jpcore-2013\"> </a></td><td>Escherichia albertii</td></tr><tr><td style=\"white-space:nowrap\">2050<a name=\"cs-target-microorganism-jpcore-2050\"> </a></td><td>Citrobacter sp.</td></tr><tr><td style=\"white-space:nowrap\">2051<a name=\"cs-target-microorganism-jpcore-2051\"> </a></td><td>Citrobacter freundii</td></tr><tr><td style=\"white-space:nowrap\">2052<a name=\"cs-target-microorganism-jpcore-2052\"> </a></td><td>Citrobacter koseri</td></tr><tr><td style=\"white-space:nowrap\">2053<a name=\"cs-target-microorganism-jpcore-2053\"> </a></td><td>Citrobacter amalonaticus</td></tr><tr><td style=\"white-space:nowrap\">2055<a name=\"cs-target-microorganism-jpcore-2055\"> </a></td><td>Citrobacter braakii</td></tr><tr><td style=\"white-space:nowrap\">2100<a name=\"cs-target-microorganism-jpcore-2100\"> </a></td><td>Serratia sp.</td></tr><tr><td style=\"white-space:nowrap\">2101<a name=\"cs-target-microorganism-jpcore-2101\"> </a></td><td>Serratia marcescens subsp. marcescens</td></tr><tr><td style=\"white-space:nowrap\">2102<a name=\"cs-target-microorganism-jpcore-2102\"> </a></td><td>Serratia liquefaciens</td></tr><tr><td style=\"white-space:nowrap\">2103<a name=\"cs-target-microorganism-jpcore-2103\"> </a></td><td>Serratia plymuthica</td></tr><tr><td style=\"white-space:nowrap\">2104<a name=\"cs-target-microorganism-jpcore-2104\"> </a></td><td>Serratia rubidaea</td></tr><tr><td style=\"white-space:nowrap\">2105<a name=\"cs-target-microorganism-jpcore-2105\"> </a></td><td>Serratia odorifera</td></tr><tr><td style=\"white-space:nowrap\">2150<a name=\"cs-target-microorganism-jpcore-2150\"> </a></td><td>Enterobacter sp.</td></tr><tr><td style=\"white-space:nowrap\">2151<a name=\"cs-target-microorganism-jpcore-2151\"> </a></td><td>Enterobacter cloacae</td></tr><tr><td style=\"white-space:nowrap\">2152<a name=\"cs-target-microorganism-jpcore-2152\"> </a></td><td>Klebsiella aerogenes</td></tr><tr><td style=\"white-space:nowrap\">2153<a name=\"cs-target-microorganism-jpcore-2153\"> </a></td><td>Enterobacter sakazakii</td></tr><tr><td style=\"white-space:nowrap\">2154<a name=\"cs-target-microorganism-jpcore-2154\"> </a></td><td>Enterobacter gergoviae</td></tr><tr><td style=\"white-space:nowrap\">2155<a name=\"cs-target-microorganism-jpcore-2155\"> </a></td><td>Enterobacter asburiae</td></tr><tr><td style=\"white-space:nowrap\">2156<a name=\"cs-target-microorganism-jpcore-2156\"> </a></td><td>Enterobacter cancerogenus</td></tr><tr><td style=\"white-space:nowrap\">2157<a name=\"cs-target-microorganism-jpcore-2157\"> </a></td><td>Enterobacter hormaechei</td></tr><tr><td style=\"white-space:nowrap\">2158<a name=\"cs-target-microorganism-jpcore-2158\"> </a></td><td>Enterobacter kobei</td></tr><tr><td style=\"white-space:nowrap\">2159<a name=\"cs-target-microorganism-jpcore-2159\"> </a></td><td>Enterobacter ludwigii</td></tr><tr><td style=\"white-space:nowrap\">2160<a name=\"cs-target-microorganism-jpcore-2160\"> </a></td><td>Enterobacter mori</td></tr><tr><td style=\"white-space:nowrap\">2161<a name=\"cs-target-microorganism-jpcore-2161\"> </a></td><td>Enterobacter nimipressuralis</td></tr><tr><td style=\"white-space:nowrap\">2170<a name=\"cs-target-microorganism-jpcore-2170\"> </a></td><td>Pantoea sp.</td></tr><tr><td style=\"white-space:nowrap\">2171<a name=\"cs-target-microorganism-jpcore-2171\"> </a></td><td>Pantoea agglomerans</td></tr><tr><td style=\"white-space:nowrap\">2200<a name=\"cs-target-microorganism-jpcore-2200\"> </a></td><td>Proteus sp.</td></tr><tr><td style=\"white-space:nowrap\">2201<a name=\"cs-target-microorganism-jpcore-2201\"> </a></td><td>Proteus mirabilis</td></tr><tr><td style=\"white-space:nowrap\">2202<a name=\"cs-target-microorganism-jpcore-2202\"> </a></td><td>Proteus vulgaris</td></tr><tr><td style=\"white-space:nowrap\">2203<a name=\"cs-target-microorganism-jpcore-2203\"> </a></td><td>Proteus penneri</td></tr><tr><td style=\"white-space:nowrap\">2250<a name=\"cs-target-microorganism-jpcore-2250\"> </a></td><td>Morganella sp.</td></tr><tr><td style=\"white-space:nowrap\">2251<a name=\"cs-target-microorganism-jpcore-2251\"> </a></td><td>Morganella morganii subsp. morganii</td></tr><tr><td style=\"white-space:nowrap\">2300<a name=\"cs-target-microorganism-jpcore-2300\"> </a></td><td>Providencia sp.</td></tr><tr><td style=\"white-space:nowrap\">2301<a name=\"cs-target-microorganism-jpcore-2301\"> </a></td><td>Providencia rettgeri</td></tr><tr><td style=\"white-space:nowrap\">2304<a name=\"cs-target-microorganism-jpcore-2304\"> </a></td><td>Providencia alcalifaciens</td></tr><tr><td style=\"white-space:nowrap\">2305<a name=\"cs-target-microorganism-jpcore-2305\"> </a></td><td>Providencia stuartii</td></tr><tr><td style=\"white-space:nowrap\">2350<a name=\"cs-target-microorganism-jpcore-2350\"> </a></td><td>Klebsiella sp.</td></tr><tr><td style=\"white-space:nowrap\">2351<a name=\"cs-target-microorganism-jpcore-2351\"> </a></td><td>Klebsiella pneumoniae subsp. pneumoniae</td></tr><tr><td style=\"white-space:nowrap\">2352<a name=\"cs-target-microorganism-jpcore-2352\"> </a></td><td>Klebsiella oxytoca</td></tr><tr><td style=\"white-space:nowrap\">2353<a name=\"cs-target-microorganism-jpcore-2353\"> </a></td><td>Klebsiella pneumoniae subsp. ozaenae</td></tr><tr><td style=\"white-space:nowrap\">2354<a name=\"cs-target-microorganism-jpcore-2354\"> </a></td><td>Klebsiella pneumoniae subsp. rhinoscleromatis</td></tr><tr><td style=\"white-space:nowrap\">2400<a name=\"cs-target-microorganism-jpcore-2400\"> </a></td><td>Yersinia sp.</td></tr><tr><td style=\"white-space:nowrap\">2401<a name=\"cs-target-microorganism-jpcore-2401\"> </a></td><td>Yersinia enterocolitica subsp. enterocolitica</td></tr><tr><td style=\"white-space:nowrap\">2402<a name=\"cs-target-microorganism-jpcore-2402\"> </a></td><td>Yersinia pseudotuberculosis</td></tr><tr><td style=\"white-space:nowrap\">2403<a name=\"cs-target-microorganism-jpcore-2403\"> </a></td><td>Yersinia pestis</td></tr><tr><td style=\"white-space:nowrap\">2450<a name=\"cs-target-microorganism-jpcore-2450\"> </a></td><td>Salmonella sp.</td></tr><tr><td style=\"white-space:nowrap\">2451<a name=\"cs-target-microorganism-jpcore-2451\"> </a></td><td>Salmonella Typhi</td></tr><tr><td style=\"white-space:nowrap\">2452<a name=\"cs-target-microorganism-jpcore-2452\"> </a></td><td>Salmonella Paratyphi A</td></tr><tr><td style=\"white-space:nowrap\">2453<a name=\"cs-target-microorganism-jpcore-2453\"> </a></td><td>Salmonella sp. (S. Typhi, S. Paratyphi A以外)</td></tr><tr><td style=\"white-space:nowrap\">2454<a name=\"cs-target-microorganism-jpcore-2454\"> </a></td><td>Salmonella arizonae</td></tr><tr><td style=\"white-space:nowrap\">2455<a name=\"cs-target-microorganism-jpcore-2455\"> </a></td><td>Salmonella Enteritidis</td></tr><tr><td style=\"white-space:nowrap\">2456<a name=\"cs-target-microorganism-jpcore-2456\"> </a></td><td>Salmonella Typhimurium</td></tr><tr><td style=\"white-space:nowrap\">2500<a name=\"cs-target-microorganism-jpcore-2500\"> </a></td><td>Shigella sp.</td></tr><tr><td style=\"white-space:nowrap\">2501<a name=\"cs-target-microorganism-jpcore-2501\"> </a></td><td>Shigella flexneri</td></tr><tr><td style=\"white-space:nowrap\">2502<a name=\"cs-target-microorganism-jpcore-2502\"> </a></td><td>Shigella sonnei</td></tr><tr><td style=\"white-space:nowrap\">2503<a name=\"cs-target-microorganism-jpcore-2503\"> </a></td><td>Shigella dysenteriae</td></tr><tr><td style=\"white-space:nowrap\">2504<a name=\"cs-target-microorganism-jpcore-2504\"> </a></td><td>Shigella boydii</td></tr><tr><td style=\"white-space:nowrap\">2610<a name=\"cs-target-microorganism-jpcore-2610\"> </a></td><td>Tatumella sp.</td></tr><tr><td style=\"white-space:nowrap\">2611<a name=\"cs-target-microorganism-jpcore-2611\"> </a></td><td>Tatumella ptyseos</td></tr><tr><td style=\"white-space:nowrap\">2620<a name=\"cs-target-microorganism-jpcore-2620\"> </a></td><td>Edwardsiella sp.</td></tr><tr><td style=\"white-space:nowrap\">2621<a name=\"cs-target-microorganism-jpcore-2621\"> </a></td><td>Edwardsiella tarda</td></tr><tr><td style=\"white-space:nowrap\">2630<a name=\"cs-target-microorganism-jpcore-2630\"> </a></td><td>Hafnia sp.</td></tr><tr><td style=\"white-space:nowrap\">2631<a name=\"cs-target-microorganism-jpcore-2631\"> </a></td><td>Hafnia alvei</td></tr><tr><td style=\"white-space:nowrap\">2640<a name=\"cs-target-microorganism-jpcore-2640\"> </a></td><td>Cedecea sp.</td></tr><tr><td style=\"white-space:nowrap\">2641<a name=\"cs-target-microorganism-jpcore-2641\"> </a></td><td>Cedecea davisae</td></tr><tr><td style=\"white-space:nowrap\">2650<a name=\"cs-target-microorganism-jpcore-2650\"> </a></td><td>Kluyvera sp.</td></tr><tr><td style=\"white-space:nowrap\">2651<a name=\"cs-target-microorganism-jpcore-2651\"> </a></td><td>Kluyvera ascorbata</td></tr><tr><td style=\"white-space:nowrap\">2660<a name=\"cs-target-microorganism-jpcore-2660\"> </a></td><td>Leclercia sp.</td></tr><tr><td style=\"white-space:nowrap\">2661<a name=\"cs-target-microorganism-jpcore-2661\"> </a></td><td>Leclercia adecarboxylata</td></tr><tr><td style=\"white-space:nowrap\">2670<a name=\"cs-target-microorganism-jpcore-2670\"> </a></td><td>Buttiauxella sp.</td></tr><tr><td style=\"white-space:nowrap\">2671<a name=\"cs-target-microorganism-jpcore-2671\"> </a></td><td>Buttiauxella agrestis</td></tr><tr><td style=\"white-space:nowrap\">2680<a name=\"cs-target-microorganism-jpcore-2680\"> </a></td><td>Ewingella sp.</td></tr><tr><td style=\"white-space:nowrap\">2681<a name=\"cs-target-microorganism-jpcore-2681\"> </a></td><td>Ewingella americana</td></tr><tr><td style=\"white-space:nowrap\">2690<a name=\"cs-target-microorganism-jpcore-2690\"> </a></td><td>Rahnella sp.</td></tr><tr><td style=\"white-space:nowrap\">2691<a name=\"cs-target-microorganism-jpcore-2691\"> </a></td><td>Rahnella aquatilis</td></tr><tr><td style=\"white-space:nowrap\">3000<a name=\"cs-target-microorganism-jpcore-3000\"> </a></td><td>Vibrio sp.</td></tr><tr><td style=\"white-space:nowrap\">3001<a name=\"cs-target-microorganism-jpcore-3001\"> </a></td><td>Vibrio cholerae O-1</td></tr><tr><td style=\"white-space:nowrap\">3002<a name=\"cs-target-microorganism-jpcore-3002\"> </a></td><td>Vibrio cholerae O-139</td></tr><tr><td style=\"white-space:nowrap\">3003<a name=\"cs-target-microorganism-jpcore-3003\"> </a></td><td>Vibrio cholerae non O-1</td></tr><tr><td style=\"white-space:nowrap\">3004<a name=\"cs-target-microorganism-jpcore-3004\"> </a></td><td>Vibrio parahaemolyticus</td></tr><tr><td style=\"white-space:nowrap\">3005<a name=\"cs-target-microorganism-jpcore-3005\"> </a></td><td>Vibrio fluvialis</td></tr><tr><td style=\"white-space:nowrap\">3006<a name=\"cs-target-microorganism-jpcore-3006\"> </a></td><td>Vibrio mimicus</td></tr><tr><td style=\"white-space:nowrap\">3007<a name=\"cs-target-microorganism-jpcore-3007\"> </a></td><td>Vibrio vulnificus</td></tr><tr><td style=\"white-space:nowrap\">3008<a name=\"cs-target-microorganism-jpcore-3008\"> </a></td><td>Vibrio alginolyticus</td></tr><tr><td style=\"white-space:nowrap\">3009<a name=\"cs-target-microorganism-jpcore-3009\"> </a></td><td>Vibrio furnissii</td></tr><tr><td style=\"white-space:nowrap\">3050<a name=\"cs-target-microorganism-jpcore-3050\"> </a></td><td>Aeromonas sp.</td></tr><tr><td style=\"white-space:nowrap\">3051<a name=\"cs-target-microorganism-jpcore-3051\"> </a></td><td>Aeromonas hydrophila subsp. hydrophila</td></tr><tr><td style=\"white-space:nowrap\">3052<a name=\"cs-target-microorganism-jpcore-3052\"> </a></td><td>Aeromonas sobria</td></tr><tr><td style=\"white-space:nowrap\">3053<a name=\"cs-target-microorganism-jpcore-3053\"> </a></td><td>Aeromonas caviae</td></tr><tr><td style=\"white-space:nowrap\">3100<a name=\"cs-target-microorganism-jpcore-3100\"> </a></td><td>Pasteurella sp.</td></tr><tr><td style=\"white-space:nowrap\">3101<a name=\"cs-target-microorganism-jpcore-3101\"> </a></td><td>Pasteurella multocida subsp. multocida</td></tr><tr><td style=\"white-space:nowrap\">3150<a name=\"cs-target-microorganism-jpcore-3150\"> </a></td><td>Plesiomonas sp.</td></tr><tr><td style=\"white-space:nowrap\">3151<a name=\"cs-target-microorganism-jpcore-3151\"> </a></td><td>Plesiomonas shigelloides</td></tr><tr><td style=\"white-space:nowrap\">3200<a name=\"cs-target-microorganism-jpcore-3200\"> </a></td><td>Haemophilus sp.</td></tr><tr><td style=\"white-space:nowrap\">3201<a name=\"cs-target-microorganism-jpcore-3201\"> </a></td><td>Haemophilus influenzae</td></tr><tr><td style=\"white-space:nowrap\">3202<a name=\"cs-target-microorganism-jpcore-3202\"> </a></td><td>Haemophilus influenzae (β非産生)</td></tr><tr><td style=\"white-space:nowrap\">3203<a name=\"cs-target-microorganism-jpcore-3203\"> </a></td><td>Haemophilus influenzae (β産生)</td></tr><tr><td style=\"white-space:nowrap\">3205<a name=\"cs-target-microorganism-jpcore-3205\"> </a></td><td>Haemophilus influenzae biotypeⅠ</td></tr><tr><td style=\"white-space:nowrap\">3208<a name=\"cs-target-microorganism-jpcore-3208\"> </a></td><td>Haemophilus influenzae biotypeⅡ</td></tr><tr><td style=\"white-space:nowrap\">3211<a name=\"cs-target-microorganism-jpcore-3211\"> </a></td><td>Haemophilus influenzae biotypeⅢ</td></tr><tr><td style=\"white-space:nowrap\">3214<a name=\"cs-target-microorganism-jpcore-3214\"> </a></td><td>Haemophilus influenzae biotypeⅣ</td></tr><tr><td style=\"white-space:nowrap\">3217<a name=\"cs-target-microorganism-jpcore-3217\"> </a></td><td>Haemophilus influenzae biotypeⅤ</td></tr><tr><td style=\"white-space:nowrap\">3220<a name=\"cs-target-microorganism-jpcore-3220\"> </a></td><td>Haemophilus influenzae biotypeⅥ‐1</td></tr><tr><td style=\"white-space:nowrap\">3223<a name=\"cs-target-microorganism-jpcore-3223\"> </a></td><td>Haemophilus influenzae biotypeⅥ‐2</td></tr><tr><td style=\"white-space:nowrap\">3230<a name=\"cs-target-microorganism-jpcore-3230\"> </a></td><td>Haemophilus parainfluenzae</td></tr><tr><td style=\"white-space:nowrap\">3240<a name=\"cs-target-microorganism-jpcore-3240\"> </a></td><td>Haemophilus haemolyticus</td></tr><tr><td style=\"white-space:nowrap\">3241<a name=\"cs-target-microorganism-jpcore-3241\"> </a></td><td>Haemophilus parahaemolyticus</td></tr><tr><td style=\"white-space:nowrap\">3242<a name=\"cs-target-microorganism-jpcore-3242\"> </a></td><td>Haemophilus haemoglobinophilus</td></tr><tr><td style=\"white-space:nowrap\">3243<a name=\"cs-target-microorganism-jpcore-3243\"> </a></td><td>Haemophilus ducreyi</td></tr><tr><td style=\"white-space:nowrap\">3244<a name=\"cs-target-microorganism-jpcore-3244\"> </a></td><td>Haemophilus aphrophilus</td></tr><tr><td style=\"white-space:nowrap\">3245<a name=\"cs-target-microorganism-jpcore-3245\"> </a></td><td>Haemophilus paraphrophilus</td></tr><tr><td style=\"white-space:nowrap\">3250<a name=\"cs-target-microorganism-jpcore-3250\"> </a></td><td>Gardnerella sp.</td></tr><tr><td style=\"white-space:nowrap\">3251<a name=\"cs-target-microorganism-jpcore-3251\"> </a></td><td>Gardnerella vaginalis</td></tr><tr><td style=\"white-space:nowrap\">3270<a name=\"cs-target-microorganism-jpcore-3270\"> </a></td><td>Bordetella sp.</td></tr><tr><td style=\"white-space:nowrap\">3271<a name=\"cs-target-microorganism-jpcore-3271\"> </a></td><td>Bordetella pertussis</td></tr><tr><td style=\"white-space:nowrap\">3272<a name=\"cs-target-microorganism-jpcore-3272\"> </a></td><td>Bordetella parapertussis</td></tr><tr><td style=\"white-space:nowrap\">3273<a name=\"cs-target-microorganism-jpcore-3273\"> </a></td><td>Bordetella bronchiseptica</td></tr><tr><td style=\"white-space:nowrap\">3300<a name=\"cs-target-microorganism-jpcore-3300\"> </a></td><td>Legionella sp.</td></tr><tr><td style=\"white-space:nowrap\">3301<a name=\"cs-target-microorganism-jpcore-3301\"> </a></td><td>Legionella pneumophila subsp. pneumophila</td></tr><tr><td style=\"white-space:nowrap\">3400<a name=\"cs-target-microorganism-jpcore-3400\"> </a></td><td>Actinobacillus sp.</td></tr><tr><td style=\"white-space:nowrap\">3401<a name=\"cs-target-microorganism-jpcore-3401\"> </a></td><td>Actinobacillus actinomycetemcomitans</td></tr><tr><td style=\"white-space:nowrap\">3430<a name=\"cs-target-microorganism-jpcore-3430\"> </a></td><td>Capnocytophaga sp.</td></tr><tr><td style=\"white-space:nowrap\">3450<a name=\"cs-target-microorganism-jpcore-3450\"> </a></td><td>Cardiobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">3451<a name=\"cs-target-microorganism-jpcore-3451\"> </a></td><td>Cardiobacterium hominis</td></tr><tr><td style=\"white-space:nowrap\">3470<a name=\"cs-target-microorganism-jpcore-3470\"> </a></td><td>Eikenella sp.</td></tr><tr><td style=\"white-space:nowrap\">3471<a name=\"cs-target-microorganism-jpcore-3471\"> </a></td><td>Eikenella corrodens</td></tr><tr><td style=\"white-space:nowrap\">3500<a name=\"cs-target-microorganism-jpcore-3500\"> </a></td><td>Francisella sp.</td></tr><tr><td style=\"white-space:nowrap\">3501<a name=\"cs-target-microorganism-jpcore-3501\"> </a></td><td>Francisella tularensis subsp. tularensis</td></tr><tr><td style=\"white-space:nowrap\">3550<a name=\"cs-target-microorganism-jpcore-3550\"> </a></td><td>Brucella sp.</td></tr><tr><td style=\"white-space:nowrap\">3551<a name=\"cs-target-microorganism-jpcore-3551\"> </a></td><td>Brucella melitensis biovar. abortus</td></tr><tr><td style=\"white-space:nowrap\">3553<a name=\"cs-target-microorganism-jpcore-3553\"> </a></td><td>Brucella melitensis biovar. suis</td></tr><tr><td style=\"white-space:nowrap\">3554<a name=\"cs-target-microorganism-jpcore-3554\"> </a></td><td>Brucella melitensis biovar. canis</td></tr><tr><td style=\"white-space:nowrap\">3556<a name=\"cs-target-microorganism-jpcore-3556\"> </a></td><td>Brucella melitensis</td></tr><tr><td style=\"white-space:nowrap\">3700<a name=\"cs-target-microorganism-jpcore-3700\"> </a></td><td>Campylobacter sp.</td></tr><tr><td style=\"white-space:nowrap\">3701<a name=\"cs-target-microorganism-jpcore-3701\"> </a></td><td>Campylobacter jejuni subsp. jejuni</td></tr><tr><td style=\"white-space:nowrap\">3702<a name=\"cs-target-microorganism-jpcore-3702\"> </a></td><td>Campylobacter coli</td></tr><tr><td style=\"white-space:nowrap\">3703<a name=\"cs-target-microorganism-jpcore-3703\"> </a></td><td>Campylobacter fetus subsp. fetus</td></tr><tr><td style=\"white-space:nowrap\">3704<a name=\"cs-target-microorganism-jpcore-3704\"> </a></td><td>Campylobacter jejuni/coli</td></tr><tr><td style=\"white-space:nowrap\">3730<a name=\"cs-target-microorganism-jpcore-3730\"> </a></td><td>Helicobacter sp.</td></tr><tr><td style=\"white-space:nowrap\">3731<a name=\"cs-target-microorganism-jpcore-3731\"> </a></td><td>Helicobacter pylori</td></tr><tr><td style=\"white-space:nowrap\">3800<a name=\"cs-target-microorganism-jpcore-3800\"> </a></td><td>Kingella sp.</td></tr><tr><td style=\"white-space:nowrap\">3801<a name=\"cs-target-microorganism-jpcore-3801\"> </a></td><td>Kingella kingae</td></tr><tr><td style=\"white-space:nowrap\">4000<a name=\"cs-target-microorganism-jpcore-4000\"> </a></td><td>Pseudomonas sp.</td></tr><tr><td style=\"white-space:nowrap\">4001<a name=\"cs-target-microorganism-jpcore-4001\"> </a></td><td>Pseudomonas aeruginosa</td></tr><tr><td style=\"white-space:nowrap\">4003<a name=\"cs-target-microorganism-jpcore-4003\"> </a></td><td>Ralstonia pickettii</td></tr><tr><td style=\"white-space:nowrap\">4011<a name=\"cs-target-microorganism-jpcore-4011\"> </a></td><td>Pseudomonas putida</td></tr><tr><td style=\"white-space:nowrap\">4012<a name=\"cs-target-microorganism-jpcore-4012\"> </a></td><td>Pseudomonas fluorescens</td></tr><tr><td style=\"white-space:nowrap\">4050<a name=\"cs-target-microorganism-jpcore-4050\"> </a></td><td>Burkholderia sp.</td></tr><tr><td style=\"white-space:nowrap\">4051<a name=\"cs-target-microorganism-jpcore-4051\"> </a></td><td>Burkholderia cepacia</td></tr><tr><td style=\"white-space:nowrap\">4052<a name=\"cs-target-microorganism-jpcore-4052\"> </a></td><td>Burkholderia mallei</td></tr><tr><td style=\"white-space:nowrap\">4053<a name=\"cs-target-microorganism-jpcore-4053\"> </a></td><td>Burkholderia pseudomallei</td></tr><tr><td style=\"white-space:nowrap\">4100<a name=\"cs-target-microorganism-jpcore-4100\"> </a></td><td>Alcaligenes sp.</td></tr><tr><td style=\"white-space:nowrap\">4101<a name=\"cs-target-microorganism-jpcore-4101\"> </a></td><td>Alcaligenes faecalis subsp. faecalis</td></tr><tr><td style=\"white-space:nowrap\">4102<a name=\"cs-target-microorganism-jpcore-4102\"> </a></td><td>Alcaligenes xylosoxidans subsp. xylosoxidans</td></tr><tr><td style=\"white-space:nowrap\">4150<a name=\"cs-target-microorganism-jpcore-4150\"> </a></td><td>Stenotrophomonas sp.</td></tr><tr><td style=\"white-space:nowrap\">4151<a name=\"cs-target-microorganism-jpcore-4151\"> </a></td><td>Stenotrophomonas maltophilia</td></tr><tr><td style=\"white-space:nowrap\">4200<a name=\"cs-target-microorganism-jpcore-4200\"> </a></td><td>Flavobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">4201<a name=\"cs-target-microorganism-jpcore-4201\"> </a></td><td>Myroides odoratus</td></tr><tr><td style=\"white-space:nowrap\">4210<a name=\"cs-target-microorganism-jpcore-4210\"> </a></td><td>Myroides sp.</td></tr><tr><td style=\"white-space:nowrap\">4250<a name=\"cs-target-microorganism-jpcore-4250\"> </a></td><td>Chryseobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">4251<a name=\"cs-target-microorganism-jpcore-4251\"> </a></td><td>Chryseobacterium meningosepticum</td></tr><tr><td style=\"white-space:nowrap\">4252<a name=\"cs-target-microorganism-jpcore-4252\"> </a></td><td>Chryseobacterium indologenes</td></tr><tr><td style=\"white-space:nowrap\">4300<a name=\"cs-target-microorganism-jpcore-4300\"> </a></td><td>Sphingobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">4301<a name=\"cs-target-microorganism-jpcore-4301\"> </a></td><td>Sphingobacterium multivorum</td></tr><tr><td style=\"white-space:nowrap\">4302<a name=\"cs-target-microorganism-jpcore-4302\"> </a></td><td>Sphingobacterium spiritivorum</td></tr><tr><td style=\"white-space:nowrap\">4350<a name=\"cs-target-microorganism-jpcore-4350\"> </a></td><td>Shewanella sp.</td></tr><tr><td style=\"white-space:nowrap\">4351<a name=\"cs-target-microorganism-jpcore-4351\"> </a></td><td>Shewanella putrefaciens</td></tr><tr><td style=\"white-space:nowrap\">4400<a name=\"cs-target-microorganism-jpcore-4400\"> </a></td><td>Acinetobacter sp.</td></tr><tr><td style=\"white-space:nowrap\">4401<a name=\"cs-target-microorganism-jpcore-4401\"> </a></td><td>Acinetobacter calcoaceticus</td></tr><tr><td style=\"white-space:nowrap\">4402<a name=\"cs-target-microorganism-jpcore-4402\"> </a></td><td>Acinetobacter baumannii</td></tr><tr><td style=\"white-space:nowrap\">4403<a name=\"cs-target-microorganism-jpcore-4403\"> </a></td><td>Acinetobacter lwoffii</td></tr><tr><td style=\"white-space:nowrap\">4450<a name=\"cs-target-microorganism-jpcore-4450\"> </a></td><td>Rhizobium sp.</td></tr><tr><td style=\"white-space:nowrap\">4451<a name=\"cs-target-microorganism-jpcore-4451\"> </a></td><td>Rhizobium radiobacter</td></tr><tr><td style=\"white-space:nowrap\">4500<a name=\"cs-target-microorganism-jpcore-4500\"> </a></td><td>Moraxella sp.</td></tr><tr><td style=\"white-space:nowrap\">4501<a name=\"cs-target-microorganism-jpcore-4501\"> </a></td><td>Moraxella lacunata</td></tr><tr><td style=\"white-space:nowrap\">4502<a name=\"cs-target-microorganism-jpcore-4502\"> </a></td><td>Moraxella osloensis</td></tr><tr><td style=\"white-space:nowrap\">4503<a name=\"cs-target-microorganism-jpcore-4503\"> </a></td><td>Moraxella bovis</td></tr><tr><td style=\"white-space:nowrap\">4550<a name=\"cs-target-microorganism-jpcore-4550\"> </a></td><td>Chryseomonas sp.</td></tr><tr><td style=\"white-space:nowrap\">4551<a name=\"cs-target-microorganism-jpcore-4551\"> </a></td><td>Chryseomonas luteola</td></tr><tr><td style=\"white-space:nowrap\">4600<a name=\"cs-target-microorganism-jpcore-4600\"> </a></td><td>Comamonas sp.</td></tr><tr><td style=\"white-space:nowrap\">4601<a name=\"cs-target-microorganism-jpcore-4601\"> </a></td><td>Delftia acidovorans</td></tr><tr><td style=\"white-space:nowrap\">4610<a name=\"cs-target-microorganism-jpcore-4610\"> </a></td><td>Delftia sp.</td></tr><tr><td style=\"white-space:nowrap\">4650<a name=\"cs-target-microorganism-jpcore-4650\"> </a></td><td>Flavimonas sp.</td></tr><tr><td style=\"white-space:nowrap\">4651<a name=\"cs-target-microorganism-jpcore-4651\"> </a></td><td>Flavimonas oryzihabitans</td></tr><tr><td style=\"white-space:nowrap\">5000<a name=\"cs-target-microorganism-jpcore-5000\"> </a></td><td>Peptostreptococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">5001<a name=\"cs-target-microorganism-jpcore-5001\"> </a></td><td>Finegoldia magna</td></tr><tr><td style=\"white-space:nowrap\">5002<a name=\"cs-target-microorganism-jpcore-5002\"> </a></td><td>Anaerococcus prevotii</td></tr><tr><td style=\"white-space:nowrap\">5003<a name=\"cs-target-microorganism-jpcore-5003\"> </a></td><td>Peptoniphilus asaccharolyticus</td></tr><tr><td style=\"white-space:nowrap\">5004<a name=\"cs-target-microorganism-jpcore-5004\"> </a></td><td>Peptostreptococcus anaerobius</td></tr><tr><td style=\"white-space:nowrap\">5005<a name=\"cs-target-microorganism-jpcore-5005\"> </a></td><td>Ruminococcus productus</td></tr><tr><td style=\"white-space:nowrap\">5006<a name=\"cs-target-microorganism-jpcore-5006\"> </a></td><td>Micromonas micros</td></tr><tr><td style=\"white-space:nowrap\">5020<a name=\"cs-target-microorganism-jpcore-5020\"> </a></td><td>Peptococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">5021<a name=\"cs-target-microorganism-jpcore-5021\"> </a></td><td>Peptococcus niger</td></tr><tr><td style=\"white-space:nowrap\">5030<a name=\"cs-target-microorganism-jpcore-5030\"> </a></td><td>Anaerococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">5033<a name=\"cs-target-microorganism-jpcore-5033\"> </a></td><td>Finegoldia sp.</td></tr><tr><td style=\"white-space:nowrap\">5036<a name=\"cs-target-microorganism-jpcore-5036\"> </a></td><td>Parvimonas sp.</td></tr><tr><td style=\"white-space:nowrap\">5039<a name=\"cs-target-microorganism-jpcore-5039\"> </a></td><td>Peptoniphilus sp.</td></tr><tr><td style=\"white-space:nowrap\">5042<a name=\"cs-target-microorganism-jpcore-5042\"> </a></td><td>Ruminococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">5050<a name=\"cs-target-microorganism-jpcore-5050\"> </a></td><td>Clostridium sp.</td></tr><tr><td style=\"white-space:nowrap\">5051<a name=\"cs-target-microorganism-jpcore-5051\"> </a></td><td>Clostridium difficile</td></tr><tr><td style=\"white-space:nowrap\">5052<a name=\"cs-target-microorganism-jpcore-5052\"> </a></td><td>Clostridium perfringens</td></tr><tr><td style=\"white-space:nowrap\">5053<a name=\"cs-target-microorganism-jpcore-5053\"> </a></td><td>Clostridium tetani</td></tr><tr><td style=\"white-space:nowrap\">5054<a name=\"cs-target-microorganism-jpcore-5054\"> </a></td><td>Clostridium botulinum</td></tr><tr><td style=\"white-space:nowrap\">5055<a name=\"cs-target-microorganism-jpcore-5055\"> </a></td><td>Clostridium septicum</td></tr><tr><td style=\"white-space:nowrap\">5100<a name=\"cs-target-microorganism-jpcore-5100\"> </a></td><td>Eubacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">5101<a name=\"cs-target-microorganism-jpcore-5101\"> </a></td><td>Eggerthella lenta</td></tr><tr><td style=\"white-space:nowrap\">5110<a name=\"cs-target-microorganism-jpcore-5110\"> </a></td><td>Eggerthella sp.</td></tr><tr><td style=\"white-space:nowrap\">5150<a name=\"cs-target-microorganism-jpcore-5150\"> </a></td><td>Propionibacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">5151<a name=\"cs-target-microorganism-jpcore-5151\"> </a></td><td>Propionibacterium acnes</td></tr><tr><td style=\"white-space:nowrap\">5200<a name=\"cs-target-microorganism-jpcore-5200\"> </a></td><td>Bifidobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">5400<a name=\"cs-target-microorganism-jpcore-5400\"> </a></td><td>Mobiluncus sp.</td></tr><tr><td style=\"white-space:nowrap\">5500<a name=\"cs-target-microorganism-jpcore-5500\"> </a></td><td>Bacteroides sp.</td></tr><tr><td style=\"white-space:nowrap\">5501<a name=\"cs-target-microorganism-jpcore-5501\"> </a></td><td>Bacteroides fragilis</td></tr><tr><td style=\"white-space:nowrap\">5502<a name=\"cs-target-microorganism-jpcore-5502\"> </a></td><td>Bacteroides ovatus</td></tr><tr><td style=\"white-space:nowrap\">5503<a name=\"cs-target-microorganism-jpcore-5503\"> </a></td><td>Bacteroides thetaiotaomicron</td></tr><tr><td style=\"white-space:nowrap\">5504<a name=\"cs-target-microorganism-jpcore-5504\"> </a></td><td>Bacteroides vulgatus</td></tr><tr><td style=\"white-space:nowrap\">5505<a name=\"cs-target-microorganism-jpcore-5505\"> </a></td><td>Bacteroides distasonis</td></tr><tr><td style=\"white-space:nowrap\">5506<a name=\"cs-target-microorganism-jpcore-5506\"> </a></td><td>Bacteroides uniformis</td></tr><tr><td style=\"white-space:nowrap\">5507<a name=\"cs-target-microorganism-jpcore-5507\"> </a></td><td>Bacteroides caccae</td></tr><tr><td style=\"white-space:nowrap\">5550<a name=\"cs-target-microorganism-jpcore-5550\"> </a></td><td>Prevotella sp.</td></tr><tr><td style=\"white-space:nowrap\">5551<a name=\"cs-target-microorganism-jpcore-5551\"> </a></td><td>Prevotella melaninogenica</td></tr><tr><td style=\"white-space:nowrap\">5552<a name=\"cs-target-microorganism-jpcore-5552\"> </a></td><td>Prevotella oralis</td></tr><tr><td style=\"white-space:nowrap\">5553<a name=\"cs-target-microorganism-jpcore-5553\"> </a></td><td>Prevotella ruminicola subsp. ruminicola</td></tr><tr><td style=\"white-space:nowrap\">5554<a name=\"cs-target-microorganism-jpcore-5554\"> </a></td><td>Prevotella bivia</td></tr><tr><td style=\"white-space:nowrap\">5555<a name=\"cs-target-microorganism-jpcore-5555\"> </a></td><td>Prevotella buccae</td></tr><tr><td style=\"white-space:nowrap\">5556<a name=\"cs-target-microorganism-jpcore-5556\"> </a></td><td>Prevotella denticola</td></tr><tr><td style=\"white-space:nowrap\">5557<a name=\"cs-target-microorganism-jpcore-5557\"> </a></td><td>Prevotella loescheii</td></tr><tr><td style=\"white-space:nowrap\">5558<a name=\"cs-target-microorganism-jpcore-5558\"> </a></td><td>Prevotella intermedia</td></tr><tr><td style=\"white-space:nowrap\">5559<a name=\"cs-target-microorganism-jpcore-5559\"> </a></td><td>Prevotella corporis</td></tr><tr><td style=\"white-space:nowrap\">5600<a name=\"cs-target-microorganism-jpcore-5600\"> </a></td><td>Porphyromonas sp.</td></tr><tr><td style=\"white-space:nowrap\">5601<a name=\"cs-target-microorganism-jpcore-5601\"> </a></td><td>Porphyromonas asaccharolytica</td></tr><tr><td style=\"white-space:nowrap\">5602<a name=\"cs-target-microorganism-jpcore-5602\"> </a></td><td>Porphyromonas gingivalis</td></tr><tr><td style=\"white-space:nowrap\">5650<a name=\"cs-target-microorganism-jpcore-5650\"> </a></td><td>Fusobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">5651<a name=\"cs-target-microorganism-jpcore-5651\"> </a></td><td>Fusobacterium nucleatum subsp. nucleatum</td></tr><tr><td style=\"white-space:nowrap\">5652<a name=\"cs-target-microorganism-jpcore-5652\"> </a></td><td>Fusobacterium varium</td></tr><tr><td style=\"white-space:nowrap\">5653<a name=\"cs-target-microorganism-jpcore-5653\"> </a></td><td>Fusobacterium necrophorum subsp. necrophorum</td></tr><tr><td style=\"white-space:nowrap\">5654<a name=\"cs-target-microorganism-jpcore-5654\"> </a></td><td>Fusobacterium mortiferum</td></tr><tr><td style=\"white-space:nowrap\">5800<a name=\"cs-target-microorganism-jpcore-5800\"> </a></td><td>Veillonella sp.</td></tr><tr><td style=\"white-space:nowrap\">5801<a name=\"cs-target-microorganism-jpcore-5801\"> </a></td><td>Veillonella parvula</td></tr><tr><td style=\"white-space:nowrap\">5900<a name=\"cs-target-microorganism-jpcore-5900\"> </a></td><td>Lactobacillus sp.</td></tr><tr><td style=\"white-space:nowrap\">6000<a name=\"cs-target-microorganism-jpcore-6000\"> </a></td><td>Corynebacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">6001<a name=\"cs-target-microorganism-jpcore-6001\"> </a></td><td>Corynebacterium diphtheriae</td></tr><tr><td style=\"white-space:nowrap\">6002<a name=\"cs-target-microorganism-jpcore-6002\"> </a></td><td>Corynebacterium jeikeium</td></tr><tr><td style=\"white-space:nowrap\">6050<a name=\"cs-target-microorganism-jpcore-6050\"> </a></td><td>Listeria sp.</td></tr><tr><td style=\"white-space:nowrap\">6051<a name=\"cs-target-microorganism-jpcore-6051\"> </a></td><td>Listeria monocytogenes</td></tr><tr><td style=\"white-space:nowrap\">6100<a name=\"cs-target-microorganism-jpcore-6100\"> </a></td><td>Bacillus sp.</td></tr><tr><td style=\"white-space:nowrap\">6101<a name=\"cs-target-microorganism-jpcore-6101\"> </a></td><td>Bacillus cereus</td></tr><tr><td style=\"white-space:nowrap\">6102<a name=\"cs-target-microorganism-jpcore-6102\"> </a></td><td>Bacillus subtilis subsp. subtilis</td></tr><tr><td style=\"white-space:nowrap\">6103<a name=\"cs-target-microorganism-jpcore-6103\"> </a></td><td>Bacillus anthracis</td></tr><tr><td style=\"white-space:nowrap\">6200<a name=\"cs-target-microorganism-jpcore-6200\"> </a></td><td>Nocardia sp.</td></tr><tr><td style=\"white-space:nowrap\">6201<a name=\"cs-target-microorganism-jpcore-6201\"> </a></td><td>Nocardia asteroides</td></tr><tr><td style=\"white-space:nowrap\">6203<a name=\"cs-target-microorganism-jpcore-6203\"> </a></td><td>Nocardia brasiliensis</td></tr><tr><td style=\"white-space:nowrap\">6300<a name=\"cs-target-microorganism-jpcore-6300\"> </a></td><td>Actinomyces sp.</td></tr><tr><td style=\"white-space:nowrap\">6301<a name=\"cs-target-microorganism-jpcore-6301\"> </a></td><td>Actinomyces israelii</td></tr><tr><td style=\"white-space:nowrap\">6500<a name=\"cs-target-microorganism-jpcore-6500\"> </a></td><td>Mycobacterium sp.</td></tr><tr><td style=\"white-space:nowrap\">6501<a name=\"cs-target-microorganism-jpcore-6501\"> </a></td><td>Mycobacterium tuberculosis</td></tr><tr><td style=\"white-space:nowrap\">6502<a name=\"cs-target-microorganism-jpcore-6502\"> </a></td><td>Mycobacterium tuberculosis complex</td></tr><tr><td style=\"white-space:nowrap\">6503<a name=\"cs-target-microorganism-jpcore-6503\"> </a></td><td>Mycobacterium avium subsp. avium</td></tr><tr><td style=\"white-space:nowrap\">6504<a name=\"cs-target-microorganism-jpcore-6504\"> </a></td><td>Mycobacterium intracellulare</td></tr><tr><td style=\"white-space:nowrap\">6505<a name=\"cs-target-microorganism-jpcore-6505\"> </a></td><td>Mycobacterium avium complex</td></tr><tr><td style=\"white-space:nowrap\">6506<a name=\"cs-target-microorganism-jpcore-6506\"> </a></td><td>Mycobacterium kansasii</td></tr><tr><td style=\"white-space:nowrap\">6507<a name=\"cs-target-microorganism-jpcore-6507\"> </a></td><td>Mycobacterium marinum</td></tr><tr><td style=\"white-space:nowrap\">6508<a name=\"cs-target-microorganism-jpcore-6508\"> </a></td><td>Mycobacterium scrofulaceum</td></tr><tr><td style=\"white-space:nowrap\">6509<a name=\"cs-target-microorganism-jpcore-6509\"> </a></td><td>Mycobacterium gordonae</td></tr><tr><td style=\"white-space:nowrap\">6510<a name=\"cs-target-microorganism-jpcore-6510\"> </a></td><td>Mycobacterium fortuitum subsp. fortuitum</td></tr><tr><td style=\"white-space:nowrap\">6511<a name=\"cs-target-microorganism-jpcore-6511\"> </a></td><td>Mycobacterium chelonae subsp. chelonae</td></tr><tr><td style=\"white-space:nowrap\">6512<a name=\"cs-target-microorganism-jpcore-6512\"> </a></td><td>Mycobacterium abscessus</td></tr><tr><td style=\"white-space:nowrap\">7000<a name=\"cs-target-microorganism-jpcore-7000\"> </a></td><td>Candida sp.</td></tr><tr><td style=\"white-space:nowrap\">7001<a name=\"cs-target-microorganism-jpcore-7001\"> </a></td><td>Candida albicans</td></tr><tr><td style=\"white-space:nowrap\">7002<a name=\"cs-target-microorganism-jpcore-7002\"> </a></td><td>Candida tropicalis</td></tr><tr><td style=\"white-space:nowrap\">7003<a name=\"cs-target-microorganism-jpcore-7003\"> </a></td><td>Candida glabrata</td></tr><tr><td style=\"white-space:nowrap\">7004<a name=\"cs-target-microorganism-jpcore-7004\"> </a></td><td>Candida parapsilosis</td></tr><tr><td style=\"white-space:nowrap\">7005<a name=\"cs-target-microorganism-jpcore-7005\"> </a></td><td>Candida krusei</td></tr><tr><td style=\"white-space:nowrap\">7006<a name=\"cs-target-microorganism-jpcore-7006\"> </a></td><td>Candida guilliermondii</td></tr><tr><td style=\"white-space:nowrap\">7007<a name=\"cs-target-microorganism-jpcore-7007\"> </a></td><td>Candida dubliniensis</td></tr><tr><td style=\"white-space:nowrap\">7008<a name=\"cs-target-microorganism-jpcore-7008\"> </a></td><td>Candida auris</td></tr><tr><td style=\"white-space:nowrap\">7110<a name=\"cs-target-microorganism-jpcore-7110\"> </a></td><td>Cryptococcus sp.</td></tr><tr><td style=\"white-space:nowrap\">7111<a name=\"cs-target-microorganism-jpcore-7111\"> </a></td><td>Cryptococcus neoformans</td></tr><tr><td style=\"white-space:nowrap\">7120<a name=\"cs-target-microorganism-jpcore-7120\"> </a></td><td>Trichosporon sp.</td></tr><tr><td style=\"white-space:nowrap\">7122<a name=\"cs-target-microorganism-jpcore-7122\"> </a></td><td>Trichosporon capitatum</td></tr><tr><td style=\"white-space:nowrap\">7123<a name=\"cs-target-microorganism-jpcore-7123\"> </a></td><td>Trichosporon asahii</td></tr><tr><td style=\"white-space:nowrap\">7124<a name=\"cs-target-microorganism-jpcore-7124\"> </a></td><td>Trichosporon mucoides</td></tr><tr><td style=\"white-space:nowrap\">7130<a name=\"cs-target-microorganism-jpcore-7130\"> </a></td><td>Rhodotorula sp.</td></tr><tr><td style=\"white-space:nowrap\">7131<a name=\"cs-target-microorganism-jpcore-7131\"> </a></td><td>Rhodotorula rubra</td></tr><tr><td style=\"white-space:nowrap\">7140<a name=\"cs-target-microorganism-jpcore-7140\"> </a></td><td>Saccharomyces sp.</td></tr><tr><td style=\"white-space:nowrap\">7141<a name=\"cs-target-microorganism-jpcore-7141\"> </a></td><td>Saccharomyces cerevisiae</td></tr><tr><td style=\"white-space:nowrap\">7150<a name=\"cs-target-microorganism-jpcore-7150\"> </a></td><td>Malassezia sp.</td></tr><tr><td style=\"white-space:nowrap\">7151<a name=\"cs-target-microorganism-jpcore-7151\"> </a></td><td>Malassezia furfur</td></tr><tr><td style=\"white-space:nowrap\">7300<a name=\"cs-target-microorganism-jpcore-7300\"> </a></td><td>Aspergillus sp.</td></tr><tr><td style=\"white-space:nowrap\">7301<a name=\"cs-target-microorganism-jpcore-7301\"> </a></td><td>Aspergillus flavus</td></tr><tr><td style=\"white-space:nowrap\">7302<a name=\"cs-target-microorganism-jpcore-7302\"> </a></td><td>Aspergillus fumigatus</td></tr><tr><td style=\"white-space:nowrap\">7303<a name=\"cs-target-microorganism-jpcore-7303\"> </a></td><td>Aspergillus nidulans</td></tr><tr><td style=\"white-space:nowrap\">7304<a name=\"cs-target-microorganism-jpcore-7304\"> </a></td><td>Aspergillus niger</td></tr><tr><td style=\"white-space:nowrap\">7305<a name=\"cs-target-microorganism-jpcore-7305\"> </a></td><td>Aspergillus terreus</td></tr><tr><td style=\"white-space:nowrap\">7310<a name=\"cs-target-microorganism-jpcore-7310\"> </a></td><td>Penicillium sp.</td></tr><tr><td style=\"white-space:nowrap\">7311<a name=\"cs-target-microorganism-jpcore-7311\"> </a></td><td>Penicillium marneffei</td></tr><tr><td style=\"white-space:nowrap\">7320<a name=\"cs-target-microorganism-jpcore-7320\"> </a></td><td>Trichophyton sp.</td></tr><tr><td style=\"white-space:nowrap\">7321<a name=\"cs-target-microorganism-jpcore-7321\"> </a></td><td>Trichophyton rubrum</td></tr><tr><td style=\"white-space:nowrap\">7322<a name=\"cs-target-microorganism-jpcore-7322\"> </a></td><td>Trichophyton mentagrophytes</td></tr><tr><td style=\"white-space:nowrap\">7323<a name=\"cs-target-microorganism-jpcore-7323\"> </a></td><td>Trichophyton tonsurans</td></tr><tr><td style=\"white-space:nowrap\">7330<a name=\"cs-target-microorganism-jpcore-7330\"> </a></td><td>Microsporum sp.</td></tr><tr><td style=\"white-space:nowrap\">7331<a name=\"cs-target-microorganism-jpcore-7331\"> </a></td><td>Microsporum canis</td></tr><tr><td style=\"white-space:nowrap\">7332<a name=\"cs-target-microorganism-jpcore-7332\"> </a></td><td>Microsporum gypseum</td></tr><tr><td style=\"white-space:nowrap\">7340<a name=\"cs-target-microorganism-jpcore-7340\"> </a></td><td>Cladosporium sp.</td></tr><tr><td style=\"white-space:nowrap\">7350<a name=\"cs-target-microorganism-jpcore-7350\"> </a></td><td>Fonsecaea sp.</td></tr><tr><td style=\"white-space:nowrap\">7351<a name=\"cs-target-microorganism-jpcore-7351\"> </a></td><td>Fonsecaea pedrosoi</td></tr><tr><td style=\"white-space:nowrap\">7360<a name=\"cs-target-microorganism-jpcore-7360\"> </a></td><td>Alternaria sp.</td></tr><tr><td style=\"white-space:nowrap\">7361<a name=\"cs-target-microorganism-jpcore-7361\"> </a></td><td>Alternaria tenuissima</td></tr><tr><td style=\"white-space:nowrap\">7362<a name=\"cs-target-microorganism-jpcore-7362\"> </a></td><td>Alternaria alternata</td></tr><tr><td style=\"white-space:nowrap\">7400<a name=\"cs-target-microorganism-jpcore-7400\"> </a></td><td>Epidermophyton sp.</td></tr><tr><td style=\"white-space:nowrap\">7401<a name=\"cs-target-microorganism-jpcore-7401\"> </a></td><td>Epidermophyton floccosum</td></tr><tr><td style=\"white-space:nowrap\">7410<a name=\"cs-target-microorganism-jpcore-7410\"> </a></td><td>Sporothrix sp.</td></tr><tr><td style=\"white-space:nowrap\">7411<a name=\"cs-target-microorganism-jpcore-7411\"> </a></td><td>Sporothrix schenckii</td></tr><tr><td style=\"white-space:nowrap\">7420<a name=\"cs-target-microorganism-jpcore-7420\"> </a></td><td>Fusarium sp.</td></tr><tr><td style=\"white-space:nowrap\">7421<a name=\"cs-target-microorganism-jpcore-7421\"> </a></td><td>Fusarium solani</td></tr><tr><td style=\"white-space:nowrap\">7430<a name=\"cs-target-microorganism-jpcore-7430\"> </a></td><td>Absidia sp.</td></tr><tr><td style=\"white-space:nowrap\">7431<a name=\"cs-target-microorganism-jpcore-7431\"> </a></td><td>Absidia corymbifera</td></tr><tr><td style=\"white-space:nowrap\">7500<a name=\"cs-target-microorganism-jpcore-7500\"> </a></td><td>Mucor sp.</td></tr><tr><td style=\"white-space:nowrap\">7501<a name=\"cs-target-microorganism-jpcore-7501\"> </a></td><td>Mucor circinelloides</td></tr><tr><td style=\"white-space:nowrap\">7510<a name=\"cs-target-microorganism-jpcore-7510\"> </a></td><td>Rhizomucor sp.</td></tr><tr><td style=\"white-space:nowrap\">7511<a name=\"cs-target-microorganism-jpcore-7511\"> </a></td><td>Rhizomucor pusillus</td></tr><tr><td style=\"white-space:nowrap\">7520<a name=\"cs-target-microorganism-jpcore-7520\"> </a></td><td>Rhizopus sp.</td></tr><tr><td style=\"white-space:nowrap\">7521<a name=\"cs-target-microorganism-jpcore-7521\"> </a></td><td>Rhizopus oryzae</td></tr><tr><td style=\"white-space:nowrap\">7530<a name=\"cs-target-microorganism-jpcore-7530\"> </a></td><td>Coccidioides sp.</td></tr><tr><td style=\"white-space:nowrap\">7531<a name=\"cs-target-microorganism-jpcore-7531\"> </a></td><td>Coccidioides immitis</td></tr><tr><td style=\"white-space:nowrap\">7540<a name=\"cs-target-microorganism-jpcore-7540\"> </a></td><td>Histoplasma sp.</td></tr><tr><td style=\"white-space:nowrap\">7541<a name=\"cs-target-microorganism-jpcore-7541\"> </a></td><td>Histoplasma capsulatum</td></tr><tr><td style=\"white-space:nowrap\">7550<a name=\"cs-target-microorganism-jpcore-7550\"> </a></td><td>Blastomyces sp.</td></tr><tr><td style=\"white-space:nowrap\">7551<a name=\"cs-target-microorganism-jpcore-7551\"> </a></td><td>Blastomyces dermatitidis</td></tr><tr><td style=\"white-space:nowrap\">7560<a name=\"cs-target-microorganism-jpcore-7560\"> </a></td><td>Paracoccidioides sp.</td></tr><tr><td style=\"white-space:nowrap\">7561<a name=\"cs-target-microorganism-jpcore-7561\"> </a></td><td>Paracoccidioides brasiliensis</td></tr><tr><td style=\"white-space:nowrap\">7900<a name=\"cs-target-microorganism-jpcore-7900\"> </a></td><td>Pneumocystis sp.</td></tr><tr><td style=\"white-space:nowrap\">7901<a name=\"cs-target-microorganism-jpcore-7901\"> </a></td><td>Pneumocystis carinii</td></tr><tr><td style=\"white-space:nowrap\">7902<a name=\"cs-target-microorganism-jpcore-7902\"> </a></td><td>Pneumocystis jirovecii</td></tr><tr><td style=\"white-space:nowrap\">8000<a name=\"cs-target-microorganism-jpcore-8000\"> </a></td><td>Mycoplasma sp.</td></tr><tr><td style=\"white-space:nowrap\">8001<a name=\"cs-target-microorganism-jpcore-8001\"> </a></td><td>Mycoplasma pneumoniae</td></tr><tr><td style=\"white-space:nowrap\">8100<a name=\"cs-target-microorganism-jpcore-8100\"> </a></td><td>Ureaplasma sp.</td></tr><tr><td style=\"white-space:nowrap\">8101<a name=\"cs-target-microorganism-jpcore-8101\"> </a></td><td>Ureaplasma urealyticum</td></tr><tr><td style=\"white-space:nowrap\">8200<a name=\"cs-target-microorganism-jpcore-8200\"> </a></td><td>Chlamydia sp.</td></tr><tr><td style=\"white-space:nowrap\">8201<a name=\"cs-target-microorganism-jpcore-8201\"> </a></td><td>Chlamydia trachomatis</td></tr><tr><td style=\"white-space:nowrap\">8202<a name=\"cs-target-microorganism-jpcore-8202\"> </a></td><td>Chlamydophila psittaci</td></tr><tr><td style=\"white-space:nowrap\">8203<a name=\"cs-target-microorganism-jpcore-8203\"> </a></td><td>Chlamydophila pneumoniae</td></tr><tr><td style=\"white-space:nowrap\">8204<a name=\"cs-target-microorganism-jpcore-8204\"> </a></td><td>Chlamydophila pecorum</td></tr><tr><td style=\"white-space:nowrap\">8210<a name=\"cs-target-microorganism-jpcore-8210\"> </a></td><td>Chlamydophila sp.</td></tr><tr><td style=\"white-space:nowrap\">8300<a name=\"cs-target-microorganism-jpcore-8300\"> </a></td><td>Treponema sp.</td></tr><tr><td style=\"white-space:nowrap\">8301<a name=\"cs-target-microorganism-jpcore-8301\"> </a></td><td>Treponema pallidum</td></tr><tr><td style=\"white-space:nowrap\">8400<a name=\"cs-target-microorganism-jpcore-8400\"> </a></td><td>Leptospira sp.</td></tr><tr><td style=\"white-space:nowrap\">8401<a name=\"cs-target-microorganism-jpcore-8401\"> </a></td><td>Leptospira interrogans</td></tr><tr><td style=\"white-space:nowrap\">8402<a name=\"cs-target-microorganism-jpcore-8402\"> </a></td><td>Leptotrichia buccalis</td></tr><tr><td style=\"white-space:nowrap\">8500<a name=\"cs-target-microorganism-jpcore-8500\"> </a></td><td>Borrelia sp.</td></tr><tr><td style=\"white-space:nowrap\">8501<a name=\"cs-target-microorganism-jpcore-8501\"> </a></td><td>Borrelia burgdorferi</td></tr><tr><td style=\"white-space:nowrap\">8600<a name=\"cs-target-microorganism-jpcore-8600\"> </a></td><td>Rickettsia sp.</td></tr><tr><td style=\"white-space:nowrap\">9000<a name=\"cs-target-microorganism-jpcore-9000\"> </a></td><td>Entamoeba sp.</td></tr><tr><td style=\"white-space:nowrap\">9001<a name=\"cs-target-microorganism-jpcore-9001\"> </a></td><td>Entamoeba histolytica</td></tr><tr><td style=\"white-space:nowrap\">9010<a name=\"cs-target-microorganism-jpcore-9010\"> </a></td><td>Cryptosporidium sp.</td></tr><tr><td style=\"white-space:nowrap\">9011<a name=\"cs-target-microorganism-jpcore-9011\"> </a></td><td>Cryptosporidium parvum</td></tr><tr><td style=\"white-space:nowrap\">9012<a name=\"cs-target-microorganism-jpcore-9012\"> </a></td><td>Cryptosporidium muris</td></tr><tr><td style=\"white-space:nowrap\">9020<a name=\"cs-target-microorganism-jpcore-9020\"> </a></td><td>Cyclospora sp.</td></tr><tr><td style=\"white-space:nowrap\">9021<a name=\"cs-target-microorganism-jpcore-9021\"> </a></td><td>Cyclospora cayetanensis</td></tr><tr><td style=\"white-space:nowrap\">9030<a name=\"cs-target-microorganism-jpcore-9030\"> </a></td><td>Isospora sp.</td></tr><tr><td style=\"white-space:nowrap\">9040<a name=\"cs-target-microorganism-jpcore-9040\"> </a></td><td>Giardia sp.</td></tr><tr><td style=\"white-space:nowrap\">9041<a name=\"cs-target-microorganism-jpcore-9041\"> </a></td><td>Giardia lamblia</td></tr><tr><td style=\"white-space:nowrap\">9050<a name=\"cs-target-microorganism-jpcore-9050\"> </a></td><td>Balantidium sp.</td></tr><tr><td style=\"white-space:nowrap\">9051<a name=\"cs-target-microorganism-jpcore-9051\"> </a></td><td>Balantidium coli</td></tr><tr><td style=\"white-space:nowrap\">9060<a name=\"cs-target-microorganism-jpcore-9060\"> </a></td><td>Acanthamoeba sp.</td></tr><tr><td style=\"white-space:nowrap\">9070<a name=\"cs-target-microorganism-jpcore-9070\"> </a></td><td>Trichomonas sp.</td></tr><tr><td style=\"white-space:nowrap\">9071<a name=\"cs-target-microorganism-jpcore-9071\"> </a></td><td>Trichomonas vaginalis</td></tr><tr><td style=\"white-space:nowrap\">9080<a name=\"cs-target-microorganism-jpcore-9080\"> </a></td><td>Toxoplasma sp.</td></tr><tr><td style=\"white-space:nowrap\">9081<a name=\"cs-target-microorganism-jpcore-9081\"> </a></td><td>Toxoplasma gondii</td></tr><tr><td style=\"white-space:nowrap\">9801<a name=\"cs-target-microorganism-jpcore-9801\"> </a></td><td>Acholeplasma</td></tr><tr><td style=\"white-space:nowrap\">9802<a name=\"cs-target-microorganism-jpcore-9802\"> </a></td><td>Acidaminococcus</td></tr><tr><td style=\"white-space:nowrap\">9803<a name=\"cs-target-microorganism-jpcore-9803\"> </a></td><td>Acidovorax</td></tr><tr><td style=\"white-space:nowrap\">9805<a name=\"cs-target-microorganism-jpcore-9805\"> </a></td><td>Actinomadura</td></tr><tr><td style=\"white-space:nowrap\">9806<a name=\"cs-target-microorganism-jpcore-9806\"> </a></td><td>Afipia</td></tr><tr><td style=\"white-space:nowrap\">9807<a name=\"cs-target-microorganism-jpcore-9807\"> </a></td><td>Alloiococcus</td></tr><tr><td style=\"white-space:nowrap\">9808<a name=\"cs-target-microorganism-jpcore-9808\"> </a></td><td>Anaerobiospirillum</td></tr><tr><td style=\"white-space:nowrap\">9809<a name=\"cs-target-microorganism-jpcore-9809\"> </a></td><td>Anaerorhabdus</td></tr><tr><td style=\"white-space:nowrap\">9810<a name=\"cs-target-microorganism-jpcore-9810\"> </a></td><td>Arcanobacterium</td></tr><tr><td style=\"white-space:nowrap\">9811<a name=\"cs-target-microorganism-jpcore-9811\"> </a></td><td>Arthrobacter</td></tr><tr><td style=\"white-space:nowrap\">9812<a name=\"cs-target-microorganism-jpcore-9812\"> </a></td><td>Atopobium</td></tr><tr><td style=\"white-space:nowrap\">9813<a name=\"cs-target-microorganism-jpcore-9813\"> </a></td><td>Balneatrix</td></tr><tr><td style=\"white-space:nowrap\">9814<a name=\"cs-target-microorganism-jpcore-9814\"> </a></td><td>Bartonella</td></tr><tr><td style=\"white-space:nowrap\">9815<a name=\"cs-target-microorganism-jpcore-9815\"> </a></td><td>Bergeyella</td></tr><tr><td style=\"white-space:nowrap\">9816<a name=\"cs-target-microorganism-jpcore-9816\"> </a></td><td>Bilophila</td></tr><tr><td style=\"white-space:nowrap\">9817<a name=\"cs-target-microorganism-jpcore-9817\"> </a></td><td>Brachyspira</td></tr><tr><td style=\"white-space:nowrap\">9818<a name=\"cs-target-microorganism-jpcore-9818\"> </a></td><td>Bradyrhizobium</td></tr><tr><td style=\"white-space:nowrap\">9819<a name=\"cs-target-microorganism-jpcore-9819\"> </a></td><td>Brevibacterium</td></tr><tr><td style=\"white-space:nowrap\">9820<a name=\"cs-target-microorganism-jpcore-9820\"> </a></td><td>Brevundimonas</td></tr><tr><td style=\"white-space:nowrap\">9821<a name=\"cs-target-microorganism-jpcore-9821\"> </a></td><td>Brochothrix</td></tr><tr><td style=\"white-space:nowrap\">9822<a name=\"cs-target-microorganism-jpcore-9822\"> </a></td><td>Budvicia</td></tr><tr><td style=\"white-space:nowrap\">9823<a name=\"cs-target-microorganism-jpcore-9823\"> </a></td><td>Butyrivibrio</td></tr><tr><td style=\"white-space:nowrap\">9824<a name=\"cs-target-microorganism-jpcore-9824\"> </a></td><td>Calymmatobacterium</td></tr><tr><td style=\"white-space:nowrap\">9825<a name=\"cs-target-microorganism-jpcore-9825\"> </a></td><td>Catonella</td></tr><tr><td style=\"white-space:nowrap\">9826<a name=\"cs-target-microorganism-jpcore-9826\"> </a></td><td>Cellulomonas</td></tr><tr><td style=\"white-space:nowrap\">9827<a name=\"cs-target-microorganism-jpcore-9827\"> </a></td><td>Chromobacterium</td></tr><tr><td style=\"white-space:nowrap\">9829<a name=\"cs-target-microorganism-jpcore-9829\"> </a></td><td>Coxiella</td></tr><tr><td style=\"white-space:nowrap\">9830<a name=\"cs-target-microorganism-jpcore-9830\"> </a></td><td>Dermabacter</td></tr><tr><td style=\"white-space:nowrap\">9831<a name=\"cs-target-microorganism-jpcore-9831\"> </a></td><td>Dermacoccus</td></tr><tr><td style=\"white-space:nowrap\">9832<a name=\"cs-target-microorganism-jpcore-9832\"> </a></td><td>Dermatophilus</td></tr><tr><td style=\"white-space:nowrap\">9834<a name=\"cs-target-microorganism-jpcore-9834\"> </a></td><td>Desulfovibrio</td></tr><tr><td style=\"white-space:nowrap\">9835<a name=\"cs-target-microorganism-jpcore-9835\"> </a></td><td>Dialister</td></tr><tr><td style=\"white-space:nowrap\">9836<a name=\"cs-target-microorganism-jpcore-9836\"> </a></td><td>Dolosigranulum</td></tr><tr><td style=\"white-space:nowrap\">9837<a name=\"cs-target-microorganism-jpcore-9837\"> </a></td><td>Ehrlichia</td></tr><tr><td style=\"white-space:nowrap\">9838<a name=\"cs-target-microorganism-jpcore-9838\"> </a></td><td>Empedobacter</td></tr><tr><td style=\"white-space:nowrap\">9839<a name=\"cs-target-microorganism-jpcore-9839\"> </a></td><td>Erwinia</td></tr><tr><td style=\"white-space:nowrap\">9840<a name=\"cs-target-microorganism-jpcore-9840\"> </a></td><td>Erysipelothrix</td></tr><tr><td style=\"white-space:nowrap\">9841<a name=\"cs-target-microorganism-jpcore-9841\"> </a></td><td>Fibrobacter</td></tr><tr><td style=\"white-space:nowrap\">9842<a name=\"cs-target-microorganism-jpcore-9842\"> </a></td><td>Gemella</td></tr><tr><td style=\"white-space:nowrap\">9843<a name=\"cs-target-microorganism-jpcore-9843\"> </a></td><td>Globicatella</td></tr><tr><td style=\"white-space:nowrap\">9844<a name=\"cs-target-microorganism-jpcore-9844\"> </a></td><td>Gordonia</td></tr><tr><td style=\"white-space:nowrap\">9846<a name=\"cs-target-microorganism-jpcore-9846\"> </a></td><td>Hallella</td></tr><tr><td style=\"white-space:nowrap\">9847<a name=\"cs-target-microorganism-jpcore-9847\"> </a></td><td>Halococcus</td></tr><tr><td style=\"white-space:nowrap\">9848<a name=\"cs-target-microorganism-jpcore-9848\"> </a></td><td>Janthinobacterium</td></tr><tr><td style=\"white-space:nowrap\">9849<a name=\"cs-target-microorganism-jpcore-9849\"> </a></td><td>Johnsonella</td></tr><tr><td style=\"white-space:nowrap\">9850<a name=\"cs-target-microorganism-jpcore-9850\"> </a></td><td>Kocuria</td></tr><tr><td style=\"white-space:nowrap\">9851<a name=\"cs-target-microorganism-jpcore-9851\"> </a></td><td>Kurthia</td></tr><tr><td style=\"white-space:nowrap\">9852<a name=\"cs-target-microorganism-jpcore-9852\"> </a></td><td>Kytococcus</td></tr><tr><td style=\"white-space:nowrap\">9853<a name=\"cs-target-microorganism-jpcore-9853\"> </a></td><td>Lautropia</td></tr><tr><td style=\"white-space:nowrap\">9854<a name=\"cs-target-microorganism-jpcore-9854\"> </a></td><td>Lawsonia</td></tr><tr><td style=\"white-space:nowrap\">9855<a name=\"cs-target-microorganism-jpcore-9855\"> </a></td><td>Leminorella</td></tr><tr><td style=\"white-space:nowrap\">9857<a name=\"cs-target-microorganism-jpcore-9857\"> </a></td><td>Leuconostoc</td></tr><tr><td style=\"white-space:nowrap\">9858<a name=\"cs-target-microorganism-jpcore-9858\"> </a></td><td>Listonella</td></tr><tr><td style=\"white-space:nowrap\">9859<a name=\"cs-target-microorganism-jpcore-9859\"> </a></td><td>Methylobacterium</td></tr><tr><td style=\"white-space:nowrap\">9860<a name=\"cs-target-microorganism-jpcore-9860\"> </a></td><td>Mitsuokella</td></tr><tr><td style=\"white-space:nowrap\">9861<a name=\"cs-target-microorganism-jpcore-9861\"> </a></td><td>Moellerella</td></tr><tr><td style=\"white-space:nowrap\">9862<a name=\"cs-target-microorganism-jpcore-9862\"> </a></td><td>Nesterenkonia</td></tr><tr><td style=\"white-space:nowrap\">9863<a name=\"cs-target-microorganism-jpcore-9863\"> </a></td><td>Nocardiopsis</td></tr><tr><td style=\"white-space:nowrap\">9864<a name=\"cs-target-microorganism-jpcore-9864\"> </a></td><td>Obesumbacterium</td></tr><tr><td style=\"white-space:nowrap\">9865<a name=\"cs-target-microorganism-jpcore-9865\"> </a></td><td>Ochrobactrum</td></tr><tr><td style=\"white-space:nowrap\">9866<a name=\"cs-target-microorganism-jpcore-9866\"> </a></td><td>Oenococcus</td></tr><tr><td style=\"white-space:nowrap\">9867<a name=\"cs-target-microorganism-jpcore-9867\"> </a></td><td>Oerskovia</td></tr><tr><td style=\"white-space:nowrap\">9868<a name=\"cs-target-microorganism-jpcore-9868\"> </a></td><td>Oligella</td></tr><tr><td style=\"white-space:nowrap\">9869<a name=\"cs-target-microorganism-jpcore-9869\"> </a></td><td>Orientia</td></tr><tr><td style=\"white-space:nowrap\">9870<a name=\"cs-target-microorganism-jpcore-9870\"> </a></td><td>Paenibacillus</td></tr><tr><td style=\"white-space:nowrap\">9871<a name=\"cs-target-microorganism-jpcore-9871\"> </a></td><td>Pediococcus</td></tr><tr><td style=\"white-space:nowrap\">9872<a name=\"cs-target-microorganism-jpcore-9872\"> </a></td><td>Photobacterium</td></tr><tr><td style=\"white-space:nowrap\">9873<a name=\"cs-target-microorganism-jpcore-9873\"> </a></td><td>Photorhabdus</td></tr><tr><td style=\"white-space:nowrap\">9874<a name=\"cs-target-microorganism-jpcore-9874\"> </a></td><td>Pragia</td></tr><tr><td style=\"white-space:nowrap\">9875<a name=\"cs-target-microorganism-jpcore-9875\"> </a></td><td>Propioniferax</td></tr><tr><td style=\"white-space:nowrap\">9876<a name=\"cs-target-microorganism-jpcore-9876\"> </a></td><td>Psychrobacter</td></tr><tr><td style=\"white-space:nowrap\">9877<a name=\"cs-target-microorganism-jpcore-9877\"> </a></td><td>Rhodococcus</td></tr><tr><td style=\"white-space:nowrap\">9878<a name=\"cs-target-microorganism-jpcore-9878\"> </a></td><td>Riemerella</td></tr><tr><td style=\"white-space:nowrap\">9879<a name=\"cs-target-microorganism-jpcore-9879\"> </a></td><td>Rikenella</td></tr><tr><td style=\"white-space:nowrap\">9880<a name=\"cs-target-microorganism-jpcore-9880\"> </a></td><td>Rothia</td></tr><tr><td style=\"white-space:nowrap\">9882<a name=\"cs-target-microorganism-jpcore-9882\"> </a></td><td>Sanguibacter</td></tr><tr><td style=\"white-space:nowrap\">9883<a name=\"cs-target-microorganism-jpcore-9883\"> </a></td><td>Sebaldella</td></tr><tr><td style=\"white-space:nowrap\">9884<a name=\"cs-target-microorganism-jpcore-9884\"> </a></td><td>Selenomonas</td></tr><tr><td style=\"white-space:nowrap\">9885<a name=\"cs-target-microorganism-jpcore-9885\"> </a></td><td>Serpulina</td></tr><tr><td style=\"white-space:nowrap\">9886<a name=\"cs-target-microorganism-jpcore-9886\"> </a></td><td>Sphingomonas</td></tr><tr><td style=\"white-space:nowrap\">9887<a name=\"cs-target-microorganism-jpcore-9887\"> </a></td><td>Spiroplasma</td></tr><tr><td style=\"white-space:nowrap\">9889<a name=\"cs-target-microorganism-jpcore-9889\"> </a></td><td>Streptobacillus</td></tr><tr><td style=\"white-space:nowrap\">9890<a name=\"cs-target-microorganism-jpcore-9890\"> </a></td><td>Streptomyces</td></tr><tr><td style=\"white-space:nowrap\">9891<a name=\"cs-target-microorganism-jpcore-9891\"> </a></td><td>Succinivibrio</td></tr><tr><td style=\"white-space:nowrap\">9892<a name=\"cs-target-microorganism-jpcore-9892\"> </a></td><td>Suttonella</td></tr><tr><td style=\"white-space:nowrap\">9893<a name=\"cs-target-microorganism-jpcore-9893\"> </a></td><td>Taylorella</td></tr><tr><td style=\"white-space:nowrap\">9894<a name=\"cs-target-microorganism-jpcore-9894\"> </a></td><td>Tetragenococcus</td></tr><tr><td style=\"white-space:nowrap\">9895<a name=\"cs-target-microorganism-jpcore-9895\"> </a></td><td>Thermoactinomyces</td></tr><tr><td style=\"white-space:nowrap\">9896<a name=\"cs-target-microorganism-jpcore-9896\"> </a></td><td>Tissierella</td></tr><tr><td style=\"white-space:nowrap\">9897<a name=\"cs-target-microorganism-jpcore-9897\"> </a></td><td>Trabulsiella</td></tr><tr><td style=\"white-space:nowrap\">9898<a name=\"cs-target-microorganism-jpcore-9898\"> </a></td><td>Tsukamurella</td></tr><tr><td style=\"white-space:nowrap\">9899<a name=\"cs-target-microorganism-jpcore-9899\"> </a></td><td>Turicella</td></tr><tr><td style=\"white-space:nowrap\">9900<a name=\"cs-target-microorganism-jpcore-9900\"> </a></td><td>Vagococcus</td></tr><tr><td style=\"white-space:nowrap\">9901<a name=\"cs-target-microorganism-jpcore-9901\"> </a></td><td>Weeksella</td></tr><tr><td style=\"white-space:nowrap\">9902<a name=\"cs-target-microorganism-jpcore-9902\"> </a></td><td>Weissella</td></tr><tr><td style=\"white-space:nowrap\">9903<a name=\"cs-target-microorganism-jpcore-9903\"> </a></td><td>Wolinella</td></tr><tr><td style=\"white-space:nowrap\">9904<a name=\"cs-target-microorganism-jpcore-9904\"> </a></td><td>Xenorhabdus</td></tr><tr><td style=\"white-space:nowrap\">9905<a name=\"cs-target-microorganism-jpcore-9905\"> </a></td><td>Yokenella</td></tr><tr><td style=\"white-space:nowrap\">9998<a name=\"cs-target-microorganism-jpcore-9998\"> </a></td><td>その他の菌種 (同定不能の菌を含む)</td></tr><tr><td style=\"white-space:nowrap\">9999<a name=\"cs-target-microorganism-jpcore-9999\"> </a></td><td>コメントのみ</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHTargetMicroorganismJpcoreCS"] ;
+  fhir:CodeSystem.title [ fhir:value "目的菌種：JP Core Microbiology InfectiousAgent CodeSystem"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：JP Core Microbiology InfectiousAgent CodeSystem\n\nコード体系URI：urn:oid:1.2.392.100495.10.3.100.5.27.6.1\n\n出典の版・時点：1.1.1\n\n収載範囲：微生物学的検査感染性物質コード  \n本コードは厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)で作成されているマスタを編集・加工して利用している\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG  \n厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "554"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1011" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gram-positive cocci" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1012" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gram-positive bacilli" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1013" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gram-negative cocci" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1014" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gram-negative bacilli" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1015" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yeasts" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus sp." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "α-Streptococcus" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "β-Streptococcus" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1103" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "γ-Streptococcus" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1111" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus pyogenes" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1114" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus agalactiae" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1117" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "C群β-Streptococcus" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1120" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "F群β-Streptococcus" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1123" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "G群β-Streptococcus" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1131" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus pneumoniae" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1141" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus mutans" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1142" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus sanguis" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1143" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus mitis" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1144" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus anginosus" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1145" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus intermedius" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1146" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus bovis" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1147" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus salivarius" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1148" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus equinus" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1149" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus uberis" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus constellatus subsp. constellatus" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus acidominimus" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1152" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus suis" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1153" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptococcus dysgalactiae subsp. equisimilis" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus sp." ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus faecalis" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1202" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus faecalis (VRE)" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1205" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus faecium" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1206" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus faecium (VRE)" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1209" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus avium" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1210" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus avium (VRE)" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1213" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus durans" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1214" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus gallinarum" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1215" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus casseliflavus" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1216" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus casseliflavus/gallinarum" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1217" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterococcus hirae" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus sp." ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus aureus subsp. aureus" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1303" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus aureus (MRSA)" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1304" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus aureus (MSSA)" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1305" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus aureus (MSSA) (β非産生)" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1306" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus aureus (MSSA) (β産生)" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1311" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus ,coagulase negative (CNS)" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1312" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus epidermidis" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1313" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus saprophyticus subsp. saprophyticus" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1314" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus hominis subsp. hominis" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1315" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus warneri" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1316" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus lentus" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1317" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus auricularis" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1318" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus simulans" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1319" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus cohnii subsp. cohnii" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1320" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus xylosus" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1321" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus sciuri subsp. sciuri" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1322" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus intermedius" ]
+  ], [
+     fhir:index 58 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1323" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus hyicus" ]
+  ], [
+     fhir:index 59 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1324" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus haemolyticus" ]
+  ], [
+     fhir:index 60 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1325" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus capitis subsp. capitis" ]
+  ], [
+     fhir:index 61 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1326" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus lugdunensis" ]
+  ], [
+     fhir:index 62 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1327" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus pseudintermedius" ]
+  ], [
+     fhir:index 63 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1328" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Staphylococcus schleiferi" ]
+  ], [
+     fhir:index 64 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Micrococcus sp." ]
+  ], [
+     fhir:index 65 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lactococcus sp." ]
+  ], [
+     fhir:index 66 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lactococcus lactis subsp. lactis" ]
+  ], [
+     fhir:index 67 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aerococcus sp." ]
+  ], [
+     fhir:index 68 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1800" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neisseria sp." ]
+  ], [
+     fhir:index 69 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1801" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neisseria gonorrhoeae" ]
+  ], [
+     fhir:index 70 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1802" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neisseria gonorrhoeae (β非産生)" ]
+  ], [
+     fhir:index 71 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1803" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neisseria gonorrhoeae (β産生)" ]
+  ], [
+     fhir:index 72 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1805" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Neisseria meningitidis" ]
+  ], [
+     fhir:index 73 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1850" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella (Branhamella) sp." ]
+  ], [
+     fhir:index 74 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1851" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella (Branhamella) catarrhalis" ]
+  ], [
+     fhir:index 75 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia sp." ]
+  ], [
+     fhir:index 76 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli" ]
+  ], [
+     fhir:index 77 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,pathogenic" ]
+  ], [
+     fhir:index 78 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,enterohemorrhagic (EHEC)" ]
+  ], [
+     fhir:index 79 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,enteroinvasive (EIEC)" ]
+  ], [
+     fhir:index 80 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,enteropathogenic (EPEC)" ]
+  ], [
+     fhir:index 81 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,enterotoxin-producing (ETEC)" ]
+  ], [
+     fhir:index 82 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia coli ,enteroaggregative (EAEC)" ]
+  ], [
+     fhir:index 83 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2011" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia hermannii" ]
+  ], [
+     fhir:index 84 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2012" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia vulneris" ]
+  ], [
+     fhir:index 85 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2013" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Escherichia albertii" ]
+  ], [
+     fhir:index 86 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Citrobacter sp." ]
+  ], [
+     fhir:index 87 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Citrobacter freundii" ]
+  ], [
+     fhir:index 88 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2052" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Citrobacter koseri" ]
+  ], [
+     fhir:index 89 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2053" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Citrobacter amalonaticus" ]
+  ], [
+     fhir:index 90 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2055" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Citrobacter braakii" ]
+  ], [
+     fhir:index 91 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia sp." ]
+  ], [
+     fhir:index 92 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia marcescens subsp. marcescens" ]
+  ], [
+     fhir:index 93 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia liquefaciens" ]
+  ], [
+     fhir:index 94 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2103" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia plymuthica" ]
+  ], [
+     fhir:index 95 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2104" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia rubidaea" ]
+  ], [
+     fhir:index 96 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2105" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serratia odorifera" ]
+  ], [
+     fhir:index 97 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter sp." ]
+  ], [
+     fhir:index 98 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter cloacae" ]
+  ], [
+     fhir:index 99 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2152" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella aerogenes" ]
+  ], [
+     fhir:index 100 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2153" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter sakazakii" ]
+  ], [
+     fhir:index 101 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2154" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter gergoviae" ]
+  ], [
+     fhir:index 102 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2155" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter asburiae" ]
+  ], [
+     fhir:index 103 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2156" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter cancerogenus" ]
+  ], [
+     fhir:index 104 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2157" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter hormaechei" ]
+  ], [
+     fhir:index 105 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2158" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter kobei" ]
+  ], [
+     fhir:index 106 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2159" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter ludwigii" ]
+  ], [
+     fhir:index 107 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2160" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter mori" ]
+  ], [
+     fhir:index 108 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2161" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Enterobacter nimipressuralis" ]
+  ], [
+     fhir:index 109 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2170" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pantoea sp." ]
+  ], [
+     fhir:index 110 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2171" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pantoea agglomerans" ]
+  ], [
+     fhir:index 111 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proteus sp." ]
+  ], [
+     fhir:index 112 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proteus mirabilis" ]
+  ], [
+     fhir:index 113 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2202" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proteus vulgaris" ]
+  ], [
+     fhir:index 114 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2203" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proteus penneri" ]
+  ], [
+     fhir:index 115 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2250" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Morganella sp." ]
+  ], [
+     fhir:index 116 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2251" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Morganella morganii subsp. morganii" ]
+  ], [
+     fhir:index 117 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Providencia sp." ]
+  ], [
+     fhir:index 118 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Providencia rettgeri" ]
+  ], [
+     fhir:index 119 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2304" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Providencia alcalifaciens" ]
+  ], [
+     fhir:index 120 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2305" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Providencia stuartii" ]
+  ], [
+     fhir:index 121 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2350" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella sp." ]
+  ], [
+     fhir:index 122 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2351" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella pneumoniae subsp. pneumoniae" ]
+  ], [
+     fhir:index 123 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2352" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella oxytoca" ]
+  ], [
+     fhir:index 124 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2353" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella pneumoniae subsp. ozaenae" ]
+  ], [
+     fhir:index 125 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2354" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Klebsiella pneumoniae subsp. rhinoscleromatis" ]
+  ], [
+     fhir:index 126 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yersinia sp." ]
+  ], [
+     fhir:index 127 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2401" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yersinia enterocolitica subsp. enterocolitica" ]
+  ], [
+     fhir:index 128 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2402" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yersinia pseudotuberculosis" ]
+  ], [
+     fhir:index 129 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2403" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yersinia pestis" ]
+  ], [
+     fhir:index 130 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2450" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella sp." ]
+  ], [
+     fhir:index 131 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2451" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella Typhi" ]
+  ], [
+     fhir:index 132 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2452" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella Paratyphi A" ]
+  ], [
+     fhir:index 133 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2453" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella sp. (S. Typhi, S. Paratyphi A以外)" ]
+  ], [
+     fhir:index 134 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2454" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella arizonae" ]
+  ], [
+     fhir:index 135 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2455" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella Enteritidis" ]
+  ], [
+     fhir:index 136 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2456" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salmonella Typhimurium" ]
+  ], [
+     fhir:index 137 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shigella sp." ]
+  ], [
+     fhir:index 138 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shigella flexneri" ]
+  ], [
+     fhir:index 139 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2502" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shigella sonnei" ]
+  ], [
+     fhir:index 140 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2503" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shigella dysenteriae" ]
+  ], [
+     fhir:index 141 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2504" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shigella boydii" ]
+  ], [
+     fhir:index 142 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2610" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tatumella sp." ]
+  ], [
+     fhir:index 143 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2611" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tatumella ptyseos" ]
+  ], [
+     fhir:index 144 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2620" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Edwardsiella sp." ]
+  ], [
+     fhir:index 145 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2621" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Edwardsiella tarda" ]
+  ], [
+     fhir:index 146 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2630" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hafnia sp." ]
+  ], [
+     fhir:index 147 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2631" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hafnia alvei" ]
+  ], [
+     fhir:index 148 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2640" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cedecea sp." ]
+  ], [
+     fhir:index 149 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2641" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cedecea davisae" ]
+  ], [
+     fhir:index 150 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2650" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kluyvera sp." ]
+  ], [
+     fhir:index 151 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2651" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kluyvera ascorbata" ]
+  ], [
+     fhir:index 152 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2660" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leclercia sp." ]
+  ], [
+     fhir:index 153 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2661" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leclercia adecarboxylata" ]
+  ], [
+     fhir:index 154 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2670" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Buttiauxella sp." ]
+  ], [
+     fhir:index 155 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2671" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Buttiauxella agrestis" ]
+  ], [
+     fhir:index 156 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2680" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ewingella sp." ]
+  ], [
+     fhir:index 157 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2681" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ewingella americana" ]
+  ], [
+     fhir:index 158 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2690" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rahnella sp." ]
+  ], [
+     fhir:index 159 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2691" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rahnella aquatilis" ]
+  ], [
+     fhir:index 160 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio sp." ]
+  ], [
+     fhir:index 161 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio cholerae O-1" ]
+  ], [
+     fhir:index 162 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio cholerae O-139" ]
+  ], [
+     fhir:index 163 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio cholerae non O-1" ]
+  ], [
+     fhir:index 164 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio parahaemolyticus" ]
+  ], [
+     fhir:index 165 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio fluvialis" ]
+  ], [
+     fhir:index 166 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio mimicus" ]
+  ], [
+     fhir:index 167 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio vulnificus" ]
+  ], [
+     fhir:index 168 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio alginolyticus" ]
+  ], [
+     fhir:index 169 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3009" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vibrio furnissii" ]
+  ], [
+     fhir:index 170 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aeromonas sp." ]
+  ], [
+     fhir:index 171 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aeromonas hydrophila subsp. hydrophila" ]
+  ], [
+     fhir:index 172 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3052" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aeromonas sobria" ]
+  ], [
+     fhir:index 173 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3053" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aeromonas caviae" ]
+  ], [
+     fhir:index 174 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pasteurella sp." ]
+  ], [
+     fhir:index 175 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pasteurella multocida subsp. multocida" ]
+  ], [
+     fhir:index 176 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Plesiomonas sp." ]
+  ], [
+     fhir:index 177 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Plesiomonas shigelloides" ]
+  ], [
+     fhir:index 178 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus sp." ]
+  ], [
+     fhir:index 179 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae" ]
+  ], [
+     fhir:index 180 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3202" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae (β非産生)" ]
+  ], [
+     fhir:index 181 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3203" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae (β産生)" ]
+  ], [
+     fhir:index 182 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3205" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅠ" ]
+  ], [
+     fhir:index 183 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3208" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅡ" ]
+  ], [
+     fhir:index 184 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3211" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅢ" ]
+  ], [
+     fhir:index 185 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3214" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅣ" ]
+  ], [
+     fhir:index 186 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3217" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅤ" ]
+  ], [
+     fhir:index 187 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3220" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅥ‐1" ]
+  ], [
+     fhir:index 188 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3223" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus influenzae biotypeⅥ‐2" ]
+  ], [
+     fhir:index 189 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3230" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus parainfluenzae" ]
+  ], [
+     fhir:index 190 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3240" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus haemolyticus" ]
+  ], [
+     fhir:index 191 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3241" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus parahaemolyticus" ]
+  ], [
+     fhir:index 192 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3242" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus haemoglobinophilus" ]
+  ], [
+     fhir:index 193 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3243" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus ducreyi" ]
+  ], [
+     fhir:index 194 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3244" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus aphrophilus" ]
+  ], [
+     fhir:index 195 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3245" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Haemophilus paraphrophilus" ]
+  ], [
+     fhir:index 196 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3250" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gardnerella sp." ]
+  ], [
+     fhir:index 197 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3251" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gardnerella vaginalis" ]
+  ], [
+     fhir:index 198 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3270" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bordetella sp." ]
+  ], [
+     fhir:index 199 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3271" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bordetella pertussis" ]
+  ], [
+     fhir:index 200 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3272" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bordetella parapertussis" ]
+  ], [
+     fhir:index 201 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3273" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bordetella bronchiseptica" ]
+  ], [
+     fhir:index 202 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Legionella sp." ]
+  ], [
+     fhir:index 203 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Legionella pneumophila subsp. pneumophila" ]
+  ], [
+     fhir:index 204 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Actinobacillus sp." ]
+  ], [
+     fhir:index 205 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3401" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Actinobacillus actinomycetemcomitans" ]
+  ], [
+     fhir:index 206 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3430" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Capnocytophaga sp." ]
+  ], [
+     fhir:index 207 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3450" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiobacterium sp." ]
+  ], [
+     fhir:index 208 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3451" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiobacterium hominis" ]
+  ], [
+     fhir:index 209 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3470" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eikenella sp." ]
+  ], [
+     fhir:index 210 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3471" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eikenella corrodens" ]
+  ], [
+     fhir:index 211 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Francisella sp." ]
+  ], [
+     fhir:index 212 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Francisella tularensis subsp. tularensis" ]
+  ], [
+     fhir:index 213 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3550" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brucella sp." ]
+  ], [
+     fhir:index 214 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3551" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brucella melitensis biovar. abortus" ]
+  ], [
+     fhir:index 215 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3553" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brucella melitensis biovar. suis" ]
+  ], [
+     fhir:index 216 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3554" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brucella melitensis biovar. canis" ]
+  ], [
+     fhir:index 217 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3556" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brucella melitensis" ]
+  ], [
+     fhir:index 218 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3700" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Campylobacter sp." ]
+  ], [
+     fhir:index 219 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3701" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Campylobacter jejuni subsp. jejuni" ]
+  ], [
+     fhir:index 220 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3702" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Campylobacter coli" ]
+  ], [
+     fhir:index 221 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3703" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Campylobacter fetus subsp. fetus" ]
+  ], [
+     fhir:index 222 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3704" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Campylobacter jejuni/coli" ]
+  ], [
+     fhir:index 223 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3730" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Helicobacter sp." ]
+  ], [
+     fhir:index 224 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3731" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Helicobacter pylori" ]
+  ], [
+     fhir:index 225 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3800" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kingella sp." ]
+  ], [
+     fhir:index 226 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3801" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kingella kingae" ]
+  ], [
+     fhir:index 227 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pseudomonas sp." ]
+  ], [
+     fhir:index 228 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pseudomonas aeruginosa" ]
+  ], [
+     fhir:index 229 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ralstonia pickettii" ]
+  ], [
+     fhir:index 230 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4011" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pseudomonas putida" ]
+  ], [
+     fhir:index 231 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4012" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pseudomonas fluorescens" ]
+  ], [
+     fhir:index 232 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burkholderia sp." ]
+  ], [
+     fhir:index 233 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burkholderia cepacia" ]
+  ], [
+     fhir:index 234 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4052" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burkholderia mallei" ]
+  ], [
+     fhir:index 235 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4053" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burkholderia pseudomallei" ]
+  ], [
+     fhir:index 236 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alcaligenes sp." ]
+  ], [
+     fhir:index 237 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alcaligenes faecalis subsp. faecalis" ]
+  ], [
+     fhir:index 238 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alcaligenes xylosoxidans subsp. xylosoxidans" ]
+  ], [
+     fhir:index 239 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Stenotrophomonas sp." ]
+  ], [
+     fhir:index 240 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Stenotrophomonas maltophilia" ]
+  ], [
+     fhir:index 241 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Flavobacterium sp." ]
+  ], [
+     fhir:index 242 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Myroides odoratus" ]
+  ], [
+     fhir:index 243 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4210" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Myroides sp." ]
+  ], [
+     fhir:index 244 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4250" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chryseobacterium sp." ]
+  ], [
+     fhir:index 245 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4251" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chryseobacterium meningosepticum" ]
+  ], [
+     fhir:index 246 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4252" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chryseobacterium indologenes" ]
+  ], [
+     fhir:index 247 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sphingobacterium sp." ]
+  ], [
+     fhir:index 248 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sphingobacterium multivorum" ]
+  ], [
+     fhir:index 249 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4302" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sphingobacterium spiritivorum" ]
+  ], [
+     fhir:index 250 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4350" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shewanella sp." ]
+  ], [
+     fhir:index 251 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4351" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Shewanella putrefaciens" ]
+  ], [
+     fhir:index 252 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acinetobacter sp." ]
+  ], [
+     fhir:index 253 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4401" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acinetobacter calcoaceticus" ]
+  ], [
+     fhir:index 254 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4402" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acinetobacter baumannii" ]
+  ], [
+     fhir:index 255 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4403" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acinetobacter lwoffii" ]
+  ], [
+     fhir:index 256 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4450" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizobium sp." ]
+  ], [
+     fhir:index 257 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4451" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizobium radiobacter" ]
+  ], [
+     fhir:index 258 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella sp." ]
+  ], [
+     fhir:index 259 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella lacunata" ]
+  ], [
+     fhir:index 260 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4502" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella osloensis" ]
+  ], [
+     fhir:index 261 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4503" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moraxella bovis" ]
+  ], [
+     fhir:index 262 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4550" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chryseomonas sp." ]
+  ], [
+     fhir:index 263 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4551" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chryseomonas luteola" ]
+  ], [
+     fhir:index 264 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Comamonas sp." ]
+  ], [
+     fhir:index 265 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4601" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Delftia acidovorans" ]
+  ], [
+     fhir:index 266 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4610" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Delftia sp." ]
+  ], [
+     fhir:index 267 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4650" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Flavimonas sp." ]
+  ], [
+     fhir:index 268 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4651" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Flavimonas oryzihabitans" ]
+  ], [
+     fhir:index 269 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptostreptococcus sp." ]
+  ], [
+     fhir:index 270 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Finegoldia magna" ]
+  ], [
+     fhir:index 271 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anaerococcus prevotii" ]
+  ], [
+     fhir:index 272 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptoniphilus asaccharolyticus" ]
+  ], [
+     fhir:index 273 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptostreptococcus anaerobius" ]
+  ], [
+     fhir:index 274 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ruminococcus productus" ]
+  ], [
+     fhir:index 275 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Micromonas micros" ]
+  ], [
+     fhir:index 276 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5020" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptococcus sp." ]
+  ], [
+     fhir:index 277 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5021" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptococcus niger" ]
+  ], [
+     fhir:index 278 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5030" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anaerococcus sp." ]
+  ], [
+     fhir:index 279 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5033" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Finegoldia sp." ]
+  ], [
+     fhir:index 280 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5036" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parvimonas sp." ]
+  ], [
+     fhir:index 281 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5039" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Peptoniphilus sp." ]
+  ], [
+     fhir:index 282 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5042" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ruminococcus sp." ]
+  ], [
+     fhir:index 283 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium sp." ]
+  ], [
+     fhir:index 284 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium difficile" ]
+  ], [
+     fhir:index 285 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5052" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium perfringens" ]
+  ], [
+     fhir:index 286 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5053" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium tetani" ]
+  ], [
+     fhir:index 287 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5054" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium botulinum" ]
+  ], [
+     fhir:index 288 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5055" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Clostridium septicum" ]
+  ], [
+     fhir:index 289 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eubacterium sp." ]
+  ], [
+     fhir:index 290 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eggerthella lenta" ]
+  ], [
+     fhir:index 291 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5110" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eggerthella sp." ]
+  ], [
+     fhir:index 292 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Propionibacterium sp." ]
+  ], [
+     fhir:index 293 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Propionibacterium acnes" ]
+  ], [
+     fhir:index 294 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bifidobacterium sp." ]
+  ], [
+     fhir:index 295 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mobiluncus sp." ]
+  ], [
+     fhir:index 296 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides sp." ]
+  ], [
+     fhir:index 297 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides fragilis" ]
+  ], [
+     fhir:index 298 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5502" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides ovatus" ]
+  ], [
+     fhir:index 299 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5503" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides thetaiotaomicron" ]
+  ], [
+     fhir:index 300 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5504" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides vulgatus" ]
+  ], [
+     fhir:index 301 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5505" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides distasonis" ]
+  ], [
+     fhir:index 302 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5506" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides uniformis" ]
+  ], [
+     fhir:index 303 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5507" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacteroides caccae" ]
+  ], [
+     fhir:index 304 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5550" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella sp." ]
+  ], [
+     fhir:index 305 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5551" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella melaninogenica" ]
+  ], [
+     fhir:index 306 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5552" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella oralis" ]
+  ], [
+     fhir:index 307 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5553" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella ruminicola subsp. ruminicola" ]
+  ], [
+     fhir:index 308 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5554" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella bivia" ]
+  ], [
+     fhir:index 309 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5555" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella buccae" ]
+  ], [
+     fhir:index 310 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5556" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella denticola" ]
+  ], [
+     fhir:index 311 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5557" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella loescheii" ]
+  ], [
+     fhir:index 312 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5558" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella intermedia" ]
+  ], [
+     fhir:index 313 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5559" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Prevotella corporis" ]
+  ], [
+     fhir:index 314 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Porphyromonas sp." ]
+  ], [
+     fhir:index 315 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5601" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Porphyromonas asaccharolytica" ]
+  ], [
+     fhir:index 316 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5602" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Porphyromonas gingivalis" ]
+  ], [
+     fhir:index 317 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5650" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusobacterium sp." ]
+  ], [
+     fhir:index 318 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5651" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusobacterium nucleatum subsp. nucleatum" ]
+  ], [
+     fhir:index 319 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5652" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusobacterium varium" ]
+  ], [
+     fhir:index 320 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5653" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusobacterium necrophorum subsp. necrophorum" ]
+  ], [
+     fhir:index 321 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5654" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusobacterium mortiferum" ]
+  ], [
+     fhir:index 322 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5800" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Veillonella sp." ]
+  ], [
+     fhir:index 323 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5801" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Veillonella parvula" ]
+  ], [
+     fhir:index 324 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5900" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lactobacillus sp." ]
+  ], [
+     fhir:index 325 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Corynebacterium sp." ]
+  ], [
+     fhir:index 326 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Corynebacterium diphtheriae" ]
+  ], [
+     fhir:index 327 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Corynebacterium jeikeium" ]
+  ], [
+     fhir:index 328 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Listeria sp." ]
+  ], [
+     fhir:index 329 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Listeria monocytogenes" ]
+  ], [
+     fhir:index 330 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacillus sp." ]
+  ], [
+     fhir:index 331 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacillus cereus" ]
+  ], [
+     fhir:index 332 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacillus subtilis subsp. subtilis" ]
+  ], [
+     fhir:index 333 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6103" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bacillus anthracis" ]
+  ], [
+     fhir:index 334 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nocardia sp." ]
+  ], [
+     fhir:index 335 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nocardia asteroides" ]
+  ], [
+     fhir:index 336 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6203" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nocardia brasiliensis" ]
+  ], [
+     fhir:index 337 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Actinomyces sp." ]
+  ], [
+     fhir:index 338 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Actinomyces israelii" ]
+  ], [
+     fhir:index 339 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium sp." ]
+  ], [
+     fhir:index 340 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium tuberculosis" ]
+  ], [
+     fhir:index 341 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6502" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium tuberculosis complex" ]
+  ], [
+     fhir:index 342 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6503" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium avium subsp. avium" ]
+  ], [
+     fhir:index 343 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6504" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium intracellulare" ]
+  ], [
+     fhir:index 344 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6505" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium avium complex" ]
+  ], [
+     fhir:index 345 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6506" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium kansasii" ]
+  ], [
+     fhir:index 346 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6507" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium marinum" ]
+  ], [
+     fhir:index 347 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6508" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium scrofulaceum" ]
+  ], [
+     fhir:index 348 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6509" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium gordonae" ]
+  ], [
+     fhir:index 349 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6510" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium fortuitum subsp. fortuitum" ]
+  ], [
+     fhir:index 350 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6511" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium chelonae subsp. chelonae" ]
+  ], [
+     fhir:index 351 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6512" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycobacterium abscessus" ]
+  ], [
+     fhir:index 352 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida sp." ]
+  ], [
+     fhir:index 353 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida albicans" ]
+  ], [
+     fhir:index 354 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida tropicalis" ]
+  ], [
+     fhir:index 355 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida glabrata" ]
+  ], [
+     fhir:index 356 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7004" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida parapsilosis" ]
+  ], [
+     fhir:index 357 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7005" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida krusei" ]
+  ], [
+     fhir:index 358 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7006" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida guilliermondii" ]
+  ], [
+     fhir:index 359 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7007" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida dubliniensis" ]
+  ], [
+     fhir:index 360 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7008" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Candida auris" ]
+  ], [
+     fhir:index 361 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7110" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cryptococcus sp." ]
+  ], [
+     fhir:index 362 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7111" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cryptococcus neoformans" ]
+  ], [
+     fhir:index 363 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7120" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichosporon sp." ]
+  ], [
+     fhir:index 364 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7122" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichosporon capitatum" ]
+  ], [
+     fhir:index 365 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7123" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichosporon asahii" ]
+  ], [
+     fhir:index 366 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7124" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichosporon mucoides" ]
+  ], [
+     fhir:index 367 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7130" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhodotorula sp." ]
+  ], [
+     fhir:index 368 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7131" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhodotorula rubra" ]
+  ], [
+     fhir:index 369 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7140" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saccharomyces sp." ]
+  ], [
+     fhir:index 370 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7141" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saccharomyces cerevisiae" ]
+  ], [
+     fhir:index 371 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malassezia sp." ]
+  ], [
+     fhir:index 372 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malassezia furfur" ]
+  ], [
+     fhir:index 373 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus sp." ]
+  ], [
+     fhir:index 374 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus flavus" ]
+  ], [
+     fhir:index 375 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7302" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus fumigatus" ]
+  ], [
+     fhir:index 376 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7303" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus nidulans" ]
+  ], [
+     fhir:index 377 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7304" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus niger" ]
+  ], [
+     fhir:index 378 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7305" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aspergillus terreus" ]
+  ], [
+     fhir:index 379 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7310" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Penicillium sp." ]
+  ], [
+     fhir:index 380 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7311" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Penicillium marneffei" ]
+  ], [
+     fhir:index 381 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7320" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichophyton sp." ]
+  ], [
+     fhir:index 382 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7321" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichophyton rubrum" ]
+  ], [
+     fhir:index 383 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7322" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichophyton mentagrophytes" ]
+  ], [
+     fhir:index 384 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7323" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichophyton tonsurans" ]
+  ], [
+     fhir:index 385 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7330" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Microsporum sp." ]
+  ], [
+     fhir:index 386 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7331" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Microsporum canis" ]
+  ], [
+     fhir:index 387 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7332" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Microsporum gypseum" ]
+  ], [
+     fhir:index 388 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7340" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cladosporium sp." ]
+  ], [
+     fhir:index 389 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7350" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fonsecaea sp." ]
+  ], [
+     fhir:index 390 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7351" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fonsecaea pedrosoi" ]
+  ], [
+     fhir:index 391 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7360" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alternaria sp." ]
+  ], [
+     fhir:index 392 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7361" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alternaria tenuissima" ]
+  ], [
+     fhir:index 393 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7362" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alternaria alternata" ]
+  ], [
+     fhir:index 394 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Epidermophyton sp." ]
+  ], [
+     fhir:index 395 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7401" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Epidermophyton floccosum" ]
+  ], [
+     fhir:index 396 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7410" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sporothrix sp." ]
+  ], [
+     fhir:index 397 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7411" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sporothrix schenckii" ]
+  ], [
+     fhir:index 398 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7420" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusarium sp." ]
+  ], [
+     fhir:index 399 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7421" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fusarium solani" ]
+  ], [
+     fhir:index 400 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7430" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Absidia sp." ]
+  ], [
+     fhir:index 401 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7431" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Absidia corymbifera" ]
+  ], [
+     fhir:index 402 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mucor sp." ]
+  ], [
+     fhir:index 403 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mucor circinelloides" ]
+  ], [
+     fhir:index 404 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7510" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizomucor sp." ]
+  ], [
+     fhir:index 405 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7511" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizomucor pusillus" ]
+  ], [
+     fhir:index 406 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7520" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizopus sp." ]
+  ], [
+     fhir:index 407 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7521" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhizopus oryzae" ]
+  ], [
+     fhir:index 408 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7530" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coccidioides sp." ]
+  ], [
+     fhir:index 409 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7531" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coccidioides immitis" ]
+  ], [
+     fhir:index 410 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7540" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Histoplasma sp." ]
+  ], [
+     fhir:index 411 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7541" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Histoplasma capsulatum" ]
+  ], [
+     fhir:index 412 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7550" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Blastomyces sp." ]
+  ], [
+     fhir:index 413 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7551" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Blastomyces dermatitidis" ]
+  ], [
+     fhir:index 414 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7560" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Paracoccidioides sp." ]
+  ], [
+     fhir:index 415 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7561" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Paracoccidioides brasiliensis" ]
+  ], [
+     fhir:index 416 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7900" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pneumocystis sp." ]
+  ], [
+     fhir:index 417 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7901" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pneumocystis carinii" ]
+  ], [
+     fhir:index 418 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7902" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pneumocystis jirovecii" ]
+  ], [
+     fhir:index 419 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycoplasma sp." ]
+  ], [
+     fhir:index 420 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mycoplasma pneumoniae" ]
+  ], [
+     fhir:index 421 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ureaplasma sp." ]
+  ], [
+     fhir:index 422 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ureaplasma urealyticum" ]
+  ], [
+     fhir:index 423 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8200" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydia sp." ]
+  ], [
+     fhir:index 424 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8201" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydia trachomatis" ]
+  ], [
+     fhir:index 425 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8202" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydophila psittaci" ]
+  ], [
+     fhir:index 426 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8203" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydophila pneumoniae" ]
+  ], [
+     fhir:index 427 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8204" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydophila pecorum" ]
+  ], [
+     fhir:index 428 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8210" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chlamydophila sp." ]
+  ], [
+     fhir:index 429 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8300" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Treponema sp." ]
+  ], [
+     fhir:index 430 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8301" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Treponema pallidum" ]
+  ], [
+     fhir:index 431 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8400" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leptospira sp." ]
+  ], [
+     fhir:index 432 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8401" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leptospira interrogans" ]
+  ], [
+     fhir:index 433 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8402" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leptotrichia buccalis" ]
+  ], [
+     fhir:index 434 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8500" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Borrelia sp." ]
+  ], [
+     fhir:index 435 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8501" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Borrelia burgdorferi" ]
+  ], [
+     fhir:index 436 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8600" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rickettsia sp." ]
+  ], [
+     fhir:index 437 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9000" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entamoeba sp." ]
+  ], [
+     fhir:index 438 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9001" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entamoeba histolytica" ]
+  ], [
+     fhir:index 439 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9010" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cryptosporidium sp." ]
+  ], [
+     fhir:index 440 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9011" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cryptosporidium parvum" ]
+  ], [
+     fhir:index 441 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9012" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cryptosporidium muris" ]
+  ], [
+     fhir:index 442 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9020" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cyclospora sp." ]
+  ], [
+     fhir:index 443 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9021" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cyclospora cayetanensis" ]
+  ], [
+     fhir:index 444 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9030" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Isospora sp." ]
+  ], [
+     fhir:index 445 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9040" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Giardia sp." ]
+  ], [
+     fhir:index 446 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9041" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Giardia lamblia" ]
+  ], [
+     fhir:index 447 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9050" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Balantidium sp." ]
+  ], [
+     fhir:index 448 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9051" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Balantidium coli" ]
+  ], [
+     fhir:index 449 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9060" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acanthamoeba sp." ]
+  ], [
+     fhir:index 450 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9070" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichomonas sp." ]
+  ], [
+     fhir:index 451 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9071" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trichomonas vaginalis" ]
+  ], [
+     fhir:index 452 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9080" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Toxoplasma sp." ]
+  ], [
+     fhir:index 453 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9081" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Toxoplasma gondii" ]
+  ], [
+     fhir:index 454 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9801" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acholeplasma" ]
+  ], [
+     fhir:index 455 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9802" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acidaminococcus" ]
+  ], [
+     fhir:index 456 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9803" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Acidovorax" ]
+  ], [
+     fhir:index 457 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9805" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Actinomadura" ]
+  ], [
+     fhir:index 458 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9806" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Afipia" ]
+  ], [
+     fhir:index 459 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9807" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Alloiococcus" ]
+  ], [
+     fhir:index 460 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9808" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anaerobiospirillum" ]
+  ], [
+     fhir:index 461 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9809" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anaerorhabdus" ]
+  ], [
+     fhir:index 462 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9810" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Arcanobacterium" ]
+  ], [
+     fhir:index 463 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9811" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Arthrobacter" ]
+  ], [
+     fhir:index 464 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9812" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Atopobium" ]
+  ], [
+     fhir:index 465 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9813" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Balneatrix" ]
+  ], [
+     fhir:index 466 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9814" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bartonella" ]
+  ], [
+     fhir:index 467 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9815" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bergeyella" ]
+  ], [
+     fhir:index 468 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9816" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bilophila" ]
+  ], [
+     fhir:index 469 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9817" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brachyspira" ]
+  ], [
+     fhir:index 470 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9818" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bradyrhizobium" ]
+  ], [
+     fhir:index 471 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9819" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brevibacterium" ]
+  ], [
+     fhir:index 472 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9820" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brevundimonas" ]
+  ], [
+     fhir:index 473 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9821" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brochothrix" ]
+  ], [
+     fhir:index 474 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9822" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Budvicia" ]
+  ], [
+     fhir:index 475 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9823" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Butyrivibrio" ]
+  ], [
+     fhir:index 476 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9824" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Calymmatobacterium" ]
+  ], [
+     fhir:index 477 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9825" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Catonella" ]
+  ], [
+     fhir:index 478 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9826" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cellulomonas" ]
+  ], [
+     fhir:index 479 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9827" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Chromobacterium" ]
+  ], [
+     fhir:index 480 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9829" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Coxiella" ]
+  ], [
+     fhir:index 481 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9830" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dermabacter" ]
+  ], [
+     fhir:index 482 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9831" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dermacoccus" ]
+  ], [
+     fhir:index 483 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9832" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dermatophilus" ]
+  ], [
+     fhir:index 484 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9834" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Desulfovibrio" ]
+  ], [
+     fhir:index 485 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9835" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dialister" ]
+  ], [
+     fhir:index 486 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9836" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dolosigranulum" ]
+  ], [
+     fhir:index 487 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9837" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ehrlichia" ]
+  ], [
+     fhir:index 488 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9838" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Empedobacter" ]
+  ], [
+     fhir:index 489 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9839" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Erwinia" ]
+  ], [
+     fhir:index 490 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9840" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Erysipelothrix" ]
+  ], [
+     fhir:index 491 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9841" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fibrobacter" ]
+  ], [
+     fhir:index 492 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9842" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gemella" ]
+  ], [
+     fhir:index 493 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9843" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Globicatella" ]
+  ], [
+     fhir:index 494 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9844" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gordonia" ]
+  ], [
+     fhir:index 495 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9846" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hallella" ]
+  ], [
+     fhir:index 496 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9847" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Halococcus" ]
+  ], [
+     fhir:index 497 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9848" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Janthinobacterium" ]
+  ], [
+     fhir:index 498 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9849" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Johnsonella" ]
+  ], [
+     fhir:index 499 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9850" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kocuria" ]
+  ], [
+     fhir:index 500 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9851" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kurthia" ]
+  ], [
+     fhir:index 501 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9852" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kytococcus" ]
+  ], [
+     fhir:index 502 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9853" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lautropia" ]
+  ], [
+     fhir:index 503 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9854" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lawsonia" ]
+  ], [
+     fhir:index 504 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9855" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leminorella" ]
+  ], [
+     fhir:index 505 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9857" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Leuconostoc" ]
+  ], [
+     fhir:index 506 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9858" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Listonella" ]
+  ], [
+     fhir:index 507 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9859" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Methylobacterium" ]
+  ], [
+     fhir:index 508 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9860" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mitsuokella" ]
+  ], [
+     fhir:index 509 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9861" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moellerella" ]
+  ], [
+     fhir:index 510 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9862" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nesterenkonia" ]
+  ], [
+     fhir:index 511 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9863" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nocardiopsis" ]
+  ], [
+     fhir:index 512 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9864" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Obesumbacterium" ]
+  ], [
+     fhir:index 513 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9865" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ochrobactrum" ]
+  ], [
+     fhir:index 514 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9866" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oenococcus" ]
+  ], [
+     fhir:index 515 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9867" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oerskovia" ]
+  ], [
+     fhir:index 516 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9868" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oligella" ]
+  ], [
+     fhir:index 517 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9869" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Orientia" ]
+  ], [
+     fhir:index 518 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9870" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Paenibacillus" ]
+  ], [
+     fhir:index 519 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9871" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pediococcus" ]
+  ], [
+     fhir:index 520 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9872" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Photobacterium" ]
+  ], [
+     fhir:index 521 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9873" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Photorhabdus" ]
+  ], [
+     fhir:index 522 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9874" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pragia" ]
+  ], [
+     fhir:index 523 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9875" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Propioniferax" ]
+  ], [
+     fhir:index 524 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9876" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Psychrobacter" ]
+  ], [
+     fhir:index 525 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9877" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rhodococcus" ]
+  ], [
+     fhir:index 526 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9878" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Riemerella" ]
+  ], [
+     fhir:index 527 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9879" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rikenella" ]
+  ], [
+     fhir:index 528 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9880" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rothia" ]
+  ], [
+     fhir:index 529 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9882" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sanguibacter" ]
+  ], [
+     fhir:index 530 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9883" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sebaldella" ]
+  ], [
+     fhir:index 531 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9884" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Selenomonas" ]
+  ], [
+     fhir:index 532 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9885" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serpulina" ]
+  ], [
+     fhir:index 533 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9886" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sphingomonas" ]
+  ], [
+     fhir:index 534 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9887" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spiroplasma" ]
+  ], [
+     fhir:index 535 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9889" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptobacillus" ]
+  ], [
+     fhir:index 536 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9890" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Streptomyces" ]
+  ], [
+     fhir:index 537 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9891" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Succinivibrio" ]
+  ], [
+     fhir:index 538 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9892" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Suttonella" ]
+  ], [
+     fhir:index 539 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9893" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Taylorella" ]
+  ], [
+     fhir:index 540 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9894" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tetragenococcus" ]
+  ], [
+     fhir:index 541 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9895" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Thermoactinomyces" ]
+  ], [
+     fhir:index 542 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9896" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tissierella" ]
+  ], [
+     fhir:index 543 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9897" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Trabulsiella" ]
+  ], [
+     fhir:index 544 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9898" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tsukamurella" ]
+  ], [
+     fhir:index 545 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9899" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Turicella" ]
+  ], [
+     fhir:index 546 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9900" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vagococcus" ]
+  ], [
+     fhir:index 547 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9901" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Weeksella" ]
+  ], [
+     fhir:index 548 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9902" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Weissella" ]
+  ], [
+     fhir:index 549 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9903" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wolinella" ]
+  ], [
+     fhir:index 550 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9904" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Xenorhabdus" ]
+  ], [
+     fhir:index 551 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9905" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yokenella" ]
+  ], [
+     fhir:index 552 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9998" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "その他の菌種 (同定不能の菌を含む)" ]
+  ], [
+     fhir:index 553 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9999" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "コメントのみ" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,165 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-inpatient-outpatient-class-hl7",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-inpatient-outpatient-class-hl7</b></p><a name=\"cosmos-h-inpatient-outpatient-class-hl7\"> </a><a name=\"hccosmos-h-inpatient-outpatient-class-hl7\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>数値コード(1:入院/2:外来)</td></tr><tr><td>column-g</td><td>column-g</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td><td><b>column-g</b></td></tr><tr><td style=\"white-space:nowrap\">I<a name=\"cosmos-h-inpatient-outpatient-class-hl7-I\"> </a></td><td>入院</td><td>1</td><td>1</td><td>Inpatient</td><td>1</td><td>HL7 V2.5 表0004 (I:Inpatient) / レセプト電算・JAHIS 入院区分</td></tr><tr><td style=\"white-space:nowrap\">O<a name=\"cosmos-h-inpatient-outpatient-class-hl7-O\"> </a></td><td>外来</td><td>2</td><td>1</td><td>Outpatient</td><td>2</td><td>HL7 V2.5 表0004 (O:Outpatient) / レセプト電算・JAHIS 外来区分</td></tr><tr><td style=\"white-space:nowrap\">E<a name=\"cosmos-h-inpatient-outpatient-class-hl7-E\"> </a></td><td>救急（外来扱い救急）</td><td>3</td><td>1</td><td>Emergency</td><td>2</td><td>HL7 V2.5 表0004 (E:Emergency)</td></tr><tr><td style=\"white-space:nowrap\">P<a name=\"cosmos-h-inpatient-outpatient-class-hl7-P\"> </a></td><td>入院前（Pre-admit）</td><td>4</td><td>1</td><td>Pre-admit</td><td>1</td><td>HL7 V2.5 表0004 (P:Pre-admit)</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"cosmos-h-inpatient-outpatient-class-hl7-R\"> </a></td><td>健診・定期検査（Recurring patient）</td><td>5</td><td>1</td><td>Recurring patient</td><td>2</td><td>HL7 V2.5 表0004 (R:Recurring patient)</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7",
+  "version" : "0.1.0",
+  "name" : "CosmosHInpatientOutpatientClassHl7CS",
+  "title" : "入外区分（HL7 V2.5 表0004 Patient Class / 厚生労働省レセプト電算 / JAHIS）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "HL7 V2.5 表0004（Patient Class）および厚生労働省レセプト電算・JAHISオーダ規約に準拠した入外区分コードマスタ\n出典（原資料記載）: HL7 V2.5 表0004 (Patient Class) / 厚生労働省 レセプト電算処理システム 入外区分 / JAHIS データ交換規約",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 5,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "数値コード(1:入院/2:外来)",
+    "type" : "string"
+  },
+  {
+    "code" : "column-g",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "I",
+    "display" : "入院",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Inpatient"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HL7 V2.5 表0004 (I:Inpatient) / レセプト電算・JAHIS 入院区分"
+    }]
+  },
+  {
+    "code" : "O",
+    "display" : "外来",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Outpatient"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "2"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HL7 V2.5 表0004 (O:Outpatient) / レセプト電算・JAHIS 外来区分"
+    }]
+  },
+  {
+    "code" : "E",
+    "display" : "救急（外来扱い救急）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Emergency"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "2"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HL7 V2.5 表0004 (E:Emergency)"
+    }]
+  },
+  {
+    "code" : "P",
+    "display" : "入院前（Pre-admit）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Pre-admit"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HL7 V2.5 表0004 (P:Pre-admit)"
+    }]
+  },
+  {
+    "code" : "R",
+    "display" : "健診・定期検査（Recurring patient）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "5"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Recurring patient"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "2"
+    },
+    {
+      "code" : "column-g",
+      "valueString" : "HL7 V2.5 表0004 (R:Recurring patient)"
+    }]
+  }]
+}

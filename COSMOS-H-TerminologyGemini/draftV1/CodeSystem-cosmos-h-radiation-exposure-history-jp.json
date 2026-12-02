@@ -1,0 +1,120 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cosmos-h-radiation-exposure-history-jp",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-radiation-exposure-history-jp</b></p><a name=\"cosmos-h-radiation-exposure-history-jp\"> </a><a name=\"hccosmos-h-radiation-exposure-history-jp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-radiation-exposure-history-jp</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">0<a name=\"cosmos-h-radiation-exposure-history-jp-0\"> </a></td><td>被爆歴なし</td><td>1</td><td>1</td><td>No radiation exposure history</td><td>被爆歴なし</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cosmos-h-radiation-exposure-history-jp-1\"> </a></td><td>原爆被爆者（被爆者健康手帳所持等）</td><td>2</td><td>1</td><td>Atomic bomb survivor (Hibakusha)</td><td>原子爆弾被爆者援護法に基づく被爆歴</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"cosmos-h-radiation-exposure-history-jp-2\"> </a></td><td>放射線業務従事・その他放射線被ばく歴あり</td><td>3</td><td>1</td><td>Occupational / Other radiation exposure</td><td>放射線業務従事歴・事故等による被ばく歴</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"cosmos-h-radiation-exposure-history-jp-9\"> </a></td><td>不明・確認中</td><td>4</td><td>1</td><td>Unknown</td><td>被爆歴不明</td></tr></table></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-radiation-exposure-history-jp",
+  "version" : "0.1.0",
+  "name" : "CosmosHRadiationExposureHistoryJpCS",
+  "title" : "被爆歴（原子爆弾被爆者に対する援護に関する法律 / 厚生労働省）",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "原爆被爆者援護制度および医療安全・問診管理に準拠した被爆歴コードマスタ\n出典（原資料記載）: 原子爆弾被爆者に対する援護に関する法律 / 厚生労働省 医療情報管理",
+  "caseSensitive" : true,
+  "content" : "fragment",
+  "count" : 4,
+  "property" : [{
+    "code" : "source-order",
+    "description" : "コンセプト順序番号",
+    "type" : "string"
+  },
+  {
+    "code" : "source-hierarchy",
+    "description" : "階層番号",
+    "type" : "string"
+  },
+  {
+    "code" : "column-e",
+    "description" : "英語表記",
+    "type" : "string"
+  },
+  {
+    "code" : "column-f",
+    "description" : "備考",
+    "type" : "string"
+  }],
+  "concept" : [{
+    "code" : "0",
+    "display" : "被爆歴なし",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "1"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "No radiation exposure history"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "被爆歴なし"
+    }]
+  },
+  {
+    "code" : "1",
+    "display" : "原爆被爆者（被爆者健康手帳所持等）",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "2"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Atomic bomb survivor (Hibakusha)"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "原子爆弾被爆者援護法に基づく被爆歴"
+    }]
+  },
+  {
+    "code" : "2",
+    "display" : "放射線業務従事・その他放射線被ばく歴あり",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "3"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Occupational / Other radiation exposure"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "放射線業務従事歴・事故等による被ばく歴"
+    }]
+  },
+  {
+    "code" : "9",
+    "display" : "不明・確認中",
+    "property" : [{
+      "code" : "source-order",
+      "valueString" : "4"
+    },
+    {
+      "code" : "source-hierarchy",
+      "valueString" : "1"
+    },
+    {
+      "code" : "column-e",
+      "valueString" : "Unknown"
+    },
+    {
+      "code" : "column-f",
+      "valueString" : "被爆歴不明"
+    }]
+  }]
+}

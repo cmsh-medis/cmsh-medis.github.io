@@ -1,0 +1,92 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-appointment-status"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-appointment-status</b></p><a name=\"cs-appointment-status\"> </a><a name=\"hccs-appointment-status\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">proposed<a name=\"cs-appointment-status-proposed\"> </a></td><td>Proposed</td><td><div><p>None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">pending<a name=\"cs-appointment-status-pending\"> </a></td><td>Pending</td><td><div><p>Some or all of the participant(s) have not finalized their acceptance of the appointment request.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">booked<a name=\"cs-appointment-status-booked\"> </a></td><td>Booked</td><td><div><p>All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">arrived<a name=\"cs-appointment-status-arrived\"> </a></td><td>Arrived</td><td><div><p>The patient/patients has/have arrived and is/are waiting to be seen.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">fulfilled<a name=\"cs-appointment-status-fulfilled\"> </a></td><td>Fulfilled</td><td><div><p>The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">cancelled<a name=\"cs-appointment-status-cancelled\"> </a></td><td>Cancelled</td><td><div><p>The appointment has been cancelled.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">noshow<a name=\"cs-appointment-status-noshow\"> </a></td><td>No Show</td><td><div><p>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cs-appointment-status-entered-in-error\"> </a></td><td>Entered in error</td><td><div><p>This instance should not have been part of this patient's medical record.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">checked-in<a name=\"cs-appointment-status-checked-in\"> </a></td><td>Checked In</td><td><div><p>When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present).</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">waitlist<a name=\"cs-appointment-status-waitlist\"> </a></td><td>Waitlisted</td><td><div><p>The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.\nA specific time might or might not be pre-allocated.</p>\n</div></td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAppointmentStatusCS"] ;
+  fhir:CodeSystem.title [ fhir:value "予約ステータス：AppointmentStatus"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：AppointmentStatus\n\nコード体系URI：http://hl7.org/fhir/appointmentstatus\n\n出典の版・時点：4.0.1\n\n収載範囲：The free/busy status of an appointment.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-appointmentstatus.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "10"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "proposed" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proposed" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "pending" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pending" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Some or all of the participant(s) have not finalized their acceptance of the appointment request." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "booked" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Booked" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "arrived" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Arrived" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient/patients has/have arrived and is/are waiting to be seen." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "fulfilled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fulfilled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "cancelled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancelled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The appointment has been cancelled." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "noshow" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "No Show" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Some or all of the participant(s) have not/did not appear for the appointment (usually the patient)." ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "entered-in-error" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Entered in error" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "This instance should not have been part of this patient's medical record." ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "checked-in" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Checked In" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present)." ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "waitlist" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Waitlisted" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.\nA specific time might or might not be pre-allocated." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-status.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

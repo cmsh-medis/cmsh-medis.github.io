@@ -1,0 +1,287 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-device-hl7-jahis> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cosmos-h-administration-device-hl7-jahis"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cosmos-h-administration-device-hl7-jahis</b></p><a name=\"cosmos-h-administration-device-hl7-jahis\"> </a><a name=\"hccosmos-h-administration-device-hl7-jahis\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-device-hl7-jahis</code> は以下のコードを含むフラグメントを提供します:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style=\"white-space:nowrap\">IV_INF_PUMP<a name=\"cosmos-h-administration-device-hl7-jahis-IV_INF_PUMP\"> </a></td><td>輸液ポンプ</td><td>1</td><td>1</td><td>Infusion Pump</td><td>HL7 V2.5 表0164 (IP) / 精密輸液流量制御</td></tr><tr><td style=\"white-space:nowrap\">SYRINGE_PUMP<a name=\"cosmos-h-administration-device-hl7-jahis-SYRINGE_PUMP\"> </a></td><td>シリンジポンプ</td><td>2</td><td>1</td><td>Syringe Pump</td><td>HL7 V2.5 表0164 (SP) / 微量持続静注（カテコラミン・インスリン・ヘパリン等）</td></tr><tr><td style=\"white-space:nowrap\">PCA_PUMP<a name=\"cosmos-h-administration-device-hl7-jahis-PCA_PUMP\"> </a></td><td>PCAポンプ（自己調節鎮痛法装置）</td><td>3</td><td>1</td><td>Patient-Controlled Analgesia (PCA) Pump</td><td>術後鎮痛・緩和ケア持続/ボーラス投与装置</td></tr><tr><td style=\"white-space:nowrap\">PORT_CATH<a name=\"cosmos-h-administration-device-hl7-jahis-PORT_CATH\"> </a></td><td>皮下埋込型中心静脈アクセスポート（CVポート）</td><td>4</td><td>1</td><td>Implanted Vascular Access Port</td><td>化学療法・中心静脈栄養用埋込ポート</td></tr><tr><td style=\"white-space:nowrap\">PICC<a name=\"cosmos-h-administration-device-hl7-jahis-PICC\"> </a></td><td>末梢挿入型中心静脈カテーテル（PICC）</td><td>5</td><td>1</td><td>Peripherally Inserted Central Catheter</td><td>末梢挿入中心静脈ルート</td></tr><tr><td style=\"white-space:nowrap\">CVC<a name=\"cosmos-h-administration-device-hl7-jahis-CVC\"> </a></td><td>中心静脈カテーテル（CVC）</td><td>6</td><td>1</td><td>Central Venous Catheter</td><td>内頸・鎖骨下・大腿静脈留置カテーテル</td></tr><tr><td style=\"white-space:nowrap\">INSULIN_PEN<a name=\"cosmos-h-administration-device-hl7-jahis-INSULIN_PEN\"> </a></td><td>インスリンペン型注入器</td><td>7</td><td>1</td><td>Insulin Pen Injector</td><td>自己注射用ペン型注入器</td></tr><tr><td style=\"white-space:nowrap\">INSULIN_PUMP<a name=\"cosmos-h-administration-device-hl7-jahis-INSULIN_PUMP\"> </a></td><td>持続皮下インスリン注入ポンプ（CSII / SAP）</td><td>8</td><td>1</td><td>Insulin Pump (CSII)</td><td>1型糖尿病等持続皮下注入ポンプ</td></tr><tr><td style=\"white-space:nowrap\">NEBULIZER<a name=\"cosmos-h-administration-device-hl7-jahis-NEBULIZER\"> </a></td><td>ネブライザー（吸入器）</td><td>9</td><td>1</td><td>Nebulizer</td><td>HL7 V2.5 表0164 (NEB) / ジェット式・超音波式・メッシュ式</td></tr><tr><td style=\"white-space:nowrap\">DPI_MDI<a name=\"cosmos-h-administration-device-hl7-jahis-DPI_MDI\"> </a></td><td>定量噴霧式・ドライパウダー吸入デバイス（MDI / DPI）</td><td>10</td><td>1</td><td>Metered Dose / Dry Powder Inhaler</td><td>気管支喘息・COPD吸入デバイス</td></tr><tr><td style=\"white-space:nowrap\">ELASTOMERIC<a name=\"cosmos-h-administration-device-hl7-jahis-ELASTOMERIC\"> </a></td><td>携帯型ディスポーザブル注入ポンプ（バルーンインフューザー）</td><td>11</td><td>1</td><td>Elastomeric Infusion Pump</td><td>外来化学療法5-FU持続静注等</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-device-hl7-jahis"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAdministrationDeviceHl7JahisCS"] ;
+  fhir:CodeSystem.title [ fhir:value "投薬装置（HL7 V2.5 表0164 Administration Device / JAHIS 注射データ交換規約 / HL7 FHIR Device）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T17:24:06+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "HL7 V2.5 表0164（RXR-3 投与装置）および JAHIS 注射データ交換規約・HL7 FHIR Device に準拠した投薬装置コードマスタ\n出典（原資料記載）: HL7 V2.5 表0164 (Administration Device) / JAHIS 注射データ交換規約 / HL7 FHIR R4 Device"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] ;
+  fhir:CodeSystem.count [ fhir:value "11"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-order" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "コンセプト順序番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-hierarchy" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "階層番号" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-e" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "英語表記" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.property.code [ fhir:value "column-f" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "備考" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IV_INF_PUMP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "輸液ポンプ" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Infusion Pump" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0164 (IP) / 精密輸液流量制御" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SYRINGE_PUMP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "シリンジポンプ" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Syringe Pump" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0164 (SP) / 微量持続静注（カテコラミン・インスリン・ヘパリン等）" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCA_PUMP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PCAポンプ（自己調節鎮痛法装置）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "3" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Patient-Controlled Analgesia (PCA) Pump" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "術後鎮痛・緩和ケア持続/ボーラス投与装置" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PORT_CATH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "皮下埋込型中心静脈アクセスポート（CVポート）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Implanted Vascular Access Port" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "化学療法・中心静脈栄養用埋込ポート" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PICC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "末梢挿入型中心静脈カテーテル（PICC）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Peripherally Inserted Central Catheter" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "末梢挿入中心静脈ルート" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CVC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "中心静脈カテーテル（CVC）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "6" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Central Venous Catheter" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "内頸・鎖骨下・大腿静脈留置カテーテル" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "INSULIN_PEN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "インスリンペン型注入器" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "7" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Insulin Pen Injector" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "自己注射用ペン型注入器" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "INSULIN_PUMP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "持続皮下インスリン注入ポンプ（CSII / SAP）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "8" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Insulin Pump (CSII)" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1型糖尿病等持続皮下注入ポンプ" ]
+     ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NEBULIZER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ネブライザー（吸入器）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Nebulizer" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "HL7 V2.5 表0164 (NEB) / ジェット式・超音波式・メッシュ式" ]
+     ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DPI_MDI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "定量噴霧式・ドライパウダー吸入デバイス（MDI / DPI）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "10" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Metered Dose / Dry Powder Inhaler" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "気管支喘息・COPD吸入デバイス" ]
+     ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ELASTOMERIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "携帯型ディスポーザブル注入ポンプ（バルーンインフューザー）" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-order" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "11" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-hierarchy" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1" ]
+     ], [
+       fhir:index 2 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-e" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "Elastomeric Infusion Pump" ]
+     ], [
+       fhir:index 3 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "column-f" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "外来化学療法5-FU持続静注等" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administration-device-hl7-jahis.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

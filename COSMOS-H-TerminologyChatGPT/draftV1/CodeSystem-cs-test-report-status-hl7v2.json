@@ -1,0 +1,77 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-test-report-status-hl7v2",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-test-report-status-hl7v2</b></p><a name=\"cs-test-report-status-hl7v2\"> </a><a name=\"hccs-test-report-status-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"cs-test-report-status-hl7v2-A\"> </a></td><td>Some, but not all, results available</td></tr><tr><td style=\"white-space:nowrap\">C<a name=\"cs-test-report-status-hl7v2-C\"> </a></td><td>Corrected, final</td></tr><tr><td style=\"white-space:nowrap\">F<a name=\"cs-test-report-status-hl7v2-F\"> </a></td><td>Final results</td></tr><tr><td style=\"white-space:nowrap\">I<a name=\"cs-test-report-status-hl7v2-I\"> </a></td><td>No results available; specimen received, procedure incomplete</td></tr><tr><td style=\"white-space:nowrap\">M<a name=\"cs-test-report-status-hl7v2-M\"> </a></td><td>Corrected, not final</td></tr><tr><td style=\"white-space:nowrap\">N<a name=\"cs-test-report-status-hl7v2-N\"> </a></td><td>Procedure completed, results pending</td></tr><tr><td style=\"white-space:nowrap\">O<a name=\"cs-test-report-status-hl7v2-O\"> </a></td><td>Order received; specimen not yet received</td></tr><tr><td style=\"white-space:nowrap\">P<a name=\"cs-test-report-status-hl7v2-P\"> </a></td><td>Preliminary</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"cs-test-report-status-hl7v2-R\"> </a></td><td>Results stored; not yet verified</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"cs-test-report-status-hl7v2-S\"> </a></td><td>No results available; procedure scheduled, but not done</td></tr><tr><td style=\"white-space:nowrap\">X<a name=\"cs-test-report-status-hl7v2-X\"> </a></td><td>No results available; Order canceled</td></tr><tr><td style=\"white-space:nowrap\">Y<a name=\"cs-test-report-status-hl7v2-Y\"> </a></td><td>No order on record for this test</td></tr><tr><td style=\"white-space:nowrap\">Z<a name=\"cs-test-report-status-hl7v2-Z\"> </a></td><td>No record of this patient</td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-report-status-hl7v2",
+  "name" : "CosmosHTestReportStatusHl7v2CS",
+  "title" : "検査報告状態：v2 RESULT STATUS - OBR",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：v2 RESULT STATUS - OBR\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0123\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0123 ( RESULT STATUS - OBR)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0123/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 13,
+  "concept" : [{
+    "code" : "A",
+    "display" : "Some, but not all, results available"
+  },
+  {
+    "code" : "C",
+    "display" : "Corrected, final"
+  },
+  {
+    "code" : "F",
+    "display" : "Final results"
+  },
+  {
+    "code" : "I",
+    "display" : "No results available; specimen received, procedure incomplete"
+  },
+  {
+    "code" : "M",
+    "display" : "Corrected, not final"
+  },
+  {
+    "code" : "N",
+    "display" : "Procedure completed, results pending"
+  },
+  {
+    "code" : "O",
+    "display" : "Order received; specimen not yet received"
+  },
+  {
+    "code" : "P",
+    "display" : "Preliminary"
+  },
+  {
+    "code" : "R",
+    "display" : "Results stored; not yet verified"
+  },
+  {
+    "code" : "S",
+    "display" : "No results available; procedure scheduled, but not done"
+  },
+  {
+    "code" : "X",
+    "display" : "No results available; Order canceled"
+  },
+  {
+    "code" : "Y",
+    "display" : "No order on record for this test"
+  },
+  {
+    "code" : "Z",
+    "display" : "No record of this patient"
+  }]
+}

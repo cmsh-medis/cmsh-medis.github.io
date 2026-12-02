@@ -1,0 +1,40 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "cosmos-h-dosage-form-abbreviation-jahis-vs1",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet cosmos-h-dosage-form-abbreviation-jahis-vs1</b></p><a name=\"cosmos-h-dosage-form-abbreviation-jahis-vs1\"> </a><a name=\"hccosmos-h-dosage-form-abbreviation-jahis-vs1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html\"><code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-TAB\">TAB</a></td><td style=\"color: #cccccc\">錠剤（錠）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-ODT\">ODT</a></td><td style=\"color: #cccccc\">口腔内崩壊錠（OD錠）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-CAP\">CAP</a></td><td style=\"color: #cccccc\">カプセル剤（カプセル）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-POW\">POW</a></td><td style=\"color: #cccccc\">散剤・細粒・顆粒（散・細粒・顆粒）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-DRY\">DRY</a></td><td style=\"color: #cccccc\">ドライシロップ（DS）</td></tr><tr><td><a href=\"CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.html#cosmos-h-dosage-form-abbreviation-jahis-LIQ\">LIQ</a></td><td style=\"color: #cccccc\">内用液剤・シロップ（液・シロップ）</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-dosage-form-abbreviation-jahis-vs1",
+  "version" : "0.1.0",
+  "name" : "CosmosHDosageFormAbbreviationJahisVS1",
+  "title" : "剤形略号_内用薬剤形サブセット",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T17:24:06+09:00",
+  "description" : "剤形略号（JAHIS 処方・注射データ交換規約 / 日本薬局方 製剤総則 / 厚生労働省 YJコード剤形区分） の派生コード・マスタ: 剤形略号_内用薬剤形サブセット",
+  "compose" : {
+    "include" : [{
+      "system" : "https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis",
+      "concept" : [{
+        "code" : "TAB"
+      },
+      {
+        "code" : "ODT"
+      },
+      {
+        "code" : "CAP"
+      },
+      {
+        "code" : "POW"
+      },
+      {
+        "code" : "DRY"
+      },
+      {
+        "code" : "LIQ"
+      }]
+    }]
+  }
+}

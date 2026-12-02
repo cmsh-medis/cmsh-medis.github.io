@@ -1,0 +1,2101 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-adt-movement-leave-event-hl7v2"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-adt-movement-leave-event-hl7v2</b></p><a name=\"cs-adt-movement-leave-event-hl7v2\"> </a><a name=\"hccs-adt-movement-leave-event-hl7v2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-7</td><td>source-7</td><td>string</td><td>属性:status</td></tr><tr><td>source-8</td><td>source-8</td><td>string</td><td>属性:deprecationDate</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>source-7</b></td><td><b>source-8</b></td></tr><tr><td style=\"white-space:nowrap\">A01<a name=\"cs-adt-movement-leave-event-hl7v2-A01\"> </a></td><td>ADT/ACK - Admit/visit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A02<a name=\"cs-adt-movement-leave-event-hl7v2-A02\"> </a></td><td>ADT/ACK - Transfer a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A03<a name=\"cs-adt-movement-leave-event-hl7v2-A03\"> </a></td><td>ADT/ACK -  Discharge/end visit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A04<a name=\"cs-adt-movement-leave-event-hl7v2-A04\"> </a></td><td>ADT/ACK -  Register a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A05<a name=\"cs-adt-movement-leave-event-hl7v2-A05\"> </a></td><td>ADT/ACK -  Pre-admit a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A06<a name=\"cs-adt-movement-leave-event-hl7v2-A06\"> </a></td><td>ADT/ACK -  Change an outpatient to an inpatient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A07<a name=\"cs-adt-movement-leave-event-hl7v2-A07\"> </a></td><td>ADT/ACK -  Change an inpatient to an outpatient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A08<a name=\"cs-adt-movement-leave-event-hl7v2-A08\"> </a></td><td>ADT/ACK -  Update patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A09<a name=\"cs-adt-movement-leave-event-hl7v2-A09\"> </a></td><td>ADT/ACK -  Patient departing - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A10<a name=\"cs-adt-movement-leave-event-hl7v2-A10\"> </a></td><td>ADT/ACK -  Patient arriving - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A11<a name=\"cs-adt-movement-leave-event-hl7v2-A11\"> </a></td><td>ADT/ACK -  Cancel admit/visit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A12<a name=\"cs-adt-movement-leave-event-hl7v2-A12\"> </a></td><td>ADT/ACK -  Cancel transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A13<a name=\"cs-adt-movement-leave-event-hl7v2-A13\"> </a></td><td>ADT/ACK -  Cancel discharge/end visit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A14<a name=\"cs-adt-movement-leave-event-hl7v2-A14\"> </a></td><td>ADT/ACK -  Pending admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A15<a name=\"cs-adt-movement-leave-event-hl7v2-A15\"> </a></td><td>ADT/ACK -  Pending transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A16<a name=\"cs-adt-movement-leave-event-hl7v2-A16\"> </a></td><td>ADT/ACK -  Pending discharge</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A17<a name=\"cs-adt-movement-leave-event-hl7v2-A17\"> </a></td><td>ADT/ACK -  Swap patients</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A18<a name=\"cs-adt-movement-leave-event-hl7v2-A18\"> </a></td><td>ADT/ACK -  Merge patient information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A19<a name=\"cs-adt-movement-leave-event-hl7v2-A19\"> </a></td><td>QRY/ADR -  Patient query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A20<a name=\"cs-adt-movement-leave-event-hl7v2-A20\"> </a></td><td>ADT/ACK -  Bed status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A21<a name=\"cs-adt-movement-leave-event-hl7v2-A21\"> </a></td><td>ADT/ACK -  Patient goes on a \"leave of absence\"</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A22<a name=\"cs-adt-movement-leave-event-hl7v2-A22\"> </a></td><td>ADT/ACK -  Patient returns from a \"leave of absence\"</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A23<a name=\"cs-adt-movement-leave-event-hl7v2-A23\"> </a></td><td>ADT/ACK -  Delete a patient record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A24<a name=\"cs-adt-movement-leave-event-hl7v2-A24\"> </a></td><td>ADT/ACK -  Link patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A25<a name=\"cs-adt-movement-leave-event-hl7v2-A25\"> </a></td><td>ADT/ACK -  Cancel pending discharge</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A26<a name=\"cs-adt-movement-leave-event-hl7v2-A26\"> </a></td><td>ADT/ACK -  Cancel pending transfer</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A27<a name=\"cs-adt-movement-leave-event-hl7v2-A27\"> </a></td><td>ADT/ACK -  Cancel pending admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A28<a name=\"cs-adt-movement-leave-event-hl7v2-A28\"> </a></td><td>ADT/ACK -  Add person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A29<a name=\"cs-adt-movement-leave-event-hl7v2-A29\"> </a></td><td>ADT/ACK -  Delete person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A30<a name=\"cs-adt-movement-leave-event-hl7v2-A30\"> </a></td><td>ADT/ACK -  Merge person information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A31<a name=\"cs-adt-movement-leave-event-hl7v2-A31\"> </a></td><td>ADT/ACK -  Update person information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A32<a name=\"cs-adt-movement-leave-event-hl7v2-A32\"> </a></td><td>ADT/ACK -  Cancel patient arriving - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A33<a name=\"cs-adt-movement-leave-event-hl7v2-A33\"> </a></td><td>ADT/ACK -  Cancel patient departing - tracking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A34<a name=\"cs-adt-movement-leave-event-hl7v2-A34\"> </a></td><td>ADT/ACK -  Merge patient information - patient ID only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A35<a name=\"cs-adt-movement-leave-event-hl7v2-A35\"> </a></td><td>ADT/ACK -  Merge patient information - account number only</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A36<a name=\"cs-adt-movement-leave-event-hl7v2-A36\"> </a></td><td>ADT/ACK -  Merge patient information - patient ID and account number</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A37<a name=\"cs-adt-movement-leave-event-hl7v2-A37\"> </a></td><td>ADT/ACK -  Unlink patient information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A38<a name=\"cs-adt-movement-leave-event-hl7v2-A38\"> </a></td><td>ADT/ACK - Cancel pre-admit</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A39<a name=\"cs-adt-movement-leave-event-hl7v2-A39\"> </a></td><td>ADT/ACK - Merge person - patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A40<a name=\"cs-adt-movement-leave-event-hl7v2-A40\"> </a></td><td>ADT/ACK - Merge patient - patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A41<a name=\"cs-adt-movement-leave-event-hl7v2-A41\"> </a></td><td>ADT/ACK - Merge account - patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A42<a name=\"cs-adt-movement-leave-event-hl7v2-A42\"> </a></td><td>ADT/ACK - Merge visit - visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A43<a name=\"cs-adt-movement-leave-event-hl7v2-A43\"> </a></td><td>ADT/ACK - Move patient information - patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A44<a name=\"cs-adt-movement-leave-event-hl7v2-A44\"> </a></td><td>ADT/ACK - Move account information - patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A45<a name=\"cs-adt-movement-leave-event-hl7v2-A45\"> </a></td><td>ADT/ACK - Move visit information - visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A46<a name=\"cs-adt-movement-leave-event-hl7v2-A46\"> </a></td><td>ADT/ACK - Change patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A47<a name=\"cs-adt-movement-leave-event-hl7v2-A47\"> </a></td><td>ADT/ACK - Change patient identifier list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A48<a name=\"cs-adt-movement-leave-event-hl7v2-A48\"> </a></td><td>ADT/ACK - Change alternate patient ID</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">A49<a name=\"cs-adt-movement-leave-event-hl7v2-A49\"> </a></td><td>ADT/ACK - Change patient account number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A50<a name=\"cs-adt-movement-leave-event-hl7v2-A50\"> </a></td><td>ADT/ACK - Change visit number</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A51<a name=\"cs-adt-movement-leave-event-hl7v2-A51\"> </a></td><td>ADT/ACK - Change alternate visit ID</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A52<a name=\"cs-adt-movement-leave-event-hl7v2-A52\"> </a></td><td>ADT/ACK - Cancel leave of absence for a patient</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A53<a name=\"cs-adt-movement-leave-event-hl7v2-A53\"> </a></td><td>ADT/ACK - Cancel patient returns from a leave of absence</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A54<a name=\"cs-adt-movement-leave-event-hl7v2-A54\"> </a></td><td>ADT/ACK - Change attending doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A55<a name=\"cs-adt-movement-leave-event-hl7v2-A55\"> </a></td><td>ADT/ACK - Cancel change attending doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A60<a name=\"cs-adt-movement-leave-event-hl7v2-A60\"> </a></td><td>ADT/ACK - Update allergy information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A61<a name=\"cs-adt-movement-leave-event-hl7v2-A61\"> </a></td><td>ADT/ACK - Change consulting doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">A62<a name=\"cs-adt-movement-leave-event-hl7v2-A62\"> </a></td><td>ADT/ACK - Cancel change consulting doctor</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B01<a name=\"cs-adt-movement-leave-event-hl7v2-B01\"> </a></td><td>PMU/ACK - Add personnel record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B02<a name=\"cs-adt-movement-leave-event-hl7v2-B02\"> </a></td><td>PMU/ACK - Update personnel record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B03<a name=\"cs-adt-movement-leave-event-hl7v2-B03\"> </a></td><td>PMU/ACK - Delete personnel re cord</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B04<a name=\"cs-adt-movement-leave-event-hl7v2-B04\"> </a></td><td>PMU/ACK - Active practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B05<a name=\"cs-adt-movement-leave-event-hl7v2-B05\"> </a></td><td>PMU/ACK - Deactivate practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B06<a name=\"cs-adt-movement-leave-event-hl7v2-B06\"> </a></td><td>PMU/ACK - Terminate practicing person</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B07<a name=\"cs-adt-movement-leave-event-hl7v2-B07\"> </a></td><td>PMU/ACK - Grant Certificate/Permission</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">B08<a name=\"cs-adt-movement-leave-event-hl7v2-B08\"> </a></td><td>PMU/ACK - Revoke Certificate/Permission</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C01<a name=\"cs-adt-movement-leave-event-hl7v2-C01\"> </a></td><td>CRM - Register a patient on a clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C02<a name=\"cs-adt-movement-leave-event-hl7v2-C02\"> </a></td><td>CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C03<a name=\"cs-adt-movement-leave-event-hl7v2-C03\"> </a></td><td>CRM - Correct/update registration information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C04<a name=\"cs-adt-movement-leave-event-hl7v2-C04\"> </a></td><td>CRM - Patient has gone off a clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C05<a name=\"cs-adt-movement-leave-event-hl7v2-C05\"> </a></td><td>CRM - Patient enters phase of clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C06<a name=\"cs-adt-movement-leave-event-hl7v2-C06\"> </a></td><td>CRM - Cancel patient entering a phase (clerical mistake)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C07<a name=\"cs-adt-movement-leave-event-hl7v2-C07\"> </a></td><td>CRM - Correct/update phase information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C08<a name=\"cs-adt-movement-leave-event-hl7v2-C08\"> </a></td><td>CRM - Patient has gone off phase of clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C09<a name=\"cs-adt-movement-leave-event-hl7v2-C09\"> </a></td><td>CSU - Automated time intervals for reporting, like monthly</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C10<a name=\"cs-adt-movement-leave-event-hl7v2-C10\"> </a></td><td>CSU - Patient completes the clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C11<a name=\"cs-adt-movement-leave-event-hl7v2-C11\"> </a></td><td>CSU - Patient completes a phase of the clinical trial</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">C12<a name=\"cs-adt-movement-leave-event-hl7v2-C12\"> </a></td><td>CSU - Update/correction of patient order/result information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">CNQ<a name=\"cs-adt-movement-leave-event-hl7v2-CNQ\"> </a></td><td>Cancel Query</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E01<a name=\"cs-adt-movement-leave-event-hl7v2-E01\"> </a></td><td>Submit HealthCare Services Invoice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E02<a name=\"cs-adt-movement-leave-event-hl7v2-E02\"> </a></td><td>Cancel HealthCare Services Invoice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E03<a name=\"cs-adt-movement-leave-event-hl7v2-E03\"> </a></td><td>HealthCare Services Invoice Status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E04<a name=\"cs-adt-movement-leave-event-hl7v2-E04\"> </a></td><td>Re-Assess HealthCare Services Invoice Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E10<a name=\"cs-adt-movement-leave-event-hl7v2-E10\"> </a></td><td>Edit/Adjudication Results</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E12<a name=\"cs-adt-movement-leave-event-hl7v2-E12\"> </a></td><td>Request Additional Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E13<a name=\"cs-adt-movement-leave-event-hl7v2-E13\"> </a></td><td>Additional Information Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E15<a name=\"cs-adt-movement-leave-event-hl7v2-E15\"> </a></td><td>Payment/Remittance Advice</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E20<a name=\"cs-adt-movement-leave-event-hl7v2-E20\"> </a></td><td>Submit Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E21<a name=\"cs-adt-movement-leave-event-hl7v2-E21\"> </a></td><td>Cancel Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E22<a name=\"cs-adt-movement-leave-event-hl7v2-E22\"> </a></td><td>Authorization Request Status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E24<a name=\"cs-adt-movement-leave-event-hl7v2-E24\"> </a></td><td>Authorization Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E30<a name=\"cs-adt-movement-leave-event-hl7v2-E30\"> </a></td><td>Submit Health Document related to Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">E31<a name=\"cs-adt-movement-leave-event-hl7v2-E31\"> </a></td><td>Cancel Health Document related to Authorization Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I01<a name=\"cs-adt-movement-leave-event-hl7v2-I01\"> </a></td><td>RQI/RPI - Request for insurance information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I02<a name=\"cs-adt-movement-leave-event-hl7v2-I02\"> </a></td><td>RQI/RPL - Request/receipt of patient selection display list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I03<a name=\"cs-adt-movement-leave-event-hl7v2-I03\"> </a></td><td>RQI/RPR - Request/receipt of patient selection list</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I04<a name=\"cs-adt-movement-leave-event-hl7v2-I04\"> </a></td><td>RQD/RPI - Request for patient demographic data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I05<a name=\"cs-adt-movement-leave-event-hl7v2-I05\"> </a></td><td>RQC/RCI - Request for patient clinical information</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">I06<a name=\"cs-adt-movement-leave-event-hl7v2-I06\"> </a></td><td>RQC/RCL - Request/receipt of clinical data listing</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">I07<a name=\"cs-adt-movement-leave-event-hl7v2-I07\"> </a></td><td>PIN/ACK - Unsolicited insurance information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I08<a name=\"cs-adt-movement-leave-event-hl7v2-I08\"> </a></td><td>RQA/RPA - Request for treatment authorization information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I09<a name=\"cs-adt-movement-leave-event-hl7v2-I09\"> </a></td><td>RQA/RPA - Request for modification to an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I10<a name=\"cs-adt-movement-leave-event-hl7v2-I10\"> </a></td><td>RQA/RPA - Request for resubmission of an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I11<a name=\"cs-adt-movement-leave-event-hl7v2-I11\"> </a></td><td>RQA/RPA - Request for cancellation of an authorization</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I12<a name=\"cs-adt-movement-leave-event-hl7v2-I12\"> </a></td><td>REF/RRI - Patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I13<a name=\"cs-adt-movement-leave-event-hl7v2-I13\"> </a></td><td>REF/RRI - Modify patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I14<a name=\"cs-adt-movement-leave-event-hl7v2-I14\"> </a></td><td>REF/RRI - Cancel patient referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I15<a name=\"cs-adt-movement-leave-event-hl7v2-I15\"> </a></td><td>REF/RRI - Request patient referral status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I16<a name=\"cs-adt-movement-leave-event-hl7v2-I16\"> </a></td><td>Collaborative Care Referral</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I17<a name=\"cs-adt-movement-leave-event-hl7v2-I17\"> </a></td><td>Modify Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">I18<a name=\"cs-adt-movement-leave-event-hl7v2-I18\"> </a></td><td>Cancel Collaborative Care Referral</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">I19<a name=\"cs-adt-movement-leave-event-hl7v2-I19\"> </a></td><td>Collaborative Care Query/Collaborative Care Query Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I20<a name=\"cs-adt-movement-leave-event-hl7v2-I20\"> </a></td><td>Asynchronous Collaborative Care Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I21<a name=\"cs-adt-movement-leave-event-hl7v2-I21\"> </a></td><td>Collaborative Care Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">I22<a name=\"cs-adt-movement-leave-event-hl7v2-I22\"> </a></td><td>Collaborative Care Fetch / Collaborative Care Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">J01<a name=\"cs-adt-movement-leave-event-hl7v2-J01\"> </a></td><td>QCN/ACK - Cancel query/acknowledge message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">J02<a name=\"cs-adt-movement-leave-event-hl7v2-J02\"> </a></td><td>QSX/ACK - Cancel subscription/acknowledge message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K11<a name=\"cs-adt-movement-leave-event-hl7v2-K11\"> </a></td><td>RSP - Segment pattern response in response to QBP^Q11</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K13<a name=\"cs-adt-movement-leave-event-hl7v2-K13\"> </a></td><td>RTB - Tabular response in response to QBP^Q13</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K15<a name=\"cs-adt-movement-leave-event-hl7v2-K15\"> </a></td><td>RDY - Display response in response to QBP^Q15</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K21<a name=\"cs-adt-movement-leave-event-hl7v2-K21\"> </a></td><td>RSP - Get person demographics response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K22<a name=\"cs-adt-movement-leave-event-hl7v2-K22\"> </a></td><td>RSP - Find candidates response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K23<a name=\"cs-adt-movement-leave-event-hl7v2-K23\"> </a></td><td>RSP - Get corresponding identifiers response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K24<a name=\"cs-adt-movement-leave-event-hl7v2-K24\"> </a></td><td>RSP - Allocate identifiers response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K25<a name=\"cs-adt-movement-leave-event-hl7v2-K25\"> </a></td><td>RSP - Personnel Information by Segment Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K31<a name=\"cs-adt-movement-leave-event-hl7v2-K31\"> </a></td><td>RSP -Dispense History Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K32<a name=\"cs-adt-movement-leave-event-hl7v2-K32\"> </a></td><td>Find Candidates including Visit Information Response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K33<a name=\"cs-adt-movement-leave-event-hl7v2-K33\"> </a></td><td>Get Donor Record Candidates Response Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">K34<a name=\"cs-adt-movement-leave-event-hl7v2-K34\"> </a></td><td>Segment Pattern Response Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M01<a name=\"cs-adt-movement-leave-event-hl7v2-M01\"> </a></td><td>MFN/MFK - Master file not otherwise specified</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">M02<a name=\"cs-adt-movement-leave-event-hl7v2-M02\"> </a></td><td>MFN/MFK - Master file - staff practitioner</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M03<a name=\"cs-adt-movement-leave-event-hl7v2-M03\"> </a></td><td>MFN/MFK - Master file - test/observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">M04<a name=\"cs-adt-movement-leave-event-hl7v2-M04\"> </a></td><td>MFN/MFK - Master files charge description</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M05<a name=\"cs-adt-movement-leave-event-hl7v2-M05\"> </a></td><td>MFN/MFK - Patient location master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M06<a name=\"cs-adt-movement-leave-event-hl7v2-M06\"> </a></td><td>MFN/MFK - Clinical study with phases and schedules master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M07<a name=\"cs-adt-movement-leave-event-hl7v2-M07\"> </a></td><td>MFN/MFK - Clinical study without phases but with schedules master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M08<a name=\"cs-adt-movement-leave-event-hl7v2-M08\"> </a></td><td>MFN/MFK - Test/observation (numeric) master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M09<a name=\"cs-adt-movement-leave-event-hl7v2-M09\"> </a></td><td>MFN/MFK - Test/observation (categorical) master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M10<a name=\"cs-adt-movement-leave-event-hl7v2-M10\"> </a></td><td>MFN/MFK - Test /observation batteries master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M11<a name=\"cs-adt-movement-leave-event-hl7v2-M11\"> </a></td><td>MFN/MFK - Test/calculated observations master file</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M12<a name=\"cs-adt-movement-leave-event-hl7v2-M12\"> </a></td><td>MFN/MFK - Master file notification message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M13<a name=\"cs-adt-movement-leave-event-hl7v2-M13\"> </a></td><td>MFN/MFK - Master file notification - general</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M14<a name=\"cs-adt-movement-leave-event-hl7v2-M14\"> </a></td><td>MFN/MFK - Master file notification - site defined</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M15<a name=\"cs-adt-movement-leave-event-hl7v2-M15\"> </a></td><td>MFN/MFK - Inventory item master file notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M16<a name=\"cs-adt-movement-leave-event-hl7v2-M16\"> </a></td><td>MFN/MFK - Master File Notification Inventory Item Enhanced</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M17<a name=\"cs-adt-movement-leave-event-hl7v2-M17\"> </a></td><td>DRG Master File Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">M18<a name=\"cs-adt-movement-leave-event-hl7v2-M18\"> </a></td><td>MFN/MFK - Master file notification - Test/Observation (Payer)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">N01<a name=\"cs-adt-movement-leave-event-hl7v2-N01\"> </a></td><td>NMQ/NMR - Application management query message</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">N02<a name=\"cs-adt-movement-leave-event-hl7v2-N02\"> </a></td><td>NMD/ACK - Application management data message (unsolicited)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O01<a name=\"cs-adt-movement-leave-event-hl7v2-O01\"> </a></td><td>ORM - Order message (also RDE, RDS, RGV, RAS)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">O02<a name=\"cs-adt-movement-leave-event-hl7v2-O02\"> </a></td><td>ORR - Order response (also RRE, RRD, RRG, RRA)</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">O03<a name=\"cs-adt-movement-leave-event-hl7v2-O03\"> </a></td><td>OMD - Diet order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O04<a name=\"cs-adt-movement-leave-event-hl7v2-O04\"> </a></td><td>ORD - Diet order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O05<a name=\"cs-adt-movement-leave-event-hl7v2-O05\"> </a></td><td>OMS - Stock requisition order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O06<a name=\"cs-adt-movement-leave-event-hl7v2-O06\"> </a></td><td>ORS - Stock requisition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O07<a name=\"cs-adt-movement-leave-event-hl7v2-O07\"> </a></td><td>OMN - Non-stock requisition order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O08<a name=\"cs-adt-movement-leave-event-hl7v2-O08\"> </a></td><td>ORN - Non-stock requisition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O09<a name=\"cs-adt-movement-leave-event-hl7v2-O09\"> </a></td><td>OMP - Pharmacy/treatment order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O10<a name=\"cs-adt-movement-leave-event-hl7v2-O10\"> </a></td><td>ORP - Pharmacy/treatment order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O11<a name=\"cs-adt-movement-leave-event-hl7v2-O11\"> </a></td><td>RDE - Pharmacy/treatment encoded order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O12<a name=\"cs-adt-movement-leave-event-hl7v2-O12\"> </a></td><td>RRE - Pharmacy/treatment encoded order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O13<a name=\"cs-adt-movement-leave-event-hl7v2-O13\"> </a></td><td>RDS - Pharmacy/treatment dispense</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O14<a name=\"cs-adt-movement-leave-event-hl7v2-O14\"> </a></td><td>RRD - Pharmacy/treatment dispense acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O15<a name=\"cs-adt-movement-leave-event-hl7v2-O15\"> </a></td><td>RGV - Pharmacy/treatment give</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O16<a name=\"cs-adt-movement-leave-event-hl7v2-O16\"> </a></td><td>RRG - Pharmacy/treatment give acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O17<a name=\"cs-adt-movement-leave-event-hl7v2-O17\"> </a></td><td>RAS - Pharmacy/treatment administration</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O18<a name=\"cs-adt-movement-leave-event-hl7v2-O18\"> </a></td><td>RRA - Pharmacy/treatment administration acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O19<a name=\"cs-adt-movement-leave-event-hl7v2-O19\"> </a></td><td>OMG - General clinical order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O20<a name=\"cs-adt-movement-leave-event-hl7v2-O20\"> </a></td><td>ORG/ORL - General clinical order response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O21<a name=\"cs-adt-movement-leave-event-hl7v2-O21\"> </a></td><td>OML - Laboratory order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O22<a name=\"cs-adt-movement-leave-event-hl7v2-O22\"> </a></td><td>ORL - General laboratory order response message to any OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O23<a name=\"cs-adt-movement-leave-event-hl7v2-O23\"> </a></td><td>OMI - Imaging order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O24<a name=\"cs-adt-movement-leave-event-hl7v2-O24\"> </a></td><td>ORI - Imaging order response message to any OMI</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O25<a name=\"cs-adt-movement-leave-event-hl7v2-O25\"> </a></td><td>RDE - Pharmacy/treatment refill authorization request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O26<a name=\"cs-adt-movement-leave-event-hl7v2-O26\"> </a></td><td>RRE - Pharmacy/Treatment Refill Authorization Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O27<a name=\"cs-adt-movement-leave-event-hl7v2-O27\"> </a></td><td>OMB - Blood product order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O28<a name=\"cs-adt-movement-leave-event-hl7v2-O28\"> </a></td><td>ORB - Blood product order acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O29<a name=\"cs-adt-movement-leave-event-hl7v2-O29\"> </a></td><td>BPS - Blood product dispense status</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O30<a name=\"cs-adt-movement-leave-event-hl7v2-O30\"> </a></td><td>BRP - Blood product dispense status acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O31<a name=\"cs-adt-movement-leave-event-hl7v2-O31\"> </a></td><td>BTS - Blood product transfusion/disposition</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O32<a name=\"cs-adt-movement-leave-event-hl7v2-O32\"> </a></td><td>BRT - Blood product transfusion/disposition acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O33<a name=\"cs-adt-movement-leave-event-hl7v2-O33\"> </a></td><td>OML - Laboratory order for multiple orders related to a single specimen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O34<a name=\"cs-adt-movement-leave-event-hl7v2-O34\"> </a></td><td>ORL - Laboratory order response message to a multiple order related to single specimen OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O35<a name=\"cs-adt-movement-leave-event-hl7v2-O35\"> </a></td><td>OML - Laboratory order for multiple orders related to a single container of a specimen</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O36<a name=\"cs-adt-movement-leave-event-hl7v2-O36\"> </a></td><td>ORL - Laboratory order response message to a single container of a specimen OML</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O37<a name=\"cs-adt-movement-leave-event-hl7v2-O37\"> </a></td><td>OPL - Population/Location-Based Laboratory Order Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O38<a name=\"cs-adt-movement-leave-event-hl7v2-O38\"> </a></td><td>OPR - Population/Location-Based Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O39<a name=\"cs-adt-movement-leave-event-hl7v2-O39\"> </a></td><td>Specimen shipment centric laboratory order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O40<a name=\"cs-adt-movement-leave-event-hl7v2-O40\"> </a></td><td>Specimen Shipment Centric Laboratory Order Acknowledgment Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O41<a name=\"cs-adt-movement-leave-event-hl7v2-O41\"> </a></td><td>DBC - Create Donor Record Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O42<a name=\"cs-adt-movement-leave-event-hl7v2-O42\"> </a></td><td>DBU - Update Donor Record Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O43<a name=\"cs-adt-movement-leave-event-hl7v2-O43\"> </a></td><td>General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O44<a name=\"cs-adt-movement-leave-event-hl7v2-O44\"> </a></td><td>Donor Registration - Minimal Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O45<a name=\"cs-adt-movement-leave-event-hl7v2-O45\"> </a></td><td>Donor Eligibility Observations Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O46<a name=\"cs-adt-movement-leave-event-hl7v2-O46\"> </a></td><td>Donor Eligiblity Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O47<a name=\"cs-adt-movement-leave-event-hl7v2-O47\"> </a></td><td>Donor Request to Collect Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O48<a name=\"cs-adt-movement-leave-event-hl7v2-O48\"> </a></td><td>Donation Procedure Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O49<a name=\"cs-adt-movement-leave-event-hl7v2-O49\"> </a></td><td>Pharmacy/Treatment Dispense Request Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O50<a name=\"cs-adt-movement-leave-event-hl7v2-O50\"> </a></td><td>Pharmacy/Treatment Encoded Order Acknowledgment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O51<a name=\"cs-adt-movement-leave-event-hl7v2-O51\"> </a></td><td>OSU – Order Status Update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O52<a name=\"cs-adt-movement-leave-event-hl7v2-O52\"> </a></td><td>OSU – Order Status Update Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O53<a name=\"cs-adt-movement-leave-event-hl7v2-O53\"> </a></td><td>ORL - General Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O54<a name=\"cs-adt-movement-leave-event-hl7v2-O54\"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O55<a name=\"cs-adt-movement-leave-event-hl7v2-O55\"> </a></td><td>ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O56<a name=\"cs-adt-movement-leave-event-hl7v2-O56\"> </a></td><td>ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O57<a name=\"cs-adt-movement-leave-event-hl7v2-O57\"> </a></td><td>OMQ- General Order Message with Document Payload</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O58<a name=\"cs-adt-movement-leave-event-hl7v2-O58\"> </a></td><td>ORX - General Order Message with Document Payload Acknowledgement Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">O59<a name=\"cs-adt-movement-leave-event-hl7v2-O59\"> </a></td><td>OML - Laboratory order for additional work up</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P01<a name=\"cs-adt-movement-leave-event-hl7v2-P01\"> </a></td><td>BAR/ACK - Add patient accounts</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P02<a name=\"cs-adt-movement-leave-event-hl7v2-P02\"> </a></td><td>BAR/ACK - Purge patient accounts</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P03<a name=\"cs-adt-movement-leave-event-hl7v2-P03\"> </a></td><td>DFT/ACK - Post detail financial transaction</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P04<a name=\"cs-adt-movement-leave-event-hl7v2-P04\"> </a></td><td>QRY/DSP - Generate bill and A/R statements</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">P05<a name=\"cs-adt-movement-leave-event-hl7v2-P05\"> </a></td><td>BAR/ACK - Update account</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P06<a name=\"cs-adt-movement-leave-event-hl7v2-P06\"> </a></td><td>BAR/ACK - End account</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P07<a name=\"cs-adt-movement-leave-event-hl7v2-P07\"> </a></td><td>PEX - Unsolicited initial individual product experience report</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P08<a name=\"cs-adt-movement-leave-event-hl7v2-P08\"> </a></td><td>PEX - Unsolicited update individual product experience report</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P09<a name=\"cs-adt-movement-leave-event-hl7v2-P09\"> </a></td><td>SUR - Summary product experience report</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">P10<a name=\"cs-adt-movement-leave-event-hl7v2-P10\"> </a></td><td>BAR/ACK -Transmit Ambulatory Payment  Classification(APC)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P11<a name=\"cs-adt-movement-leave-event-hl7v2-P11\"> </a></td><td>DFT/ACK - Post Detail Financial Transactions - New</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">P12<a name=\"cs-adt-movement-leave-event-hl7v2-P12\"> </a></td><td>BAR/ACK - Update Diagnosis/Procedure</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC1<a name=\"cs-adt-movement-leave-event-hl7v2-PC1\"> </a></td><td>PPR - PC/ problem add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC2<a name=\"cs-adt-movement-leave-event-hl7v2-PC2\"> </a></td><td>PPR - PC/ problem update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC3<a name=\"cs-adt-movement-leave-event-hl7v2-PC3\"> </a></td><td>PPR - PC/ problem delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC4<a name=\"cs-adt-movement-leave-event-hl7v2-PC4\"> </a></td><td>QRY - PC/ problem query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PC5<a name=\"cs-adt-movement-leave-event-hl7v2-PC5\"> </a></td><td>PRR - PC/ problem response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PC6<a name=\"cs-adt-movement-leave-event-hl7v2-PC6\"> </a></td><td>PGL - PC/ goal add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC7<a name=\"cs-adt-movement-leave-event-hl7v2-PC7\"> </a></td><td>PGL - PC/ goal update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC8<a name=\"cs-adt-movement-leave-event-hl7v2-PC8\"> </a></td><td>PGL - PC/ goal delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PC9<a name=\"cs-adt-movement-leave-event-hl7v2-PC9\"> </a></td><td>QRY - PC/ goal query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCA<a name=\"cs-adt-movement-leave-event-hl7v2-PCA\"> </a></td><td>PPV - PC/ goal response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCB<a name=\"cs-adt-movement-leave-event-hl7v2-PCB\"> </a></td><td>PPP - PC/ pathway (problem-oriented) add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCC<a name=\"cs-adt-movement-leave-event-hl7v2-PCC\"> </a></td><td>PPP - PC/ pathway (problem-oriented) update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCD<a name=\"cs-adt-movement-leave-event-hl7v2-PCD\"> </a></td><td>PPP - PC/ pathway (problem-oriented) delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCE<a name=\"cs-adt-movement-leave-event-hl7v2-PCE\"> </a></td><td>QRY - PC/ pathway (problem-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCF<a name=\"cs-adt-movement-leave-event-hl7v2-PCF\"> </a></td><td>PTR - PC/ pathway (problem-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCG<a name=\"cs-adt-movement-leave-event-hl7v2-PCG\"> </a></td><td>PPG - PC/ pathway (goal-oriented) add</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCH<a name=\"cs-adt-movement-leave-event-hl7v2-PCH\"> </a></td><td>PPG - PC/ pathway (goal-oriented) update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCJ<a name=\"cs-adt-movement-leave-event-hl7v2-PCJ\"> </a></td><td>PPG - PC/ pathway (goal-oriented) delete</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">PCK<a name=\"cs-adt-movement-leave-event-hl7v2-PCK\"> </a></td><td>QRY - PC/ pathway (goal-oriented) query</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">PCL<a name=\"cs-adt-movement-leave-event-hl7v2-PCL\"> </a></td><td>PPT - PC/ pathway (goal-oriented) query response</td><td>deprecated</td><td>2014-02</td></tr><tr><td style=\"white-space:nowrap\">Q01<a name=\"cs-adt-movement-leave-event-hl7v2-Q01\"> </a></td><td>QRY/DSR - Query sent for immediate response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q02<a name=\"cs-adt-movement-leave-event-hl7v2-Q02\"> </a></td><td>QRY/QCK - Query sent for deferred response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q03<a name=\"cs-adt-movement-leave-event-hl7v2-Q03\"> </a></td><td>DSR/ACK - Deferred response to a query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q04<a name=\"cs-adt-movement-leave-event-hl7v2-Q04\"> </a></td><td>EQQ - Embedded query language query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q05<a name=\"cs-adt-movement-leave-event-hl7v2-Q05\"> </a></td><td>UDM/ACK - Unsolicited display update message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q06<a name=\"cs-adt-movement-leave-event-hl7v2-Q06\"> </a></td><td>OSQ/OSR - Query for order status</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q07<a name=\"cs-adt-movement-leave-event-hl7v2-Q07\"> </a></td><td>VQQ - Virtual table query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q08<a name=\"cs-adt-movement-leave-event-hl7v2-Q08\"> </a></td><td>SPQ - Stored procedure request</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q09<a name=\"cs-adt-movement-leave-event-hl7v2-Q09\"> </a></td><td>RQQ - event replay query</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">Q11<a name=\"cs-adt-movement-leave-event-hl7v2-Q11\"> </a></td><td>QBP - Query by parameter requesting an RSP segment pattern response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q13<a name=\"cs-adt-movement-leave-event-hl7v2-Q13\"> </a></td><td>QBP - Query by parameter requesting an  RTB - tabular response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q15<a name=\"cs-adt-movement-leave-event-hl7v2-Q15\"> </a></td><td>QBP - Query by parameter requesting an RDY display response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q16<a name=\"cs-adt-movement-leave-event-hl7v2-Q16\"> </a></td><td>QSB - Create subscription</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q17<a name=\"cs-adt-movement-leave-event-hl7v2-Q17\"> </a></td><td>QVR - Query for previous events</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q21<a name=\"cs-adt-movement-leave-event-hl7v2-Q21\"> </a></td><td>QBP - Get person demographics</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q22<a name=\"cs-adt-movement-leave-event-hl7v2-Q22\"> </a></td><td>QBP - Find candidates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q23<a name=\"cs-adt-movement-leave-event-hl7v2-Q23\"> </a></td><td>QBP - Get corresponding identifiers</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q24<a name=\"cs-adt-movement-leave-event-hl7v2-Q24\"> </a></td><td>QBP - Allocate identifiers</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q25<a name=\"cs-adt-movement-leave-event-hl7v2-Q25\"> </a></td><td>QBP - Personnel Information by Segment Query</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q26<a name=\"cs-adt-movement-leave-event-hl7v2-Q26\"> </a></td><td>ROR - Pharmacy/treatment order response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q27<a name=\"cs-adt-movement-leave-event-hl7v2-Q27\"> </a></td><td>RAR - Pharmacy/treatment administration information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q28<a name=\"cs-adt-movement-leave-event-hl7v2-Q28\"> </a></td><td>RDR - Pharmacy/treatment dispense information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q29<a name=\"cs-adt-movement-leave-event-hl7v2-Q29\"> </a></td><td>RER - Pharmacy/treatment encoded order information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q30<a name=\"cs-adt-movement-leave-event-hl7v2-Q30\"> </a></td><td>RGR - Pharmacy/treatment dose information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">Q31<a name=\"cs-adt-movement-leave-event-hl7v2-Q31\"> </a></td><td>QBP Query Dispense history</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q32<a name=\"cs-adt-movement-leave-event-hl7v2-Q32\"> </a></td><td>Find Candidates including Visit Information</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q33<a name=\"cs-adt-movement-leave-event-hl7v2-Q33\"> </a></td><td>QBP - Get Donor Record Candidates</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Q34<a name=\"cs-adt-movement-leave-event-hl7v2-Q34\"> </a></td><td>QBP - Get Donor Record</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R01<a name=\"cs-adt-movement-leave-event-hl7v2-R01\"> </a></td><td>ORU/ACK - Unsolicited transmission of an observation message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R02<a name=\"cs-adt-movement-leave-event-hl7v2-R02\"> </a></td><td>QRY - Query for results of observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R03<a name=\"cs-adt-movement-leave-event-hl7v2-R03\"> </a></td><td>QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R04<a name=\"cs-adt-movement-leave-event-hl7v2-R04\"> </a></td><td>ORF - Response to query; transmission of requested observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R05<a name=\"cs-adt-movement-leave-event-hl7v2-R05\"> </a></td><td>QRY/DSR - query for display results (See Q01)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">R06<a name=\"cs-adt-movement-leave-event-hl7v2-R06\"> </a></td><td>UDM - unsolicited update/display results (See Q05)</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">R07<a name=\"cs-adt-movement-leave-event-hl7v2-R07\"> </a></td><td>EDR - Enhanced Display Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R08<a name=\"cs-adt-movement-leave-event-hl7v2-R08\"> </a></td><td>TBR - Tabular Data Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R09<a name=\"cs-adt-movement-leave-event-hl7v2-R09\"> </a></td><td>ERP - Event Replay Response</td><td>deprecated</td><td>2007-04</td></tr><tr><td style=\"white-space:nowrap\">R0R<a name=\"cs-adt-movement-leave-event-hl7v2-R0R\"> </a></td><td>R0R - Pharmacy prescription order query response</td><td>deprecated</td><td>1999-05</td></tr><tr><td style=\"white-space:nowrap\">R21<a name=\"cs-adt-movement-leave-event-hl7v2-R21\"> </a></td><td>OUL - Unsolicited laboratory observation</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">R22<a name=\"cs-adt-movement-leave-event-hl7v2-R22\"> </a></td><td>OUL - Unsolicited Specimen Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R23<a name=\"cs-adt-movement-leave-event-hl7v2-R23\"> </a></td><td>OUL - Unsolicited Specimen Container Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R24<a name=\"cs-adt-movement-leave-event-hl7v2-R24\"> </a></td><td>OUL - Unsolicited Order Oriented Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R25<a name=\"cs-adt-movement-leave-event-hl7v2-R25\"> </a></td><td>OPU - Unsolicited Population/Location-Based Laboratory Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R26<a name=\"cs-adt-movement-leave-event-hl7v2-R26\"> </a></td><td>OSM - Unsolicited Specimen Shipment Manifest Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R30<a name=\"cs-adt-movement-leave-event-hl7v2-R30\"> </a></td><td>ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R31<a name=\"cs-adt-movement-leave-event-hl7v2-R31\"> </a></td><td>ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R32<a name=\"cs-adt-movement-leave-event-hl7v2-R32\"> </a></td><td>ORU - Unsolicited Pre-Ordered Point-Of-Care Observation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R33<a name=\"cs-adt-movement-leave-event-hl7v2-R33\"> </a></td><td>ORA - Observation Report Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R40<a name=\"cs-adt-movement-leave-event-hl7v2-R40\"> </a></td><td>ORU - Unsolicited Report Alarm</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R41<a name=\"cs-adt-movement-leave-event-hl7v2-R41\"> </a></td><td>Observation Report Alert Acknowledgement</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R42<a name=\"cs-adt-movement-leave-event-hl7v2-R42\"> </a></td><td>ORU – Unsolicited Device Event Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">R43<a name=\"cs-adt-movement-leave-event-hl7v2-R43\"> </a></td><td>ORU – Unsolicited Patient-Device Association Observation Message</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">RAR<a name=\"cs-adt-movement-leave-event-hl7v2-RAR\"> </a></td><td>RAR - Pharmacy administration information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RDR<a name=\"cs-adt-movement-leave-event-hl7v2-RDR\"> </a></td><td>RDR - Pharmacy dispense information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RER<a name=\"cs-adt-movement-leave-event-hl7v2-RER\"> </a></td><td>RER - Pharmacy encoded order information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">RGR<a name=\"cs-adt-movement-leave-event-hl7v2-RGR\"> </a></td><td>RGR - Pharmacy dose information query response</td><td>deprecated</td><td>2000-11</td></tr><tr><td style=\"white-space:nowrap\">ROR<a name=\"cs-adt-movement-leave-event-hl7v2-ROR\"> </a></td><td>ROR - Pharmacy prescription order query response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">S01<a name=\"cs-adt-movement-leave-event-hl7v2-S01\"> </a></td><td>SRM/SRR - Request new appointment booking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S02<a name=\"cs-adt-movement-leave-event-hl7v2-S02\"> </a></td><td>SRM/SRR - Request appointment rescheduling</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S03<a name=\"cs-adt-movement-leave-event-hl7v2-S03\"> </a></td><td>SRM/SRR - Request appointment modification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S04<a name=\"cs-adt-movement-leave-event-hl7v2-S04\"> </a></td><td>SRM/SRR - Request appointment cancellation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S05<a name=\"cs-adt-movement-leave-event-hl7v2-S05\"> </a></td><td>SRM/SRR - Request appointment discontinuation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S06<a name=\"cs-adt-movement-leave-event-hl7v2-S06\"> </a></td><td>SRM/SRR - Request appointment deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S07<a name=\"cs-adt-movement-leave-event-hl7v2-S07\"> </a></td><td>SRM/SRR - Request addition of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S08<a name=\"cs-adt-movement-leave-event-hl7v2-S08\"> </a></td><td>SRM/SRR - Request modification of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S09<a name=\"cs-adt-movement-leave-event-hl7v2-S09\"> </a></td><td>SRM/SRR - Request cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S10<a name=\"cs-adt-movement-leave-event-hl7v2-S10\"> </a></td><td>SRM/SRR - Request discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S11<a name=\"cs-adt-movement-leave-event-hl7v2-S11\"> </a></td><td>SRM/SRR - Request deletion of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S12<a name=\"cs-adt-movement-leave-event-hl7v2-S12\"> </a></td><td>SIU/ACK - Notification of new appointment booking</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S13<a name=\"cs-adt-movement-leave-event-hl7v2-S13\"> </a></td><td>SIU/ACK - Notification of appointment rescheduling</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S14<a name=\"cs-adt-movement-leave-event-hl7v2-S14\"> </a></td><td>SIU/ACK - Notification of appointment modification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S15<a name=\"cs-adt-movement-leave-event-hl7v2-S15\"> </a></td><td>SIU/ACK - Notification of appointment cancellation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S16<a name=\"cs-adt-movement-leave-event-hl7v2-S16\"> </a></td><td>SIU/ACK - Notification of appointment discontinuation</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S17<a name=\"cs-adt-movement-leave-event-hl7v2-S17\"> </a></td><td>SIU/ACK - Notification of appointment deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S18<a name=\"cs-adt-movement-leave-event-hl7v2-S18\"> </a></td><td>SIU/ACK - Notification of addition of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S19<a name=\"cs-adt-movement-leave-event-hl7v2-S19\"> </a></td><td>SIU/ACK - Notification of modification of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S20<a name=\"cs-adt-movement-leave-event-hl7v2-S20\"> </a></td><td>SIU/ACK - Notification of cancellation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S21<a name=\"cs-adt-movement-leave-event-hl7v2-S21\"> </a></td><td>SIU/ACK - Notification of discontinuation of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S22<a name=\"cs-adt-movement-leave-event-hl7v2-S22\"> </a></td><td>SIU/ACK - Notification of deletion of service/resource on appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S23<a name=\"cs-adt-movement-leave-event-hl7v2-S23\"> </a></td><td>SIU/ACK - Notification of blocked schedule time slot(s)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S24<a name=\"cs-adt-movement-leave-event-hl7v2-S24\"> </a></td><td>SIU/ACK - Notification of opened (\"unblocked\") schedule time slot(s)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S25<a name=\"cs-adt-movement-leave-event-hl7v2-S25\"> </a></td><td>SQM/SQR - Schedule query message and response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">S26<a name=\"cs-adt-movement-leave-event-hl7v2-S26\"> </a></td><td>SIU/ACK Notification that patient did not show up for schedule appointment</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S27<a name=\"cs-adt-movement-leave-event-hl7v2-S27\"> </a></td><td>SIU/ACK - Broadcast Notification of Scheduled Appointments</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S28<a name=\"cs-adt-movement-leave-event-hl7v2-S28\"> </a></td><td>SLR/SLS - Request new sterilization lot</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S29<a name=\"cs-adt-movement-leave-event-hl7v2-S29\"> </a></td><td>SLR/SLS - Request Sterilization lot deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S30<a name=\"cs-adt-movement-leave-event-hl7v2-S30\"> </a></td><td>STI/STS - Request item</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S31<a name=\"cs-adt-movement-leave-event-hl7v2-S31\"> </a></td><td>SDR/SDS - Request anti-microbial device data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S32<a name=\"cs-adt-movement-leave-event-hl7v2-S32\"> </a></td><td>SMD/SMS - Request anti-microbial device cycle data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S33<a name=\"cs-adt-movement-leave-event-hl7v2-S33\"> </a></td><td>STC/ACK - Notification of sterilization configuration</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S34<a name=\"cs-adt-movement-leave-event-hl7v2-S34\"> </a></td><td>SLN/ACK - Notification of sterilization lot</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S35<a name=\"cs-adt-movement-leave-event-hl7v2-S35\"> </a></td><td>SLN/ACK - Notification of sterilization lot deletion</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S36<a name=\"cs-adt-movement-leave-event-hl7v2-S36\"> </a></td><td>SDN/ACK - Notification of anti-microbial device data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">S37<a name=\"cs-adt-movement-leave-event-hl7v2-S37\"> </a></td><td>SCN/ACK - Notification of anti-microbial device cycle data</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T01<a name=\"cs-adt-movement-leave-event-hl7v2-T01\"> </a></td><td>MDM/ACK - Original document notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T02<a name=\"cs-adt-movement-leave-event-hl7v2-T02\"> </a></td><td>MDM/ACK - Original document notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T03<a name=\"cs-adt-movement-leave-event-hl7v2-T03\"> </a></td><td>MDM/ACK - Document status change notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T04<a name=\"cs-adt-movement-leave-event-hl7v2-T04\"> </a></td><td>MDM/ACK - Document status change notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T05<a name=\"cs-adt-movement-leave-event-hl7v2-T05\"> </a></td><td>MDM/ACK - Document addendum notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T06<a name=\"cs-adt-movement-leave-event-hl7v2-T06\"> </a></td><td>MDM/ACK - Document addendum notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T07<a name=\"cs-adt-movement-leave-event-hl7v2-T07\"> </a></td><td>MDM/ACK - Document edit notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T08<a name=\"cs-adt-movement-leave-event-hl7v2-T08\"> </a></td><td>MDM/ACK - Document edit notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T09<a name=\"cs-adt-movement-leave-event-hl7v2-T09\"> </a></td><td>MDM/ACK - Document replacement notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T10<a name=\"cs-adt-movement-leave-event-hl7v2-T10\"> </a></td><td>MDM/ACK - Document replacement notification and content</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T11<a name=\"cs-adt-movement-leave-event-hl7v2-T11\"> </a></td><td>MDM/ACK - Document cancel notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">T12<a name=\"cs-adt-movement-leave-event-hl7v2-T12\"> </a></td><td>QRY/DOC - Document query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">U01<a name=\"cs-adt-movement-leave-event-hl7v2-U01\"> </a></td><td>ESU/ACK - Automated equipment status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U02<a name=\"cs-adt-movement-leave-event-hl7v2-U02\"> </a></td><td>ESR/ACK - Automated equipment status request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U03<a name=\"cs-adt-movement-leave-event-hl7v2-U03\"> </a></td><td>SSU/ACK - Specimen status update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U04<a name=\"cs-adt-movement-leave-event-hl7v2-U04\"> </a></td><td>SSR/ACK - specimen status request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U05<a name=\"cs-adt-movement-leave-event-hl7v2-U05\"> </a></td><td>INU/ACK  - Automated equipment inventory update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U06<a name=\"cs-adt-movement-leave-event-hl7v2-U06\"> </a></td><td>INR/ACK - Automated equipment inventory request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U07<a name=\"cs-adt-movement-leave-event-hl7v2-U07\"> </a></td><td>EAC/ACK - Automated equipment command</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U08<a name=\"cs-adt-movement-leave-event-hl7v2-U08\"> </a></td><td>EAR/ACK - Automated equipment response</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U09<a name=\"cs-adt-movement-leave-event-hl7v2-U09\"> </a></td><td>EAN/ACK - Automated equipment notification</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U10<a name=\"cs-adt-movement-leave-event-hl7v2-U10\"> </a></td><td>TCU/ACK - Automated equipment test code settings update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U11<a name=\"cs-adt-movement-leave-event-hl7v2-U11\"> </a></td><td>TCR/ACK - Automated equipment test code settings request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U12<a name=\"cs-adt-movement-leave-event-hl7v2-U12\"> </a></td><td>LSU/ACK - Automated equipment log/service update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U13<a name=\"cs-adt-movement-leave-event-hl7v2-U13\"> </a></td><td>LSR/ACK - Automated equipment log/service request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">U14<a name=\"cs-adt-movement-leave-event-hl7v2-U14\"> </a></td><td>INR/ACK – Automated Equipment Inventory Request</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">V01<a name=\"cs-adt-movement-leave-event-hl7v2-V01\"> </a></td><td>VXQ - Query for vaccination record</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V02<a name=\"cs-adt-movement-leave-event-hl7v2-V02\"> </a></td><td>VXX - Response to vaccination query returning multiple PID matches</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V03<a name=\"cs-adt-movement-leave-event-hl7v2-V03\"> </a></td><td>VXR - Vaccination record response</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">V04<a name=\"cs-adt-movement-leave-event-hl7v2-V04\"> </a></td><td>VXU - Unsolicited vaccination record update</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">Varies<a name=\"cs-adt-movement-leave-event-hl7v2-Varies\"> </a></td><td>MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)</td><td/><td/></tr><tr><td style=\"white-space:nowrap\">W01<a name=\"cs-adt-movement-leave-event-hl7v2-W01\"> </a></td><td>ORU - Waveform result, unsolicited transmission of requested information</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">W02<a name=\"cs-adt-movement-leave-event-hl7v2-W02\"> </a></td><td>QRF - Waveform result, response to query</td><td>deprecated</td><td>2011-01</td></tr><tr><td style=\"white-space:nowrap\">X01<a name=\"cs-adt-movement-leave-event-hl7v2-X01\"> </a></td><td>PEX - Product experience</td><td>deprecated</td><td>1997-03</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHAdtMovementLeaveEventHl7v2CS"] ;
+  fhir:CodeSystem.title [ fhir:value "入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "368"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-7" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:status" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.property.code [ fhir:value "source-8" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "属性:deprecationDate" ] ;
+     fhir:CodeSystem.property.type [ fhir:value "string" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Admit/visit notification" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Transfer a patient" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Discharge/end visit" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Register a patient" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Pre-admit a patient" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Change an outpatient to an inpatient" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Change an inpatient to an outpatient" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Update patient information" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Patient departing - tracking" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Patient arriving - tracking" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel admit/visit notification" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel transfer" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel discharge/end visit" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Pending admit" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Pending transfer" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Pending discharge" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Swap patients" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Merge patient information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/ADR -  Patient query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Bed status update" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Patient goes on a \"leave of absence\"" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Patient returns from a \"leave of absence\"" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Delete a patient record" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Link patient information" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel pending discharge" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel pending transfer" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel pending admit" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Add person information" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Delete person information" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Merge person information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Update person information" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel patient arriving - tracking" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Cancel patient departing - tracking" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Merge patient information - patient ID only" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Merge patient information - account number only" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Merge patient information - patient ID and account number" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK -  Unlink patient information" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A38" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Cancel pre-admit" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A39" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Merge person - patient ID" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A40" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Merge patient - patient identifier list" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A41" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Merge account - patient account number" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A42" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Merge visit - visit number" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A43" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Move patient information - patient identifier list" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A44" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Move account information - patient account number" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A45" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Move visit information - visit number" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A46" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change patient ID" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A47" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change patient identifier list" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A48" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change alternate patient ID" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A49" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change patient account number" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A50" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change visit number" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A51" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change alternate visit ID" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A52" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Cancel leave of absence for a patient" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A53" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Cancel patient returns from a leave of absence" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A54" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change attending doctor" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A55" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Cancel change attending doctor" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A60" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Update allergy information" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A61" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Change consulting doctor" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A62" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ADT/ACK - Cancel change consulting doctor" ]
+  ], [
+     fhir:index 58 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Add personnel record" ]
+  ], [
+     fhir:index 59 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Update personnel record" ]
+  ], [
+     fhir:index 60 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Delete personnel re cord" ]
+  ], [
+     fhir:index 61 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Active practicing person" ]
+  ], [
+     fhir:index 62 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Deactivate practicing person" ]
+  ], [
+     fhir:index 63 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Terminate practicing person" ]
+  ], [
+     fhir:index 64 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Grant Certificate/Permission" ]
+  ], [
+     fhir:index 65 ;
+     fhir:CodeSystem.concept.code [ fhir:value "B08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PMU/ACK - Revoke Certificate/Permission" ]
+  ], [
+     fhir:index 66 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Register a patient on a clinical trial" ]
+  ], [
+     fhir:index 67 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)" ]
+  ], [
+     fhir:index 68 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Correct/update registration information" ]
+  ], [
+     fhir:index 69 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Patient has gone off a clinical trial" ]
+  ], [
+     fhir:index 70 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Patient enters phase of clinical trial" ]
+  ], [
+     fhir:index 71 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Cancel patient entering a phase (clerical mistake)" ]
+  ], [
+     fhir:index 72 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Correct/update phase information" ]
+  ], [
+     fhir:index 73 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CRM - Patient has gone off phase of clinical trial" ]
+  ], [
+     fhir:index 74 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CSU - Automated time intervals for reporting, like monthly" ]
+  ], [
+     fhir:index 75 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CSU - Patient completes the clinical trial" ]
+  ], [
+     fhir:index 76 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CSU - Patient completes a phase of the clinical trial" ]
+  ], [
+     fhir:index 77 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CSU - Update/correction of patient order/result information" ]
+  ], [
+     fhir:index 78 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CNQ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel Query" ]
+  ], [
+     fhir:index 79 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submit HealthCare Services Invoice" ]
+  ], [
+     fhir:index 80 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel HealthCare Services Invoice" ]
+  ], [
+     fhir:index 81 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HealthCare Services Invoice Status" ]
+  ], [
+     fhir:index 82 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Re-Assess HealthCare Services Invoice Request" ]
+  ], [
+     fhir:index 83 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Edit/Adjudication Results" ]
+  ], [
+     fhir:index 84 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Request Additional Information" ]
+  ], [
+     fhir:index 85 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Additional Information Response" ]
+  ], [
+     fhir:index 86 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Payment/Remittance Advice" ]
+  ], [
+     fhir:index 87 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submit Authorization Request" ]
+  ], [
+     fhir:index 88 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel Authorization Request" ]
+  ], [
+     fhir:index 89 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Authorization Request Status" ]
+  ], [
+     fhir:index 90 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Authorization Response" ]
+  ], [
+     fhir:index 91 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Submit Health Document related to Authorization Request" ]
+  ], [
+     fhir:index 92 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel Health Document related to Authorization Request" ]
+  ], [
+     fhir:index 93 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQI/RPI - Request for insurance information" ]
+  ], [
+     fhir:index 94 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQI/RPL - Request/receipt of patient selection display list" ]
+  ], [
+     fhir:index 95 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQI/RPR - Request/receipt of patient selection list" ]
+  ], [
+     fhir:index 96 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQD/RPI - Request for patient demographic data" ]
+  ], [
+     fhir:index 97 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQC/RCI - Request for patient clinical information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 98 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQC/RCL - Request/receipt of clinical data listing" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 99 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PIN/ACK - Unsolicited insurance information" ]
+  ], [
+     fhir:index 100 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQA/RPA - Request for treatment authorization information" ]
+  ], [
+     fhir:index 101 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQA/RPA - Request for modification to an authorization" ]
+  ], [
+     fhir:index 102 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQA/RPA - Request for resubmission of an authorization" ]
+  ], [
+     fhir:index 103 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQA/RPA - Request for cancellation of an authorization" ]
+  ], [
+     fhir:index 104 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "REF/RRI - Patient referral" ]
+  ], [
+     fhir:index 105 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "REF/RRI - Modify patient referral" ]
+  ], [
+     fhir:index 106 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "REF/RRI - Cancel patient referral" ]
+  ], [
+     fhir:index 107 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "REF/RRI - Request patient referral status" ]
+  ], [
+     fhir:index 108 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Collaborative Care Referral" ]
+  ], [
+     fhir:index 109 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Modify Collaborative Care Referral" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 110 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancel Collaborative Care Referral" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 111 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Collaborative Care Query/Collaborative Care Query Update" ]
+  ], [
+     fhir:index 112 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Asynchronous Collaborative Care Update" ]
+  ], [
+     fhir:index 113 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Collaborative Care Message" ]
+  ], [
+     fhir:index 114 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Collaborative Care Fetch / Collaborative Care Information" ]
+  ], [
+     fhir:index 115 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QCN/ACK - Cancel query/acknowledge message" ]
+  ], [
+     fhir:index 116 ;
+     fhir:CodeSystem.concept.code [ fhir:value "J02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QSX/ACK - Cancel subscription/acknowledge message" ]
+  ], [
+     fhir:index 117 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Segment pattern response in response to QBP^Q11" ]
+  ], [
+     fhir:index 118 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RTB - Tabular response in response to QBP^Q13" ]
+  ], [
+     fhir:index 119 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDY - Display response in response to QBP^Q15" ]
+  ], [
+     fhir:index 120 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Get person demographics response" ]
+  ], [
+     fhir:index 121 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Find candidates response" ]
+  ], [
+     fhir:index 122 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Get corresponding identifiers response" ]
+  ], [
+     fhir:index 123 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Allocate identifiers response" ]
+  ], [
+     fhir:index 124 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP - Personnel Information by Segment Response" ]
+  ], [
+     fhir:index 125 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RSP -Dispense History Response" ]
+  ], [
+     fhir:index 126 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Find Candidates including Visit Information Response" ]
+  ], [
+     fhir:index 127 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Get Donor Record Candidates Response Message" ]
+  ], [
+     fhir:index 128 ;
+     fhir:CodeSystem.concept.code [ fhir:value "K34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Segment Pattern Response Message" ]
+  ], [
+     fhir:index 129 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file not otherwise specified" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 130 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file - staff practitioner" ]
+  ], [
+     fhir:index 131 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file - test/observation" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 132 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master files charge description" ]
+  ], [
+     fhir:index 133 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Patient location master file" ]
+  ], [
+     fhir:index 134 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Clinical study with phases and schedules master file" ]
+  ], [
+     fhir:index 135 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Clinical study without phases but with schedules master file" ]
+  ], [
+     fhir:index 136 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Test/observation (numeric) master file" ]
+  ], [
+     fhir:index 137 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Test/observation (categorical) master file" ]
+  ], [
+     fhir:index 138 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Test /observation batteries master file" ]
+  ], [
+     fhir:index 139 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Test/calculated observations master file" ]
+  ], [
+     fhir:index 140 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file notification message" ]
+  ], [
+     fhir:index 141 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file notification - general" ]
+  ], [
+     fhir:index 142 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file notification - site defined" ]
+  ], [
+     fhir:index 143 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Inventory item master file notification" ]
+  ], [
+     fhir:index 144 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master File Notification Inventory Item Enhanced" ]
+  ], [
+     fhir:index 145 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DRG Master File Message" ]
+  ], [
+     fhir:index 146 ;
+     fhir:CodeSystem.concept.code [ fhir:value "M18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFN/MFK - Master file notification - Test/Observation (Payer)" ]
+  ], [
+     fhir:index 147 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "NMQ/NMR - Application management query message" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 148 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "NMD/ACK - Application management data message (unsolicited)" ]
+  ], [
+     fhir:index 149 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORM - Order message (also RDE, RDS, RGV, RAS)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 150 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORR - Order response (also RRE, RRD, RRG, RRA)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 151 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMD - Diet order" ]
+  ], [
+     fhir:index 152 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORD - Diet order acknowledgment" ]
+  ], [
+     fhir:index 153 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMS - Stock requisition order" ]
+  ], [
+     fhir:index 154 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORS - Stock requisition acknowledgment" ]
+  ], [
+     fhir:index 155 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMN - Non-stock requisition order" ]
+  ], [
+     fhir:index 156 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORN - Non-stock requisition acknowledgment" ]
+  ], [
+     fhir:index 157 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMP - Pharmacy/treatment order" ]
+  ], [
+     fhir:index 158 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORP - Pharmacy/treatment order acknowledgment" ]
+  ], [
+     fhir:index 159 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDE - Pharmacy/treatment encoded order" ]
+  ], [
+     fhir:index 160 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RRE - Pharmacy/treatment encoded order acknowledgment" ]
+  ], [
+     fhir:index 161 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDS - Pharmacy/treatment dispense" ]
+  ], [
+     fhir:index 162 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RRD - Pharmacy/treatment dispense acknowledgment" ]
+  ], [
+     fhir:index 163 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RGV - Pharmacy/treatment give" ]
+  ], [
+     fhir:index 164 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RRG - Pharmacy/treatment give acknowledgment" ]
+  ], [
+     fhir:index 165 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RAS - Pharmacy/treatment administration" ]
+  ], [
+     fhir:index 166 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RRA - Pharmacy/treatment administration acknowledgment" ]
+  ], [
+     fhir:index 167 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMG - General clinical order" ]
+  ], [
+     fhir:index 168 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORG/ORL - General clinical order response" ]
+  ], [
+     fhir:index 169 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OML - Laboratory order" ]
+  ], [
+     fhir:index 170 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - General laboratory order response message to any OML" ]
+  ], [
+     fhir:index 171 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMI - Imaging order" ]
+  ], [
+     fhir:index 172 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORI - Imaging order response message to any OMI" ]
+  ], [
+     fhir:index 173 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDE - Pharmacy/treatment refill authorization request" ]
+  ], [
+     fhir:index 174 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RRE - Pharmacy/Treatment Refill Authorization Acknowledgement" ]
+  ], [
+     fhir:index 175 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMB - Blood product order" ]
+  ], [
+     fhir:index 176 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORB - Blood product order acknowledgment" ]
+  ], [
+     fhir:index 177 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BPS - Blood product dispense status" ]
+  ], [
+     fhir:index 178 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BRP - Blood product dispense status acknowledgment" ]
+  ], [
+     fhir:index 179 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BTS - Blood product transfusion/disposition" ]
+  ], [
+     fhir:index 180 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BRT - Blood product transfusion/disposition acknowledgment" ]
+  ], [
+     fhir:index 181 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OML - Laboratory order for multiple orders related to a single specimen" ]
+  ], [
+     fhir:index 182 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - Laboratory order response message to a multiple order related to single specimen OML" ]
+  ], [
+     fhir:index 183 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OML - Laboratory order for multiple orders related to a single container of a specimen" ]
+  ], [
+     fhir:index 184 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - Laboratory order response message to a single container of a specimen OML" ]
+  ], [
+     fhir:index 185 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OPL - Population/Location-Based Laboratory Order Message" ]
+  ], [
+     fhir:index 186 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O38" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OPR - Population/Location-Based Laboratory Order Acknowledgment Message" ]
+  ], [
+     fhir:index 187 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O39" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specimen shipment centric laboratory order" ]
+  ], [
+     fhir:index 188 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O40" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specimen Shipment Centric Laboratory Order Acknowledgment Message" ]
+  ], [
+     fhir:index 189 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O41" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DBC - Create Donor Record Message" ]
+  ], [
+     fhir:index 190 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O42" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DBU - Update Donor Record Message" ]
+  ], [
+     fhir:index 191 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O43" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "General Order Message with Document Payload Acknowledgement Message" ]
+  ], [
+     fhir:index 192 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O44" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Donor Registration - Minimal Message" ]
+  ], [
+     fhir:index 193 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O45" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Donor Eligibility Observations Message" ]
+  ], [
+     fhir:index 194 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O46" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Donor Eligiblity Message" ]
+  ], [
+     fhir:index 195 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O47" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Donor Request to Collect Message" ]
+  ], [
+     fhir:index 196 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O48" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Donation Procedure Message" ]
+  ], [
+     fhir:index 197 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O49" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharmacy/Treatment Dispense Request Message" ]
+  ], [
+     fhir:index 198 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O50" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharmacy/Treatment Encoded Order Acknowledgment" ]
+  ], [
+     fhir:index 199 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O51" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OSU – Order Status Update" ]
+  ], [
+     fhir:index 200 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O52" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OSU – Order Status Update Acknowledgement" ]
+  ], [
+     fhir:index 201 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O53" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - General Laboratory Order Acknowledgment Message (Patient Optional)" ]
+  ], [
+     fhir:index 202 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O54" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)" ]
+  ], [
+     fhir:index 203 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O55" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)" ]
+  ], [
+     fhir:index 204 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O56" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)" ]
+  ], [
+     fhir:index 205 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O57" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OMQ- General Order Message with Document Payload" ]
+  ], [
+     fhir:index 206 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O58" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORX - General Order Message with Document Payload Acknowledgement Message" ]
+  ], [
+     fhir:index 207 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O59" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OML - Laboratory order for additional work up" ]
+  ], [
+     fhir:index 208 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK - Add patient accounts" ]
+  ], [
+     fhir:index 209 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK - Purge patient accounts" ]
+  ], [
+     fhir:index 210 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DFT/ACK - Post detail financial transaction" ]
+  ], [
+     fhir:index 211 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/DSP - Generate bill and A/R statements" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 212 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK - Update account" ]
+  ], [
+     fhir:index 213 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK - End account" ]
+  ], [
+     fhir:index 214 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PEX - Unsolicited initial individual product experience report" ]
+  ], [
+     fhir:index 215 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PEX - Unsolicited update individual product experience report" ]
+  ], [
+     fhir:index 216 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SUR - Summary product experience report" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 217 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK -Transmit Ambulatory Payment  Classification(APC)" ]
+  ], [
+     fhir:index 218 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DFT/ACK - Post Detail Financial Transactions - New" ]
+  ], [
+     fhir:index 219 ;
+     fhir:CodeSystem.concept.code [ fhir:value "P12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BAR/ACK - Update Diagnosis/Procedure" ]
+  ], [
+     fhir:index 220 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPR - PC/ problem add" ]
+  ], [
+     fhir:index 221 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPR - PC/ problem update" ]
+  ], [
+     fhir:index 222 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPR - PC/ problem delete" ]
+  ], [
+     fhir:index 223 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC4" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY - PC/ problem query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 224 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC5" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PRR - PC/ problem response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 225 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC6" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PGL - PC/ goal add" ]
+  ], [
+     fhir:index 226 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC7" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PGL - PC/ goal update" ]
+  ], [
+     fhir:index 227 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC8" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PGL - PC/ goal delete" ]
+  ], [
+     fhir:index 228 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PC9" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY - PC/ goal query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 229 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPV - PC/ goal response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 230 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPP - PC/ pathway (problem-oriented) add" ]
+  ], [
+     fhir:index 231 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPP - PC/ pathway (problem-oriented) update" ]
+  ], [
+     fhir:index 232 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPP - PC/ pathway (problem-oriented) delete" ]
+  ], [
+     fhir:index 233 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY - PC/ pathway (problem-oriented) query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 234 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PTR - PC/ pathway (problem-oriented) query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 235 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPG - PC/ pathway (goal-oriented) add" ]
+  ], [
+     fhir:index 236 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPG - PC/ pathway (goal-oriented) update" ]
+  ], [
+     fhir:index 237 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCJ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPG - PC/ pathway (goal-oriented) delete" ]
+  ], [
+     fhir:index 238 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY - PC/ pathway (goal-oriented) query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 239 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPT - PC/ pathway (goal-oriented) query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2014-02" ]
+     ]
+  ], [
+     fhir:index 240 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/DSR - Query sent for immediate response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 241 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/QCK - Query sent for deferred response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 242 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "DSR/ACK - Deferred response to a query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 243 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "EQQ - Embedded query language query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 244 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "UDM/ACK - Unsolicited display update message" ]
+  ], [
+     fhir:index 245 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OSQ/OSR - Query for order status" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 246 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "VQQ - Virtual table query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 247 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SPQ - Stored procedure request" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 248 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RQQ - event replay query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 249 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Query by parameter requesting an RSP segment pattern response" ]
+  ], [
+     fhir:index 250 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Query by parameter requesting an  RTB - tabular response" ]
+  ], [
+     fhir:index 251 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Query by parameter requesting an RDY display response" ]
+  ], [
+     fhir:index 252 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QSB - Create subscription" ]
+  ], [
+     fhir:index 253 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QVR - Query for previous events" ]
+  ], [
+     fhir:index 254 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Get person demographics" ]
+  ], [
+     fhir:index 255 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Find candidates" ]
+  ], [
+     fhir:index 256 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Get corresponding identifiers" ]
+  ], [
+     fhir:index 257 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Allocate identifiers" ]
+  ], [
+     fhir:index 258 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Personnel Information by Segment Query" ]
+  ], [
+     fhir:index 259 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ROR - Pharmacy/treatment order response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 260 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RAR - Pharmacy/treatment administration information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 261 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDR - Pharmacy/treatment dispense information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 262 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RER - Pharmacy/treatment encoded order information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 263 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RGR - Pharmacy/treatment dose information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 264 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP Query Dispense history" ]
+  ], [
+     fhir:index 265 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Find Candidates including Visit Information" ]
+  ], [
+     fhir:index 266 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Get Donor Record Candidates" ]
+  ], [
+     fhir:index 267 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Q34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QBP - Get Donor Record" ]
+  ], [
+     fhir:index 268 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU/ACK - Unsolicited transmission of an observation message" ]
+  ], [
+     fhir:index 269 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY - Query for results of observation" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 270 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 271 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORF - Response to query; transmission of requested observation" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 272 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/DSR - query for display results (See Q01)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 273 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "UDM - unsolicited update/display results (See Q05)" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 274 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "EDR - Enhanced Display Response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 275 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "TBR - Tabular Data Response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 276 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ERP - Event Replay Response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2007-04" ]
+     ]
+  ], [
+     fhir:index 277 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R0R" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "R0R - Pharmacy prescription order query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1999-05" ]
+     ]
+  ], [
+     fhir:index 278 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OUL - Unsolicited laboratory observation" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 279 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OUL - Unsolicited Specimen Oriented Observation Message" ]
+  ], [
+     fhir:index 280 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OUL - Unsolicited Specimen Container Oriented Observation Message" ]
+  ], [
+     fhir:index 281 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OUL - Unsolicited Order Oriented Observation Message" ]
+  ], [
+     fhir:index 282 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OPU - Unsolicited Population/Location-Based Laboratory Observation Message" ]
+  ], [
+     fhir:index 283 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "OSM - Unsolicited Specimen Shipment Manifest Message" ]
+  ], [
+     fhir:index 284 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order" ]
+  ], [
+     fhir:index 285 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order" ]
+  ], [
+     fhir:index 286 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU - Unsolicited Pre-Ordered Point-Of-Care Observation" ]
+  ], [
+     fhir:index 287 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORA - Observation Report Acknowledgement" ]
+  ], [
+     fhir:index 288 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R40" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU - Unsolicited Report Alarm" ]
+  ], [
+     fhir:index 289 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R41" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Observation Report Alert Acknowledgement" ]
+  ], [
+     fhir:index 290 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R42" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU – Unsolicited Device Event Observation Message" ]
+  ], [
+     fhir:index 291 ;
+     fhir:CodeSystem.concept.code [ fhir:value "R43" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU – Unsolicited Patient-Device Association Observation Message" ]
+  ], [
+     fhir:index 292 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RAR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RAR - Pharmacy administration information query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 293 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RDR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RDR - Pharmacy dispense information query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 294 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RER - Pharmacy encoded order information query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 295 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RGR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "RGR - Pharmacy dose information query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2000-11" ]
+     ]
+  ], [
+     fhir:index 296 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ROR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ROR - Pharmacy prescription order query response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 297 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request new appointment booking" ]
+  ], [
+     fhir:index 298 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request appointment rescheduling" ]
+  ], [
+     fhir:index 299 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request appointment modification" ]
+  ], [
+     fhir:index 300 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request appointment cancellation" ]
+  ], [
+     fhir:index 301 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request appointment discontinuation" ]
+  ], [
+     fhir:index 302 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request appointment deletion" ]
+  ], [
+     fhir:index 303 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request addition of service/resource on appointment" ]
+  ], [
+     fhir:index 304 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request modification of service/resource on appointment" ]
+  ], [
+     fhir:index 305 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request cancellation of service/resource on appointment" ]
+  ], [
+     fhir:index 306 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request discontinuation of service/resource on appointment" ]
+  ], [
+     fhir:index 307 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SRM/SRR - Request deletion of service/resource on appointment" ]
+  ], [
+     fhir:index 308 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of new appointment booking" ]
+  ], [
+     fhir:index 309 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of appointment rescheduling" ]
+  ], [
+     fhir:index 310 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of appointment modification" ]
+  ], [
+     fhir:index 311 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of appointment cancellation" ]
+  ], [
+     fhir:index 312 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of appointment discontinuation" ]
+  ], [
+     fhir:index 313 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of appointment deletion" ]
+  ], [
+     fhir:index 314 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of addition of service/resource on appointment" ]
+  ], [
+     fhir:index 315 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of modification of service/resource on appointment" ]
+  ], [
+     fhir:index 316 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of cancellation of service/resource on appointment" ]
+  ], [
+     fhir:index 317 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of discontinuation of service/resource on appointment" ]
+  ], [
+     fhir:index 318 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of deletion of service/resource on appointment" ]
+  ], [
+     fhir:index 319 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of blocked schedule time slot(s)" ]
+  ], [
+     fhir:index 320 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Notification of opened (\"unblocked\") schedule time slot(s)" ]
+  ], [
+     fhir:index 321 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SQM/SQR - Schedule query message and response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 322 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK Notification that patient did not show up for schedule appointment" ]
+  ], [
+     fhir:index 323 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SIU/ACK - Broadcast Notification of Scheduled Appointments" ]
+  ], [
+     fhir:index 324 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SLR/SLS - Request new sterilization lot" ]
+  ], [
+     fhir:index 325 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SLR/SLS - Request Sterilization lot deletion" ]
+  ], [
+     fhir:index 326 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "STI/STS - Request item" ]
+  ], [
+     fhir:index 327 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SDR/SDS - Request anti-microbial device data" ]
+  ], [
+     fhir:index 328 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SMD/SMS - Request anti-microbial device cycle data" ]
+  ], [
+     fhir:index 329 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "STC/ACK - Notification of sterilization configuration" ]
+  ], [
+     fhir:index 330 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SLN/ACK - Notification of sterilization lot" ]
+  ], [
+     fhir:index 331 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SLN/ACK - Notification of sterilization lot deletion" ]
+  ], [
+     fhir:index 332 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SDN/ACK - Notification of anti-microbial device data" ]
+  ], [
+     fhir:index 333 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SCN/ACK - Notification of anti-microbial device cycle data" ]
+  ], [
+     fhir:index 334 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Original document notification" ]
+  ], [
+     fhir:index 335 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Original document notification and content" ]
+  ], [
+     fhir:index 336 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document status change notification" ]
+  ], [
+     fhir:index 337 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document status change notification and content" ]
+  ], [
+     fhir:index 338 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document addendum notification" ]
+  ], [
+     fhir:index 339 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document addendum notification and content" ]
+  ], [
+     fhir:index 340 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document edit notification" ]
+  ], [
+     fhir:index 341 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document edit notification and content" ]
+  ], [
+     fhir:index 342 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document replacement notification" ]
+  ], [
+     fhir:index 343 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document replacement notification and content" ]
+  ], [
+     fhir:index 344 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MDM/ACK - Document cancel notification" ]
+  ], [
+     fhir:index 345 ;
+     fhir:CodeSystem.concept.code [ fhir:value "T12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRY/DOC - Document query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 346 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESU/ACK - Automated equipment status update" ]
+  ], [
+     fhir:index 347 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ESR/ACK - Automated equipment status request" ]
+  ], [
+     fhir:index 348 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SSU/ACK - Specimen status update" ]
+  ], [
+     fhir:index 349 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SSR/ACK - specimen status request" ]
+  ], [
+     fhir:index 350 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U05" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "INU/ACK  - Automated equipment inventory update" ]
+  ], [
+     fhir:index 351 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U06" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "INR/ACK - Automated equipment inventory request" ]
+  ], [
+     fhir:index 352 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U07" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "EAC/ACK - Automated equipment command" ]
+  ], [
+     fhir:index 353 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U08" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "EAR/ACK - Automated equipment response" ]
+  ], [
+     fhir:index 354 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U09" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "EAN/ACK - Automated equipment notification" ]
+  ], [
+     fhir:index 355 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "TCU/ACK - Automated equipment test code settings update" ]
+  ], [
+     fhir:index 356 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "TCR/ACK - Automated equipment test code settings request" ]
+  ], [
+     fhir:index 357 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "LSU/ACK - Automated equipment log/service update" ]
+  ], [
+     fhir:index 358 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "LSR/ACK - Automated equipment log/service request" ]
+  ], [
+     fhir:index 359 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "INR/ACK – Automated Equipment Inventory Request" ]
+  ], [
+     fhir:index 360 ;
+     fhir:CodeSystem.concept.code [ fhir:value "V01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "VXQ - Query for vaccination record" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 361 ;
+     fhir:CodeSystem.concept.code [ fhir:value "V02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "VXX - Response to vaccination query returning multiple PID matches" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 362 ;
+     fhir:CodeSystem.concept.code [ fhir:value "V03" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "VXR - Vaccination record response" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 363 ;
+     fhir:CodeSystem.concept.code [ fhir:value "V04" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "VXU - Unsolicited vaccination record update" ]
+  ], [
+     fhir:index 364 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Varies" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)" ]
+  ], [
+     fhir:index 365 ;
+     fhir:CodeSystem.concept.code [ fhir:value "W01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ORU - Waveform result, unsolicited transmission of requested information" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 366 ;
+     fhir:CodeSystem.concept.code [ fhir:value "W02" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "QRF - Waveform result, response to query" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "2011-01" ]
+     ]
+  ], [
+     fhir:index 367 ;
+     fhir:CodeSystem.concept.code [ fhir:value "X01" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PEX - Product experience" ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-7" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "deprecated" ]
+     ], [
+       fhir:index 1 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "source-8" ] ;
+       fhir:CodeSystem.concept.property.valueString [ fhir:value "1997-03" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

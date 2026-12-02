@@ -1,0 +1,51 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "vs-lab-units-ucum-5",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-lab-units-ucum-5</b></p><a name=\"vs-lab-units-ucum-5\"> </a><a name=\"hcvs-lab-units-ucum-5\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-lab-units-ucum.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-a\">a</a></td><td style=\"color: #cccccc\">a</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-d\">d</a></td><td style=\"color: #cccccc\">d</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-h\">h</a></td><td style=\"color: #cccccc\">h</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-min\">min</a></td><td style=\"color: #cccccc\">min</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-mo\">mo</a></td><td style=\"color: #cccccc\">mo</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-ms\">ms</a></td><td style=\"color: #cccccc\">ms</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-s\">s</a></td><td style=\"color: #cccccc\">s</td></tr><tr><td><a href=\"CodeSystem-cs-lab-units-ucum.html#cs-lab-units-ucum-wk\">wk</a></td><td style=\"color: #cccccc\">wk</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-5",
+  "name" : "CosmosHLabUnitsUcumVS5",
+  "title" : "Common UCUM Codes for Duration",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "https://hl7.org/fhir/R4/valueset-duration-units.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum",
+      "concept" : [{
+        "code" : "a"
+      },
+      {
+        "code" : "d"
+      },
+      {
+        "code" : "h"
+      },
+      {
+        "code" : "min"
+      },
+      {
+        "code" : "mo"
+      },
+      {
+        "code" : "ms"
+      },
+      {
+        "code" : "s"
+      },
+      {
+        "code" : "wk"
+      }]
+    }]
+  }
+}

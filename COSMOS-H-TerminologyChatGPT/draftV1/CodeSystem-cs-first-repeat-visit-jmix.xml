@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-first-repeat-visit-jmix"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-first-repeat-visit-jmix</b></p><a name="cs-first-repeat-visit-jmix"> </a><a name="hccs-first-repeat-visit-jmix"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-first-repeat-visit-jmix</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">F<a name="cs-first-repeat-visit-jmix-F"> </a></td><td>初診</td></tr><tr><td style="white-space:nowrap">R<a name="cs-first-repeat-visit-jmix-R"> </a></td><td>再診</td></tr></table></div>
+  </text>
+  <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-first-repeat-visit-jmix"/>
+  <name value="CosmosHFirstRepeatVisitJmixCS"/>
+  <title value="初再診区分：J-MIX 初再診区分表"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T15:35:00+09:00"/>
+  <description value="説明自由文：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：第1版（2000年）&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：旧版の公開標準。現行システムで採用する際の互換性を確認。FHIR公式canonicalは当該表で未定義。"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="JP"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="2"/>
+  <concept>
+    <code value="F"/>
+    <display value="初診"/>
+  </concept>
+  <concept>
+    <code value="R"/>
+    <display value="再診"/>
+  </concept>
+</CodeSystem>

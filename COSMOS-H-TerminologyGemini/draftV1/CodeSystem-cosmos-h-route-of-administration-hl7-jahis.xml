@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cosmos-h-route-of-administration-hl7-jahis"/>
+  <language value="ja"/>
+  <text>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: CodeSystem cosmos-h-route-of-administration-hl7-jahis</b></p><a name="cosmos-h-route-of-administration-hl7-jahis"> </a><a name="hccosmos-h-route-of-administration-hl7-jahis"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>source-order</td><td>source-order</td><td>string</td><td>コンセプト順序番号</td></tr><tr><td>source-hierarchy</td><td>source-hierarchy</td><td>string</td><td>階層番号</td></tr><tr><td>column-e</td><td>column-e</td><td>string</td><td>英語表記</td></tr><tr><td>column-f</td><td>column-f</td><td>string</td><td>備考</td></tr></table><p><b>Concepts</b></p><p>このcase-sensitiveコードシステム <code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-route-of-administration-hl7-jahis</code> は以下のコードを含むフラグメントを提供します:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>source-order</b></td><td><b>source-hierarchy</b></td><td><b>column-e</b></td><td><b>column-f</b></td></tr><tr><td style="white-space:nowrap">PO<a name="cosmos-h-route-of-administration-hl7-jahis-PO"> </a></td><td>経口（内服）</td><td>1</td><td>1</td><td>Oral</td><td>HL7 V2.5 表0162 (PO) / SNOMED CT 26643006</td></tr><tr><td style="white-space:nowrap">IV<a name="cosmos-h-route-of-administration-hl7-jahis-IV"> </a></td><td>静脈内</td><td>2</td><td>1</td><td>Intravenous</td><td>HL7 V2.5 表0162 (IV) / SNOMED CT 47625008</td></tr><tr><td style="white-space:nowrap">IM<a name="cosmos-h-route-of-administration-hl7-jahis-IM"> </a></td><td>筋肉内</td><td>3</td><td>1</td><td>Intramuscular</td><td>HL7 V2.5 表0162 (IM) / SNOMED CT 78421000</td></tr><tr><td style="white-space:nowrap">SC<a name="cosmos-h-route-of-administration-hl7-jahis-SC"> </a></td><td>皮下</td><td>4</td><td>1</td><td>Subcutaneous</td><td>HL7 V2.5 表0162 (SC) / SNOMED CT 34206005</td></tr><tr><td style="white-space:nowrap">ID<a name="cosmos-h-route-of-administration-hl7-jahis-ID"> </a></td><td>皮内</td><td>5</td><td>1</td><td>Intradermal</td><td>HL7 V2.5 表0162 (ID) / SNOMED CT 372464004</td></tr><tr><td style="white-space:nowrap">SL<a name="cosmos-h-route-of-administration-hl7-jahis-SL"> </a></td><td>舌下・口腔粘膜</td><td>6</td><td>1</td><td>Sublingual</td><td>HL7 V2.5 表0162 (SL) / SNOMED CT 37839007</td></tr><tr><td style="white-space:nowrap">PR<a name="cosmos-h-route-of-administration-hl7-jahis-PR"> </a></td><td>直腸内（坐剤・注腸）</td><td>7</td><td>1</td><td>Rectal</td><td>HL7 V2.5 表0162 (PR) / SNOMED CT 37161004</td></tr><tr><td style="white-space:nowrap">PV<a name="cosmos-h-route-of-administration-hl7-jahis-PV"> </a></td><td>腟内（腟錠・腟坐剤）</td><td>8</td><td>1</td><td>Vaginal</td><td>HL7 V2.5 表0162 (PV) / SNOMED CT 16857009</td></tr><tr><td style="white-space:nowrap">TP<a name="cosmos-h-route-of-administration-hl7-jahis-TP"> </a></td><td>経皮・外用塗布・貼付</td><td>9</td><td>1</td><td>Topical / Transdermal</td><td>HL7 V2.5 表0162 (TP/TD) / SNOMED CT 6064005</td></tr><tr><td style="white-space:nowrap">OP<a name="cosmos-h-route-of-administration-hl7-jahis-OP"> </a></td><td>点眼（眼局所）</td><td>10</td><td>1</td><td>Ophthalmic</td><td>HL7 V2.5 表0162 (OP) / SNOMED CT 54485002</td></tr><tr><td style="white-space:nowrap">OT<a name="cosmos-h-route-of-administration-hl7-jahis-OT"> </a></td><td>点耳（耳局所）</td><td>11</td><td>1</td><td>Otic</td><td>HL7 V2.5 表0162 (OT) / SNOMED CT 10547007</td></tr><tr><td style="white-space:nowrap">NS<a name="cosmos-h-route-of-administration-hl7-jahis-NS"> </a></td><td>点鼻（鼻腔内）</td><td>12</td><td>1</td><td>Nasal</td><td>HL7 V2.5 表0162 (NS) / SNOMED CT 46713006</td></tr><tr><td style="white-space:nowrap">IH<a name="cosmos-h-route-of-administration-hl7-jahis-IH"> </a></td><td>吸入（経気道）</td><td>13</td><td>1</td><td>Inhalation</td><td>HL7 V2.5 表0162 (IH) / SNOMED CT 447694001</td></tr><tr><td style="white-space:nowrap">NG<a name="cosmos-h-route-of-administration-hl7-jahis-NG"> </a></td><td>経管栄養チューブ（経鼻胃管・胃瘻PEG）</td><td>14</td><td>1</td><td>Nasogastric / Gastrostomy Tube</td><td>HL7 V2.5 表0162 (NG/GT)</td></tr><tr><td style="white-space:nowrap">IA<a name="cosmos-h-route-of-administration-hl7-jahis-IA"> </a></td><td>動脈内</td><td>15</td><td>1</td><td>Intra-arterial</td><td>HL7 V2.5 表0162 (IA)</td></tr><tr><td style="white-space:nowrap">IT<a name="cosmos-h-route-of-administration-hl7-jahis-IT"> </a></td><td>髄腔内（くも膜下）</td><td>16</td><td>1</td><td>Intrathecal</td><td>HL7 V2.5 表0162 (IT)</td></tr><tr><td style="white-space:nowrap">EP<a name="cosmos-h-route-of-administration-hl7-jahis-EP"> </a></td><td>硬膜外</td><td>17</td><td>1</td><td>Epidural</td><td>HL7 V2.5 表0162 (EP)</td></tr></table></div>
+  </text>
+  <url value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-route-of-administration-hl7-jahis"/>
+  <version value="0.1.0"/>
+  <name value="CosmosHRouteOfAdministrationHl7JahisCS"/>
+  <title value="投薬経路（HL7 V2.5 表0162 Route of Administration / JAHIS 処方・注射データ交換規約 / HL7 FHIR）"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T17:24:06+09:00"/>
+  <description value="HL7 V2.5 表0162（RXR-1 投与経路）および JAHIS 処方・注射データ交換規約・HL7 FHIR Dosage.route に準拠した投薬経路コードマスタ&#xA;出典（原資料記載）: HL7 V2.5 表0162 (Route of Administration) / JAHIS 処方・注射データ交換規約 / HL7 FHIR R4 ValueSet RouteCodes"/>
+  <caseSensitive value="true"/>
+  <content value="fragment"/>
+  <count value="17"/>
+  <property>
+    <code value="source-order"/>
+    <description value="コンセプト順序番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="source-hierarchy"/>
+    <description value="階層番号"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-e"/>
+    <description value="英語表記"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="column-f"/>
+    <description value="備考"/>
+    <type value="string"/>
+  </property>
+  <concept>
+    <code value="PO"/>
+    <display value="経口（内服）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Oral"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (PO) / SNOMED CT 26643006"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IV"/>
+    <display value="静脈内"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="2"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Intravenous"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (IV) / SNOMED CT 47625008"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IM"/>
+    <display value="筋肉内"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="3"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Intramuscular"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (IM) / SNOMED CT 78421000"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SC"/>
+    <display value="皮下"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="4"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Subcutaneous"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (SC) / SNOMED CT 34206005"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="ID"/>
+    <display value="皮内"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="5"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Intradermal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (ID) / SNOMED CT 372464004"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="SL"/>
+    <display value="舌下・口腔粘膜"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="6"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Sublingual"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (SL) / SNOMED CT 37839007"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PR"/>
+    <display value="直腸内（坐剤・注腸）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="7"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Rectal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (PR) / SNOMED CT 37161004"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="PV"/>
+    <display value="腟内（腟錠・腟坐剤）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="8"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Vaginal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (PV) / SNOMED CT 16857009"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="TP"/>
+    <display value="経皮・外用塗布・貼付"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="9"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Topical / Transdermal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (TP/TD) / SNOMED CT 6064005"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="OP"/>
+    <display value="点眼（眼局所）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="10"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Ophthalmic"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (OP) / SNOMED CT 54485002"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="OT"/>
+    <display value="点耳（耳局所）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="11"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Otic"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (OT) / SNOMED CT 10547007"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="NS"/>
+    <display value="点鼻（鼻腔内）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="12"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Nasal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (NS) / SNOMED CT 46713006"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IH"/>
+    <display value="吸入（経気道）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="13"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Inhalation"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (IH) / SNOMED CT 447694001"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="NG"/>
+    <display value="経管栄養チューブ（経鼻胃管・胃瘻PEG）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="14"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Nasogastric / Gastrostomy Tube"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (NG/GT)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IA"/>
+    <display value="動脈内"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="15"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Intra-arterial"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (IA)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="IT"/>
+    <display value="髄腔内（くも膜下）"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="16"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Intrathecal"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (IT)"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="EP"/>
+    <display value="硬膜外"/>
+    <property>
+      <code value="source-order"/>
+      <valueString value="17"/>
+    </property>
+    <property>
+      <code value="source-hierarchy"/>
+      <valueString value="1"/>
+    </property>
+    <property>
+      <code value="column-e"/>
+      <valueString value="Epidural"/>
+    </property>
+    <property>
+      <code value="column-f"/>
+      <valueString value="HL7 V2.5 表0162 (EP)"/>
+    </property>
+  </concept>
+</CodeSystem>

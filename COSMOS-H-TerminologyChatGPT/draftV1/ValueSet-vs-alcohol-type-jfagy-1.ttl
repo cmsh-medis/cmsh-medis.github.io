@@ -1,0 +1,93 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "vs-alcohol-type-jfagy-1"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-alcohol-type-jfagy-1</b></p><a name=\"vs-alcohol-type-jfagy-1\"> </a><a name=\"hcvs-alcohol-type-jfagy-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><ul><li>Include these codes as defined in <a href=\"CodeSystem-cs-alcohol-type-jfagy.html\"><code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13110000\">J9FH13110000</a></td><td style=\"color: #cccccc\">ビール</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13120000\">J9FH13120000</a></td><td style=\"color: #cccccc\">果実酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13121100\">J9FH13121100</a></td><td style=\"color: #cccccc\">ぶどう酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13130000\">J9FH13130000</a></td><td style=\"color: #cccccc\">清酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13140000\">J9FH13140000</a></td><td style=\"color: #cccccc\">濁酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13150000\">J9FH13150000</a></td><td style=\"color: #cccccc\">焼酎</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13160000\">J9FH13160000</a></td><td style=\"color: #cccccc\">ウイスキー</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13170000\">J9FH13170000</a></td><td style=\"color: #cccccc\">ブランデー</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13180000\">J9FH13180000</a></td><td style=\"color: #cccccc\">ジン</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13190000\">J9FH13190000</a></td><td style=\"color: #cccccc\">ラム</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13210000\">J9FH13210000</a></td><td style=\"color: #cccccc\">ウオッカ</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13240000\">J9FH13240000</a></td><td style=\"color: #cccccc\">合成清酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13250000\">J9FH13250000</a></td><td style=\"color: #cccccc\">白酒</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13260000\">J9FH13260000</a></td><td style=\"color: #cccccc\">リキュール</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13980000\">J9FH13980000</a></td><td style=\"color: #cccccc\">アルコール飲料（その他）</td></tr><tr><td><a href=\"CodeSystem-cs-alcohol-type-jfagy.html#cs-alcohol-type-jfagy-J9FH13990000\">J9FH13990000</a></td><td style=\"color: #cccccc\">アルコール飲料（詳細不明）</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1"] ;
+  fhir:ValueSet.name [ fhir:value "CosmosHAlcoholTypeJfagyVS1"] ;
+  fhir:ValueSet.title [ fhir:value "飲酒の種類（抽出案）"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.description [ fhir:value "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。"] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13110000" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13120000" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13121100" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13130000" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13140000" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13150000" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13160000" ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13170000" ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13180000" ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13190000" ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13210000" ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13240000" ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13250000" ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13260000" ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13980000" ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "J9FH13990000" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

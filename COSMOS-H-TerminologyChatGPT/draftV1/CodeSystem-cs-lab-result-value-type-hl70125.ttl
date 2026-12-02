@@ -1,0 +1,142 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "cs-lab-result-value-type-hl70125"] ;
+  fhir:Resource.language [ fhir:value "ja"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"ja\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-lab-result-value-type-hl70125</b></p><a name=\"cs-lab-result-value-type-hl70125\"> </a><a name=\"hccs-lab-result-value-type-hl70125\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">AD<a name=\"cs-lab-result-value-type-hl70125-AD\"> </a></td><td>住所</td></tr><tr><td style=\"white-space:nowrap\">CWE<a name=\"cs-lab-result-value-type-hl70125-CWE\"> </a></td><td>例外を含むコード化値</td></tr><tr><td style=\"white-space:nowrap\">CF<a name=\"cs-lab-result-value-type-hl70125-CF\"> </a></td><td>書式付コード化値</td></tr><tr><td style=\"white-space:nowrap\">CK<a name=\"cs-lab-result-value-type-hl70125-CK\"> </a></td><td>点検数字付き複合 ID</td></tr><tr><td style=\"white-space:nowrap\">CN<a name=\"cs-lab-result-value-type-hl70125-CN\"> </a></td><td>複合 ID と名前</td></tr><tr><td style=\"white-space:nowrap\">CP<a name=\"cs-lab-result-value-type-hl70125-CP\"> </a></td><td>合成価格</td></tr><tr><td style=\"white-space:nowrap\">CX<a name=\"cs-lab-result-value-type-hl70125-CX\"> </a></td><td>検査数字を備えた拡張合成 ID</td></tr><tr><td style=\"white-space:nowrap\">DT<a name=\"cs-lab-result-value-type-hl70125-DT\"> </a></td><td>日付</td></tr><tr><td style=\"white-space:nowrap\">ED<a name=\"cs-lab-result-value-type-hl70125-ED\"> </a></td><td>カプセルに入れられたデータ</td></tr><tr><td style=\"white-space:nowrap\">FT<a name=\"cs-lab-result-value-type-hl70125-FT\"> </a></td><td>書式付テキスト（表示）</td></tr><tr><td style=\"white-space:nowrap\">MO<a name=\"cs-lab-result-value-type-hl70125-MO\"> </a></td><td>貨幣</td></tr><tr><td style=\"white-space:nowrap\">NM<a name=\"cs-lab-result-value-type-hl70125-NM\"> </a></td><td>数値</td></tr><tr><td style=\"white-space:nowrap\">PN<a name=\"cs-lab-result-value-type-hl70125-PN\"> </a></td><td>人名</td></tr><tr><td style=\"white-space:nowrap\">RP<a name=\"cs-lab-result-value-type-hl70125-RP\"> </a></td><td>参照ポインタ</td></tr><tr><td style=\"white-space:nowrap\">SN<a name=\"cs-lab-result-value-type-hl70125-SN\"> </a></td><td>構造化した数値</td></tr><tr><td style=\"white-space:nowrap\">ST<a name=\"cs-lab-result-value-type-hl70125-ST\"> </a></td><td>文字列データ</td></tr><tr><td style=\"white-space:nowrap\">TM<a name=\"cs-lab-result-value-type-hl70125-TM\"> </a></td><td>時間</td></tr><tr><td style=\"white-space:nowrap\">TN<a name=\"cs-lab-result-value-type-hl70125-TN\"> </a></td><td>電話番号</td></tr><tr><td style=\"white-space:nowrap\">TS<a name=\"cs-lab-result-value-type-hl70125-TS\"> </a></td><td>時間スタンプ（日時）</td></tr><tr><td style=\"white-space:nowrap\">TX<a name=\"cs-lab-result-value-type-hl70125-TX\"> </a></td><td>テキストデータ（表示）</td></tr><tr><td style=\"white-space:nowrap\">XAD<a name=\"cs-lab-result-value-type-hl70125-XAD\"> </a></td><td>拡張アドレス</td></tr><tr><td style=\"white-space:nowrap\">XCN<a name=\"cs-lab-result-value-type-hl70125-XCN\"> </a></td><td>人の拡張合成名前および番号</td></tr><tr><td style=\"white-space:nowrap\">XON<a name=\"cs-lab-result-value-type-hl70125-XON\"> </a></td><td>組織の拡張合成名前および番号</td></tr><tr><td style=\"white-space:nowrap\">XPN<a name=\"cs-lab-result-value-type-hl70125-XPN\"> </a></td><td>拡張人番号（人名）</td></tr><tr><td style=\"white-space:nowrap\">XTN<a name=\"cs-lab-result-value-type-hl70125-XTN\"> </a></td><td>地域遠隔通信番号</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125"] ;
+  fhir:CodeSystem.name [ fhir:value "CosmosHLabResultValueTypeHl70125CS"] ;
+  fhir:CodeSystem.title [ fhir:value "検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "説明自由文：OBX-2用。HL7の全データ型一覧とは異なる。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：SS-MIX2 Ver.1.2i\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.jami.jp/wp-content/uploads/2024/05/SS-MIX2-標準化ストレージ-仕様書-Ver.1.2i_コード表.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：OBX-2用。HL7の全データ型一覧とは異なる。"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "JP" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "25"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "住所" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CWE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "例外を含むコード化値" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "書式付コード化値" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CK" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "点検数字付き複合 ID" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "複合 ID と名前" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "合成価格" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "検査数字を備えた拡張合成 ID" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "日付" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ED" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "カプセルに入れられたデータ" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "FT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "書式付テキスト（表示）" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "貨幣" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "NM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "数値" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "人名" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "参照ポインタ" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "構造化した数値" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "文字列データ" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "時間" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "電話番号" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "時間スタンプ（日時）" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TX" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "テキストデータ（表示）" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XAD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "拡張アドレス" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XCN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "人の拡張合成名前および番号" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XON" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "組織の拡張合成名前および番号" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XPN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "拡張人番号（人名）" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "XTN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "地域遠隔通信番号" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

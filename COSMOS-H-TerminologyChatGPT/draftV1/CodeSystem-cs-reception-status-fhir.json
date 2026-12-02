@@ -1,0 +1,75 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "cs-reception-status-fhir",
+  "language" : "ja",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"ja\" lang=\"ja\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-reception-status-fhir</b></p><a name=\"cs-reception-status-fhir\"> </a><a name=\"hccs-reception-status-fhir\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: ja</p></div><p>This case-sensitive code system <code>https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">proposed<a name=\"cs-reception-status-fhir-proposed\"> </a></td><td>Proposed</td><td><div><p>None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">pending<a name=\"cs-reception-status-fhir-pending\"> </a></td><td>Pending</td><td><div><p>Some or all of the participant(s) have not finalized their acceptance of the appointment request.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">booked<a name=\"cs-reception-status-fhir-booked\"> </a></td><td>Booked</td><td><div><p>All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">arrived<a name=\"cs-reception-status-fhir-arrived\"> </a></td><td>Arrived</td><td><div><p>The patient/patients has/have arrived and is/are waiting to be seen.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">fulfilled<a name=\"cs-reception-status-fhir-fulfilled\"> </a></td><td>Fulfilled</td><td><div><p>The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">cancelled<a name=\"cs-reception-status-fhir-cancelled\"> </a></td><td>Cancelled</td><td><div><p>The appointment has been cancelled.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">noshow<a name=\"cs-reception-status-fhir-noshow\"> </a></td><td>No Show</td><td><div><p>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">entered-in-error<a name=\"cs-reception-status-fhir-entered-in-error\"> </a></td><td>Entered in error</td><td><div><p>This instance should not have been part of this patient's medical record.</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">checked-in<a name=\"cs-reception-status-fhir-checked-in\"> </a></td><td>Checked In</td><td><div><p>When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present).</p>\n</div></td></tr><tr><td style=\"white-space:nowrap\">waitlist<a name=\"cs-reception-status-fhir-waitlist\"> </a></td><td>Waitlisted</td><td><div><p>The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.\nA specific time might or might not be pre-allocated.</p>\n</div></td></tr></table></div>"
+  },
+  "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir",
+  "name" : "CosmosHReceptionStatusFhirCS",
+  "title" : "診療受付状態：AppointmentStatus",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-02T15:35:00+09:00",
+  "description" : "説明自由文：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。\n\nコード体系URI：http://hl7.org/fhir/appointmentstatus\n\n出典の版・時点：4.0.1\n\n収載範囲：The free/busy status of an appointment.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-appointmentstatus.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "JP"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 10,
+  "concept" : [{
+    "code" : "proposed",
+    "display" : "Proposed",
+    "definition" : "None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet."
+  },
+  {
+    "code" : "pending",
+    "display" : "Pending",
+    "definition" : "Some or all of the participant(s) have not finalized their acceptance of the appointment request."
+  },
+  {
+    "code" : "booked",
+    "display" : "Booked",
+    "definition" : "All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified."
+  },
+  {
+    "code" : "arrived",
+    "display" : "Arrived",
+    "definition" : "The patient/patients has/have arrived and is/are waiting to be seen."
+  },
+  {
+    "code" : "fulfilled",
+    "display" : "Fulfilled",
+    "definition" : "The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons."
+  },
+  {
+    "code" : "cancelled",
+    "display" : "Cancelled",
+    "definition" : "The appointment has been cancelled."
+  },
+  {
+    "code" : "noshow",
+    "display" : "No Show",
+    "definition" : "Some or all of the participant(s) have not/did not appear for the appointment (usually the patient)."
+  },
+  {
+    "code" : "entered-in-error",
+    "display" : "Entered in error",
+    "definition" : "This instance should not have been part of this patient's medical record."
+  },
+  {
+    "code" : "checked-in",
+    "display" : "Checked In",
+    "definition" : "When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present)."
+  },
+  {
+    "code" : "waitlist",
+    "display" : "Waitlisted",
+    "definition" : "The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.\nA specific time might or might not be pre-allocated."
+  }]
+}
