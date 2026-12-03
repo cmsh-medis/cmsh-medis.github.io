@@ -1,15 +1,15 @@
-# 検体検査結果異常値マーク：v3 Code System ObservationInterpretation - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 72 検体検査結果異常値マーク：v3 Code System ObservationInterpretation - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **検体検査結果異常値マーク：v3 Code System ObservationInterpretation**
+* **72 検体検査結果異常値マーク：v3 Code System ObservationInterpretation**
 
-## CodeSystem: 検体検査結果異常値マーク：v3 Code System ObservationInterpretation (Experimental) 
+## CodeSystem: 72 検体検査結果異常値マーク：v3 Code System ObservationInterpretation (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLabAbnormalFlagsCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLabAbnormalFlagsCS |
 
  
 説明自由文： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-abnormal-flags",
   "name" : "CosmosHLabAbnormalFlagsCS",
-  "title" : "検体検査結果異常値マーク：v3 Code System ObservationInterpretation",
+  "title" : "72 検体検査結果異常値マーク：v3 Code System ObservationInterpretation",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\n\n出典の版・時点：2018-08-12\n\n収載範囲：One or more codes providing a rough qualitative interpretation of the observation, such as \"normal\" / \"abnormal\", \"low\" / \"high\", \"better\" / \"worse\", \"resistant\" /  \"susceptible\", \"expected\" / \"not expected\". The value set is intended to be for ANY use where coded representation of an interpretation is needed.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v3/ObservationInterpretation/cs.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n日本語名称: https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報： 日本語名称はJP Terminologyのdisplay補助表による。原標準の表示名は保持。",
   "jurisdiction" : [{
     "coding" : [{

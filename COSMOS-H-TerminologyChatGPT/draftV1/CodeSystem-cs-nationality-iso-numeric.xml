@@ -9,10 +9,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-nationality-iso-numeric"/>
   <name value="CosmosHNationalityIsoNumericCS"/>
-  <title value="国籍：iso3166-part1-N"/>
+  <title value="02 国籍：iso3166-part1-N"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。&#xA;&#xA;コード体系URI：urn:iso:std:iso:3166-N&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：iso3166-part1-N 3digits numeric code&#xA;content=complete。再帰的に全階層を展開。 補充後249件。補正・補充した行は備考と原出典表示名を参照。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;不足コード・表示名の補正: https://unstats.un.org/unsd/methodology/m49/overview&#xA;ISO告示: https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/newsletter_v-9_aland_islands.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：国籍を表す際の国・地域コードとして採用。国籍未確認や無国籍を国コードで代用しない。 JP配布表の表示名連結等を国連公表表で補正し、欠けていたÅland IslandsのALA/248をISO・国連出典付きで補充。"/>
   <jurisdiction>
     <coding>

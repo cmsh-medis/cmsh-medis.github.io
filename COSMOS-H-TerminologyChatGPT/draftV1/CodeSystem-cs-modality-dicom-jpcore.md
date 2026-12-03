@@ -1,15 +1,15 @@
-# モダリティ区分：JP Core Radiology Modality（DICOM） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 87 モダリティ区分：JP Core Radiology Modality（DICOM） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **モダリティ区分：JP Core Radiology Modality（DICOM）**
+* **87 モダリティ区分：JP Core Radiology Modality（DICOM）**
 
-## CodeSystem: モダリティ区分：JP Core Radiology Modality（DICOM） (Experimental) 
+## CodeSystem: 87 モダリティ区分：JP Core Radiology Modality（DICOM） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHModalityDicomJpcoreCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHModalityDicomJpcoreCS |
 
  
 説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-modality-dicom-jpcore",
   "name" : "CosmosHModalityDicomJpcoreCS",
-  "title" : "モダリティ区分：JP Core Radiology Modality（DICOM）",
+  "title" : "87 モダリティ区分：JP Core Radiology Modality（DICOM）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。\n\nコード体系URI：http://dicom.nema.org/resources/ontology/DCM\n\n出典の版・時点：1.0.0\n\n収載範囲：JP Core Radiology Modality ValueSetの全明示コード\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DICOM全コードではなく、JP Core ValueSetが明示列挙するモダリティの全件。",
   "jurisdiction" : [{
     "coding" : [{

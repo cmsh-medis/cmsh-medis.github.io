@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-visit-status-fhir",
   "name" : "CosmosHVisitStatusFhirCS",
-  "title" : "来院状態：EncounterStatus",
+  "title" : "45 来院状態：EncounterStatus",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：来院から診療終了までのEncounter状態。\n\nコード体系URI：http://hl7.org/fhir/encounter-status\n\n出典の版・時点：4.0.1\n\n収載範囲：Current state of the encounter.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：来院から診療終了までのEncounter状態。",
   "jurisdiction" : [{
     "coding" : [{

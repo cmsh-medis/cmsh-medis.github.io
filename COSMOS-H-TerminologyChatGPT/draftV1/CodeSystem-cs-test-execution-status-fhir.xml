@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-execution-status-fhir"/>
   <name value="CosmosHTestExecutionStatusFhirCS"/>
-  <title value="検査実施状態：EventStatus"/>
+  <title value="63 検査実施状態：EventStatus"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：Procedure.status等で用いる実施状態。検査受付状態・結果確定状態とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/event-status&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Codes identifying the lifecycle stage of an event.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-event-status.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：Procedure.status等で用いる実施状態。検査受付状態・結果確定状態とは区別。"/>
   <jurisdiction>
     <coding>

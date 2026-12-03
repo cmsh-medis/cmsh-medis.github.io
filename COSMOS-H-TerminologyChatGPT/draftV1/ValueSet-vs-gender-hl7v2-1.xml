@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1"/>
   <name value="CosmosHGenderHl7v2VS1"/>
-  <title value="J-MIX性別区分表のM/F"/>
+  <title value="01 J-MIX性別区分表のM/F"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="https://www2.medis.or.jp/master/jmix/file/dset_t2.csv&#xA;J-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。"/>
   <jurisdiction>
     <coding>

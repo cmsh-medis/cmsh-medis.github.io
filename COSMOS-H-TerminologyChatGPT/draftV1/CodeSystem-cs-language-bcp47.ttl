@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHLanguageBcp47CS"] ;
-  fhir:CodeSystem.title [ fhir:value "使用言語：urn:ietf:bcp:47 Lanuage CodeSystem"] ;
+  fhir:CodeSystem.title [ fhir:value "03 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。\n\nコード体系URI：urn:ietf:bcp:47\n\n出典の版・時点：2.0.1\n\n収載範囲：urn:ietf:bcp:47 Lanuage CodeSystem\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会\n\n備考情報：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

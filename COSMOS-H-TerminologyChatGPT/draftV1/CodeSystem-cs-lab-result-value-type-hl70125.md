@@ -1,15 +1,15 @@
-# 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 70 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）**
+* **70 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）**
 
-## CodeSystem: 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載） (Experimental) 
+## CodeSystem: 70 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLabResultValueTypeHl70125CS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLabResultValueTypeHl70125CS |
 
  
 説明自由文：OBX-2用。HL7の全データ型一覧とは異なる。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-result-value-type-hl70125",
   "name" : "CosmosHLabResultValueTypeHl70125CS",
-  "title" : "検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）",
+  "title" : "70 検体検査結果値タイプ：HL7表0125 値型（SS-MIX2収載）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：OBX-2用。HL7の全データ型一覧とは異なる。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：SS-MIX2 Ver.1.2i\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.jami.jp/wp-content/uploads/2024/05/SS-MIX2-標準化ストレージ-仕様書-Ver.1.2i_コード表.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：OBX-2用。HL7の全データ型一覧とは異なる。",
   "jurisdiction" : [{
     "coding" : [{

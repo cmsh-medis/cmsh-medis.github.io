@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade"/>
   <name value="CosmosHCareGradeCS"/>
-  <title value="要介護度：要介護状態区分コード（035）"/>
+  <title value="11 要介護度：要介護状態区分コード（035）"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。&#xA;&#xA;コード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。&#xA;&#xA;出典の版・時点：2026-03-24&#xA;&#xA;収載範囲：出典の当該表全件&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d12bde7e-a950-493b-987c-0f8d4bbd1b6b/e3e34c7d/20260324_laws_notice_text_01.pdf&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。"/>
   <jurisdiction>
     <coding>

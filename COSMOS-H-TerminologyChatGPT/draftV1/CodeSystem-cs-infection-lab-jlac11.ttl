@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac11"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHInfectionLabJlac11CS"] ;
-  fhir:CodeSystem.title [ fhir:value "感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC11感染症検査項目セット"] ;
+  fhir:CodeSystem.title [ fhir:value "73 感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC11感染症検査項目セット"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：CLINS感染症セットの収載範囲。運用組織の公式コード表が配布された場合は公式版を優先。\n\nコード体系URI：http://jpfhir.jp/fhir/clins/CodeSystem/JLAC11/JP_CLINS_ObsLabResult_InfectionLabo_CS\n\n出典の版・時点：2026.11\n\n収載範囲：CLINS 電子カルテ共有サービス用 JLAC11感染症検査項目セット\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：（一社）日本医療情報学会. CC BY-ND 4.0\n\n備考情報：CLINS感染症セットの収載範囲。運用組織の公式コード表が配布された場合は公式版を優先。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

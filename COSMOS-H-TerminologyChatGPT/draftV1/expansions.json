@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "6463df34-3dfd-46dd-8d4b-705fa6943661",
+  "id" : "94902bdf-922d-458d-b304-53bacc59b3f1",
   "meta" : {
-    "lastUpdated" : "2026-12-02T15:35:00.092+09:00"
+    "lastUpdated" : "2026-12-03T15:20:59.585+09:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -16,10 +16,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1",
       "name" : "CosmosHAdmissionDischargeEventHl7v2VS1",
-      "title" : "入院・退院・取消のADTイベント",
+      "title" : "51 入院・退院・取消のADTイベント",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -27,8 +27,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:a3730874-a06e-410d-b508-fe28b27cd8d4",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:45ad0eba-992f-47bc-9c98-19eab9270de0",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -85,10 +85,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1",
       "name" : "CosmosHAdtMovementLeaveEventHl7v2VS1",
-      "title" : "入退院・病床移動・外泊のイベント",
+      "title" : "53 入退院・病床移動・外泊のイベント",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -96,8 +96,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:2f10c300-309a-489d-ada3-f0ee4152ca90",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:70221d34-ee21-4f96-b8fb-d2846e789a09",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -184,10 +184,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1",
       "name" : "CosmosHAlcoholTypeJfagyVS1",
-      "title" : "飲酒の種類（抽出案）",
+      "title" : "09 飲酒の種類（抽出案）",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -195,8 +195,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:db6c2090-7afa-4578-9c4a-971dd2061282",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:a4f13d1d-75e2-4071-93ff-5091fb2c0465",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -313,10 +313,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1",
       "name" : "CosmosHGenderHl7v2VS1",
-      "title" : "J-MIX性別区分表のM/F",
+      "title" : "01 J-MIX性別区分表のM/F",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -324,8 +324,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:89cd464d-ab1f-4393-8e4e-9b9998b7615a",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:ca59ff0d-b800-4ce4-b60c-7f17c3a779c3",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -372,10 +372,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1",
       "name" : "CosmosHImplantTypeJmdnVS1",
-      "title" : "インプラント関連名称（抽出案）",
+      "title" : "90 インプラント関連名称（抽出案）",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -383,8 +383,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:70e566e1-cb1d-4e7e-92d8-f3588d5f1ffa",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:a41b51dd-59a6-4388-8a83-c299f048e6c7",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 85,
         "offset" : 0,
         "parameter" : [{
@@ -846,10 +846,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-1",
       "name" : "CosmosHLabUnitsUcumVS1",
-      "title" : "UnitsOfTime",
+      "title" : "71 UnitsOfTime",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -857,8 +857,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:4f0d983f-344c-4d82-8a24-8a98c3dcf74c",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:3f27062a-ab6f-4032-927b-62ff64eae17f",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -930,10 +930,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-2",
       "name" : "CosmosHLabUnitsUcumVS2",
-      "title" : "Common UCUM Codes for Distance",
+      "title" : "71 Common UCUM Codes for Distance",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -941,8 +941,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:8f50a358-17a6-4f19-adbf-7ddb9a8bbe26",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:43db75ad-c335-405e-a416-3d5df4231bc6",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -1004,10 +1004,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-3",
       "name" : "CosmosHLabUnitsUcumVS3",
-      "title" : "Body Temperature Units",
+      "title" : "71 Body Temperature Units",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1015,8 +1015,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:6e34d543-0ba6-42c9-92f2-540d89c0b5ff",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:e64644ad-f599-4cd0-9149-eac289442413",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1063,10 +1063,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-4",
       "name" : "CosmosHLabUnitsUcumVS4",
-      "title" : "Body Length Units",
+      "title" : "71 Body Length Units",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1074,8 +1074,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:d3c31217-5abe-4d88-a7e7-3609ceb09171",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:5e8c7faa-3eb8-4375-b659-44a6860b689e",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1122,10 +1122,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-5",
       "name" : "CosmosHLabUnitsUcumVS5",
-      "title" : "Common UCUM Codes for Duration",
+      "title" : "71 Common UCUM Codes for Duration",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1133,8 +1133,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:0925391c-bfc5-46d8-a9e4-0284554425e2",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:5bc1499e-96e3-4e43-97e1-40c2e4aa6454",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -1211,10 +1211,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-6",
       "name" : "CosmosHLabUnitsUcumVS6",
-      "title" : "Common UCUM Codes for Age",
+      "title" : "71 Common UCUM Codes for Age",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1222,8 +1222,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:b8eca7b3-06f7-4808-9c62-a087f539913a",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:fca82aca-f797-453a-8582-d9f037ad1c6e",
+        "timestamp" : "2026-12-03T15:22:04+09:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -1290,10 +1290,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-7",
       "name" : "CosmosHLabUnitsUcumVS7",
-      "title" : "Body Weight Units",
+      "title" : "71 Body Weight Units",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1301,8 +1301,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:28a3e1c0-f69c-4b1e-806b-07f615978104",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:fa8cd32f-bc82-49ca-8b1e-3dc92f7501a6",
+        "timestamp" : "2026-12-03T15:22:05+09:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -1354,10 +1354,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-8",
       "name" : "CosmosHLabUnitsUcumVS8",
-      "title" : "Vital Signs Units",
+      "title" : "71 Vital Signs Units",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1365,8 +1365,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:b3ab9280-459a-46b4-bf9a-b566fcec04dd",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:ee94f8a3-58d7-47f2-9031-5c3ac3f71886",
+        "timestamp" : "2026-12-03T15:22:05+09:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -1463,10 +1463,10 @@
       },
       "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1",
       "name" : "CosmosHReceptionStatusFhirVS1",
-      "title" : "受付に関係する状態（抽出案）",
+      "title" : "46 受付に関係する状態（抽出案）",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-02T15:35:00+09:00",
+      "date" : "2026-12-03T15:20:59+09:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1474,8 +1474,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:23e3c053-7ebc-44d3-9588-36f14d5e8bf7",
-        "timestamp" : "2026-12-02T15:36:19+09:00",
+        "identifier" : "urn:uuid:8191c5f1-1f5f-4bf5-bdac-81380a873454",
+        "timestamp" : "2026-12-03T15:22:05+09:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{

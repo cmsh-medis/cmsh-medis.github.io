@@ -1,15 +1,15 @@
-# 入退院区分：v2 EVENT TYPE CODE - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 51 入退院区分：v2 EVENT TYPE CODE - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **入退院区分：v2 EVENT TYPE CODE**
+* **51 入退院区分：v2 EVENT TYPE CODE**
 
-## CodeSystem: 入退院区分：v2 EVENT TYPE CODE (Experimental) 
+## CodeSystem: 51 入退院区分：v2 EVENT TYPE CODE (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAdmissionDischargeEventHl7v2CS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAdmissionDischargeEventHl7v2CS |
 
  
 説明自由文：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。 
@@ -22,7 +22,7 @@
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [入院・退院・取消のADTイベント](ValueSet-vs-admission-discharge-event-hl7v2-1.md)
+* [51 入院・退院・取消のADTイベント](ValueSet-vs-admission-discharge-event-hl7v2-1.md)
 
 
 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2",
   "name" : "CosmosHAdmissionDischargeEventHl7v2CS",
-  "title" : "入退院区分：v2 EVENT TYPE CODE",
+  "title" : "51 入退院区分：v2 EVENT TYPE CODE",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：入退院の区分をADTイベントとして表現。イベントは永続的な患者状態と異なる。",
   "jurisdiction" : [{
     "coding" : [{

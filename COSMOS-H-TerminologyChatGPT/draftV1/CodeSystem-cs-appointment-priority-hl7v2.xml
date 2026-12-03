@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-appointment-priority-hl7v2"/>
   <name value="CosmosHAppointmentPriorityHl7v2CS"/>
-  <title value="予約優先度：v2 Visit priority code"/>
+  <title value="44 予約優先度：v2 Visit priority code"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：来院予約の優先区分にHL7 Visit Priorityを選定。FHIR Appointment.priorityの数値と自動同一視しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0217&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0217 ( Visit priority code)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0217/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：来院予約の優先区分にHL7 Visit Priorityを選定。FHIR Appointment.priorityの数値と自動同一視しない。"/>
   <jurisdiction>
     <coding>

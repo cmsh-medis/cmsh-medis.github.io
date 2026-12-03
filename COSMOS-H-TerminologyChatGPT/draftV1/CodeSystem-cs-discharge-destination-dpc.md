@@ -1,15 +1,15 @@
-# 退院先区分：DPC 退院先 - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 56 退院先区分：DPC 退院先 - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **退院先区分：DPC 退院先**
+* **56 退院先区分：DPC 退院先**
 
-## CodeSystem: 退院先区分：DPC 退院先 (Experimental) 
+## CodeSystem: 56 退院先区分：DPC 退院先 (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-dpc | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHDischargeDestinationDpcCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHDischargeDestinationDpcCS |
 
  
 説明自由文：DPC 退院先 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-destination-dpc",
   "name" : "CosmosHDischargeDestinationDpcCS",
-  "title" : "退院先区分：DPC 退院先",
+  "title" : "56 退院先区分：DPC 退院先",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：DPC 退院先\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026年度・2026-03-25版\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 03 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **使用言語：urn:ietf:bcp:47 Lanuage CodeSystem**
+* **03 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem**
 
-## CodeSystem: 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem (Experimental) 
+## CodeSystem: 03 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLanguageBcp47CS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLanguageBcp47CS |
 
  
 説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-language-bcp47",
   "name" : "CosmosHLanguageBcp47CS",
-  "title" : "使用言語：urn:ietf:bcp:47 Lanuage CodeSystem",
+  "title" : "03 使用言語：urn:ietf:bcp:47 Lanuage CodeSystem",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。\n\nコード体系URI：urn:ietf:bcp:47\n\n出典の版・時点：2.0.1\n\n収載範囲：urn:ietf:bcp:47 Lanuage CodeSystem\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会\n\n備考情報：JP公開コード表の57言語タグ。BCP47全生成可能タグを列挙するものではない。",
   "jurisdiction" : [{
     "coding" : [{

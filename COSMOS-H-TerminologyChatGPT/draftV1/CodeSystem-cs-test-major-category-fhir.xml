@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-major-category-fhir"/>
   <name value="CosmosHTestMajorCategoryFhirCS"/>
-  <title value="検査種別（大区分）：Observation Category Codes"/>
+  <title value="68 検査種別（大区分）：Observation Category Codes"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/observation-category&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：Observation Category codes.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-observation-category.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。"/>
   <jurisdiction>
     <coding>

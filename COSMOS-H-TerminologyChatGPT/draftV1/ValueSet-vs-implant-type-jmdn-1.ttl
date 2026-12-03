@@ -15,10 +15,10 @@
   ] ;
   fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1"] ;
   fhir:ValueSet.name [ fhir:value "CosmosHImplantTypeJmdnVS1"] ;
-  fhir:ValueSet.title [ fhir:value "インプラント関連名称（抽出案）"] ;
+  fhir:ValueSet.title [ fhir:value "90 インプラント関連名称（抽出案）"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:ValueSet.description [ fhir:value "https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi\nhttps://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip\n本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。"] ;
   fhir:ValueSet.jurisdiction [
      fhir:index 0 ;

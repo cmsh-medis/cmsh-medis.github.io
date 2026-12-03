@@ -7,8 +7,8 @@
   "status" : "draft",
   "package-id" : "cosmos-h.common.terminology",
   "ig-ver" : "0.1.0",
-  "date" : "Wed, 02 Dec, 2026 15:35:00 +0900",
-  "dateISO8601" : "2026-12-02T15:35:00+09:00",
+  "date" : "Thu, 03 Dec, 2026 15:20:59 +0900",
+  "dateISO8601" : "2026-12-03T15:20:59+09:00",
   "errs" : 32,
   "warnings" : 200,
   "hints" : 47,
@@ -17,5 +17,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 1969637304
+  "maxMemory" : 2222747568
 }

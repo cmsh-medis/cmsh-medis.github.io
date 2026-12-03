@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-fhir"/>
   <name value="CosmosHGenderFhirCS"/>
-  <title value="性別：AdministrativeGender"/>
+  <title value="01 性別：AdministrativeGender"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。&#xA;&#xA;コード体系URI：http://hl7.org/fhir/administrative-gender&#xA;&#xA;出典の版・時点：4.0.1&#xA;&#xA;収載範囲：The gender of a person used for administrative purposes.&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-administrative-gender.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：FHIR Patient.genderの4値。Administrative gender。性自認や生物学的性の別属性とは区別。"/>
   <jurisdiction>
     <coding>

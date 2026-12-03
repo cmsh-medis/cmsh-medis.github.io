@@ -1,15 +1,15 @@
-# Body Weight Units - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 71 Body Weight Units - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **Body Weight Units**
+* **71 Body Weight Units**
 
-## ValueSet: Body Weight Units (Experimental) 
+## ValueSet: 71 Body Weight Units (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-7 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLabUnitsUcumVS7 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLabUnitsUcumVS7 |
 
  
 https://hl7.org/fhir/R4/valueset-ucum-bodyweight.html HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-7",
   "name" : "CosmosHLabUnitsUcumVS7",
-  "title" : "Body Weight Units",
+  "title" : "71 Body Weight Units",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://hl7.org/fhir/R4/valueset-ucum-bodyweight.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
   "jurisdiction" : [{
     "coding" : [{

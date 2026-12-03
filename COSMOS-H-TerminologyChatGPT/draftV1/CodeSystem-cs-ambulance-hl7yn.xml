@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-ambulance-hl7yn"/>
   <name value="CosmosHAmbulanceHl7ynCS"/>
-  <title value="救急搬送有無：v2 Y/N Indicator"/>
+  <title value="49 救急搬送有無：v2 Y/N Indicator"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：救急搬送の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。&#xA;&#xA;コード体系URI：http://terminology.hl7.org/CodeSystem/v2-0136&#xA;&#xA;出典の版・時点：2.9&#xA;&#xA;収載範囲：FHIR Value set/code system definition for HL7 v2 table 0136 ( Y/N Indicator)&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0136/index.html&#xA;配布元: https://hl7.org/fhir/R4/definitions.json.zip&#xA;&#xA;権利表示・利用条件：引用先の公開条件・利用条件を参照。&#xA;&#xA;備考情報：救急搬送の有無。 値域はHL7表0136のY/N。未確認や不明をNに変換しない。"/>
   <jurisdiction>
     <coding>

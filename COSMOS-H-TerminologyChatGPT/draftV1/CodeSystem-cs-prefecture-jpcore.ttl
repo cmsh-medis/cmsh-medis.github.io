@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-prefecture-jpcore"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHPrefectureJpcoreCS"] ;
-  fhir:CodeSystem.title [ fhir:value "都道府県：JP Core PrefectureNumber CodeSystem"] ;
+  fhir:CodeSystem.title [ fhir:value "05 都道府県：JP Core PrefectureNumber CodeSystem"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：JP Core PrefectureNumber CodeSystem\n\nコード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/PrefectureNo-2digits\n\n出典の版・時点：1.1.1\n\n収載範囲：全国地方公共団体コードの都道府県コード（ISO 3166-2:JP）\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

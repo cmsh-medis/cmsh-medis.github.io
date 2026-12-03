@@ -1,15 +1,15 @@
-# 特定器材：特定器材マスター（レセプト電算処理） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 89 特定器材：特定器材マスター（レセプト電算処理） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **特定器材：特定器材マスター（レセプト電算処理）**
+* **89 特定器材：特定器材マスター（レセプト電算処理）**
 
-## CodeSystem: 特定器材：特定器材マスター（レセプト電算処理） (Experimental) 
+## CodeSystem: 89 特定器材：特定器材マスター（レセプト電算処理） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-specified-material-receipt | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHSpecifiedMaterialReceiptCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHSpecifiedMaterialReceiptCS |
 
  
 説明自由文：取得時点の全件ファイル。金額や有効期間は更新される。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-specified-material-receipt",
   "name" : "CosmosHSpecifiedMaterialReceiptCS",
-  "title" : "特定器材：特定器材マスター（レセプト電算処理）",
+  "title" : "89 特定器材：特定器材マスター（レセプト電算処理）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：取得時点の全件ファイル。金額や有効期間は更新される。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026-11-30取得\n\n収載範囲：ダウンロードした全レコード。\n\n引用ベースとなったマスタ出典名またはURL：https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/tFile\n仕様: https://shinryohoshu.mhlw.go.jp/shinryohoshu/file/spec/R08rec1.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：取得時点の全件ファイル。金額や有効期間は更新される。",
   "jurisdiction" : [{
     "coding" : [{

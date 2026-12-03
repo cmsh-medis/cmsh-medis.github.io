@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHAdtMovementLeaveEventHl7v2CS"] ;
-  fhir:CodeSystem.title [ fhir:value "入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE"] ;
+  fhir:CodeSystem.title [ fhir:value "53 入院・病床移動・外泊・退院ステータス：v2 EVENT TYPE CODE"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0003\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0003 ( EVENT TYPE CODE)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0003/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：入院・転棟・外泊・退院をADTイベントとして表現。イベントとステータスは別属性として管理。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

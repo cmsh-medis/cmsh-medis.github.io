@@ -1,15 +1,15 @@
-# 診療受付状態：AppointmentStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 46 診療受付状態：AppointmentStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **診療受付状態：AppointmentStatus**
+* **46 診療受付状態：AppointmentStatus**
 
-## CodeSystem: 診療受付状態：AppointmentStatus (Experimental) 
+## CodeSystem: 46 診療受付状態：AppointmentStatus (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHReceptionStatusFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHReceptionStatusFhirCS |
 
  
 説明自由文：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。 
@@ -22,7 +22,7 @@
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [受付に関係する状態（抽出案）](ValueSet-vs-reception-status-fhir-1.md)
+* [46 受付に関係する状態（抽出案）](ValueSet-vs-reception-status-fhir-1.md)
 
 
 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir",
   "name" : "CosmosHReceptionStatusFhirCS",
-  "title" : "診療受付状態：AppointmentStatus",
+  "title" : "46 診療受付状態：AppointmentStatus",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。\n\nコード体系URI：http://hl7.org/fhir/appointmentstatus\n\n出典の版・時点：4.0.1\n\n収載範囲：The free/busy status of an appointment.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-appointmentstatus.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：診療受付を含む予約状態。受付済みはchecked-in、到着はarrived。独自の受付進捗とは区別。",
   "jurisdiction" : [{
     "coding" : [{

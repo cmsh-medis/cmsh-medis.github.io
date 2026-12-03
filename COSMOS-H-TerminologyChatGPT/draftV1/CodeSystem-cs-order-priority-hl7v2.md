@@ -1,15 +1,15 @@
-# オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735]) - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 59 オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735]) - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])**
+* **59 オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])**
 
-## CodeSystem: オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735]) (Experimental) 
+## CodeSystem: 59 オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735]) (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHOrderPriorityHl7v2CS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHOrderPriorityHl7v2CS |
 
  
 説明自由文：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735]) 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-priority-hl7v2",
   "name" : "CosmosHOrderPriorityHl7v2CS",
-  "title" : "オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])",
+  "title" : "59 オーダ優先度：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：v2 PRIORITY (COMPONENT 6 QTY/TIMING[735])\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0027\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0027 ( PRIORITY (COMPONENT 6 QTY/TIMING[735]))\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0027/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

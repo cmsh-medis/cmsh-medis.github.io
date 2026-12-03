@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-grade"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHCareGradeCS"] ;
-  fhir:CodeSystem.title [ fhir:value "要介護度：要介護状態区分コード（035）"] ;
+  fhir:CodeSystem.title [ fhir:value "11 要介護度：要介護状態区分コード（035）"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026-03-24\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d12bde7e-a950-493b-987c-0f8d4bbd1b6b/e3e34c7d/20260324_laws_notice_text_01.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：介護保険標準仕様のコードID035。状態コードを含み、すべてが介護度ではない。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

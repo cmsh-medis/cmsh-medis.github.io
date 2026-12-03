@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-scheduling-filler-status-hl7v2",
   "name" : "CosmosHSchedulingFillerStatusHl7v2CS",
-  "title" : "スケジューリング・事前準備状態：v2 Filler Status Codes",
+  "title" : "61 スケジューリング・事前準備状態：v2 Filler Status Codes",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0278\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0278 ( Filler Status Codes)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0278/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：スケジューリングのFiller Status。検査ごとの食止め・前処置の状態は含まない。",
   "jurisdiction" : [{
     "coding" : [{

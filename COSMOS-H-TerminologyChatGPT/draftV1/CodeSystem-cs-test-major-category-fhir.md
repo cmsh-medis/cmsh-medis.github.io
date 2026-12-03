@@ -1,15 +1,15 @@
-# 検査種別（大区分）：Observation Category Codes - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 68 検査種別（大区分）：Observation Category Codes - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **検査種別（大区分）：Observation Category Codes**
+* **68 検査種別（大区分）：Observation Category Codes**
 
-## CodeSystem: 検査種別（大区分）：Observation Category Codes (Experimental) 
+## CodeSystem: 68 検査種別（大区分）：Observation Category Codes (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-major-category-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHTestMajorCategoryFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHTestMajorCategoryFhirCS |
 
  
 説明自由文：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-test-major-category-fhir",
   "name" : "CosmosHTestMajorCategoryFhirCS",
-  "title" : "検査種別（大区分）：Observation Category Codes",
+  "title" : "68 検査種別（大区分）：Observation Category Codes",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/observation-category\n\n出典の版・時点：4.0.1\n\n収載範囲：Observation Category codes.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-observation-category.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：検査を含むObservation大分類。検体検査はlaboratory、画像はimaging。検査以外のカテゴリもベースには含む。",
   "jurisdiction" : [{
     "coding" : [{

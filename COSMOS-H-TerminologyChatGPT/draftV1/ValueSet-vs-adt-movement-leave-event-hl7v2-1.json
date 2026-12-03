@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1",
   "name" : "CosmosHAdtMovementLeaveEventHl7v2VS1",
-  "title" : "入退院・病床移動・外泊のイベント",
+  "title" : "53 入退院・病床移動・外泊のイベント",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。",
   "jurisdiction" : [{
     "coding" : [{

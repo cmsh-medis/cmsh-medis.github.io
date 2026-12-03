@@ -15,10 +15,10 @@
   ] ;
   fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1"] ;
   fhir:ValueSet.name [ fhir:value "CosmosHAlcoholTypeJfagyVS1"] ;
-  fhir:ValueSet.title [ fhir:value "飲酒の種類（抽出案）"] ;
+  fhir:ValueSet.title [ fhir:value "09 飲酒の種類（抽出案）"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:ValueSet.description [ fhir:value "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。"] ;
   fhir:ValueSet.jurisdiction [
      fhir:index 0 ;

@@ -1,15 +1,15 @@
-# 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 74 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **目的菌種：JP Core Microbiology InfectiousAgent CodeSystem**
+* **74 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem**
 
-## CodeSystem: 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem (Experimental) 
+## CodeSystem: 74 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHTargetMicroorganismJpcoreCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHTargetMicroorganismJpcoreCS |
 
  
 説明自由文：JP Core Microbiology InfectiousAgent CodeSystem 
@@ -37,10 +37,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore",
   "name" : "CosmosHTargetMicroorganismJpcoreCS",
-  "title" : "目的菌種：JP Core Microbiology InfectiousAgent CodeSystem",
+  "title" : "74 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：JP Core Microbiology InfectiousAgent CodeSystem\n\nコード体系URI：urn:oid:1.2.392.100495.10.3.100.5.27.6.1\n\n出典の版・時点：1.1.1\n\n収載範囲：微生物学的検査感染性物質コード  \n本コードは厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)で作成されているマスタを編集・加工して利用している\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG  \n厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

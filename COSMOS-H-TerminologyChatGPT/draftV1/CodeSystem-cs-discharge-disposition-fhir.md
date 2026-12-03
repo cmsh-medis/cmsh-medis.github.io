@@ -1,15 +1,15 @@
-# 退院時転帰（退院理由）：Discharge disposition - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 23 退院時転帰（退院理由）：Discharge disposition - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **退院時転帰（退院理由）：Discharge disposition**
+* **23 退院時転帰（退院理由）：Discharge disposition**
 
-## CodeSystem: 退院時転帰（退院理由）：Discharge disposition (Experimental) 
+## CodeSystem: 23 退院時転帰（退院理由）：Discharge disposition (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-disposition-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHDischargeDispositionFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHDischargeDispositionFhirCS |
 
  
 説明自由文：退院理由・退院先を含むFHIR退院区分。病名転帰とは別。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-discharge-disposition-fhir",
   "name" : "CosmosHDischargeDispositionFhirCS",
-  "title" : "退院時転帰（退院理由）：Discharge disposition",
+  "title" : "23 退院時転帰（退院理由）：Discharge disposition",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：退院理由・退院先を含むFHIR退院区分。病名転帰とは別。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition\n\n出典の版・時点：4.0.1\n\n収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-discharge-disposition.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：退院理由・退院先を含むFHIR退院区分。病名転帰とは別。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# 診療科：JP Core Department SS-MIX CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 39 診療科：JP Core Department SS-MIX CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **診療科：JP Core Department SS-MIX CodeSystem**
+* **39 診療科：JP Core Department SS-MIX CodeSystem**
 
-## CodeSystem: 診療科：JP Core Department SS-MIX CodeSystem (Experimental) 
+## CodeSystem: 39 診療科：JP Core Department SS-MIX CodeSystem (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-ssmix | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHClinicalSpecialtySsmixCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHClinicalSpecialtySsmixCS |
 
  
 説明自由文：JP Core Department SS-MIX CodeSystem 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-ssmix",
   "name" : "CosmosHClinicalSpecialtySsmixCS",
-  "title" : "診療科：JP Core Department SS-MIX CodeSystem",
+  "title" : "39 診療科：JP Core Department SS-MIX CodeSystem",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：JP Core Department SS-MIX CodeSystem\n\nコード体系URI：http://jami.jp/SS-MIX2/CodeSystem/ClinicalDepartment\n\n出典の版・時点：1.1.1\n\n収載範囲：SS-MIX統一診療科コード\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright Japan Association of Medical Informatics (JAMI)  一般社団法人日本医療情報学会\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

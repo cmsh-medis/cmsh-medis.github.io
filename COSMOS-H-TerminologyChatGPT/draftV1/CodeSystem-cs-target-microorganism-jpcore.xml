@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-target-microorganism-jpcore"/>
   <name value="CosmosHTargetMicroorganismJpcoreCS"/>
-  <title value="目的菌種：JP Core Microbiology InfectiousAgent CodeSystem"/>
+  <title value="74 目的菌種：JP Core Microbiology InfectiousAgent CodeSystem"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="説明自由文：JP Core Microbiology InfectiousAgent CodeSystem&#xA;&#xA;コード体系URI：urn:oid:1.2.392.100495.10.3.100.5.27.6.1&#xA;&#xA;出典の版・時点：1.1.1&#xA;&#xA;収載範囲：微生物学的検査感染性物質コード  &#xA;本コードは厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)で作成されているマスタを編集・加工して利用している&#xA;content=complete。再帰的に全階層を展開。&#xA;&#xA;引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;&#xA;権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG  &#xA;厚生労働省院内感染対策サーベイランス事業(https://janis.mhlw.go.jp/)&#xA;&#xA;備考情報：原出典のコード・表示名を保持。"/>
   <jurisdiction>
     <coding>

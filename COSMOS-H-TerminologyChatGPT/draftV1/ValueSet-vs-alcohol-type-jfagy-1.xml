@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1"/>
   <name value="CosmosHAlcoholTypeJfagyVS1"/>
-  <title value="飲酒の種類（抽出案）"/>
+  <title value="09 飲酒の種類（抽出案）"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz&#xA;表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/&#xA;本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。"/>
   <jurisdiction>
     <coding>

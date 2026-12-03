@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1"/>
   <name value="CosmosHReceptionStatusFhirVS1"/>
-  <title value="受付に関係する状態（抽出案）"/>
+  <title value="46 受付に関係する状態（抽出案）"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="https://hl7.org/fhir/R4/codesystem-appointmentstatus.html&#xA;本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。"/>
   <jurisdiction>
     <coding>

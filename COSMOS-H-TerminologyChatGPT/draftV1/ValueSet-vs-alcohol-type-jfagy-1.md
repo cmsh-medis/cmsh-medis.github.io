@@ -1,15 +1,15 @@
-# 飲酒の種類（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 09 飲酒の種類（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **飲酒の種類（抽出案）**
+* **09 飲酒の種類（抽出案）**
 
-## ValueSet: 飲酒の種類（抽出案） (Experimental) 
+## ValueSet: 09 飲酒の種類（抽出案） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAlcoholTypeJfagyVS1 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAlcoholTypeJfagyVS1 |
 
  
 https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz 表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/ 本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1",
   "name" : "CosmosHAlcoholTypeJfagyVS1",
-  "title" : "飲酒の種類（抽出案）",
+  "title" : "09 飲酒の種類（抽出案）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。",
   "jurisdiction" : [{
     "coding" : [{

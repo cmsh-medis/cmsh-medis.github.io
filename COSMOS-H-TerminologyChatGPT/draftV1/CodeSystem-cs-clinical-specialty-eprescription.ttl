@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-clinical-specialty-eprescription"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHClinicalSpecialtyEprescriptionCS"] ;
-  fhir:CodeSystem.title [ fhir:value "診療科：MHLW 厚労省電子処方CDA規格別表10 診療科コード"] ;
+  fhir:CodeSystem.title [ fhir:value "39 診療科：MHLW 厚労省電子処方CDA規格別表10 診療科コード"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：MHLW 厚労省電子処方CDA規格別表10 診療科コード\n\nコード体系URI：http://jpfhir.jp/fhir/core/mhlw/CodeSystem/MedicationRequestDepartment\n\n出典の版・時点：1.1.1\n\n収載範囲：厚労省電子処方CDA規格別表10 診療科コード\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

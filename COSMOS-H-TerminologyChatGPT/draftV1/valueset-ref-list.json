@@ -4,7 +4,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHAdmissionDischargeEventHl7v2VS1",
-    "title" : "入院・退院・取消のADTイベント",
+    "title" : "51 入院・退院・取消のADTイベント",
     "description" : "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-discharge-event-hl7v2"]
   },
@@ -13,7 +13,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHAdtMovementLeaveEventHl7v2VS1",
-    "title" : "入退院・病床移動・外泊のイベント",
+    "title" : "53 入退院・病床移動・外泊のイベント",
     "description" : "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-adt-movement-leave-event-hl7v2"]
   },
@@ -22,7 +22,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHAlcoholTypeJfagyVS1",
-    "title" : "飲酒の種類（抽出案）",
+    "title" : "09 飲酒の種類（抽出案）",
     "description" : "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy"]
   },
@@ -31,7 +31,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHGenderHl7v2VS1",
-    "title" : "J-MIX性別区分表のM/F",
+    "title" : "01 J-MIX性別区分表のM/F",
     "description" : "https://www2.medis.or.jp/master/jmix/file/dset_t2.csv\nJ-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-hl7v2"]
   },
@@ -40,7 +40,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHImplantTypeJmdnVS1",
-    "title" : "インプラント関連名称（抽出案）",
+    "title" : "90 インプラント関連名称（抽出案）",
     "description" : "https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi\nhttps://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip\n本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-type-jmdn"]
   },
@@ -49,7 +49,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS1",
-    "title" : "UnitsOfTime",
+    "title" : "71 UnitsOfTime",
     "description" : "https://hl7.org/fhir/R4/valueset-units-of-time.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -58,7 +58,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS2",
-    "title" : "Common UCUM Codes for Distance",
+    "title" : "71 Common UCUM Codes for Distance",
     "description" : "https://hl7.org/fhir/R4/valueset-distance-units.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -67,7 +67,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS3",
-    "title" : "Body Temperature Units",
+    "title" : "71 Body Temperature Units",
     "description" : "https://hl7.org/fhir/R4/valueset-ucum-bodytemp.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -76,7 +76,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS4",
-    "title" : "Body Length Units",
+    "title" : "71 Body Length Units",
     "description" : "https://hl7.org/fhir/R4/valueset-ucum-bodylength.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -85,7 +85,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS5",
-    "title" : "Common UCUM Codes for Duration",
+    "title" : "71 Common UCUM Codes for Duration",
     "description" : "https://hl7.org/fhir/R4/valueset-duration-units.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -94,7 +94,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS6",
-    "title" : "Common UCUM Codes for Age",
+    "title" : "71 Common UCUM Codes for Age",
     "description" : "https://hl7.org/fhir/R4/valueset-age-units.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -103,7 +103,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS7",
-    "title" : "Body Weight Units",
+    "title" : "71 Body Weight Units",
     "description" : "https://hl7.org/fhir/R4/valueset-ucum-bodyweight.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -112,7 +112,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHLabUnitsUcumVS8",
-    "title" : "Vital Signs Units",
+    "title" : "71 Vital Signs Units",
     "description" : "https://hl7.org/fhir/R4/valueset-ucum-vitals-common.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum"]
   },
@@ -121,7 +121,7 @@
     "version" : null,
     "status" : "draft",
     "name" : "CosmosHReceptionStatusFhirVS1",
-    "title" : "受付に関係する状態（抽出案）",
+    "title" : "46 受付に関係する状態（抽出案）",
     "description" : "https://hl7.org/fhir/R4/codesystem-appointmentstatus.html\n本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。",
     "systems" : ["https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-reception-status-fhir"]
   }]

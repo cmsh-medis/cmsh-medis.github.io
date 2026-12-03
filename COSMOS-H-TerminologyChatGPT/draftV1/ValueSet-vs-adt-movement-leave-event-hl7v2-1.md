@@ -1,15 +1,15 @@
-# 入退院・病床移動・外泊のイベント - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 53 入退院・病床移動・外泊のイベント - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **入退院・病床移動・外泊のイベント**
+* **53 入退院・病床移動・外泊のイベント**
 
-## ValueSet: 入退院・病床移動・外泊のイベント (Experimental) 
+## ValueSet: 53 入退院・病床移動・外泊のイベント (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAdtMovementLeaveEventHl7v2VS1 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAdtMovementLeaveEventHl7v2VS1 |
 
  
 https://hl7.org/fhir/R4/v2/0003/index.html 本成果物の業務用途別抽出案。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-adt-movement-leave-event-hl7v2-1",
   "name" : "CosmosHAdtMovementLeaveEventHl7v2VS1",
-  "title" : "入退院・病床移動・外泊のイベント",
+  "title" : "53 入退院・病床移動・外泊のイベント",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# J-MIX性別区分表のM/F - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 01 J-MIX性別区分表のM/F - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **J-MIX性別区分表のM/F**
+* **01 J-MIX性別区分表のM/F**
 
-## ValueSet: J-MIX性別区分表のM/F (Experimental) 
+## ValueSet: 01 J-MIX性別区分表のM/F (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHGenderHl7v2VS1 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHGenderHl7v2VS1 |
 
  
 https://www2.medis.or.jp/master/jmix/file/dset_t2.csv J-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1",
   "name" : "CosmosHGenderHl7v2VS1",
-  "title" : "J-MIX性別区分表のM/F",
+  "title" : "01 J-MIX性別区分表のM/F",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://www2.medis.or.jp/master/jmix/file/dset_t2.csv\nJ-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。",
   "jurisdiction" : [{
     "coding" : [{

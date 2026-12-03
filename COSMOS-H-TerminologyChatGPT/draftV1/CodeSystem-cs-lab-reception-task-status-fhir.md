@@ -1,15 +1,15 @@
-# 検査受付状態：TaskStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 62 検査受付状態：TaskStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **検査受付状態：TaskStatus**
+* **62 検査受付状態：TaskStatus**
 
-## CodeSystem: 検査受付状態：TaskStatus (Experimental) 
+## CodeSystem: 62 検査受付状態：TaskStatus (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-reception-task-status-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLabReceptionTaskStatusFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLabReceptionTaskStatusFhirCS |
 
  
 説明自由文：検査受付業務をTaskとして管理する場合の受付・受諾・却下・準備完了・実行状態。受領済みはreceived、受諾済みはaccepted。検体の品質状態は別属性。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-reception-task-status-fhir",
   "name" : "CosmosHLabReceptionTaskStatusFhirCS",
-  "title" : "検査受付状態：TaskStatus",
+  "title" : "62 検査受付状態：TaskStatus",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：検査受付業務をTaskとして管理する場合の受付・受諾・却下・準備完了・実行状態。受領済みはreceived、受諾済みはaccepted。検体の品質状態は別属性。\n\nコード体系URI：http://hl7.org/fhir/task-status\n\n出典の版・時点：4.0.1\n\n収載範囲：The current status of the task.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-task-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：検査受付業務をTaskとして管理する場合の受付・受諾・却下・準備完了・実行状態。受領済みはreceived、受諾済みはaccepted。検体の品質状態は別属性。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# 本人との続柄：v2 Relationship - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 06 本人との続柄：v2 Relationship - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **本人との続柄：v2 Relationship**
+* **06 本人との続柄：v2 Relationship**
 
-## CodeSystem: 本人との続柄：v2 Relationship (Experimental) 
+## CodeSystem: 06 本人との続柄：v2 Relationship (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHRelationshipHl7v2CS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHRelationshipHl7v2CS |
 
  
 説明自由文：v2 Relationship 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-relationship-hl7v2",
   "name" : "CosmosHRelationshipHl7v2CS",
-  "title" : "本人との続柄：v2 Relationship",
+  "title" : "06 本人との続柄：v2 Relationship",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：v2 Relationship\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0063\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0063 ( Relationship)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0063/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

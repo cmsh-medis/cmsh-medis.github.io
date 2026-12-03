@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-alcohol-type-jfagy-1",
   "name" : "CosmosHAlcoholTypeJfagyVS1",
-  "title" : "飲酒の種類（抽出案）",
+  "title" : "09 飲酒の種類（抽出案）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n本成果物の抽出案。酒類分類から分類親のアルコール飲料、エチルアルコール、みりんを除いた16コード。公式飲酒調査ValueSetではない。",
   "jurisdiction" : [{
     "coding" : [{

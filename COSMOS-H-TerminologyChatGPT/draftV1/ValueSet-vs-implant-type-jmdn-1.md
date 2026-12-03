@@ -1,15 +1,15 @@
-# インプラント関連名称（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 90 インプラント関連名称（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **インプラント関連名称（抽出案）**
+* **90 インプラント関連名称（抽出案）**
 
-## ValueSet: インプラント関連名称（抽出案） (Experimental) 
+## ValueSet: 90 インプラント関連名称（抽出案） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHImplantTypeJmdnVS1 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHImplantTypeJmdnVS1 |
 
  
 https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi https://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip 本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-implant-type-jmdn-1",
   "name" : "CosmosHImplantTypeJmdnVS1",
-  "title" : "インプラント関連名称（抽出案）",
+  "title" : "90 インプラント関連名称（抽出案）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://www.std.pmda.go.jp/scripts/stdDB/conf/stdDB_confjmdn.cgi\nhttps://www.std.pmda.go.jp/stdDB/Data/InfData/Infetc/JMDN.zip\n本成果物で作成した名称による抽出案。名称中の植込・埋込・インプラント・人工関節・人工骨・人工弁を抽出。公式インプラントValueSetではなく、適用漏れ・周辺機器混入の確認が必要。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# 受付に関係する状態（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 46 受付に関係する状態（抽出案） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **受付に関係する状態（抽出案）**
+* **46 受付に関係する状態（抽出案）**
 
-## ValueSet: 受付に関係する状態（抽出案） (Experimental) 
+## ValueSet: 46 受付に関係する状態（抽出案） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1 | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHReceptionStatusFhirVS1 |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHReceptionStatusFhirVS1 |
 
  
 https://hl7.org/fhir/R4/codesystem-appointmentstatus.html 本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。 
@@ -48,10 +48,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-reception-status-fhir-1",
   "name" : "CosmosHReceptionStatusFhirVS1",
-  "title" : "受付に関係する状態（抽出案）",
+  "title" : "46 受付に関係する状態（抽出案）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://hl7.org/fhir/R4/codesystem-appointmentstatus.html\n本成果物で作成した受付用抽出案。標準ValueSetとして公開された集合ではない。",
   "jurisdiction" : [{
     "coding" : [{

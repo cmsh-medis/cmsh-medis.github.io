@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-infection-lab-jlac10",
   "name" : "CosmosHInfectionLabJlac10CS",
-  "title" : "感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC10感染症検査項目セット",
+  "title" : "73 感染症検査項目：CLINS 電子カルテ共有サービス用:JLAC10感染症検査項目セット",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：CLINS感染症セットの収載範囲。日本の感染症検査項目すべてを網羅するものではない。\n\nコード体系URI：http://jpfhir.jp/fhir/clins/CodeSystem/JLAC10/JP_CLINS_ObsLabResult_InfectionLabo_CS\n\n出典の版・時点：2026.11\n\n収載範囲：CLINS 電子カルテ共有サービス用 JLAC10感染症検査項目セット\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：（一社）日本医療情報学会. CC BY-ND 4.0\n\n備考情報：CLINS感染症セットの収載範囲。日本の感染症検査項目すべてを網羅するものではない。",
   "jurisdiction" : [{
     "coding" : [{

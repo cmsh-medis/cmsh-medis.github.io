@@ -1,15 +1,15 @@
-# 退院後の診療移行先区分：Discharge disposition - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 55 退院後の診療移行先区分：Discharge disposition - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **退院後の診療移行先区分：Discharge disposition**
+* **55 退院後の診療移行先区分：Discharge disposition**
 
-## CodeSystem: 退院後の診療移行先区分：Discharge disposition (Experimental) 
+## CodeSystem: 55 退院後の診療移行先区分：Discharge disposition (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHCareTransitionDestinationFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHCareTransitionDestinationFhirCS |
 
  
 説明自由文：退院後の継続診療・療養移行先区分。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-care-transition-destination-fhir",
   "name" : "CosmosHCareTransitionDestinationFhirCS",
-  "title" : "退院後の診療移行先区分：Discharge disposition",
+  "title" : "55 退院後の診療移行先区分：Discharge disposition",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：退院後の継続診療・療養移行先区分。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/discharge-disposition\n\n出典の版・時点：1.0.1\n\n収載範囲：This value set defines a set of codes that can be used to where the patient left the hospital.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://terminology.hl7.org/CodeSystem-discharge-disposition.html\n配布元: https://terminology.hl7.org/package.tgz\n\n権利表示・利用条件：This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license\n\n備考情報：退院後の継続診療・療養移行先区分。",
   "jurisdiction" : [{
     "coding" : [{

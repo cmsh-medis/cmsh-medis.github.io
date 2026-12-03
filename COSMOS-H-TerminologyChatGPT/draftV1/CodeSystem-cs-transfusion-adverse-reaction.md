@@ -1,15 +1,15 @@
-# 輸血副作用：v2 Transfusion Adverse Reaction - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 33 輸血副作用：v2 Transfusion Adverse Reaction - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **輸血副作用：v2 Transfusion Adverse Reaction**
+* **33 輸血副作用：v2 Transfusion Adverse Reaction**
 
-## CodeSystem: 輸血副作用：v2 Transfusion Adverse Reaction (Experimental) 
+## CodeSystem: 33 輸血副作用：v2 Transfusion Adverse Reaction (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHTransfusionAdverseReactionCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHTransfusionAdverseReactionCS |
 
  
 説明自由文：v2 Transfusion Adverse Reaction 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-transfusion-adverse-reaction",
   "name" : "CosmosHTransfusionAdverseReactionCS",
-  "title" : "輸血副作用：v2 Transfusion Adverse Reaction",
+  "title" : "33 輸血副作用：v2 Transfusion Adverse Reaction",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：v2 Transfusion Adverse Reaction\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0514\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0514 ( Transfusion Adverse Reaction)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0514/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：原出典のコード・表示名を保持。",
   "jurisdiction" : [{
     "coding" : [{

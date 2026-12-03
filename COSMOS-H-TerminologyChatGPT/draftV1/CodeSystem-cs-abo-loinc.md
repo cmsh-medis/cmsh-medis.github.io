@@ -1,15 +1,15 @@
-# ABO血液型：ABO血液型（LOINC LL2419-1） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 29 ABO血液型：ABO血液型（LOINC LL2419-1） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **ABO血液型：ABO血液型（LOINC LL2419-1）**
+* **29 ABO血液型：ABO血液型（LOINC LL2419-1）**
 
-## CodeSystem: ABO血液型：ABO血液型（LOINC LL2419-1） (Experimental) 
+## CodeSystem: 29 ABO血液型：ABO血液型（LOINC LL2419-1） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAboLoincCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAboLoincCS |
 
  
 説明自由文：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-abo-loinc",
   "name" : "CosmosHAboLoincCS",
-  "title" : "ABO血液型：ABO血液型（LOINC LL2419-1）",
+  "title" : "29 ABO血液型：ABO血液型（LOINC LL2419-1）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。\n\nコード体系URI：http://loinc.org\n\n出典の版・時点：LOINC 2.81\n\n収載範囲：回答リストLL2419-1全4値\n\n引用ベースとなったマスタ出典名またはURL：https://loinc.org/LL2419-1/\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：LOINC全体ではなく当該回答リストの全4概念を採用。https://loinc.org/license を参照。",
   "jurisdiction" : [{
     "coding" : [{

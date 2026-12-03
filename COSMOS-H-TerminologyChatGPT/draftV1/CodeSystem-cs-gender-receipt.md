@@ -1,15 +1,15 @@
-# 性別：診療報酬請求 性別 - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 01 性別：診療報酬請求 性別 - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **性別：診療報酬請求 性別**
+* **01 性別：診療報酬請求 性別**
 
-## CodeSystem: 性別：診療報酬請求 性別 (Experimental) 
+## CodeSystem: 01 性別：診療報酬請求 性別 (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-receipt | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHGenderReceiptCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHGenderReceiptCS |
 
  
 説明自由文：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-receipt",
   "name" : "CosmosHGenderReceiptCS",
-  "title" : "性別：診療報酬請求 性別",
+  "title" : "01 性別：診療報酬請求 性別",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：公開配布物に記載の版。取得日2026-11-30。\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/web/t_doc?dataId=00tb0188&dataType=1&pageNo=1\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。",
   "jurisdiction" : [{
     "coding" : [{

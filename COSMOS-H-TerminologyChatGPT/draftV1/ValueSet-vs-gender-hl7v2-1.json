@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-gender-hl7v2-1",
   "name" : "CosmosHGenderHl7v2VS1",
-  "title" : "J-MIX性別区分表のM/F",
+  "title" : "01 J-MIX性別区分表のM/F",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://www2.medis.or.jp/master/jmix/file/dset_t2.csv\nJ-MIX T0001のM/FとHL7表0001の同コード・同性別を照合した共通部分。コード変換は行っていない。",
   "jurisdiction" : [{
     "coding" : [{

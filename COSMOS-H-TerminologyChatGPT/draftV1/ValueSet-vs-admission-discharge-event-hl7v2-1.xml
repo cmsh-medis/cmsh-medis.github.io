@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1"/>
   <name value="CosmosHAdmissionDischargeEventHl7v2VS1"/>
-  <title value="入院・退院・取消のADTイベント"/>
+  <title value="51 入院・退院・取消のADTイベント"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="https://hl7.org/fhir/R4/v2/0003/index.html&#xA;本成果物の業務用途別抽出案。"/>
   <jurisdiction>
     <coding>

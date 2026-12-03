@@ -1,15 +1,15 @@
-# 喫煙歴：US Core Smoking Status - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 07 喫煙歴：US Core Smoking Status - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **喫煙歴：US Core Smoking Status**
+* **07 喫煙歴：US Core Smoking Status**
 
-## CodeSystem: 喫煙歴：US Core Smoking Status (Experimental) 
+## CodeSystem: 07 喫煙歴：US Core Smoking Status (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHSmokingSnomedUscoreCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHSmokingSnomedUscoreCS |
 
  
 説明自由文：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-smoking-snomed-uscore",
   "name" : "CosmosHSmokingSnomedUscoreCS",
-  "title" : "喫煙歴：US Core Smoking Status",
+  "title" : "07 喫煙歴：US Core Smoking Status",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。\n\nコード体系URI：http://snomed.info/sct\n\n出典の版・時点：US Core 3.1.1\n\n収載範囲：公開ValueSetの明示列挙コンセプト全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.hl7.org/fhir/us/core/STU3.1.1/ValueSet-us-core-observation-smokingstatus.html\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：SNOMED CT全体ではなく、公開ValueSetの収載範囲をベースとして転記。SNOMED CTの利用条件は出典参照。",
   "jurisdiction" : [{
     "coding" : [{

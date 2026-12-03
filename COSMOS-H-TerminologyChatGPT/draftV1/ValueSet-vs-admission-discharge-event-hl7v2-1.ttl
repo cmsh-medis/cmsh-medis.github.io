@@ -15,10 +15,10 @@
   ] ;
   fhir:ValueSet.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-admission-discharge-event-hl7v2-1"] ;
   fhir:ValueSet.name [ fhir:value "CosmosHAdmissionDischargeEventHl7v2VS1"] ;
-  fhir:ValueSet.title [ fhir:value "入院・退院・取消のADTイベント"] ;
+  fhir:ValueSet.title [ fhir:value "51 入院・退院・取消のADTイベント"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:ValueSet.description [ fhir:value "https://hl7.org/fhir/R4/v2/0003/index.html\n本成果物の業務用途別抽出案。"] ;
   fhir:ValueSet.jurisdiction [
      fhir:index 0 ;

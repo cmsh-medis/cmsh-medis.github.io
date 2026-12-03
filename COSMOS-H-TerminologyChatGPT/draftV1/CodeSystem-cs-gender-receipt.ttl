@@ -15,10 +15,10 @@
   ] ;
   fhir:CodeSystem.url [ fhir:value "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-gender-receipt"] ;
   fhir:CodeSystem.name [ fhir:value "CosmosHGenderReceiptCS"] ;
-  fhir:CodeSystem.title [ fhir:value "性別：診療報酬請求 性別"] ;
+  fhir:CodeSystem.title [ fhir:value "01 性別：診療報酬請求 性別"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T15:35:00+09:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-03T15:20:59+09:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "説明自由文：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：公開配布物に記載の版。取得日2026-11-30。\n\n収載範囲：出典の当該表全件\n\n引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/web/t_doc?dataId=00tb0188&dataType=1&pageNo=1\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：請求上の性別コード。FHIRのmale/femaleとの変換表ではなく独立体系。"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

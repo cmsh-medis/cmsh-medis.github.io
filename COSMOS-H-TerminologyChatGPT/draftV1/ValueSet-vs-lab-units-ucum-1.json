@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-1",
   "name" : "CosmosHLabUnitsUcumVS1",
-  "title" : "UnitsOfTime",
+  "title" : "71 UnitsOfTime",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "https://hl7.org/fhir/R4/valueset-units-of-time.html\nHL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 91 インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）**
+* **91 インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）**
 
-## CodeSystem: インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4） (Experimental) 
+## CodeSystem: 91 インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHImplantSiteSnomedCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHImplantSiteSnomedCS |
 
  
 説明自由文：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-implant-site-snomed",
   "name" : "CosmosHImplantSiteSnomedCS",
-  "title" : "インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）",
+  "title" : "91 インプラント部位：インプラント部位の基礎解剖コード（DICOM CID 4）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。\n\nコード体系URI：http://snomed.info/sct\n\n出典の版・時点：DICOM 2025e\n\n収載範囲：CID4および参照CIDの明示コードを再帰展開し、同一体系・コードで重複排除。\n\n引用ベースとなったマスタ出典名またはURL：https://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4030.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4031.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4040.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_4042.html\nhttps://dicom.nema.org/medical/dicom/2025e/output/chtml/part16/sect_CID_3010.html\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DICOM解剖学的部位を基礎コードに選定。インプラント製品別の許容部位セットではない。SNOMED CT内容を含む場合は同利用条件に従う。",
   "jurisdiction" : [{
     "coding" : [{

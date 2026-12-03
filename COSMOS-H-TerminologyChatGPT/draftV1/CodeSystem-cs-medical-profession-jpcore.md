@@ -1,15 +1,15 @@
-# 資格・免許：JP Core Practitioner Role CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 34 資格・免許：JP Core Practitioner Role CodeSystem - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **資格・免許：JP Core Practitioner Role CodeSystem**
+* **34 資格・免許：JP Core Practitioner Role CodeSystem**
 
-## CodeSystem: 資格・免許：JP Core Practitioner Role CodeSystem (Experimental) 
+## CodeSystem: 34 資格・免許：JP Core Practitioner Role CodeSystem (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHMedicalProfessionJpcoreCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHMedicalProfessionJpcoreCS |
 
  
 説明自由文：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-medical-profession-jpcore",
   "name" : "CosmosHMedicalProfessionJpcoreCS",
-  "title" : "資格・免許：JP Core Practitioner Role CodeSystem",
+  "title" : "34 資格・免許：JP Core Practitioner Role CodeSystem",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_PractitionerRole_CS\n\n出典の版・時点：1.1.1\n\n収載範囲：実施者のロール（役割・職種））を示すコード\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI) 一般社団法人日本医療情報学会NeXEHRS課題研究会FHIR日本実装検討WG\n\n備考情報：医療従事者の職種・役割分類40件。免許証の種類や免許番号とは別に管理する。",
   "jurisdiction" : [{
     "coding" : [{

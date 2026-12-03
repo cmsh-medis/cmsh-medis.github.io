@@ -8,10 +8,10 @@
   </text>
   <url value="https://example.org/fhir/cosmos-h/common-terminology/ValueSet/vs-lab-units-ucum-2"/>
   <name value="CosmosHLabUnitsUcumVS2"/>
-  <title value="Common UCUM Codes for Distance"/>
+  <title value="71 Common UCUM Codes for Distance"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T15:35:00+09:00"/>
+  <date value="2026-12-03T15:20:59+09:00"/>
   <description value="https://hl7.org/fhir/R4/valueset-distance-units.html&#xA;HL7 FHIR R4公開ValueSetの全明示コード。JP配布表にない同一UCUM体系のコードは出典を付してベースに補充。"/>
   <jurisdiction>
     <coding>

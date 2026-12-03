@@ -1,15 +1,15 @@
-# 意識レベル：Japan Coma Scale（JCS） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 12 意識レベル：Japan Coma Scale（JCS） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **意識レベル：Japan Coma Scale（JCS）**
+* **12 意識レベル：Japan Coma Scale（JCS）**
 
-## CodeSystem: 意識レベル：Japan Coma Scale（JCS） (Experimental) 
+## CodeSystem: 12 意識レベル：Japan Coma Scale（JCS） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHConsciousnessJcsCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHConsciousnessJcsCS |
 
  
 説明自由文：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-consciousness-jcs",
   "name" : "CosmosHConsciousnessJcsCS",
-  "title" : "意識レベル：Japan Coma Scale（JCS）",
+  "title" : "12 意識レベル：Japan Coma Scale（JCS）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。\n\nコード体系URI：当該公開表で識別。公式FHIR canonicalの定義なし。\n\n出典の版・時点：2026年度・2026-03-25版\n\n収載範囲：JCS数値本体10値。付記R/I/Aの組合せ文字列は未列挙。\n\n引用ベースとなったマスタ出典名またはURL：https://www.mhlw.go.jp/content/12400000/001679918.pdf\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：DPC調査説明資料のJCS。R/I/A付記は状態修飾であり、ここでは数値本体を収載。",
   "jurisdiction" : [{
     "coding" : [{

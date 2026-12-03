@@ -1,15 +1,15 @@
-# 検体検査結果単位：The Unified Code for Units of Measure (UCUM) - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 71 検体検査結果単位：The Unified Code for Units of Measure (UCUM) - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **検体検査結果単位：The Unified Code for Units of Measure (UCUM)**
+* **71 検体検査結果単位：The Unified Code for Units of Measure (UCUM)**
 
-## CodeSystem: 検体検査結果単位：The Unified Code for Units of Measure (UCUM) (Experimental) 
+## CodeSystem: 71 検体検査結果単位：The Unified Code for Units of Measure (UCUM) (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHLabUnitsUcumCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHLabUnitsUcumCS |
 
  
 説明自由文：JP配布のUCUM列挙表。UCUM文法で構成可能な単位式全体の網羅ではない。 公開FHIR ValueSetに含まれる不足コードを備考付きで補充。 
@@ -22,14 +22,14 @@
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [UnitsOfTime](ValueSet-vs-lab-units-ucum-1.md)
-* [Common UCUM Codes for Distance](ValueSet-vs-lab-units-ucum-2.md)
-* [Body Temperature Units](ValueSet-vs-lab-units-ucum-3.md)
-* [Body Length Units](ValueSet-vs-lab-units-ucum-4.md)
-* [Common UCUM Codes for Duration](ValueSet-vs-lab-units-ucum-5.md)
-* [Common UCUM Codes for Age](ValueSet-vs-lab-units-ucum-6.md)
-* [Body Weight Units](ValueSet-vs-lab-units-ucum-7.md)
-* [Vital Signs Units](ValueSet-vs-lab-units-ucum-8.md)
+* [71 UnitsOfTime](ValueSet-vs-lab-units-ucum-1.md)
+* [71 Common UCUM Codes for Distance](ValueSet-vs-lab-units-ucum-2.md)
+* [71 Body Temperature Units](ValueSet-vs-lab-units-ucum-3.md)
+* [71 Body Length Units](ValueSet-vs-lab-units-ucum-4.md)
+* [71 Common UCUM Codes for Duration](ValueSet-vs-lab-units-ucum-5.md)
+* [71 Common UCUM Codes for Age](ValueSet-vs-lab-units-ucum-6.md)
+* [71 Body Weight Units](ValueSet-vs-lab-units-ucum-7.md)
+* [71 Vital Signs Units](ValueSet-vs-lab-units-ucum-8.md)
 
 
 
@@ -42,10 +42,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-lab-units-ucum",
   "name" : "CosmosHLabUnitsUcumCS",
-  "title" : "検体検査結果単位：The Unified Code for Units of Measure (UCUM)",
+  "title" : "71 検体検査結果単位：The Unified Code for Units of Measure (UCUM)",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：JP配布のUCUM列挙表。UCUM文法で構成可能な単位式全体の網羅ではない。 公開FHIR ValueSetに含まれる不足コードを備考付きで補充。\n\nコード体系URI：http://unitsofmeasure.org\n\n出典の版・時点：3.0.3\n\n収載範囲：The Unified Code for Units of Measure (UCUM) is a code system intended to include all units of measures being contemporarily used in international science, engineering, and business. \ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright © 1999-2023 Regenstrief Institute, Inc. All rights reserved. https://ucum.org/\n\n備考情報：JP配布のUCUM列挙表。UCUM文法で構成可能な単位式全体の網羅ではない。 公開FHIR ValueSetに含まれる不足コードを備考付きで補充。",
   "jurisdiction" : [{
     "coding" : [{

@@ -1,15 +1,15 @@
-# 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 09 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類） - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）**
+* **09 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）**
 
-## CodeSystem: 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類） (Experimental) 
+## CodeSystem: 09 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類） (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAlcoholTypeJfagyCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAlcoholTypeJfagyCS |
 
  
 説明自由文：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。 
@@ -22,7 +22,7 @@
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [飲酒の種類（抽出案）](ValueSet-vs-alcohol-type-jfagy-1.md)
+* [09 飲酒の種類（抽出案）](ValueSet-vs-alcohol-type-jfagy-1.md)
 
 
 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-alcohol-type-jfagy",
   "name" : "CosmosHAlcoholTypeJfagyCS",
-  "title" : "飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）",
+  "title" : "09 飲酒の種類：飲酒の種類の基礎コード（JFAGY酒類分類）",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。\n\nコード体系URI：http://jpfhir.jp/fhir/core/CodeSystem/JP_JfagyFoodAllergen_CS\n\n出典の版・時点：2026.9.25\n\n収載範囲：JFAGY食品分類の酒類配下からビール酵母を除く19コードを収載。食品全体のコード表は収載しない。\n\n引用ベースとなったマスタ出典名またはURL：https://jpfhir.jp/fhir/core/terminology/jpfhir-terminology.r4-2.2611.0.tgz\n表示用概要: https://jpfhir.jp/fhir/core/terminology/igv-2.2611.0/\n\n権利表示・利用条件：Copyright 東京大学大学院医学系研究科医療情報学分野, 一般社団法人日本医療情報学会\n\n備考情報：飲酒種類専用の公式表ではなく、標準食品コードの酒類分類を選定。ベースには分類上のエチルアルコール・みりんも含む。派生は飲酒記録用の抽出案。",
   "jurisdiction" : [{
     "coding" : [{

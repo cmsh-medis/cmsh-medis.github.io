@@ -8,10 +8,10 @@
   },
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-order-input-authorization-hl7v2",
   "name" : "CosmosHOrderInputAuthorizationHl7v2CS",
-  "title" : "オーダ入力形態区分：v2 Authorization Mode",
+  "title" : "58 オーダ入力形態区分：v2 Authorization Mode",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。\n\nコード体系URI：http://terminology.hl7.org/CodeSystem/v2-0483\n\n出典の版・時点：2.9\n\n収載範囲：FHIR Value set/code system definition for HL7 v2 table 0483 ( Authorization Mode)\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/v2/0483/index.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：ORC-30入力者承認モード。電子・口頭・電話等の入力承認形態。",
   "jurisdiction" : [{
     "coding" : [{

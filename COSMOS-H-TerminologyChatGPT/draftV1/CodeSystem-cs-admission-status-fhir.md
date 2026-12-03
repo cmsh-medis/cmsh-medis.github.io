@@ -1,15 +1,15 @@
-# 入院・病床移動・外泊・退院ステータス：EncounterStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
+# 53 入院・病床移動・外泊・退院ステータス：EncounterStatus - COSMOS-H 共通領域 Terminology Draft Sample v0.1.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **入院・病床移動・外泊・退院ステータス：EncounterStatus**
+* **53 入院・病床移動・外泊・退院ステータス：EncounterStatus**
 
-## CodeSystem: 入院・病床移動・外泊・退院ステータス：EncounterStatus (Experimental) 
+## CodeSystem: 53 入院・病床移動・外泊・退院ステータス：EncounterStatus (Experimental) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir | *Version*: |
-| Draft as of 2026-12-02 | *Computable Name*:CosmosHAdmissionStatusFhirCS |
+| Draft as of 2026-12-03 | *Computable Name*:CosmosHAdmissionStatusFhirCS |
 
  
 説明自由文：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。 
@@ -35,10 +35,10 @@
   "language" : "ja",
   "url" : "https://example.org/fhir/cosmos-h/common-terminology/CodeSystem/cs-admission-status-fhir",
   "name" : "CosmosHAdmissionStatusFhirCS",
-  "title" : "入院・病床移動・外泊・退院ステータス：EncounterStatus",
+  "title" : "53 入院・病床移動・外泊・退院ステータス：EncounterStatus",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T15:35:00+09:00",
+  "date" : "2026-12-03T15:20:59+09:00",
   "description" : "説明自由文：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。\n\nコード体系URI：http://hl7.org/fhir/encounter-status\n\n出典の版・時点：4.0.1\n\n収載範囲：Current state of the encounter.\ncontent=complete。再帰的に全階層を展開。\n\n引用ベースとなったマスタ出典名またはURL：https://hl7.org/fhir/R4/codesystem-encounter-status.html\n配布元: https://hl7.org/fhir/R4/definitions.json.zip\n\n権利表示・利用条件：引用先の公開条件・利用条件を参照。\n\n備考情報：在院中・外泊中（onleave）等のEncounter状態。病床移動イベントは別ブック。",
   "jurisdiction" : [{
     "coding" : [{
