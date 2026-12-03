@@ -1,144 +1,142 @@
-Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
-/fsh-generated/resources/ImplementationGuide-jp.cosmos-h.common.terminology.json	76220	-	0	0	0	0	0	0	15	87	0	0	0	0	0	0	0	1	0	0	0	79	130	0	0	0	13	0	2
-fsh-generated/resources/CodeSystem-cosmos-h-abo-blood-type-jahis-hl7.json	3628	3	0	0	1	0	0	0	1	8	0	0	0	0	0	0	0	0	0	0	0	6	82	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-active-antimicrobial-agent-atc.json	10439	2	0	0	0	0	0	0	2	11	0	0	0	0	0	0	0	0	0	0	0	7	62	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-administration-device-hl7-jahis.json	7227	1	0	0	1	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	6	63	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-administration-method-hl7-jahis.json	6796	1	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	6	52	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7fhir.json	3683	1	0	0	0	0	0	0	1	8	0	0	0	0	0	0	0	0	0	0	0	8	67	0	0	0	0	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7v25.json	3447	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	8	41	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-admission-source-dpc-fhir.json	5055	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	0	7	38	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-adt-event-category-hl7-ssmix2.json	5795	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	8	35	0	0	0	7	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-alcohol-use-status-mhlw.json	6661	2	0	0	0	0	0	0	2	3	0	0	0	0	0	0	0	0	0	0	0	9	36	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-alcoholic-beverage-type-mhlw.json	7484	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	10	35	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-allergy-severity-fhir.json	3547	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	16	36	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-ambulance-transport-status-dpc.json	3422	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	18	36	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-appointment-priority-fhir.json	3237	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	10	31	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-appointment-status-fhir.json	6062	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	9	50	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-bed-availability-status-hl7.json	4815	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	9	53	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-bone-marrow-transplant-status.json	3722	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	51	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-care-delivery-modality-fhir.json	4693	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	49	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-category-jp.json	8270	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	7	60	0	0	0	1	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-mhlw-jahis.json	25296	4	0	0	0	0	0	0	3	8	0	0	0	0	0	0	0	1	0	0	0	16	77	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-clinical-pathway-outcome-jp.json	3888	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	39	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-clinical-subdepartment-jp.json	9122	2	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	6	43	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-condition-outcome-jp.json	4030	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	4	35	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-gcs.json	10701	2	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	7	45	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-jcs.json	6808	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	5	34	0	0	0	1	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-contrast-media-allergen-category.json	4337	1	0	0	1	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	4	36	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-category-dpc-fhir.json	5716	1	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	5	36	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-modifier-medis-mhlw.json	9841	2	0	0	0	0	0	0	1	7	0	0	0	0	0	0	0	0	0	0	0	6	48	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-past-history-medis-icd10.json	10832	3	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	9	40	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-diagnostic-report-status-fhir-hl7.json	6877	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	5	47	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-discharge-destination-dpc-fhir.json	5210	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	0	8	52	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-discharge-outcome-dpc.json	5072	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	59	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.json	10414	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	11	62	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-dpc-classification-category-mhlw.json	4002	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	51	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-drug-allergen-atc-jp.json	8243	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	8	64	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-electronic-claim-type-mhlw.json	4392	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	44	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-encounter-location-status-fhir.json	3923	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	47	0	0	0	1	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-encounter-visit-status-fhir.json	5526	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	7	51	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-examination-execution-status-ihe-fhir.json	4363	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	46	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-examination-major-category-jahis-hl7.json	4517	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	7	58	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-examination-minor-category-jahis-hl7.json	11407	2	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	8	70	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-examination-reception-status-jahis.json	4344	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	50	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-first-or-revisit-category-mhlw.json	4340	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	54	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-food-allergen-jp.json	11398	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	9	61	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-gender-iso.json	3851	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	52	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-healthcare-license-jp.json	12132	2	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	1	0	0	0	10	59	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-imaging-modality-dicom-jahis.json	8753	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	56	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-implant-anatomical-site-snomed-fhir.json	11567	2	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	11	55	0	0	0	2	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-implantable-medical-device-fhir-udi.json	9580	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	9	66	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-infectious-disease-test-jlac.json	8561	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	7	60	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-injection-procedure-type-mhlw-jahis.json	5766	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	7	57	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-inpatient-outpatient-class-hl7.json	4266	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	62	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-insurance-category-jp.json	6127	2	0	0	1	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	7	58	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-irregular-antibody-transfusion-jp.json	9744	1	0	0	0	0	0	0	1	3	0	0	1	0	0	0	0	0	0	0	0	7	85	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.json	7445	3	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	59	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-lab-result-unit-ucum-jlac.json	10007	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	9	63	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-lab-result-value-type-hl7.json	5072	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	5	61	0	0	0	1	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-lactation-status-jahis.json	2742	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	53	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-language-bcp47.json	17733	4	0	0	0	0	0	0	2	4	0	0	0	0	0	0	0	1	0	0	0	11	198	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-eligibility-jp.json	3231	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	45	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-level-mhlw.json	5946	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	48	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-medical-institution-type-jp.json	5811	1	0	0	0	0	0	0	1	6	0	0	0	0	0	0	0	0	0	0	0	7	47	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-medication-dose-unit-jahis-ucum.json	12014	3	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	11	53	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-medication-master-hot-yj.json	7668	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	48	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-mental-disability-grade-jp.json	4145	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	47	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-narcotic-poison-category-jp.json	5413	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	37	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-nationality-iso3166-1.json	23029	4	0	0	0	0	0	0	2	5	0	0	0	0	0	0	0	0	0	0	0	15	59	0	0	0	2	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-nhi-drug-price-standard-mhlw.json	7320	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	5	41	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-order-control-code-hl7-jahis.json	5816	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	40	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-order-entry-intent-fhir.json	4487	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	5	37	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-order-priority-hl7-fhir.json	4822	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	50	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-order-status-fhir-hl7.json	4686	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	6	47	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-other-allergen-fhir.json	4323	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	58	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-outcome-category-mhlw-rece.json	3377	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	51	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-outpatient-reception-status-jp.json	5613	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	49	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-patient-relationship-hl7.json	10167	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	10	62	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-pharmacy-type-jp.json	3912	0	0	0	0	0	0	0	2	2	0	0	0	0	0	0	0	0	0	0	0	5	45	0	0	0	0	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-physical-disability-grade-jp.json	5862	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	7	49	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-post-discharge-care-transition-jp.json	5010	2	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	48	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-postal-code-jp.json	9600	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	83	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-prefecture-jis-x0401.json	32809	5	0	0	0	0	0	0	3	8	0	0	0	0	0	0	0	0	0	0	0	18	93	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-prescription-category-jahis-fhir.json	4385	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	43	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-prescription-dosage-instruction-jahis.json	9698	1	0	0	1	0	0	0	1	2	0	0	0	0	0	0	0	1	0	0	0	10	50	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-prn-indication-instruction-jahis.json	7336	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	9	46	0	0	0	1	0	1
-fsh-generated/resources/CodeSystem-cosmos-h-radiation-exposure-history-jp.json	3236	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	36	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-radiation-therapy-history.json	3129	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	6	41	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-rhd-blood-type-jahis-hl7.json	3553	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	38	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-route-of-administration-hl7-jahis.json	9488	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	8	51	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-scheduling-preparation-status-jp.json	3935	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	33	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed-health-check.json	1894	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed.json	7971	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	9	35	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-specific-insurance-medical-material-mhlw.json	7109	2	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	7	40	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-target-microorganism-janis.json	9396	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	8	46	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-transfusion-adverse-reaction-jp.json	6474	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	32	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-transfusion-history-jp.json	3100	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	5	31	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-cosmos-h-vital-status-fhir.json	2581	2	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	29	0	0	0	0	0	1
-fsh-generated/resources/ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1.json	944	1	0	0	0	0	0	0	0	53	0	0	0	0	0	0	0	0	0	0	0	5	59	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1.json	1076	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	4	43	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1.json	855	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	50	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1.json	1027	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	49	0	1	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1.json	938	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	56	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1.json	933	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	45	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-appointment-status-fhir-vs1.json	1122	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	53	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1.json	2556	1	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	6	62	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1.json	985	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	50	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1.json	1281	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	5	50	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1.json	1066	1	0	0	0	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	5	40	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-discharge-outcome-dpc-vs1.json	1083	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	2	47	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1.json	1142	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	46	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1.json	912	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	35	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-food-allergen-jp-vs1.json	1200	1	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	3	43	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-gender-iso-vs1.json	798	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	41	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-healthcare-license-jp-vs1.json	960	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	45	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1.json	1377	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1.json	1277	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	31	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-infectious-disease-test-jlac-vs1.json	1236	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1.json	889	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	32	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-insurance-category-jp-vs1.json	952	1	0	0	0	0	1	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	28	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1.json	1113	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	68	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-language-bcp47-vs1.json	1138	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	1	0	0	0	3	43	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-long-term-care-level-mhlw-vs1.json	1122	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	46	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-medical-institution-type-jp-vs1.json	1011	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	3	56	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-mental-disability-grade-jp-vs1.json	973	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	3	49	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-narcotic-poison-category-jp-vs1.json	1006	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	48	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-nationality-iso3166-1-vs1.json	1497	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	3	48	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1.json	1038	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	45	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-order-priority-hl7-fhir-vs1.json	877	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	50	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-patient-relationship-hl7-vs1.json	1232	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	52	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-pharmacy-type-jp-vs1.json	911	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	47	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-physical-disability-grade-jp-vs1.json	1134	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	49	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-prefecture-jis-x0401-vs1.json	1099	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	3	45	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1.json	943	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	39	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1.json	1648	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	47	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-cosmos-h-target-microorganism-janis-vs1.json	1091	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	52	0	0	0	0	0	0
-/fsh-generated/includes/fsh-link-references.md	12028	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
-/fsh-generated/includes/menu.xml	1129	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/terminology.md	16177	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0
-/input/pagecontent/index.md	454	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
-/input/pagecontent	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/fsh-generated/includes	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/temp/pages/_includes/artifacts.xml	90976	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	2	0	0	0	0	0	0
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-jp.cosmos-h.common.terminology.json	74974	-	0	0	0	0	0	0	11	98	0	0	0	0	0	0	0	1	0	0	67	99	0	0	0	11	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-abo-blood-type-jahis-hl7.json	3636	3	0	0	1	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	9	83	0	0	0	2	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-active-antimicrobial-agent-atc.json	10447	1	0	0	0	0	0	0	2	9	0	0	0	0	0	0	0	0	0	0	10	73	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-administration-device-hl7-jahis.json	7235	1	0	0	0	0	0	0	1	5	0	0	0	0	0	0	0	0	0	0	9	60	0	0	0	1	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-administration-method-hl7-jahis.json	6804	1	0	0	1	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	7	57	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7fhir.json	3691	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	5	75	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7v25.json	3455	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	46	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-admission-source-dpc-fhir.json	5063	1	0	0	0	0	1	0	1	3	0	0	0	0	0	0	0	1	0	0	7	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-adt-event-category-hl7-ssmix2.json	5803	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	8	39	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-alcohol-use-status-mhlw.json	6669	0	0	0	0	0	0	0	1	2	0	0	1	0	0	0	0	0	0	0	8	38	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-alcoholic-beverage-type-mhlw.json	7492	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	8	39	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-allergy-severity-fhir.json	3555	1	0	0	0	0	0	0	1	7	0	0	0	0	0	0	0	0	0	0	6	33	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-ambulance-transport-status-dpc.json	3430	0	0	0	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	6	34	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-appointment-priority-fhir.json	3245	2	0	0	0	0	0	0	1	7	0	0	0	0	0	0	0	0	0	0	6	35	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-appointment-status-fhir.json	6070	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	12	39	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-bed-availability-status-hl7.json	4823	0	0	0	0	0	0	0	1	13	0	0	0	0	0	0	0	0	0	0	7	53	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-bone-marrow-transplant-status.json	3730	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	7	35	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-care-delivery-modality-fhir.json	4701	0	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	8	43	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-category-jp.json	8278	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	8	46	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-mhlw-jahis.json	25304	2	0	0	0	0	0	0	5	8	0	0	0	0	0	0	0	1	0	0	16	70	0	0	0	2	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-clinical-pathway-outcome-jp.json	3896	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	5	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-clinical-subdepartment-jp.json	9130	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	8	54	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-condition-outcome-jp.json	4038	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	7	37	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-gcs.json	10709	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	10	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-jcs.json	6816	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	7	46	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-contrast-media-allergen-category.json	4345	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	32	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-category-dpc-fhir.json	5724	1	0	0	1	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	8	30	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-modifier-medis-mhlw.json	9849	1	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	10	32	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-past-history-medis-icd10.json	10840	1	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	10	35	0	0	0	1	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-diagnostic-report-status-fhir-hl7.json	6885	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	9	34	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-discharge-destination-dpc-fhir.json	5218	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	7	31	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-discharge-outcome-dpc.json	5080	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	7	31	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-dosage-form-abbreviation-jahis.json	10422	1	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	11	50	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-dpc-classification-category-mhlw.json	4010	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	8	46	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-drug-allergen-atc-jp.json	8251	1	0	0	0	0	0	0	2	2	0	0	0	0	0	0	0	0	0	0	7	53	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-electronic-claim-type-mhlw.json	4400	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	7	45	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-encounter-location-status-fhir.json	3931	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	9	44	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-encounter-visit-status-fhir.json	5534	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	6	46	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-examination-execution-status-ihe-fhir.json	4371	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	45	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-examination-major-category-jahis-hl7.json	4525	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	44	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-examination-minor-category-jahis-hl7.json	11415	1	0	0	0	0	0	0	1	13	0	0	0	0	0	0	0	0	0	0	9	51	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-examination-reception-status-jahis.json	4352	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	44	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-first-or-revisit-category-mhlw.json	4348	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	6	42	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-food-allergen-jp.json	11406	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	10	48	0	0	0	1	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-gender-iso.json	3859	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	5	51	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-healthcare-license-jp.json	12140	3	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	1	0	0	9	53	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-imaging-modality-dicom-jahis.json	8761	1	0	0	1	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-implant-anatomical-site-snomed-fhir.json	11575	2	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	8	55	0	0	0	2	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-implantable-medical-device-fhir-udi.json	9588	1	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	7	48	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-infectious-disease-test-jlac.json	8569	0	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	7	43	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-injection-procedure-type-mhlw-jahis.json	5774	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-inpatient-outpatient-class-hl7.json	4274	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	42	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-insurance-category-jp.json	6135	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	41	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-irregular-antibody-transfusion-jp.json	9752	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	7	48	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.json	7453	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	44	0	0	0	1	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-lab-result-unit-ucum-jlac.json	10015	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	7	49	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-lab-result-value-type-hl7.json	5080	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	7	47	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-lactation-status-jahis.json	2750	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	36	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-language-bcp47.json	17741	1	0	0	0	0	0	0	2	5	0	0	0	0	0	0	0	1	0	0	10	51	0	0	0	2	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-eligibility-jp.json	3239	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	42	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-level-mhlw.json	5954	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	39	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-medical-institution-type-jp.json	5819	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	5	43	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-medication-dose-unit-jahis-ucum.json	12022	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	8	45	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-medication-master-hot-yj.json	7676	2	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	6	44	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-mental-disability-grade-jp.json	4153	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	39	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-narcotic-poison-category-jp.json	5421	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	39	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-nationality-iso3166-1.json	23037	2	0	0	0	0	0	0	2	5	0	0	0	0	0	0	0	0	0	0	11	53	0	0	0	2	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-nhi-drug-price-standard-mhlw.json	7328	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	42	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-order-control-code-hl7-jahis.json	5824	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	37	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-order-entry-intent-fhir.json	4495	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	38	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-order-priority-hl7-fhir.json	4830	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	1	0	0	5	36	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-order-status-fhir-hl7.json	4694	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	5	37	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-other-allergen-fhir.json	4331	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	36	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-outcome-category-mhlw-rece.json	3385	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	51	35	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-outpatient-reception-status-jp.json	5621	1	0	0	1	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	41	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-patient-relationship-hl7.json	10175	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	48	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-pharmacy-type-jp.json	3920	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	35	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-physical-disability-grade-jp.json	5870	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	5	35	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-post-discharge-care-transition-jp.json	5018	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	36	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-postal-code-jp.json	9608	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	43	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-prefecture-jis-x0401.json	32817	2	0	0	0	0	0	0	3	11	0	0	0	0	0	0	0	0	0	0	12	57	0	0	0	6	0	1
+fsh-generated/resources/CodeSystem-cosmos-h-prescription-category-jahis-fhir.json	4393	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	50	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-prescription-dosage-instruction-jahis.json	9706	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	6	54	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-prn-indication-instruction-jahis.json	7344	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	1	0	0	6	44	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-radiation-exposure-history-jp.json	3244	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	34	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-radiation-therapy-history.json	3137	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	37	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-rhd-blood-type-jahis-hl7.json	3561	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-route-of-administration-hl7-jahis.json	9496	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	7	40	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-scheduling-preparation-status-jp.json	3943	1	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	5	45	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed-health-check.json	1902	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	4	35	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed.json	7979	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	39	0	0	0	2	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-specific-insurance-medical-material-mhlw.json	7117	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	37	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-target-microorganism-janis.json	9404	1	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	7	40	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-transfusion-adverse-reaction-jp.json	6482	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	7	37	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-transfusion-history-jp.json	3108	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	36	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-cosmos-h-vital-status-fhir.json	2589	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	37	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1.json	957	1	0	0	0	0	0	0	1	52	0	0	0	0	0	0	0	0	0	0	4	68	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1.json	1089	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	5	41	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1.json	868	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	4	39	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1.json	1040	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	3	54	0	0	0	0	0	1
+fsh-generated/resources/ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1.json	951	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	43	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1.json	946	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	4	36	0	1	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-appointment-status-fhir-vs1.json	1135	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	49	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1.json	2569	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	7	52	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1.json	998	0	0	0	1	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	51	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1.json	1294	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	41	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1.json	1079	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	42	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-discharge-outcome-dpc-vs1.json	1096	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	41	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1.json	1155	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	37	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1.json	925	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	57	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-food-allergen-jp-vs1.json	1213	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	3	65	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-gender-iso-vs1.json	811	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	4	64	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-healthcare-license-jp-vs1.json	973	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	64	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1.json	1390	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	69	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1.json	1290	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	72	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-infectious-disease-test-jlac-vs1.json	1249	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	69	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1.json	902	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	66	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-insurance-category-jp-vs1.json	965	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	67	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1.json	1126	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	4	72	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-language-bcp47-vs1.json	1151	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	68	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-long-term-care-level-mhlw-vs1.json	1135	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	74	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-medical-institution-type-jp-vs1.json	1024	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	66	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-mental-disability-grade-jp-vs1.json	986	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	69	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-narcotic-poison-category-jp-vs1.json	1019	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	57	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-nationality-iso3166-1-vs1.json	1510	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	58	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1.json	1051	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	63	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-order-priority-hl7-fhir-vs1.json	890	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	6	56	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-patient-relationship-hl7-vs1.json	1245	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	67	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-pharmacy-type-jp-vs1.json	924	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	4	49	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-physical-disability-grade-jp-vs1.json	1147	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	5	52	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-prefecture-jis-x0401-vs1.json	1112	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	54	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1.json	956	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	69	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1.json	1661	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	6	73	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-cosmos-h-target-microorganism-janis-vs1.json	1104	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	5	60	0	0	0	1	0	0
+/fsh-generated/includes/fsh-link-references.md	12028	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1129	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/terminology.md	16177	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	0	0	0	0	0	0
+/input/pagecontent/index.md	454	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	91375	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	6	0	0	0	0	0	0

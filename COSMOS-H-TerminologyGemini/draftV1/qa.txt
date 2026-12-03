@@ -1,163 +1,161 @@
-CosmosHCommonTerminologyDraftSamplegeneratedbyGemini : Validation Results
+CosmosHCommonTerminologyDraftSample : Validation Results
 =========================================
 
-err = 2, warn = 272, info = 451, broken links = 0
-IG Publisher Version: 3.0.8
-Generated Wed Dec 02 17:25:30 JST 2026. FHIR version 4.0.1 for jp.cosmos-h.common.terminology#0.1.0 (canonical = https://cosmos-h.medis.or.jp/common-terminology)
- Build Errors : 2 / 14 / 0
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-abo-blood-type-jahis-hl7 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-active-antimicrobial-agent-atc : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administration-device-hl7-jahis : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administration-method-hl7-jahis : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7fhir : 0 / 3 / 7
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7v25 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-admission-source-dpc-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-adt-event-category-hl7-ssmix2 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-alcohol-use-status-mhlw : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-alcoholic-beverage-type-mhlw : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-allergy-severity-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-ambulance-transport-status-dpc : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-appointment-priority-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-appointment-status-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-bed-availability-status-hl7 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-bone-marrow-transplant-status : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-care-delivery-modality-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-category-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-mhlw-jahis : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-pathway-outcome-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-subdepartment-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-condition-outcome-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-gcs : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-jcs : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-contrast-media-allergen-category : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-category-dpc-fhir : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-modifier-medis-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-past-history-medis-icd10 : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnostic-report-status-fhir-hl7 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-discharge-destination-dpc-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-discharge-outcome-dpc : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-dosage-form-abbreviation-jahis : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-dpc-classification-category-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-drug-allergen-atc-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-electronic-claim-type-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-encounter-location-status-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-encounter-visit-status-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-execution-status-ihe-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-major-category-jahis-hl7 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-minor-category-jahis-hl7 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-reception-status-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-first-or-revisit-category-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-food-allergen-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-gender-iso : 0 / 5 / 7
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-healthcare-license-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-imaging-modality-dicom-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-implant-anatomical-site-snomed-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-implantable-medical-device-fhir-udi : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-infectious-disease-test-jlac : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-injection-procedure-type-mhlw-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-inpatient-outpatient-class-hl7 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-insurance-category-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-irregular-antibody-transfusion-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-result-unit-ucum-jlac : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-result-value-type-hl7 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lactation-status-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-language-bcp47 : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-eligibility-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-level-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medical-institution-type-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medication-dose-unit-jahis-ucum : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medication-master-hot-yj : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-mental-disability-grade-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-narcotic-poison-category-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-nationality-iso3166-1 : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-nhi-drug-price-standard-mhlw : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-control-code-hl7-jahis : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-entry-intent-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-priority-hl7-fhir : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-status-fhir-hl7 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-other-allergen-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-outcome-category-mhlw-rece : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-outpatient-reception-status-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-patient-relationship-hl7 : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-pharmacy-type-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-physical-disability-grade-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-post-discharge-care-transition-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-postal-code-jp : 0 / 2 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prefecture-jis-x0401 : 0 / 2 / 7
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prescription-category-jahis-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prescription-dosage-instruction-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prn-indication-instruction-jahis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-radiation-exposure-history-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-radiation-therapy-history : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-rhd-blood-type-jahis-hl7 : 0 / 3 / 6
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-route-of-administration-hl7-jahis : 0 / 3 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-scheduling-preparation-status-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed : 0 / 10 / 8
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed-health-check : 0 / 2 / 3
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-specific-insurance-medical-material-mhlw : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-target-microorganism-janis : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-transfusion-adverse-reaction-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-transfusion-history-jp : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-vital-status-fhir : 0 / 2 / 5
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ImplementationGuide-jp.cosmos-h.common.terminology : 0 / 0 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-appointment-status-fhir-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-discharge-outcome-dpc-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-food-allergen-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-gender-iso-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-healthcare-license-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-infectious-disease-test-jlac-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-insurance-category-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-language-bcp47-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-long-term-care-level-mhlw-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-medical-institution-type-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-mental-disability-grade-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-narcotic-poison-category-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-nationality-iso3166-1-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-order-priority-hl7-fhir-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-patient-relationship-hl7-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-pharmacy-type-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-physical-disability-grade-jp-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prefecture-jis-x0401-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1 : 0 / 1 / 2
- /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-target-microorganism-janis-vs1 : 0 / 1 / 2
+err = 2, warn = 270, info = 451, broken links = 0
+IG Publisher Version: 3.0.8 Out of date - current version is 3.0.9
+Generated Thu Dec 03 17:34:19 JST 2026. FHIR version 4.0.1 for jp.cosmos-h.common.terminology#0.1.0 (canonical = https://Gemini-genarated/cosmos-h/common-terminology)
+ Build Errors : 2 / 12 / 0
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-abo-blood-type-jahis-hl7 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-active-antimicrobial-agent-atc : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administration-device-hl7-jahis : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administration-method-hl7-jahis : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7fhir : 0 / 3 / 7
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-administrative-gender-hl7v25 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-admission-source-dpc-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-adt-event-category-hl7-ssmix2 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-alcohol-use-status-mhlw : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-alcoholic-beverage-type-mhlw : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-allergy-severity-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-ambulance-transport-status-dpc : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-appointment-priority-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-appointment-status-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-bed-availability-status-hl7 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-bone-marrow-transplant-status : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-care-delivery-modality-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-category-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-department-mhlw-jahis : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-pathway-outcome-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-clinical-subdepartment-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-condition-outcome-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-gcs : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-consciousness-level-jcs : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-contrast-media-allergen-category : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-category-dpc-fhir : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-modifier-medis-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnosis-past-history-medis-icd10 : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-diagnostic-report-status-fhir-hl7 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-discharge-destination-dpc-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-discharge-outcome-dpc : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-dosage-form-abbreviation-jahis : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-dpc-classification-category-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-drug-allergen-atc-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-electronic-claim-type-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-encounter-location-status-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-encounter-visit-status-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-execution-status-ihe-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-major-category-jahis-hl7 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-minor-category-jahis-hl7 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-examination-reception-status-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-first-or-revisit-category-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-food-allergen-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-gender-iso : 0 / 5 / 7
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-healthcare-license-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-imaging-modality-dicom-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-implant-anatomical-site-snomed-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-implantable-medical-device-fhir-udi : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-infectious-disease-test-jlac : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-injection-procedure-type-mhlw-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-inpatient-outpatient-class-hl7 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-insurance-category-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-irregular-antibody-transfusion-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-result-unit-ucum-jlac : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lab-result-value-type-hl7 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-lactation-status-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-language-bcp47 : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-eligibility-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-long-term-care-level-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medical-institution-type-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medication-dose-unit-jahis-ucum : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-medication-master-hot-yj : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-mental-disability-grade-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-narcotic-poison-category-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-nationality-iso3166-1 : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-nhi-drug-price-standard-mhlw : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-control-code-hl7-jahis : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-entry-intent-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-priority-hl7-fhir : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-order-status-fhir-hl7 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-other-allergen-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-outcome-category-mhlw-rece : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-outpatient-reception-status-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-patient-relationship-hl7 : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-pharmacy-type-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-physical-disability-grade-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-post-discharge-care-transition-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-postal-code-jp : 0 / 2 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prefecture-jis-x0401 : 0 / 2 / 7
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prescription-category-jahis-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prescription-dosage-instruction-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-prn-indication-instruction-jahis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-radiation-exposure-history-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-radiation-therapy-history : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-rhd-blood-type-jahis-hl7 : 0 / 3 / 6
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-route-of-administration-hl7-jahis : 0 / 3 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-scheduling-preparation-status-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed : 0 / 10 / 8
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-smoking-status-fhir-snomed-health-check : 0 / 2 / 3
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-specific-insurance-medical-material-mhlw : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-target-microorganism-janis : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-transfusion-adverse-reaction-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-transfusion-history-jp : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/CodeSystem-cosmos-h-vital-status-fhir : 0 / 2 / 5
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ImplementationGuide-jp.cosmos-h.common.terminology : 0 / 0 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-appointment-status-fhir-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-discharge-outcome-dpc-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-food-allergen-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-gender-iso-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-healthcare-license-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-infectious-disease-test-jlac-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-insurance-category-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-language-bcp47-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-long-term-care-level-mhlw-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-medical-institution-type-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-mental-disability-grade-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-narcotic-poison-category-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-nationality-iso3166-1-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-order-priority-hl7-fhir-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-patient-relationship-hl7-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-pharmacy-type-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-physical-disability-grade-jp-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prefecture-jis-x0401-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1 : 0 / 1 / 2
+ /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/fsh-generated/resources/ValueSet-cosmos-h-target-microorganism-janis-vs1 : 0 / 1 / 2
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has a script or program in sub-folders: template/scripts/plantuml.jar. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
-ERROR: ImplementationGuide: The IG's repository has 5 scripts or programs in its root folder (/Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini): _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, sushi-pub.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /Users/kohe/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
-ERROR: ImplementationGuide.definition.parameter[41].value: Supressed messages file is not using the new format (see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters)
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
-WARNING: /Users/kohe/GitHub/CMS-H/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
+ERROR: ImplementationGuide: The IG's repository has 4 scripts or programs in its root folder (/Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini): _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /Users/kohe/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+ERROR: ImplementationGuide.definition.parameter[24].value: Supressed messages file is not using the new format (see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters)
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
+WARNING: /Users/kohe/GitHub/CMS-CommonDraft_v1/COSMOS-H-TerminologyGemini/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
-WARNING: 5: The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
 
 
 == fsh-generated/resources/CodeSystem-cosmos-h-abo-blood-type-jahis-hl7.json ==
@@ -1082,192 +1080,192 @@ INFORMATION: Resource: The resource ImplementationGuide/jp.cosmos-h.common.termi
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-abo-blood-type-jahis-hl7-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-abo-blood-type-jahis-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-abo-blood-type-jahis-hl7' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-abo-blood-type-jahis-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-abo-blood-type-jahis-hl7' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-abo-blood-type-jahis-hl7-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-active-antimicrobial-agent-atc-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-active-antimicrobial-agent-atc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-active-antimicrobial-agent-atc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-active-antimicrobial-agent-atc' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-active-antimicrobial-agent-atc-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-administrative-gender-hl7fhir-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-administrative-gender-hl7fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-administrative-gender-hl7fhir' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-administrative-gender-hl7fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-administrative-gender-hl7fhir' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-administrative-gender-hl7fhir-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-adt-event-category-hl7-ssmix2-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-adt-event-category-hl7-ssmix2-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-adt-event-category-hl7-ssmix2-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-adt-event-category-hl7-ssmix2' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-adt-event-category-hl7-ssmix2-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-alcohol-use-status-mhlw-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-alcohol-use-status-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-alcohol-use-status-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-alcohol-use-status-mhlw' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-alcohol-use-status-mhlw-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-ambulance-transport-status-dpc-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-ambulance-transport-status-dpc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-ambulance-transport-status-dpc' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-ambulance-transport-status-dpc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-ambulance-transport-status-dpc' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-ambulance-transport-status-dpc-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-appointment-status-fhir-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-appointment-status-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-appointment-status-fhir' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-appointment-status-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-appointment-status-fhir' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-appointment-status-fhir-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-clinical-department-mhlw-jahis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-clinical-department-mhlw-jahis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-clinical-department-mhlw-jahis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-diagnosis-modifier-medis-mhlw-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-diagnosis-modifier-medis-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-modifier-medis-mhlw' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-diagnosis-modifier-medis-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-diagnosis-modifier-medis-mhlw' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-diagnosis-modifier-medis-mhlw-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-diagnosis-past-history-medis-icd10-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-diagnosis-past-history-medis-icd10-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnosis-past-history-medis-icd10' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-diagnosis-past-history-medis-icd10-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-diagnosis-past-history-medis-icd10' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-diagnosis-past-history-medis-icd10-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-diagnostic-report-status-fhir-hl7-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-diagnostic-report-status-fhir-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-diagnostic-report-status-fhir-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-diagnostic-report-status-fhir-hl7' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-diagnostic-report-status-fhir-hl7-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-discharge-outcome-dpc-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-discharge-outcome-dpc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-discharge-outcome-dpc' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-discharge-outcome-dpc-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-discharge-outcome-dpc' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-discharge-outcome-dpc-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-dosage-form-abbreviation-jahis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-dosage-form-abbreviation-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-dosage-form-abbreviation-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-dosage-form-abbreviation-jahis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-dosage-form-abbreviation-jahis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-first-or-revisit-category-mhlw-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-first-or-revisit-category-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-first-or-revisit-category-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-first-or-revisit-category-mhlw' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-first-or-revisit-category-mhlw-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-food-allergen-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-food-allergen-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-food-allergen-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-food-allergen-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-food-allergen-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-food-allergen-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-gender-iso-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-gender-iso-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-gender-iso' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-gender-iso-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-gender-iso' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-gender-iso-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-healthcare-license-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-healthcare-license-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-healthcare-license-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-healthcare-license-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-healthcare-license-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-imaging-modality-dicom-jahis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-imaging-modality-dicom-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-imaging-modality-dicom-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-imaging-modality-dicom-jahis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-imaging-modality-dicom-jahis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-implantable-medical-device-fhir-udi-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-implantable-medical-device-fhir-udi-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-implantable-medical-device-fhir-udi' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-implantable-medical-device-fhir-udi-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-implantable-medical-device-fhir-udi' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-implantable-medical-device-fhir-udi-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-infectious-disease-test-jlac-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-infectious-disease-test-jlac-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-infectious-disease-test-jlac' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-infectious-disease-test-jlac-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-infectious-disease-test-jlac' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-infectious-disease-test-jlac-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-inpatient-outpatient-class-hl7-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-inpatient-outpatient-class-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-inpatient-outpatient-class-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-inpatient-outpatient-class-hl7' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-inpatient-outpatient-class-hl7-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-insurance-category-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-insurance-category-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-insurance-category-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-insurance-category-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-insurance-category-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-insurance-category-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-lab-abnormal-flag-hl7-fhir-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-language-bcp47-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-language-bcp47-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-language-bcp47' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-language-bcp47-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-language-bcp47' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-language-bcp47-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-long-term-care-level-mhlw-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-long-term-care-level-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-long-term-care-level-mhlw' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-long-term-care-level-mhlw-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-long-term-care-level-mhlw' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-long-term-care-level-mhlw-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-medical-institution-type-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-medical-institution-type-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-medical-institution-type-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-medical-institution-type-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-medical-institution-type-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-medical-institution-type-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-mental-disability-grade-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-mental-disability-grade-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-mental-disability-grade-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-mental-disability-grade-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-mental-disability-grade-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-mental-disability-grade-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-narcotic-poison-category-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-narcotic-poison-category-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-narcotic-poison-category-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-narcotic-poison-category-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-narcotic-poison-category-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-nationality-iso3166-1-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-nationality-iso3166-1-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-nationality-iso3166-1-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-nationality-iso3166-1' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-nationality-iso3166-1-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-order-control-code-hl7-jahis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-order-control-code-hl7-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-control-code-hl7-jahis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-order-control-code-hl7-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-order-control-code-hl7-jahis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-order-control-code-hl7-jahis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-order-priority-hl7-fhir-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-order-priority-hl7-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-order-priority-hl7-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-order-priority-hl7-fhir' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-order-priority-hl7-fhir-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-patient-relationship-hl7-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-patient-relationship-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-patient-relationship-hl7-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-patient-relationship-hl7' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-patient-relationship-hl7-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-pharmacy-type-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-pharmacy-type-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-pharmacy-type-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-pharmacy-type-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-pharmacy-type-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-pharmacy-type-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-physical-disability-grade-jp-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-physical-disability-grade-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-physical-disability-grade-jp' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-physical-disability-grade-jp-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-physical-disability-grade-jp' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-physical-disability-grade-jp-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-prefecture-jis-x0401-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-prefecture-jis-x0401-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-prefecture-jis-x0401-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-prefecture-jis-x0401' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-prefecture-jis-x0401-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-prescription-category-jahis-fhir-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-prescription-category-jahis-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-category-jahis-fhir' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-prescription-category-jahis-fhir-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-prescription-category-jahis-fhir' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-prescription-category-jahis-fhir-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-prescription-dosage-instruction-jahis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-prescription-dosage-instruction-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-prescription-dosage-instruction-jahis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-prescription-dosage-instruction-jahis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-prescription-dosage-instruction-jahis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-cosmos-h-target-microorganism-janis-vs1.json ==
-INFORMATION: ValueSet/cosmos-h-target-microorganism-janis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis' which has status 'fragment'
+INFORMATION: ValueSet/cosmos-h-target-microorganism-janis-vs1: ValueSet.compose.include[0]: The value set references CodeSystem 'https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-target-microorganism-janis' which has status 'fragment'
 WARNING: Resource: The resource ValueSet/cosmos-h-target-microorganism-janis-vs1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 

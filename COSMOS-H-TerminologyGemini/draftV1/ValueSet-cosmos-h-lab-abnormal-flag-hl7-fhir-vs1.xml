@@ -4,19 +4,19 @@
   <id value="cosmos-h-lab-abnormal-flag-hl7-fhir-vs1"/>
   <language value="ja"/>
   <text>
-    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ValueSet cosmos-h-lab-abnormal-flag-hl7-fhir-vs1</b></p><a name="cosmos-h-lab-abnormal-flag-hl7-fhir-vs1"> </a><a name="hccosmos-h-lab-abnormal-flag-hl7-fhir-vs1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><ul><li>Include these codes as defined in <a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html"><code>https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-N">N</a></td><td style="color: #cccccc">正常（基準範囲内）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-L">L</a></td><td style="color: #cccccc">低値（基準範囲下限未満）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-H">H</a></td><td style="color: #cccccc">高値（基準範囲上限超過）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-LL">LL</a></td><td style="color: #cccccc">パニック低値（危機的異常低値）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-HH">HH</a></td><td style="color: #cccccc">パニック高値（危機的異常高値）</td></tr></table></li></ul></div>
+    <status value="generated"/><div xml:lang="ja" xmlns="http://www.w3.org/1999/xhtml" lang="ja"><p class="res-header-id"><b>Generated Narrative: ValueSet cosmos-h-lab-abnormal-flag-hl7-fhir-vs1</b></p><a name="cosmos-h-lab-abnormal-flag-hl7-fhir-vs1"> </a><a name="hccosmos-h-lab-abnormal-flag-hl7-fhir-vs1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: ja</p></div><ul><li>Include these codes as defined in <a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html"><code>https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-N">N</a></td><td style="color: #cccccc">正常（基準範囲内）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-L">L</a></td><td style="color: #cccccc">低値（基準範囲下限未満）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-H">H</a></td><td style="color: #cccccc">高値（基準範囲上限超過）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-LL">LL</a></td><td style="color: #cccccc">パニック低値（危機的異常低値）</td></tr><tr><td><a href="CodeSystem-cosmos-h-lab-abnormal-flag-hl7-fhir.html#cosmos-h-lab-abnormal-flag-hl7-fhir-HH">HH</a></td><td style="color: #cccccc">パニック高値（危機的異常高値）</td></tr></table></li></ul></div>
   </text>
-  <url value="https://cosmos-h.medis.or.jp/common-terminology/ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1"/>
+  <url value="https://Gemini-genarated/cosmos-h/common-terminology/ValueSet/cosmos-h-lab-abnormal-flag-hl7-fhir-vs1"/>
   <version value="0.1.0"/>
   <name value="CosmosHLabAbnormalFlagHl7FhirVS1"/>
-  <title value="検体検査結果異常値マーク_基準値高低5区分サブセット"/>
+  <title value="72 検体検査結果異常値マーク_基準値高低5区分サブセット"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-02T17:24:06+09:00"/>
+  <date value="2026-12-03T17:33:06+09:00"/>
   <description value="検体検査結果異常値マーク（HL7 V2.5 表0078 Abnormal Flags / HL7 FHIR ObservationInterpretation / JAHIS） の派生コード・マスタ: 検体検査結果異常値マーク_基準値高低5区分サブセット"/>
   <compose>
     <include>
-      <system value="https://cosmos-h.medis.or.jp/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir"/>
+      <system value="https://Gemini-genarated/cosmos-h/common-terminology/CodeSystem/cosmos-h-lab-abnormal-flag-hl7-fhir"/>
       <concept>
         <code value="N"/>
       </concept>

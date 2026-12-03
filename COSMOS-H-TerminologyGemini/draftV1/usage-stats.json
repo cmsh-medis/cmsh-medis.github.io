@@ -5,9 +5,6 @@
   "extensions": [],
   "profiles": {},
   "usage": {
-    "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
-      "ImplementationGuide.definition"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
